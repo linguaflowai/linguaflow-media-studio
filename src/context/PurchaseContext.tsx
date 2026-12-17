@@ -10,146 +10,158 @@ import { Platform } from 'react-native';
 import Constants from 'expo-constants';
 import {
   endConnection,
+  fetchProducts,
   finishTransaction,
   getAvailablePurchases,
-  getProducts,
   initConnection,
   Product,
   Purchase,
   purchaseErrorListener,
   purchaseUpdatedListener,
   requestPurchase,
-} from 'react-native-iap';
+} from 'expo-iap';
 import {
-  getTrialSecurityStatus,
-  notifyProUnlocked,
-  recordTrialUsage,
-  setDeveloperBypass,
-} from 'native-media-engine';
-import { TrialStatus } from '@/types/media';
+  consumeTrialQuota,
+  getOrInitTrialState,
+  markProUnlockedInKeystore,
+  setDeveloperBypassInKeystore,
+} from '@/services/trialGuard';
+import { TrialAndPurchaseStatus } from '@/types/media';
 
-const PRODUCT_ID: string =
+const DEFAULT_PRODUCT_ID =
   (Constants.expoConfig?.extra?.playStoreProductId as string | undefined) ||
   'linguaflow_media_studio_pro';
 
 interface PurchaseContextValue {
-  status: TrialStatus;
+  status: TrialAndPurchaseStatus;
   hasFullAccess: boolean;
   productPriceLabel: string | null;
   isBusy: boolean;
   refreshStatus: () => Promise<void>;
+  consumeActionQuota: (kind: 'edit' | 'export') => Promise<boolean>;
   purchasePro: () => Promise<{ ok: boolean; error?: string }>;
   restorePurchases: () => Promise<{ ok: boolean; restored: boolean; error?: string }>;
-  consumeActionQuota: (kind: 'edit' | 'export') => Promise<boolean>;
   toggleDeveloperBypass: () => Promise<boolean>;
 }
 
-const DEFAULT_STATUS: TrialStatus = {
-  isProUnlocked: false,
-  isDebugBuild: __DEV__,
-  devBypassActive: __DEV__,
-  trialStartedAtMs: null,
-  trialExpiresAtMs: null,
+const INITIAL_STATUS: TrialAndPurchaseStatus = {
+  installTimestampMs: Date.now(),
+  daysElapsed: 0,
   daysRemaining: 7,
-  isTrialExpired: false,
   editsUsed: 0,
-  editsLimit: 10,
+  editsLimit: 5,
   exportsUsed: 0,
-  exportsLimit: 10,
-  keystoreAnchored: false,
+  exportsLimit: 5,
+  isTrialExpired: false,
+  isProUnlocked: false,
+  devBypassActive: false,
 };
 
 const PurchaseContext = createContext<PurchaseContextValue | undefined>(undefined);
 
-export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [status, setStatus] = useState<TrialStatus>(DEFAULT_STATUS);
+export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
+  children,
+}) => {
+  const [status, setStatus] = useState<TrialAndPurchaseStatus>(INITIAL_STATUS);
   const [product, setProduct] = useState<Product | null>(null);
   const [isBusy, setIsBusy] = useState(false);
 
   const refreshStatus = useCallback(async () => {
-    try {
-      const next = await getTrialSecurityStatus();
-      setStatus(next);
-    } catch {
-      // Keep current fallback status
-    }
+    const next = await getOrInitTrialState();
+    setStatus(next);
   }, []);
 
   useEffect(() => {
-    let mounted = true;
     refreshStatus();
+  }, [refreshStatus]);
 
+  useEffect(() => {
     if (Platform.OS !== 'android') {
-      return () => {
-        mounted = false;
-      };
+      return;
     }
 
-    let updateSub: ReturnType<typeof purchaseUpdatedListener> | null = null;
-    let errorSub: ReturnType<typeof purchaseErrorListener> | null = null;
+    let active = true;
+    let updateSub: { remove: () => void } | null = null;
+    let errorSub: { remove: () => void } | null = null;
 
-    (async () => {
+    const setupIap = async () => {
       try {
-        const connected = await initConnection();
-        if (!connected || !mounted) return;
+        await initConnection();
+        if (!active) return;
 
-        const products = await getProducts({ skus: [PRODUCT_ID] });
-        if (mounted && products.length > 0) {
-          setProduct(products[0]);
-        }
-
-        const existing = await getAvailablePurchases();
-        const ownsPro = existing.some((p) => p.productId === PRODUCT_ID);
-        if (ownsPro && mounted) {
-          const updated = await notifyProUnlocked(true);
-          if (mounted) setStatus(updated);
+        const items = await fetchProducts({
+          skus: [DEFAULT_PRODUCT_ID],
+          type: 'in-app',
+        });
+        if (active && items.length > 0) {
+          setProduct(items[0]);
         }
 
         updateSub = purchaseUpdatedListener(async (purchase: Purchase) => {
-          if (purchase.productId === PRODUCT_ID) {
+          if (purchase.productId === DEFAULT_PRODUCT_ID) {
             try {
               await finishTransaction({ purchase, isConsumable: false });
             } catch {
-              // Transaction may already be acknowledged
+              // Ignore already-acknowledged transaction
             }
-            const updated = await notifyProUnlocked(true);
-            if (mounted) {
-              setStatus(updated);
+            const next = await markProUnlockedInKeystore();
+            if (active) {
+              setStatus(next);
               setIsBusy(false);
             }
           }
         });
 
         errorSub = purchaseErrorListener(() => {
-          if (mounted) setIsBusy(false);
+          if (active) {
+            setIsBusy(false);
+          }
         });
       } catch {
-        // Billing service unavailable (e.g. emulator without Play Store)
+        // Offline or Play Services unavailable
       }
-    })();
+    };
+
+    setupIap();
 
     return () => {
-      mounted = false;
+      active = false;
       updateSub?.remove();
       errorSub?.remove();
       endConnection().catch(() => {});
     };
-  }, [refreshStatus]);
-  const hasFullAccess = useMemo(() => {
-    return status.isProUnlocked || status.devBypassActive || !status.isTrialExpired;
-  }, [status]);
+  }, []);
+  const consumeActionQuota = useCallback(
+    async (kind: 'edit' | 'export'): Promise<boolean> => {
+      const res = await consumeTrialQuota(kind);
+      setStatus(res.status);
+      return res.allowed;
+    },
+    []
+  );
 
-  const purchasePro = useCallback(async (): Promise<{ ok: boolean; error?: string }> => {
+  const purchasePro = useCallback(async (): Promise<{
+    ok: boolean;
+    error?: string;
+  }> => {
     if (Platform.OS !== 'android') {
-      return { ok: false, error: 'ANDROID_ONLY' };
+      return { ok: false, error: 'Google Play Billing is only available on Android.' };
     }
     setIsBusy(true);
     try {
-      await requestPurchase({ skus: [PRODUCT_ID] });
+      await requestPurchase({
+        request: {
+          google: {
+            skus: [DEFAULT_PRODUCT_ID],
+          },
+        },
+        type: 'in-app',
+      });
       return { ok: true };
     } catch (err) {
       setIsBusy(false);
-      const message = err instanceof Error ? err.message : 'PURCHASE_FAILED';
+      const message =
+        err instanceof Error ? err.message : 'Purchase could not be started.';
       return { ok: false, error: message };
     }
   }, []);
@@ -160,73 +172,77 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     error?: string;
   }> => {
     if (Platform.OS !== 'android') {
-      return { ok: false, restored: false, error: 'ANDROID_ONLY' };
+      return { ok: false, restored: false, error: 'Android only.' };
     }
     setIsBusy(true);
     try {
       const purchases = await getAvailablePurchases();
-      const ownsPro = purchases.some((p) => p.productId === PRODUCT_ID);
-      if (ownsPro) {
-        const updated = await notifyProUnlocked(true);
-        setStatus(updated);
+      const hasPro = purchases.some((p) => p.productId === DEFAULT_PRODUCT_ID);
+      if (hasPro) {
+        const next = await markProUnlockedInKeystore();
+        setStatus(next);
+        setIsBusy(false);
+        return { ok: true, restored: true };
       }
       setIsBusy(false);
-      return { ok: true, restored: ownsPro };
+      return { ok: true, restored: false };
     } catch (err) {
       setIsBusy(false);
-      const message = err instanceof Error ? err.message : 'RESTORE_FAILED';
+      const message =
+        err instanceof Error ? err.message : 'Restore failed.';
       return { ok: false, restored: false, error: message };
     }
   }, []);
 
-  const consumeActionQuota = useCallback(
-    async (kind: 'edit' | 'export'): Promise<boolean> => {
-      if (status.isProUnlocked || status.devBypassActive) {
-        return true;
-      }
-      if (status.isTrialExpired) {
-        return false;
-      }
-      const next = await recordTrialUsage(kind);
-      setStatus(next);
-      return !next.isTrialExpired;
-    },
+  const toggleDeveloperBypass = useCallback(async (): Promise<boolean> => {
+    const next = await setDeveloperBypassInKeystore(!status.devBypassActive);
+    setStatus(next);
+    return next.devBypassActive;
+  }, [status.devBypassActive]);
+
+  const hasFullAccess = useMemo(
+    () =>
+      status.isProUnlocked ||
+      status.devBypassActive ||
+      !status.isTrialExpired,
     [status]
   );
 
-  const toggleDeveloperBypass = useCallback(async (): Promise<boolean> => {
-    const nextValue = !status.devBypassActive;
-    const updated = await setDeveloperBypass(nextValue);
-    setStatus(updated);
-    return updated.devBypassActive;
-  }, [status.devBypassActive]);
+  const productPriceLabel = useMemo(() => {
+    if (!product) return null;
+    return product.displayPrice ?? null;
+  }, [product]);
 
   const value = useMemo<PurchaseContextValue>(
     () => ({
       status,
       hasFullAccess,
-      productPriceLabel: product?.localizedPrice ?? null,
+      productPriceLabel,
       isBusy,
       refreshStatus,
+      consumeActionQuota,
       purchasePro,
       restorePurchases,
-      consumeActionQuota,
       toggleDeveloperBypass,
     }),
     [
       status,
       hasFullAccess,
-      product?.localizedPrice,
+      productPriceLabel,
       isBusy,
       refreshStatus,
+      consumeActionQuota,
       purchasePro,
       restorePurchases,
-      consumeActionQuota,
       toggleDeveloperBypass,
     ]
   );
 
-  return <PurchaseContext.Provider value={value}>{children}</PurchaseContext.Provider>;
+  return (
+    <PurchaseContext.Provider value={value}>
+      {children}
+    </PurchaseContext.Provider>
+  );
 };
 
 export function usePurchase(): PurchaseContextValue {
@@ -236,4 +252,3 @@ export function usePurchase(): PurchaseContextValue {
   }
   return ctx;
 }
-
