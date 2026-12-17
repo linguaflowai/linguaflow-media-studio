@@ -152,6 +152,8 @@ export interface TrialAndPurchaseStatus {
   devBypassActive: boolean;
   isDebugBuild?: boolean;
   hasFullAccess?: boolean;
+  keystoreAnchored?: boolean;
+  [key: string]: unknown;
 }
 export type TrialStatus = TrialAndPurchaseStatus;
 
