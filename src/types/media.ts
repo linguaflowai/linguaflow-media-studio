@@ -139,7 +139,7 @@ export interface TrialAndPurchaseStatus {
   installTimestampMs?: number;
   trialStartedAtMs?: number;
   trialExpiresAtMs?: number;
-  daysElapsed: number;
+  daysElapsed?: number;
   daysRemaining: number;
   editsUsed: number;
   editsLimit: number;
