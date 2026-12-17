@@ -12,9 +12,8 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 22
-          cache: npm
       - name: Abhängigkeiten installieren
-        run: npm ci
+        run: npm install
       - name: Übersetzungsdateien prüfen
         run: node scripts/check-i18n.mjs
       - name: TypeScript prüfen
