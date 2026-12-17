@@ -69,12 +69,9 @@ export function resolveSystemLanguage(): SupportedLanguageCode {
   const first = locales[0];
   if (!first) return 'en';
 
-  if (first.languageCode?.toLowerCase() === 'zh' && first.languageScriptCode === 'Hant') {
-    return 'zh-Hant';
-  }
-
   return normalizeLocaleTag(first.languageTag || first.languageCode);
 }
+
 
 function applyRtlDirection(code: SupportedLanguageCode): void {
   const meta = getLanguageMeta(code);
