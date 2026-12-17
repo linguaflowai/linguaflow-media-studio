@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline lejátszó, vágó és Tags-szerkesztő"
+  },
+  "common": {
+    "cancel": "Mégse",
+    "save": "Mentés",
+    "delete": "Törlés",
+    "edit": "Szerkesztés",
+    "share": "Megosztás",
+    "close": "Bezárás",
+    "reset": "Visszaállítás",
+    "apply": "Alkalmaz",
+    "export": "Exportálás",
+    "import": "Importálás",
+    "search": "Keresés",
+    "ok": "OK",
+    "error": "Hiba",
+    "success": "Sikeres",
+    "loading": "Betöltés...",
+    "unknown": "Ismeretlen",
+    "untitled": "Névtelen"
+  },
+  "tabs": {
+    "library": "Médiatár",
+    "editor": "Szerkesztő",
+    "settings": "Beállítások"
+  },
+  "library": {
+    "title": "Médiatár",
+    "importFiles": "Fájlok importálása",
+    "scanDevice": "Eszköz átvizsgálása",
+    "searchPlaceholder": "Cím, előadó, album vagy fájlnév...",
+    "emptyTitle": "Még nincsenek médiafájlok",
+    "emptySubtitle": "Importálj helyi audio- vagy videofájlokat, vagy ossz meg médiát közvetlenül egy másik alkalmazásból ide.",
+    "filters": {
+      "all": "Összes",
+      "audio": "Audio",
+      "video": "Videó",
+      "favorites": "Kedvencek",
+      "playlists": "Lejátszási listák"
+    },
+    "viewMode": {
+      "list": "Lista nézet",
+      "grid": "Rács nézet"
+    },
+    "actions": {
+      "playNow": "Lejátszás most",
+      "addToQueue": "Hozzáadás a várólistához",
+      "addToPlaylist": "Hozzáadás a lejátszási listához",
+      "editTags": "Tags & borító szerkesztése",
+      "openInEditor": "Megnyitás a szerkesztőben",
+      "toggleFavorite": "Kedvenc hozzáadása/eltávolítása",
+      "removeFromLibrary": "Eltávolítás a médiatárból"
+    },
+    "playlists": {
+      "title": "Lejátszási listák",
+      "create": "Új lejátszási lista",
+      "namePlaceholder": "Lejátszási lista neve",
+      "empty": "Nincsenek lejátszási listák",
+      "itemsCount_one": "{{count}} elem",
+      "itemsCount_other": "{{count}} elem"
+    },
+    "importSuccess_one": "{{count}} fájl hozzáadva a médiatárhoz.",
+    "importSuccess_other": "{{count}} fájl hozzáadva a médiatárhoz.",
+    "sharedReceived": "A megosztott médiafájl importálva."
+  },
+  "player": {
+    "nowPlaying": "Most játszott",
+    "queue": "Lejátszási sor",
+    "clearQueue": "Lejátszási sor törlése",
+    "speed": "Sebesség",
+    "repeatOff": "Ismétlés kikapcsolva",
+    "repeatAll": "Összes ismétlése",
+    "repeatOne": "Tétel ismétlése",
+    "shuffleOn": "Véletlen sorrend bekapcsolva",
+    "shuffleOff": "Véletlen sorrend kikapcsolva",
+    "pipMode": "Kép a képben (PiP)",
+    "fullscreen": "Teljes képernyő",
+    "noMediaSelected": "Nincs média kiválasztva"
+  },
+  "editor": {
+    "title": "Audio- és videószerkesztő",
+    "selectMedia": "Média kiválasztása a médiatárból",
+    "noMediaHint": "Válassz ki egy audio- vagy videófájlt a vágáshoz vagy a hangsáv szerkesztéséhez.",
+    "trimRange": "Vágási tartomány",
+    "startPoint": "Kezdet",
+    "endPoint": "Vége",
+    "selectionDuration": "Kiválasztás időtartama",
+    "previewSelection": "Kiválasztás előnézete",
+    "audioTrack": {
+      "title": "Hangsáv beállításai",
+      "keep": "Eredeti hang megtartása",
+      "mute": "Hangsáv eltávolítása (Néma)",
+      "replace": "Hangsáv cseréje",
+      "pickReplacement": "Audiofájl kiválasztása",
+      "extractOnly": "Csak audió kinyerése (M4A/AAC)"
+    },
+    "output": {
+      "title": "Exportálási beállítások",
+      "fileName": "Célfájl neve",
+      "format": "Célformátum",
+      "saveToLibrary": "Exportálás és mentés a médiatárba",
+      "exportAndShare": "Exportálás és megosztás",
+      "processing": "Médiafájl feldolgozása...",
+      "exportSuccess": "Az exportálás befejeződött, a fájl elmentve a médiatárba."
+    }
+  },
+  "metadata": {
+    "title": "Tags és borító szerkesztése",
+    "fileName": "Fájlnév",
+    "mediaTitle": "Cím",
+    "artist": "Előadó / Művész",
+    "album": "Album",
+    "albumArtist": "Album előadója",
+    "year": "Év",
+    "trackNumber": "Sorszám",
+    "genre": "Műfaj",
+    "comment": "Megjegyzés / Leírás",
+    "coverArt": {
+      "title": "Borítókép (Album Art)",
+      "pickGallery": "Galériából",
+      "takePhoto": "Kamera",
+      "remove": "Borító eltávolítása",
+      "videoUnsupported": "A borító beágyazása csak hangfájlok esetén érhető el."
+    },
+    "writeSuccess": "A metaadatok sikeresen a fájlba írva.",
+    "writeError": "A metaadatokat nem sikerült elmenteni."
+  },
+  "settings": {
+    "title": "Beállítások",
+    "sections": {
+      "appearance": "Megjelenés és téma-stúdió",
+      "language": "Nyelv",
+      "proVersion": "Vollversion és licencstátusz",
+      "legal": "Jogi tudnivalók és nyílt forráskód",
+      "about": "Az alkalmazásról"
+    },
+    "theme": {
+      "openEditor": "Élő témaszerkesztő megnyitása",
+      "presets": "Sablonok",
+      "presetDark": "Sötét",
+      "presetLight": "Világos",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Egyéni",
+      "colors": "Színek (Hex / HSL)",
+      "hue": "Árnyalat (H)",
+      "saturation": "Telítettség (S)",
+      "lightness": "Fényerő (L)",
+      "borderRadius": "Sarokrádiusz",
+      "fontScale": "Szövegméret",
+      "exportJson": "Téma-JSON exportálása",
+      "importJson": "Theme-JSON importálása",
+      "importPlaceholder": "Illessze be a Theme-JSON-t ide...",
+      "importSuccess": "A téma sikeresen importálva.",
+      "importError": "Érvénytelen Theme-JSON.",
+      "tokens": {
+        "background": "Háttér",
+        "surface": "Kártyafelület",
+        "surfaceElevated": "Kiemelt felület",
+        "text": "Fő szöveg",
+        "textMuted": "Másodlagos szöveg",
+        "primary": "Elsődleges szín",
+        "accent": "Akcentusszín",
+        "border": "Keretvonal"
+      }
+    },
+    "language": {
+      "system": "Rendszernyelv",
+      "de": "Német",
+      "en": "Angol"
+    },
+    "pro": {
+      "unlockedTitle": "Teljes verzió aktív",
+      "unlockedSubtitle": "Minden vágási, exportálási és Tags-funkció véglegesen feloldva.",
+      "trialTitle": "Próbaidőszak aktív",
+      "trialDaysLeft_one": "{{count}} nap maradt",
+      "trialDaysLeft_other": "{{count}} nap maradt",
+      "trialQuota": "Szerkesztések: {{editsUsed}}/{{editsLimit}} · Exportálások: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "A próbaidőszak lejárt",
+      "unlockButton": "Teljes verzió feloldása",
+      "restoreButton": "Vásárlás visszaállítása",
+      "devBypassEnabled": "Fejlesztői mód aktív (teljes hozzáférés)",
+      "devBypassDisabled": "Fejlesztői mód kikapcsolva"
+    },
+    "legal": {
+      "privacyPolicy": "Adatvédelmi nyilatkozat",
+      "imprint": "Impresszum",
+      "openSourceLicenses": "Nyílt forráskódú licencek",
+      "licensesSubtitle": "Felhasznált JavaScript- és Android-könyvtárak",
+      "localOnlyNote": "100%-ban helyi: Semmilyen használati adat, média vagy metaadat nem kerül továbbításra szerverekre."
+    },
+    "versionLabel": "{{version}} verzió"
+  }
+}

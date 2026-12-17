@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Player offline, trimmer și editor de Tags"
+  },
+  "common": {
+    "cancel": "Anulează",
+    "save": "Salvează",
+    "delete": "Șterge",
+    "edit": "Editează",
+    "share": "Distribuie",
+    "close": "Închide",
+    "reset": "Resetează",
+    "apply": "Aplică",
+    "export": "Exportă",
+    "import": "Importă",
+    "search": "Caută",
+    "ok": "OK",
+    "error": "Eroare",
+    "success": "Succes",
+    "loading": "Se încarcă...",
+    "unknown": "Necunoscut",
+    "untitled": "Fără titlu"
+  },
+  "tabs": {
+    "library": "Mediatecă",
+    "editor": "Editor",
+    "settings": "Setări"
+  },
+  "library": {
+    "title": "Mediatecă",
+    "importFiles": "Importă fișiere",
+    "scanDevice": "Scanează dispozitivul",
+    "searchPlaceholder": "Titlu, artist, album sau nume fișier...",
+    "emptyTitle": "Niciun conținut media încă",
+    "emptySubtitle": "Importă fișiere audio sau video locale sau distribuie conținut media direct din altă aplicație aici.",
+    "filters": {
+      "all": "Toate",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Favorite",
+      "playlists": "Liste de redare"
+    },
+    "viewMode": {
+      "list": "Vizualizare listă",
+      "grid": "Vizualizare grilă"
+    },
+    "actions": {
+      "playNow": "Redă acum",
+      "addToQueue": "Adaugă la coada de redare",
+      "addToPlaylist": "Adaugă la lista de redare",
+      "editTags": "Editează Tags și copertă",
+      "openInEditor": "Deschide în editor",
+      "toggleFavorite": "Adaugă/elimină de la favorite",
+      "removeFromLibrary": "Elimină din bibliotecă"
+    },
+    "playlists": {
+      "title": "Liste de redare",
+      "create": "Listă de redare nouă",
+      "namePlaceholder": "Nume listă de redare",
+      "empty": "Nicio listă de redare",
+      "itemsCount_one": "{{count}} piesă",
+      "itemsCount_other": "{{count}} piese"
+    },
+    "importSuccess_one": "{{count}} fișier adăugat în bibliotecă.",
+    "importSuccess_other": "{{count}} fișiere adăugate în bibliotecă.",
+    "sharedReceived": "Fișierul media partajat a fost importat."
+  },
+  "player": {
+    "nowPlaying": "Se redă acum",
+    "queue": "Coada de redare",
+    "clearQueue": "Golește coada",
+    "speed": "Viteză",
+    "repeatOff": "Repetare oprită",
+    "repeatAll": "Repetă tot",
+    "repeatOne": "Repetă piesa",
+    "shuffleOn": "Redare aleatorie activată",
+    "shuffleOff": "Redare aleatorie dezactivată",
+    "pipMode": "PiP",
+    "fullscreen": "Ecran complet",
+    "noMediaSelected": "Niciun fișier media selectat"
+  },
+  "editor": {
+    "title": "Editor audio și video",
+    "selectMedia": "Alege un fișier media din bibliotecă",
+    "noMediaHint": "Alege un fișier audio sau video pentru a-l tăia sau pentru a edita pista audio.",
+    "trimRange": "Interval de tăiere",
+    "startPoint": "Start",
+    "endPoint": "Sfârșit",
+    "selectionDuration": "Durata selecției",
+    "previewSelection": "Previzualizează selecția",
+    "audioTrack": {
+      "title": "Opțiuni pistă audio",
+      "keep": "Păstrează sunetul original",
+      "mute": "Elimină pista audio (Mut)",
+      "replace": "Înlocuiește pista audio",
+      "pickReplacement": "Alege fișierul audio",
+      "extractOnly": "Extrage doar audio (M4A/AAC)"
+    },
+    "output": {
+      "title": "Setări export",
+      "fileName": "Nume fișier destinație",
+      "format": "Format destinație",
+      "saveToLibrary": "Exportă și salvează în bibliotecă",
+      "exportAndShare": "Exportă și distribuie",
+      "processing": "Fișierul media este în curs de procesare...",
+      "exportSuccess": "Export finalizat și salvat în bibliotecă."
+    }
+  },
+  "metadata": {
+    "title": "Editează Tags și coperta",
+    "fileName": "Nume fișier",
+    "mediaTitle": "Titlu",
+    "artist": "Interpret / Artist",
+    "album": "Album",
+    "albumArtist": "Artist album",
+    "year": "An",
+    "trackNumber": "Număr piesă",
+    "genre": "Gen",
+    "comment": "Comentariu / Descriere",
+    "coverArt": {
+      "title": "Imagine de copertă (Album Art)",
+      "pickGallery": "Din galerie",
+      "takePhoto": "Cameră foto",
+      "remove": "Elimină coperta",
+      "videoUnsupported": "Încorporarea coperților este disponibilă doar pentru fișierele audio."
+    },
+    "writeSuccess": "Metadatele au fost scrise direct în fișier.",
+    "writeError": "Metadatele nu au putut fi salvate."
+  },
+  "settings": {
+    "title": "Setări",
+    "sections": {
+      "appearance": "Aspect și studio de teme",
+      "language": "Limbă",
+      "proVersion": "Versiune completă și starea licenței",
+      "legal": "Informații legale și Open Source",
+      "about": "Despre aplicație"
+    },
+    "theme": {
+      "openEditor": "Deschide editorul de teme live",
+      "presets": "Șabloane",
+      "presetDark": "Întunecat",
+      "presetLight": "Deschis",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Personalizat",
+      "colors": "Culori (Hex / HSL)",
+      "hue": "Nuanță (H)",
+      "saturation": "Saturație (S)",
+      "lightness": "Luminozitate (L)",
+      "borderRadius": "Raza colțurilor",
+      "fontScale": "Scalare text",
+      "exportJson": "Exportă tema în JSON",
+      "importJson": "Importă JSON temă",
+      "importPlaceholder": "Lipește JSON-ul temei aici...",
+      "importSuccess": "Temă importată cu succes.",
+      "importError": "JSON temă nevalid.",
+      "tokens": {
+        "background": "Fundal",
+        "surface": "Suprafață",
+        "surfaceElevated": "Suprafață ridicată",
+        "text": "Text principal",
+        "textMuted": "Text secundar",
+        "primary": "Culoare primară",
+        "accent": "Culoare de accent",
+        "border": "Margine"
+      }
+    },
+    "language": {
+      "system": "Limba sistemului",
+      "de": "Germană",
+      "en": "Engleză"
+    },
+    "pro": {
+      "unlockedTitle": "Versiune completă activă",
+      "unlockedSubtitle": "Toate funcțiile de editare, export și Tags sunt deblocate permanent.",
+      "trialTitle": "Perioadă de probă activă",
+      "trialDaysLeft_one": "A mai rămas {{count}} zi",
+      "trialDaysLeft_other": "Au mai rămas {{count}} zile",
+      "trialQuota": "Editări: {{editsUsed}}/{{editsLimit}} · Exporturi: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Perioada de probă a expirat",
+      "unlockButton": "Deblochează versiunea completă",
+      "restoreButton": "Restaurează achiziția",
+      "devBypassEnabled": "Mod dezvoltator activ (acces total)",
+      "devBypassDisabled": "Mod dezvoltator dezactivat"
+    },
+    "legal": {
+      "privacyPolicy": "Politica de confidențialitate",
+      "imprint": "Impressum",
+      "openSourceLicenses": "Licențe Open Source",
+      "licensesSubtitle": "Biblioteci JavaScript și Android utilizate",
+      "localOnlyNote": "100% local: Nu sunt transmise date de utilizare, fișiere media sau metadate către servere."
+    },
+    "versionLabel": "Versiunea {{version}}"
+  }
+}

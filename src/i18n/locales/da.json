@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline-afspiller, trimmer & tag-editor"
+  },
+  "common": {
+    "cancel": "Annuller",
+    "save": "Gem",
+    "delete": "Slet",
+    "edit": "Rediger",
+    "share": "Del",
+    "close": "Luk",
+    "reset": "Nulstil",
+    "apply": "Anvend",
+    "export": "Eksporter",
+    "import": "Importer",
+    "search": "Søg",
+    "ok": "OK",
+    "error": "Fejl",
+    "success": "Udført",
+    "loading": "Indlæser...",
+    "unknown": "Ukendt",
+    "untitled": "Uden titel"
+  },
+  "tabs": {
+    "library": "Mediathek",
+    "editor": "Editor",
+    "settings": "Indstillinger"
+  },
+  "library": {
+    "title": "Mediathek",
+    "importFiles": "Importer filer",
+    "scanDevice": "Gennemse enhed",
+    "searchPlaceholder": "Titel, kunstner, album eller filnavn...",
+    "emptyTitle": "Ingen medier endnu",
+    "emptySubtitle": "Importer lokale lyd- eller videofiler, eller del medier direkte hertil fra en anden app.",
+    "filters": {
+      "all": "Alle",
+      "audio": "Lyd",
+      "video": "Video",
+      "favorites": "Favoritter",
+      "playlists": "Playlister"
+    },
+    "viewMode": {
+      "list": "Listevisning",
+      "grid": "Kategorivisning"
+    },
+    "actions": {
+      "playNow": "Afspil nu",
+      "addToQueue": "Tilføj til kø",
+      "addToPlaylist": "Tilføj til playliste",
+      "editTags": "Rediger Tags & Cover",
+      "openInEditor": "Åbn i editor",
+      "toggleFavorite": "Tilføj/fjern favorit",
+      "removeFromLibrary": "Fjern fra mediebibliotek"
+    },
+    "playlists": {
+      "title": "Playlister",
+      "create": "Ny playliste",
+      "namePlaceholder": "Navn på playliste",
+      "empty": "Ingen playlister",
+      "itemsCount_one": "{{count}} titel",
+      "itemsCount_other": "{{count}} titler"
+    },
+    "importSuccess_one": "{{count}} fil tilføjet til mediebiblioteket.",
+    "importSuccess_other": "{{count}} filer tilføjet til mediebiblioteket.",
+    "sharedReceived": "Delt mediefil blev importeret."
+  },
+  "player": {
+    "nowPlaying": "Afspiller nu",
+    "queue": "Kø",
+    "clearQueue": "Ryd kø",
+    "speed": "Hastighed",
+    "repeatOff": "Gentag fra",
+    "repeatAll": "Gentag alle",
+    "repeatOne": "Gentag titel",
+    "shuffleOn": "Blanding til",
+    "shuffleOff": "Blanding fra",
+    "pipMode": "Billede-i-billede",
+    "fullscreen": "Fuld skærm",
+    "noMediaSelected": "Intet medie valgt"
+  },
+  "editor": {
+    "title": "Lyd- og videoredigering",
+    "selectMedia": "Vælg medie fra mediebibliotek",
+    "noMediaHint": "Vælg en lyd- eller videofil for at trimme den eller redigere lydsporet.",
+    "trimRange": "Trimningsområde",
+    "startPoint": "Start",
+    "endPoint": "Slut",
+    "selectionDuration": "Varighed af valg",
+    "previewSelection": "Forhåndsvis valg",
+    "audioTrack": {
+      "title": "Indstillinger for lydspor",
+      "keep": "Behold original lyd",
+      "mute": "Fjern lydspor (Lydløs)",
+      "replace": "Erstat lydspor",
+      "pickReplacement": "Vælg lydfil",
+      "extractOnly": "Uddrag kun lyd (M4A/AAC)"
+    },
+    "output": {
+      "title": "Eksportindstillinger",
+      "fileName": "Filnavn",
+      "format": "Format",
+      "saveToLibrary": "Eksporter & gem i mediebibliotek",
+      "exportAndShare": "Eksporter & del",
+      "processing": "Behandler mediefil...",
+      "exportSuccess": "Eksport fuldført og gemt i mediebiblioteket."
+    }
+  },
+  "metadata": {
+    "title": "Rediger Tags & cover",
+    "fileName": "Filnavn",
+    "mediaTitle": "Titel",
+    "artist": "Interpret / Kunstner",
+    "album": "Album",
+    "albumArtist": "Album-kunstner",
+    "year": "År",
+    "trackNumber": "Spornummer",
+    "genre": "Genre",
+    "comment": "Kommentar / Beskrivelse",
+    "coverArt": {
+      "title": "Cover-billede (Album Art)",
+      "pickGallery": "Fra galleri",
+      "takePhoto": "Kamera",
+      "remove": "Fjern cover",
+      "videoUnsupported": "Cover-indlejring er kun tilgængelig for lydfiler."
+    },
+    "writeSuccess": "Metadata blev skrevet direkte til filen.",
+    "writeError": "Metadata kunne ikke gemmes."
+  },
+  "settings": {
+    "title": "Indstillinger",
+    "sections": {
+      "appearance": "Udseende & temastudio",
+      "language": "Sprog",
+      "proVersion": "Fuld version & licensstatus",
+      "legal": "Juridisk & Open Source",
+      "about": "Om appen"
+    },
+    "theme": {
+      "openEditor": "Åbn live-temaredigering",
+      "presets": "Skabeloner",
+      "presetDark": "Mørk",
+      "presetLight": "Lys",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Brugerdefineret",
+      "colors": "Farver (Hex / HSL)",
+      "hue": "Farvetone (H)",
+      "saturation": "Mætning (S)",
+      "lightness": "Lysstyrke (L)",
+      "borderRadius": "Hjørneradius",
+      "fontScale": "Tekstskalering",
+      "exportJson": "Eksporter tema-JSON",
+      "importJson": "Importér tema-JSON",
+      "importPlaceholder": "Indsæt tema-JSON her...",
+      "importSuccess": "Tema blev importeret korrekt.",
+      "importError": "Ugyldigt tema-JSON.",
+      "tokens": {
+        "background": "Baggrund",
+        "surface": "Overflade",
+        "surfaceElevated": "Hævet overflade",
+        "text": "Hovedtekst",
+        "textMuted": "Sekundær tekst",
+        "primary": "Primærfarve",
+        "accent": "Accentfarve",
+        "border": "Kantlinje"
+      }
+    },
+    "language": {
+      "system": "Systemsprog",
+      "de": "Tysk",
+      "en": "Engelsk"
+    },
+    "pro": {
+      "unlockedTitle": "Fuld version aktiv",
+      "unlockedSubtitle": "Alle redigerings-, eksport- og Tags-funktioner er permanent låst op.",
+      "trialTitle": "Prøveperiode aktiv",
+      "trialDaysLeft_one": "{{count}} dag tilbage",
+      "trialDaysLeft_other": "{{count}} dage tilbage",
+      "trialQuota": "Redigeringer: {{editsUsed}}/{{editsLimit}} · Eksporter: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Prøveperioden er udløbet",
+      "unlockButton": "Lås fuld version op",
+      "restoreButton": "Gendan køb",
+      "devBypassEnabled": "Udviklertilstand aktiv (fuld adgang)",
+      "devBypassDisabled": "Udviklertilstand deaktiveret"
+    },
+    "legal": {
+      "privacyPolicy": "Privatlivspolitik",
+      "imprint": "Impressum",
+      "openSourceLicenses": "Open source-licenser",
+      "licensesSubtitle": "Anvendte JavaScript- og Android-biblioteker",
+      "localOnlyNote": "100 % lokalt: Ingen brugsdata, medier eller metadata overføres til servere."
+    },
+    "versionLabel": "Version {{version}}"
+  }
+}

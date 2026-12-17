@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline Player, Trimmer & Tag-Editor"
+  },
+  "common": {
+    "cancel": "Άκυρο",
+    "save": "Αποθήκευση",
+    "delete": "Διαγραφή",
+    "edit": "Επεξεργασία",
+    "share": "Κοινοποίηση",
+    "close": "Κλείσιμο",
+    "reset": "Επαναφορά",
+    "apply": "Εφαρμογή",
+    "export": "Εξαγωγή",
+    "import": "Εισαγωγή",
+    "search": "Αναζήτηση",
+    "ok": "OK",
+    "error": "Σφάλμα",
+    "success": "Επιτυχία",
+    "loading": "Φόρτωση...",
+    "unknown": "Άγνωστο",
+    "untitled": "Χωρίς τίτλο"
+  },
+  "tabs": {
+    "library": "Βιβλιοθήκη",
+    "editor": "Editor",
+    "settings": "Ρυθμίσεις"
+  },
+  "library": {
+    "title": "Βιβλιοθήκη",
+    "importFiles": "Εισαγωγή αρχείων",
+    "scanDevice": "Σάρωση συσκευής",
+    "searchPlaceholder": "Τίτλος, καλλιτέχνης, άλμπουμ ή όνομα αρχείου...",
+    "emptyTitle": "Δεν υπάρχουν ακόμη πολυμέσα",
+    "emptySubtitle": "Εισαγάγετε τοπικά αρχεία ήχου ή βίντεο ή κοινοποιήστε πολυμέσα απευθείας από άλλη εφαρμογή εδώ.",
+    "filters": {
+      "all": "Όλα",
+      "audio": "Ήχος",
+      "video": "Βίντεο",
+      "favorites": "Αγαπημένα",
+      "playlists": "Playlists"
+    },
+    "viewMode": {
+      "list": "Προβολή λίστας",
+      "grid": "Προβολή πλέγματος"
+    },
+    "actions": {
+      "playNow": "Αναπαραγωγή τώρα",
+      "addToQueue": "Προσθήκη στην ουρά",
+      "addToPlaylist": "Προσθήκη σε playlist",
+      "editTags": "Επεξεργασία Tags & εξωφύλλου",
+      "openInEditor": "Άνοιγμα στον Editor",
+      "toggleFavorite": "Προσθήκη/Αφαίρεση από τα αγαπημένα",
+      "removeFromLibrary": "Αφαίρεση από τη βιβλιοθήκη"
+    },
+    "playlists": {
+      "title": "Λίστες αναπαραγωγής",
+      "create": "Νέα λίστα αναπαραγωγής",
+      "namePlaceholder": "Όνομα λίστας αναπαραγωγής",
+      "empty": "Δεν υπάρχουν λίστες αναπαραγωγής",
+      "itemsCount_one": "{{count}} κομμάτι",
+      "itemsCount_other": "{{count}} κομμάτια"
+    },
+    "importSuccess_one": "Προστέθηκε {{count}} αρχείο στη βιβλιοθήκη.",
+    "importSuccess_other": "Προστέθηκαν {{count}} αρχεία στη βιβλιοθήκη.",
+    "sharedReceived": "Το κοινόχρηστο αρχείο πολυμέσων εισήχθη."
+  },
+  "player": {
+    "nowPlaying": "Τώρα αναπαράγεται",
+    "queue": "Ουρά αναπαραγωγής",
+    "clearQueue": "Εκκαθάριση ουράς",
+    "speed": "Ταχύτητα",
+    "repeatOff": "Επανάληψη απενεργοποιημένη",
+    "repeatAll": "Επανάληψη όλων",
+    "repeatOne": "Επανάληψη κομματιού",
+    "shuffleOn": "Τυχαία σειρά ενεργή",
+    "shuffleOff": "Τυχαία σειρά ανενεργή",
+    "pipMode": "PiP",
+    "fullscreen": "Πλήρης οθόνη",
+    "noMediaSelected": "Δεν έχει επιλεγεί μέσο"
+  },
+  "editor": {
+    "title": "Επεξεργαστής ήχου & βίντεο",
+    "selectMedia": "Επιλογή μέσου από τη βιβλιοθήκη",
+    "noMediaHint": "Επιλέξτε ένα αρχείο ήχου ή βίντεο για περικοπή ή επεξεργασία του κομματιού ήχου.",
+    "trimRange": "Περιοχή περικοπής",
+    "startPoint": "Αρχή",
+    "endPoint": "Τέλος",
+    "selectionDuration": "Διάρκεια επιλογής",
+    "previewSelection": "Προεπισκόπηση επιλογής",
+    "audioTrack": {
+      "title": "Επιλογές κομματιού ήχου",
+      "keep": "Διατήρηση αρχικού ήχου",
+      "mute": "Αφαίρεση ήχου (Σίγαση)",
+      "replace": "Αντικατάσταση ήχου",
+      "pickReplacement": "Επιλογή αρχείου ήχου",
+      "extractOnly": "Εξαγωγή μόνο ήχου (M4A/AAC)"
+    },
+    "output": {
+      "title": "Ρυθμίσεις εξαγωγής",
+      "fileName": "Όνομα αρχείου προορισμού",
+      "format": "Μορφή αρχείου",
+      "saveToLibrary": "Εξαγωγή & αποθήκευση στη βιβλιοθήκη",
+      "exportAndShare": "Εξαγωγή & κοινοποίηση",
+      "processing": "Επεξεργασία αρχείου πολυμέσων...",
+      "exportSuccess": "Η εξαγωγή ολοκληρώθηκε και το αρχείο αποθηκεύτηκε στη βιβλιοθήκη."
+    }
+  },
+  "metadata": {
+    "title": "Επεξεργασία Tags & εξωφύλλου",
+    "fileName": "Όνομα αρχείου",
+    "mediaTitle": "Τίτλος",
+    "artist": "Ερμηνευτής / Καλλιτέχνης",
+    "album": "Άλμπουμ",
+    "albumArtist": "Καλλιτέχνης άλμπουμ",
+    "year": "Έτος",
+    "trackNumber": "Αριθμός κομματιού",
+    "genre": "Είδος",
+    "comment": "Σχόλιο / Περιγραφή",
+    "coverArt": {
+      "title": "Εικόνα εξωφύλλου (Album Art)",
+      "pickGallery": "Από τη συλλογή",
+      "takePhoto": "Κάμερα",
+      "remove": "Αφαίρεση εξωφύλλου",
+      "videoUnsupported": "Η ενσωμάτωση εξωφύλλου είναι διαθέσιμη μόνο για αρχεία ήχου."
+    },
+    "writeSuccess": "Τα μεταδεδομένα αποθηκεύτηκαν απευθείας στο αρχείο.",
+    "writeError": "Αποτυχία αποθήκευσης μεταδεδομένων."
+  },
+  "settings": {
+    "title": "Ρυθμίσεις",
+    "sections": {
+      "appearance": "Εμφάνιση & Theme-Studio",
+      "language": "Γλώσσα",
+      "proVersion": "Πλήρης έκδοση & κατάσταση άδειας",
+      "legal": "Νομικά θέματα & Open Source",
+      "about": "Σχετικά με την εφαρμογή"
+    },
+    "theme": {
+      "openEditor": "Άνοιγμα live επεξεργαστή θέματος",
+      "presets": "Προεπιλογές",
+      "presetDark": "Σκούρο",
+      "presetLight": "Φωτεινό",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Προσαρμοσμένο",
+      "colors": "Χρώματα (Hex / HSL)",
+      "hue": "Απόχρωση (H)",
+      "saturation": "Κορεσμός (S)",
+      "lightness": "Φωτεινότητα (L)",
+      "borderRadius": "Ακτίνα γωνιών",
+      "fontScale": "Κλίμακα κειμένου",
+      "exportJson": "Εξαγωγή Theme-JSON",
+      "importJson": "Εισαγωγή JSON θέματος",
+      "importPlaceholder": "Επικολλήστε το JSON θέματος εδώ...",
+      "importSuccess": "Το θέμα εισήχθη με επιτυχία.",
+      "importError": "Μη έγκυρο JSON θέματος.",
+      "tokens": {
+        "background": "Φόντο",
+        "surface": "Επιφάνεια",
+        "surfaceElevated": "Ανυψωμένη επιφάνεια",
+        "text": "Κύριο κείμενο",
+        "textMuted": "Δευτερεύον κείμενο",
+        "primary": "Κύριο χρώμα",
+        "accent": "Χρώμα έμφασης",
+        "border": "Περίγραμμα"
+      }
+    },
+    "language": {
+      "system": "Γλώσσα συστήματος",
+      "de": "Γερμανικά",
+      "en": "Αγγλικά"
+    },
+    "pro": {
+      "unlockedTitle": "Η πλήρης έκδοση είναι ενεργή",
+      "unlockedSubtitle": "Όλες οι λειτουργίες επεξεργασίας, εξαγωγής και Tags είναι μόνιμα ξεκλειδωμένες.",
+      "trialTitle": "Ενεργή δοκιμαστική περίοδος",
+      "trialDaysLeft_one": "Απομένει {{count}} ημέρα",
+      "trialDaysLeft_other": "Απομένουν {{count}} ημέρες",
+      "trialQuota": "Επεξεργασίες: {{editsUsed}}/{{editsLimit}} · Εξαγωγές: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Η δοκιμαστική περίοδος έληξε",
+      "unlockButton": "Ξεκλείδωμα πλήρους έκδοσης",
+      "restoreButton": "Επαναφορά αγοράς",
+      "devBypassEnabled": "Λειτουργία προγραμματιστή ενεργή (Πλήρης πρόσβαση)",
+      "devBypassDisabled": "Λειτουργία προγραμματιστή απενεργοποιημένη"
+    },
+    "legal": {
+      "privacyPolicy": "Πολιτική απορρήτου",
+      "imprint": "Στοιχεία εταιρείας",
+      "openSourceLicenses": "Άδειες ανοιχτού κώδικα",
+      "licensesSubtitle": "Βιβλιοθήκες JavaScript & Android που χρησιμοποιούνται",
+      "localOnlyNote": "100% τοπικά: Δεν μεταδίδονται δεδομένα χρήσης, πολυμέσα ή μεταδεδομένα σε διακομιστές."
+    },
+    "versionLabel": "Έκδοση {{version}}"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline prehrávač, orezávač a editor tagov"
+  },
+  "common": {
+    "cancel": "Zrušiť",
+    "save": "Uložiť",
+    "delete": "Odstrániť",
+    "edit": "Upraviť",
+    "share": "Zdieľať",
+    "close": "Zatvoriť",
+    "reset": "Obnoviť",
+    "apply": "Použiť",
+    "export": "Exportovať",
+    "import": "Importovať",
+    "search": "Hľadať",
+    "ok": "OK",
+    "error": "Chyba",
+    "success": "Úspešné",
+    "loading": "Načítava sa...",
+    "unknown": "Neznáme",
+    "untitled": "Bez názvu"
+  },
+  "tabs": {
+    "library": "Knižnica",
+    "editor": "Editor",
+    "settings": "Nastavenia"
+  },
+  "library": {
+    "title": "Knižnica",
+    "importFiles": "Importovať súbory",
+    "scanDevice": "Prehľadať zariadenie",
+    "searchPlaceholder": "Názov, interpret, album alebo názov súboru...",
+    "emptyTitle": "Zatiaľ žiadne médiá",
+    "emptySubtitle": "Importujte lokálne audio alebo video súbory alebo sem zdieľajte médiá priamo z inej aplikácie.",
+    "filters": {
+      "all": "Všetky",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Obľúbené",
+      "playlists": "Playlisty"
+    },
+    "viewMode": {
+      "list": "Zoznam",
+      "grid": "Mriežka"
+    },
+    "actions": {
+      "playNow": "Prehrať teraz",
+      "addToQueue": "Pridať do frontu",
+      "addToPlaylist": "Pridať do playlistu",
+      "editTags": "Upraviť tagy a obal",
+      "openInEditor": "Otvoriť v editore",
+      "toggleFavorite": "Prepnúť obľúbené",
+      "removeFromLibrary": "Odstrániť z knižnice"
+    },
+    "playlists": {
+      "title": "Zoznamy skladieb",
+      "create": "Nový zoznam",
+      "namePlaceholder": "Názov zoznamu",
+      "empty": "Žiadne zoznamy skladieb",
+      "itemsCount_one": "{{count}} skladba",
+      "itemsCount_other": "{{count}} skladieb"
+    },
+    "importSuccess_one": "{{count}} súbor pridaný do knižnice.",
+    "importSuccess_other": "{{count}} súborov pridaných do knižnice.",
+    "sharedReceived": "Zdieľaný mediálny súbor bol importovaný."
+  },
+  "player": {
+    "nowPlaying": "Práve sa prehráva",
+    "queue": "Front",
+    "clearQueue": "Vymazať front",
+    "speed": "Rýchlosť",
+    "repeatOff": "Opakovanie vypnuté",
+    "repeatAll": "Opakovať všetko",
+    "repeatOne": "Opakovať skladbu",
+    "shuffleOn": "Náhodné prehrávanie zapnuté",
+    "shuffleOff": "Náhodné prehrávanie vypnuté",
+    "pipMode": "Obraz v obraze",
+    "fullscreen": "Celá obrazovka",
+    "noMediaSelected": "Nie je vybraté žiadne médium"
+  },
+  "editor": {
+    "title": "Audio a video editor",
+    "selectMedia": "Vybrať médium z knižnice",
+    "noMediaHint": "Vyberte audio alebo video súbor na orezanie alebo úpravu zvukovej stopy.",
+    "trimRange": "Rozsah orezania",
+    "startPoint": "Začiatok",
+    "endPoint": "Koniec",
+    "selectionDuration": "Trvanie výberu",
+    "previewSelection": "Náhľad výberu",
+    "audioTrack": {
+      "title": "Možnosti zvukovej stopy",
+      "keep": "Ponechať pôvodný zvuk",
+      "mute": "Odstrániť zvukovú stopu (Stlmiť)",
+      "replace": "Nahradiť zvukovú stopu",
+      "pickReplacement": "Vybrať audio súbor",
+      "extractOnly": "Extrahovať iba zvuk (M4A/AAC)"
+    },
+    "output": {
+      "title": "Nastavenia exportu",
+      "fileName": "Názov cieľového súboru",
+      "format": "Cieľový formát",
+      "saveToLibrary": "Exportovať a uložiť do knižnice",
+      "exportAndShare": "Exportovať a zdieľať",
+      "processing": "Spracúvam mediálny súbor...",
+      "exportSuccess": "Export bol dokončený a súbor bol uložený do knižnice."
+    }
+  },
+  "metadata": {
+    "title": "Upraviť Tags a obal",
+    "fileName": "Názov súboru",
+    "mediaTitle": "Názov",
+    "artist": "Interpret / Umelec",
+    "album": "Album",
+    "albumArtist": "Interpret albumu",
+    "year": "Rok",
+    "trackNumber": "Číslo skladby",
+    "genre": "Žáner",
+    "comment": "Komentár / Popis",
+    "coverArt": {
+      "title": "Obrázok obalu (Album Art)",
+      "pickGallery": "Z galérie",
+      "takePhoto": "Fotoaparát",
+      "remove": "Odstrániť obal",
+      "videoUnsupported": "Vkladanie obalu je dostupné iba pre zvukové súbory."
+    },
+    "writeSuccess": "Metadáta boli úspešne zapísané do súboru.",
+    "writeError": "Metadáta sa nepodarilo uložiť."
+  },
+  "settings": {
+    "title": "Nastavenia",
+    "sections": {
+      "appearance": "Vzhľad a štúdio tém",
+      "language": "Jazyk",
+      "proVersion": "Plná verzia a stav licencie",
+      "legal": "Právne informácie a Open Source",
+      "about": "O aplikácii"
+    },
+    "theme": {
+      "openEditor": "Otvoriť editor tém",
+      "presets": "Predvoľby",
+      "presetDark": "Tmavá",
+      "presetLight": "Svetlá",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Vlastná",
+      "colors": "Farby (Hex / HSL)",
+      "hue": "Odtieň (H)",
+      "saturation": "Sýtosť (S)",
+      "lightness": "Svetlosť (L)",
+      "borderRadius": "Polomer rohov",
+      "fontScale": "Veľkosť textu",
+      "exportJson": "Exportovať JSON témy",
+      "importJson": "Importovať JSON témy",
+      "importPlaceholder": "Sem vložte JSON témy...",
+      "importSuccess": "Téma bola úspešne importovaná.",
+      "importError": "Neplatný JSON témy.",
+      "tokens": {
+        "background": "Pozadie",
+        "surface": "Povrch",
+        "surfaceElevated": "Vyvýšený povrch",
+        "text": "Hlavný text",
+        "textMuted": "Sekundárny text",
+        "primary": "Primárna farba",
+        "accent": "Akcentová farba",
+        "border": "Okraj"
+      }
+    },
+    "language": {
+      "system": "Systémový jazyk",
+      "de": "Nemčina",
+      "en": "Angličtina"
+    },
+    "pro": {
+      "unlockedTitle": "Plná verzia je aktívna",
+      "unlockedSubtitle": "Všetky funkcie strihu, exportu a Tags sú trvalo odomknuté.",
+      "trialTitle": "Skúšobná verzia je aktívna",
+      "trialDaysLeft_one": "Zostáva {{count}} deň",
+      "trialDaysLeft_other": "Zostáva {{count}} dní",
+      "trialQuota": "Úpravy: {{editsUsed}}/{{editsLimit}} · Exporty: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Skúšobná verzia vypršala",
+      "unlockButton": "Odomknúť plnú verziu",
+      "restoreButton": "Obnoviť nákup",
+      "devBypassEnabled": "Vývojársky režim aktívny (plný prístup)",
+      "devBypassDisabled": "Vývojársky režim deaktivovaný"
+    },
+    "legal": {
+      "privacyPolicy": "Zásady ochrany osobných údajov",
+      "imprint": "Impressum",
+      "openSourceLicenses": "Open-Source licencie",
+      "licensesSubtitle": "Použité knižnice JavaScriptu a systému Android",
+      "localOnlyNote": "100 % lokálne: na servery sa neodosielajú žiadne údaje o používaní, médiá ani metadáta."
+    },
+    "versionLabel": "Verzia {{version}}"
+  }
+}

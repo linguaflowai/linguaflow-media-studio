@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Офлайн-плеєр, тример та редактор тегів"
+  },
+  "common": {
+    "cancel": "Скасувати",
+    "save": "Зберегти",
+    "delete": "Видалити",
+    "edit": "Редагувати",
+    "share": "Поділитися",
+    "close": "Закрити",
+    "reset": "Скинути",
+    "apply": "Застосувати",
+    "export": "Експортувати",
+    "import": "Імпортувати",
+    "search": "Пошук",
+    "ok": "OK",
+    "error": "Помилка",
+    "success": "Успішно",
+    "loading": "Завантаження...",
+    "unknown": "Невідомо",
+    "untitled": "Без назви"
+  },
+  "tabs": {
+    "library": "Медіатека",
+    "editor": "Редактор",
+    "settings": "Налаштування"
+  },
+  "library": {
+    "title": "Медіатека",
+    "importFiles": "Імпортувати файли",
+    "scanDevice": "Сканувати пристрій",
+    "searchPlaceholder": "Назва, виконавець, альбом або назва файлу...",
+    "emptyTitle": "Медіафайлів ще немає",
+    "emptySubtitle": "Імпортуйте локальні аудіо- чи відеофайли або поділіться медіафайлами з іншого додатка сюди.",
+    "filters": {
+      "all": "Усі",
+      "audio": "Аудіо",
+      "video": "Відео",
+      "favorites": "Обране",
+      "playlists": "Плейлисти"
+    },
+    "viewMode": {
+      "list": "Список",
+      "grid": "Сітка"
+    },
+    "actions": {
+      "playNow": "Відтворити зараз",
+      "addToQueue": "Додати до черги",
+      "addToPlaylist": "Додати до плейлиста",
+      "editTags": "Редагувати теги та обкладинку",
+      "openInEditor": "Відкрити в редакторі",
+      "toggleFavorite": "Додати/видалити з обраного",
+      "removeFromLibrary": "Видалити з медіатеки"
+    },
+    "playlists": {
+      "title": "Плейлисти",
+      "create": "Новий плейлист",
+      "namePlaceholder": "Назва плейлиста",
+      "empty": "Немає плейлистів",
+      "itemsCount_one": "{{count}} трек",
+      "itemsCount_other": "{{count}} треків"
+    },
+    "importSuccess_one": "{{count}} файл додано до медіатеки.",
+    "importSuccess_other": "{{count}} файлів додано до медіатеки.",
+    "sharedReceived": "Спільний медіафайл імпортовано."
+  },
+  "player": {
+    "nowPlaying": "Зараз відтворюється",
+    "queue": "Черга",
+    "clearQueue": "Очистити чергу",
+    "speed": "Швидкість",
+    "repeatOff": "Повторення вимкнено",
+    "repeatAll": "Повторювати все",
+    "repeatOne": "Повторювати трек",
+    "shuffleOn": "Випадковий порядок увімкнено",
+    "shuffleOff": "Випадковий порядок вимкнено",
+    "pipMode": "PiP",
+    "fullscreen": "На весь екран",
+    "noMediaSelected": "Медіа не вибрано"
+  },
+  "editor": {
+    "title": "Аудіо- та відеоредактор",
+    "selectMedia": "Вибрати медіа з медіатеки",
+    "noMediaHint": "Виберіть аудіо- або відеофайл, щоб обрізати його або відредагувати звукову доріжку.",
+    "trimRange": "Діапазон обрізання",
+    "startPoint": "Початок",
+    "endPoint": "Кінець",
+    "selectionDuration": "Тривалість виділення",
+    "previewSelection": "Попередній перегляд виділення",
+    "audioTrack": {
+      "title": "Параметри звукової доріжки",
+      "keep": "Зберегти оригінальний звук",
+      "mute": "Видалити звукову доріжку (Вимкнути звук)",
+      "replace": "Замінити звукову доріжку",
+      "pickReplacement": "Вибрати аудіофайл",
+      "extractOnly": "Витягти лише аудіо (M4A/AAC)"
+    },
+    "output": {
+      "title": "Налаштування експорту",
+      "fileName": "Назва цільового файлу",
+      "format": "Цільовий формат",
+      "saveToLibrary": "Експортувати та зберегти в медіатеку",
+      "exportAndShare": "Експортувати та поділитися",
+      "processing": "Обробка медіафайлу...",
+      "exportSuccess": "Експорт завершено, файл збережено в медіатеку."
+    }
+  },
+  "metadata": {
+    "title": "Редагування Tags та обкладинки",
+    "fileName": "Назва файлу",
+    "mediaTitle": "Назва",
+    "artist": "Виконавець",
+    "album": "Альбом",
+    "albumArtist": "Виконавець альбому",
+    "year": "Рік",
+    "trackNumber": "Номер треку",
+    "genre": "Жанр",
+    "comment": "Коментар / Опис",
+    "coverArt": {
+      "title": "Обкладинка (Album Art)",
+      "pickGallery": "З галереї",
+      "takePhoto": "Камера",
+      "remove": "Видалити обкладинку",
+      "videoUnsupported": "Вбудовування обкладинок доступне лише для аудіофайлів."
+    },
+    "writeSuccess": "Метадані успішно записано у файл.",
+    "writeError": "Не вдалося зберегти метадані."
+  },
+  "settings": {
+    "title": "Налаштування",
+    "sections": {
+      "appearance": "Зовнішній вигляд та студія тем",
+      "language": "Мова",
+      "proVersion": "Повна версія та статус ліцензії",
+      "legal": "Юридична інформація та Open Source",
+      "about": "Про програму"
+    },
+    "theme": {
+      "openEditor": "Відкрити редактор тем",
+      "presets": "Шаблони",
+      "presetDark": "Темна",
+      "presetLight": "Світла",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Користувацька",
+      "colors": "Кольори (Hex / HSL)",
+      "hue": "Відтінок (H)",
+      "saturation": "Насиченість (S)",
+      "lightness": "Яскравість (L)",
+      "borderRadius": "Радіус заокруглення",
+      "fontScale": "Масштаб тексту",
+      "exportJson": "Експортувати JSON теми",
+      "importJson": "Імпортувати Theme-JSON",
+      "importPlaceholder": "Вставте Theme-JSON сюди...",
+      "importSuccess": "Тему успішно імпортовано.",
+      "importError": "Недійсний Theme-JSON.",
+      "tokens": {
+        "background": "Фон",
+        "surface": "Поверхня",
+        "surfaceElevated": "Піднята поверхня",
+        "text": "Основний текст",
+        "textMuted": "Другорядний текст",
+        "primary": "Основний колір",
+        "accent": "Колір акценту",
+        "border": "Межа"
+      }
+    },
+    "language": {
+      "system": "Мова системи",
+      "de": "Німецька",
+      "en": "Англійська"
+    },
+    "pro": {
+      "unlockedTitle": "Повну версію активовано",
+      "unlockedSubtitle": "Усі функції редагування, експорту та Tags розблоковано назавжди.",
+      "trialTitle": "Тестовий період активний",
+      "trialDaysLeft_one": "Залишився {{count}} день",
+      "trialDaysLeft_other": "Залишилося {{count}} днів",
+      "trialQuota": "Редагування: {{editsUsed}}/{{editsLimit}} · Експорт: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Тестовий період закінчився",
+      "unlockButton": "Розблокувати повну версію",
+      "restoreButton": "Відновити покупку",
+      "devBypassEnabled": "Режим розробника увімкнено (повний доступ)",
+      "devBypassDisabled": "Режим розробника вимкнено"
+    },
+    "legal": {
+      "privacyPolicy": "Політика конфіденційності",
+      "imprint": "Вихідні дані",
+      "openSourceLicenses": "Ліцензії відкритого програмного забезпечення",
+      "licensesSubtitle": "Використані бібліотеки JavaScript та Android",
+      "localOnlyNote": "100% локально: жодні дані про використання, медіафайли чи метадані не передаються на сервери."
+    },
+    "versionLabel": "Версія {{version}}"
+  }
+}

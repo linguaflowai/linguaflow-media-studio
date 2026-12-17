@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Офлайн-плеер, триммер и редактор тегов"
+  },
+  "common": {
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "share": "Поделиться",
+    "close": "Закрыть",
+    "reset": "Сбросить",
+    "apply": "Применить",
+    "export": "Экспорт",
+    "import": "Импорт",
+    "search": "Поиск",
+    "ok": "OK",
+    "error": "Ошибка",
+    "success": "Успешно",
+    "loading": "Загрузка...",
+    "unknown": "Неизвестно",
+    "untitled": "Без названия"
+  },
+  "tabs": {
+    "library": "Медиатека",
+    "editor": "Редактор",
+    "settings": "Настройки"
+  },
+  "library": {
+    "title": "Медиатека",
+    "importFiles": "Импорт файлов",
+    "scanDevice": "Сканировать устройство",
+    "searchPlaceholder": "Название, исполнитель, альбом или имя файла...",
+    "emptyTitle": "Медиафайлов пока нет",
+    "emptySubtitle": "Импортируйте локальные аудио- или видеофайлы либо отправьте их сюда из другого приложения.",
+    "filters": {
+      "all": "Все",
+      "audio": "Аудио",
+      "video": "Видео",
+      "favorites": "Избранное",
+      "playlists": "Плейлисты"
+    },
+    "viewMode": {
+      "list": "Список",
+      "grid": "Сетка"
+    },
+    "actions": {
+      "playNow": "Воспроизвести",
+      "addToQueue": "В очередь",
+      "addToPlaylist": "Добавить в плейлист",
+      "editTags": "Редактировать Tags и обложку",
+      "openInEditor": "Открыть в редакторе",
+      "toggleFavorite": "В избранное",
+      "removeFromLibrary": "Удалить из медиатеки"
+    },
+    "playlists": {
+      "title": "Плейлисты",
+      "create": "Новый плейлист",
+      "namePlaceholder": "Название плейлиста",
+      "empty": "Плейлисты отсутствуют",
+      "itemsCount_one": "{{count}} трек",
+      "itemsCount_other": "{{count}} треков"
+    },
+    "importSuccess_one": "{{count}} файл добавлен в медиатеку.",
+    "importSuccess_other": "{{count}} файлов добавлено в медиатеку.",
+    "sharedReceived": "Полученный медиафайл импортирован."
+  },
+  "player": {
+    "nowPlaying": "Сейчас играет",
+    "queue": "Очередь",
+    "clearQueue": "Очистить очередь",
+    "speed": "Скорость",
+    "repeatOff": "Повтор выключен",
+    "repeatAll": "Повторять все",
+    "repeatOne": "Повторять трек",
+    "shuffleOn": "Перемешивание включено",
+    "shuffleOff": "Перемешивание выключено",
+    "pipMode": "Картинка в картинке",
+    "fullscreen": "Полный экран",
+    "noMediaSelected": "Медиафайл не выбран"
+  },
+  "editor": {
+    "title": "Аудио- и видеоредактор",
+    "selectMedia": "Выбрать файл из медиатеки",
+    "noMediaHint": "Выберите аудио- или видеофайл для обрезки или редактирования звуковой дорожки.",
+    "trimRange": "Диапазон обрезки",
+    "startPoint": "Начало",
+    "endPoint": "Конец",
+    "selectionDuration": "Длительность фрагмента",
+    "previewSelection": "Предпросмотр фрагмента",
+    "audioTrack": {
+      "title": "Настройки звуковой дорожки",
+      "keep": "Оставить оригинальный звук",
+      "mute": "Удалить звук (без звука)",
+      "replace": "Заменить звуковую дорожку",
+      "pickReplacement": "Выбрать аудиофайл",
+      "extractOnly": "Извлечь только аудио (M4A/AAC)"
+    },
+    "output": {
+      "title": "Параметры экспорта",
+      "fileName": "Имя файла",
+      "format": "Формат",
+      "saveToLibrary": "Экспорт и сохранение в медиатеку",
+      "exportAndShare": "Экспорт и отправка",
+      "processing": "Обработка медиафайла...",
+      "exportSuccess": "Экспорт завершен, файл сохранен в медиатеку."
+    }
+  },
+  "metadata": {
+    "title": "Редактирование Tags и обложки",
+    "fileName": "Имя файла",
+    "mediaTitle": "Название",
+    "artist": "Исполнитель",
+    "album": "Альбом",
+    "albumArtist": "Исполнитель альбома",
+    "year": "Год",
+    "trackNumber": "Номер трека",
+    "genre": "Жанр",
+    "comment": "Комментарий / Описание",
+    "coverArt": {
+      "title": "Обложка (Album Art)",
+      "pickGallery": "Из галереи",
+      "takePhoto": "Камера",
+      "remove": "Удалить обложку",
+      "videoUnsupported": "Внедрение обложки доступно только для аудиофайлов."
+    },
+    "writeSuccess": "Метаданные успешно записаны в файл.",
+    "writeError": "Не удалось сохранить метаданные."
+  },
+  "settings": {
+    "title": "Настройки",
+    "sections": {
+      "appearance": "Внешний вид и Theme-Studio",
+      "language": "Язык",
+      "proVersion": "Полная версия и статус лицензии",
+      "legal": "Правовая информация и Open Source",
+      "about": "О приложении"
+    },
+    "theme": {
+      "openEditor": "Открыть редактор тем",
+      "presets": "Шаблоны",
+      "presetDark": "Темная",
+      "presetLight": "Светлая",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Пользовательская",
+      "colors": "Цвета (Hex / HSL)",
+      "hue": "Оттенок (H)",
+      "saturation": "Насыщенность (S)",
+      "lightness": "Яркость (L)",
+      "borderRadius": "Радиус скругления",
+      "fontScale": "Масштаб текста",
+      "exportJson": "Экспорт JSON темы",
+      "importJson": "Импорт JSON-темы",
+      "importPlaceholder": "Вставьте JSON-тему сюда...",
+      "importSuccess": "Тема успешно импортирована.",
+      "importError": "Неверный формат JSON-темы.",
+      "tokens": {
+        "background": "Фон",
+        "surface": "Поверхность",
+        "surfaceElevated": "Приподнятая поверхность",
+        "text": "Основной текст",
+        "textMuted": "Второстепенный текст",
+        "primary": "Основной цвет",
+        "accent": "Акцентный цвет",
+        "border": "Граница"
+      }
+    },
+    "language": {
+      "system": "Системный язык",
+      "de": "Немецкий",
+      "en": "Английский"
+    },
+    "pro": {
+      "unlockedTitle": "Полная версия активна",
+      "unlockedSubtitle": "Все функции редактирования, экспорта и работы с Tags разблокированы навсегда.",
+      "trialTitle": "Пробный период активен",
+      "trialDaysLeft_one": "Остался {{count}} день",
+      "trialDaysLeft_other": "Осталось {{count}} дней",
+      "trialQuota": "Правки: {{editsUsed}}/{{editsLimit}} · Экспорт: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Пробный период истёк",
+      "unlockButton": "Разблокировать полную версию",
+      "restoreButton": "Восстановить покупку",
+      "devBypassEnabled": "Режим разработчика активен (полный доступ)",
+      "devBypassDisabled": "Режим разработчика отключен"
+    },
+    "legal": {
+      "privacyPolicy": "Политика конфиденциальности",
+      "imprint": "Юридическая информация",
+      "openSourceLicenses": "Лицензии с открытым исходным кодом",
+      "licensesSubtitle": "Используемые библиотеки JavaScript и Android",
+      "localOnlyNote": "100% локально: данные об использовании, медиафайлы и метаданные не передаются на серверы."
+    },
+    "versionLabel": "Версия {{version}}"
+  }
+}

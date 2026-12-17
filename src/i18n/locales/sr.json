@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Офлајн плејер, тример и уређивач тагова"
+  },
+  "common": {
+    "cancel": "Откажи",
+    "save": "Сачувај",
+    "delete": "Обриши",
+    "edit": "Уреди",
+    "share": "Подели",
+    "close": "Затвори",
+    "reset": "Ресетуј",
+    "apply": "Примени",
+    "export": "Извези",
+    "import": "Увези",
+    "search": "Претражи",
+    "ok": "У реду",
+    "error": "Грешка",
+    "success": "Успешно",
+    "loading": "Учитавање...",
+    "unknown": "Непознато",
+    "untitled": "Без наслова"
+  },
+  "tabs": {
+    "library": "Библиотека",
+    "editor": "Уређивач",
+    "settings": "Подешавања"
+  },
+  "library": {
+    "title": "Библиотека",
+    "importFiles": "Увези датотеке",
+    "scanDevice": "Скенирај уређај",
+    "searchPlaceholder": "Назив, извођач, албум или име датотеке...",
+    "emptyTitle": "Још увек нема медија",
+    "emptySubtitle": "Увезите локалне аудио или видео датотеке или поделите медије директно из друге апликације овде.",
+    "filters": {
+      "all": "Све",
+      "audio": "Аудио",
+      "video": "Видео",
+      "favorites": "Омиљено",
+      "playlists": "Плејлисте"
+    },
+    "viewMode": {
+      "list": "Приказ листе",
+      "grid": "Мрежни приказ"
+    },
+    "actions": {
+      "playNow": "Пусти одмах",
+      "addToQueue": "Додај у ред чекања",
+      "addToPlaylist": "Додај у плејлисту",
+      "editTags": "Уреди Tags & Cover",
+      "openInEditor": "Отвори у уређивачу",
+      "toggleFavorite": "Означи као омиљено",
+      "removeFromLibrary": "Уклони из библиотеке"
+    },
+    "playlists": {
+      "title": "Плејлисте",
+      "create": "Нова плејлиста",
+      "namePlaceholder": "Назив плејлисте",
+      "empty": "Нема сачуваних плејлиста",
+      "itemsCount_one": "{{count}} нумера",
+      "itemsCount_other": "{{count}} нумере"
+    },
+    "importSuccess_one": "{{count}} датотека је додата у библиотеку.",
+    "importSuccess_other": "{{count}} датотека је додато у библиотеку.",
+    "sharedReceived": "Дељена медијска датотека је увезена."
+  },
+  "player": {
+    "nowPlaying": "Тренутно се репродукује",
+    "queue": "Ред чекања",
+    "clearQueue": "Испразни ред чекања",
+    "speed": "Брзина",
+    "repeatOff": "Понављање искључено",
+    "repeatAll": "Понови све",
+    "repeatOne": "Понови нумеру",
+    "shuffleOn": "Насумична репродукција укључена",
+    "shuffleOff": "Насумична репродукција искључена",
+    "pipMode": "Слика у слици",
+    "fullscreen": "Цео екран",
+    "noMediaSelected": "Није изабран ниједан медиј"
+  },
+  "editor": {
+    "title": "Аудио и видео уређивач",
+    "selectMedia": "Изаберите медиј из библиотеке",
+    "noMediaHint": "Изаберите аудио или видео датотеку да бисте је исекли или уредили тонски запис.",
+    "trimRange": "Опсег сечења",
+    "startPoint": "Почетак",
+    "endPoint": "Крај",
+    "selectionDuration": "Трајање избора",
+    "previewSelection": "Преслушај избор",
+    "audioTrack": {
+      "title": "Опције тонског записа",
+      "keep": "Задржи оригиналан звук",
+      "mute": "Уклони тонски запис (немо)",
+      "replace": "Замени тонски запис",
+      "pickReplacement": "Изабери аудио датотеку",
+      "extractOnly": "Издвој само звук (M4A/AAC)"
+    },
+    "output": {
+      "title": "Подешавања извоза",
+      "fileName": "Назив излазне датотеке",
+      "format": "Излазни формат",
+      "saveToLibrary": "Извези и сачувај у библиотеку",
+      "exportAndShare": "Извези и подели",
+      "processing": "Обрада медијске датотеке...",
+      "exportSuccess": "Извоз је завршен и датотека је сачувана у библиотеци."
+    }
+  },
+  "metadata": {
+    "title": "Уреди Tags и омот",
+    "fileName": "Име датотеке",
+    "mediaTitle": "Наслов",
+    "artist": "Извођач / Уметник",
+    "album": "Албум",
+    "albumArtist": "Извођач албума",
+    "year": "Година",
+    "trackNumber": "Број нумере",
+    "genre": "Жанр",
+    "comment": "Коментар / Опис",
+    "coverArt": {
+      "title": "Омот (Album Art)",
+      "pickGallery": "Из галерије",
+      "takePhoto": "Камера",
+      "remove": "Уклони омот",
+      "videoUnsupported": "Уграђивање омота је доступно само за аудио датотеке."
+    },
+    "writeSuccess": "Метаподаци су успешно уписани у датотеку.",
+    "writeError": "Метаподаци нису могли бити сачувани."
+  },
+  "settings": {
+    "title": "Подешавања",
+    "sections": {
+      "appearance": "Изглед и Theme-Studio",
+      "language": "Језик",
+      "proVersion": "Пуна верзија и статус лиценце",
+      "legal": "Правне напомене и Open Source",
+      "about": "О апликацији"
+    },
+    "theme": {
+      "openEditor": "Отвори уређивач тема уживо",
+      "presets": "Шаблони",
+      "presetDark": "Тамна",
+      "presetLight": "Светла",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Прилагођено",
+      "colors": "Боје (Hex / HSL)",
+      "hue": "Нијанса (H)",
+      "saturation": "Засићеност (S)",
+      "lightness": "Осветљеност (L)",
+      "borderRadius": "Радијус углова",
+      "fontScale": "Скалирање текста",
+      "exportJson": "Извези JSON теме",
+      "importJson": "Увези JSON теме",
+      "importPlaceholder": "Налепи JSON теме овде...",
+      "importSuccess": "Тема је успешно увезена.",
+      "importError": "Неважећи JSON теме.",
+      "tokens": {
+        "background": "Позадина",
+        "surface": "Површина",
+        "surfaceElevated": "Истакнута површина",
+        "text": "Главни текст",
+        "textMuted": "Секундарни текст",
+        "primary": "Примарна боја",
+        "accent": "Боја акцента",
+        "border": "Ивица"
+      }
+    },
+    "language": {
+      "system": "Системски језик",
+      "de": "Немачки",
+      "en": "Енглески"
+    },
+    "pro": {
+      "unlockedTitle": "Пуна верзија је активна",
+      "unlockedSubtitle": "Све функције за уређивање, извоз и Tags су трајно откључане.",
+      "trialTitle": "Пробни период је активан",
+      "trialDaysLeft_one": "Преостао још {{count}} дан",
+      "trialDaysLeft_other": "Преостало још {{count}} дана",
+      "trialQuota": "Измене: {{editsUsed}}/{{editsLimit}} · Извози: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Пробни период је истекао",
+      "unlockButton": "Откључај пуну верзију",
+      "restoreButton": "Врати куповину",
+      "devBypassEnabled": "Развојни режим је активан (пун приступ)",
+      "devBypassDisabled": "Развојни режим је искључен"
+    },
+    "legal": {
+      "privacyPolicy": "Политика приватности",
+      "imprint": "Импресум",
+      "openSourceLicenses": "Отворене лиценце",
+      "licensesSubtitle": "Коришћене JavaScript и Android библиотеке",
+      "localOnlyNote": "100% локално: Никакви подаци о коришћењу, медији или метаподаци се не шаљу на сервере."
+    },
+    "versionLabel": "Верзија {{version}}"
+  }
+}

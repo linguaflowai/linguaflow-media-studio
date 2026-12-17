@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline-soitin, leikkuri ja tag-editori"
+  },
+  "common": {
+    "cancel": "Peruuta",
+    "save": "Tallenna",
+    "delete": "Poista",
+    "edit": "Muokkaa",
+    "share": "Jaa",
+    "close": "Sulje",
+    "reset": "Nollaa",
+    "apply": "Käytä",
+    "export": "Vie",
+    "import": "Tuo",
+    "search": "Hae",
+    "ok": "OK",
+    "error": "Virhe",
+    "success": "Onnistui",
+    "loading": "Ladataan...",
+    "unknown": "Tuntematon",
+    "untitled": "Nimetön"
+  },
+  "tabs": {
+    "library": "Kirjasto",
+    "editor": "Editori",
+    "settings": "Asetukset"
+  },
+  "library": {
+    "title": "Kirjasto",
+    "importFiles": "Tuo tiedostoja",
+    "scanDevice": "Etsi laitteelta",
+    "searchPlaceholder": "Kappale, esittäjä, albumi tai tiedostonimi...",
+    "emptyTitle": "Ei mediatiedostoja",
+    "emptySubtitle": "Tuo paikallisia ääni- tai videotiedostoja tai jaa mediaa suoraan toisesta sovelluksesta tähän sovellukseen.",
+    "filters": {
+      "all": "Kaikki",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Suosikit",
+      "playlists": "Soittolistat"
+    },
+    "viewMode": {
+      "list": "Luettelonäkymä",
+      "grid": "Ruudukkonäkymä"
+    },
+    "actions": {
+      "playNow": "Toista nyt",
+      "addToQueue": "Lisää jonoon",
+      "addToPlaylist": "Lisää soittolistaan",
+      "editTags": "Muokkaa tageja ja kansikuvaa",
+      "openInEditor": "Avaa editorissa",
+      "toggleFavorite": "Lisää/poista suosikeista",
+      "removeFromLibrary": "Poista kirjastosta"
+    },
+    "playlists": {
+      "title": "Soittolistat",
+      "create": "Uusi soittolista",
+      "namePlaceholder": "Soittolistan nimi",
+      "empty": "Ei soittolistoja",
+      "itemsCount_one": "{{count}} kappale",
+      "itemsCount_other": "{{count}} kappaletta"
+    },
+    "importSuccess_one": "{{count}} tiedosto lisätty kirjastoon.",
+    "importSuccess_other": "{{count}} tiedostoa lisätty kirjastoon.",
+    "sharedReceived": "Jaettu mediatiedosto tuotiin kirjastoon."
+  },
+  "player": {
+    "nowPlaying": "Nyt toistetaan",
+    "queue": "Jono",
+    "clearQueue": "Tyhjennä jono",
+    "speed": "Nopeus",
+    "repeatOff": "Toisto pois",
+    "repeatAll": "Toista kaikki",
+    "repeatOne": "Toista kappale",
+    "shuffleOn": "Sekoitus päällä",
+    "shuffleOff": "Sekoitus pois",
+    "pipMode": "PiP",
+    "fullscreen": "Koko näyttö",
+    "noMediaSelected": "Mediaa ei ole valittu"
+  },
+  "editor": {
+    "title": "Ääni- ja videoeditori",
+    "selectMedia": "Valitse media kirjastosta",
+    "noMediaHint": "Valitse ääni- tai videotiedosto leikataksesi sitä tai muokataksesi ääniraitaa.",
+    "trimRange": "Leikkausalue",
+    "startPoint": "Alku",
+    "endPoint": "Loppu",
+    "selectionDuration": "Valinnan kesto",
+    "previewSelection": "Esikatsele valintaa",
+    "audioTrack": {
+      "title": "Ääniraidan asetukset",
+      "keep": "Pidä alkuperäinen ääni",
+      "mute": "Poista ääniraita (mykistä)",
+      "replace": "Korvaa ääniraita",
+      "pickReplacement": "Valitse äänitiedosto",
+      "extractOnly": "Pura vain ääni (M4A/AAC)"
+    },
+    "output": {
+      "title": "Vienti-asetukset",
+      "fileName": "Kohdetiedoston nimi",
+      "format": "Kohdemuoto",
+      "saveToLibrary": "Vie ja tallenna kirjastoon",
+      "exportAndShare": "Vie ja jaa",
+      "processing": "Käsitellään mediatiedostoa...",
+      "exportSuccess": "Vienti valmis ja tallennettu kirjastoon."
+    }
+  },
+  "metadata": {
+    "title": "Muokkaa tageja ja kansikuvaa",
+    "fileName": "Tiedostonimi",
+    "mediaTitle": "Otsikko",
+    "artist": "Esittäjä",
+    "album": "Albumi",
+    "albumArtist": "Albumin esittäjä",
+    "year": "Vuosi",
+    "trackNumber": "Kappalenumero",
+    "genre": "Genre",
+    "comment": "Kommentti / kuvaus",
+    "coverArt": {
+      "title": "Kansikuva (Album Art)",
+      "pickGallery": "Galleriasta",
+      "takePhoto": "Kamera",
+      "remove": "Poista kansikuva",
+      "videoUnsupported": "Kansikuvan upottaminen on mahdollista vain äänitiedostoille."
+    },
+    "writeSuccess": "Metatiedot kirjoitettiin suoraan tiedostoon.",
+    "writeError": "Metatietojen tallennus epäonnistui."
+  },
+  "settings": {
+    "title": "Asetukset",
+    "sections": {
+      "appearance": "Ulkoasu ja teemastudio",
+      "language": "Kieli",
+      "proVersion": "Täysversio ja lisenssin tila",
+      "legal": "Oikeudelliset tiedot ja avoin lähdekoodi",
+      "about": "Tietoja sovelluksesta"
+    },
+    "theme": {
+      "openEditor": "Avaa live-teemaeditori",
+      "presets": "Esiasetukset",
+      "presetDark": "Tumma",
+      "presetLight": "Vaalea",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Mukautettu",
+      "colors": "Värit (Hex / HSL)",
+      "hue": "Sävy (H)",
+      "saturation": "Kylläisyys (S)",
+      "lightness": "Kirkkaus (L)",
+      "borderRadius": "Kulmien pyöristys",
+      "fontScale": "Tekstin skaalaus",
+      "exportJson": "Vie teeman JSON",
+      "importJson": "Tuo teema-JSON",
+      "importPlaceholder": "Liitä teema-JSON tähän...",
+      "importSuccess": "Teeman tuonti onnistui.",
+      "importError": "Virheellinen teema-JSON.",
+      "tokens": {
+        "background": "Tausta",
+        "surface": "Pinta",
+        "surfaceElevated": "Korotettu pinta",
+        "text": "Pääteksti",
+        "textMuted": "Toissijainen teksti",
+        "primary": "Ensisijainen väri",
+        "accent": "Korostusväri",
+        "border": "Reunaviiva"
+      }
+    },
+    "language": {
+      "system": "Järjestelmän kieli",
+      "de": "Saksa",
+      "en": "Englanti"
+    },
+    "pro": {
+      "unlockedTitle": "Täysversio käytössä",
+      "unlockedSubtitle": "Kaikki leikkaus-, vienti- ja Tags-toiminnot on avattu pysyvästi.",
+      "trialTitle": "Kokeiluversio aktiivinen",
+      "trialDaysLeft_one": "{{count}} päivä jäljellä",
+      "trialDaysLeft_other": "{{count}} päivää jäljellä",
+      "trialQuota": "Muokkaukset: {{editsUsed}}/{{editsLimit}} · Viennit: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Kokeiluversio päättynyt",
+      "unlockButton": "Avaa täysversio",
+      "restoreButton": "Palauta osto",
+      "devBypassEnabled": "Kehittäjätila aktiivinen (täydet oikeudet)",
+      "devBypassDisabled": "Kehittäjätila poistettu käytöstä"
+    },
+    "legal": {
+      "privacyPolicy": "Tietosuojakäytäntö",
+      "imprint": "Impressum",
+      "openSourceLicenses": "Avoimen lähdekoodin lisenssit",
+      "licensesSubtitle": "Käytetyt JavaScript- ja Android-kirjastot",
+      "localOnlyNote": "100 % paikallinen: Käyttötietoja, mediaa tai metatietoja ei lähetetä palvelimille."
+    },
+    "versionLabel": "Versio {{version}}"
+  }
+}

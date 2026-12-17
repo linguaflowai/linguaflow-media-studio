@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Çevrimdışı Oynatıcı, Kırpıcı ve Etiket Düzenleyici"
+  },
+  "common": {
+    "cancel": "İptal",
+    "save": "Kaydet",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "share": "Paylaş",
+    "close": "Kapat",
+    "reset": "Sıfırla",
+    "apply": "Uygula",
+    "export": "Dışa Aktar",
+    "import": "İçe Aktar",
+    "search": "Ara",
+    "ok": "Tamam",
+    "error": "Hata",
+    "success": "Başarılı",
+    "loading": "Yükleniyor...",
+    "unknown": "Bilinmeyen",
+    "untitled": "İsimsiz"
+  },
+  "tabs": {
+    "library": "Mediathek",
+    "editor": "Düzenleyici",
+    "settings": "Ayarlar"
+  },
+  "library": {
+    "title": "Mediathek",
+    "importFiles": "Dosyaları içe aktar",
+    "scanDevice": "Cihazı tara",
+    "searchPlaceholder": "Başlık, sanatçı, albüm veya dosya adı...",
+    "emptyTitle": "Henüz medya yok",
+    "emptySubtitle": "Yerel ses veya video dosyalarını içe aktarın ya da başka bir uygulamadan medyayı doğrudan buraya paylaşın.",
+    "filters": {
+      "all": "Tümü",
+      "audio": "Ses",
+      "video": "Video",
+      "favorites": "Favoriler",
+      "playlists": "Oynatma Listeleri"
+    },
+    "viewMode": {
+      "list": "Liste görünümü",
+      "grid": "Izgara görünümü"
+    },
+    "actions": {
+      "playNow": "Şimdi oynat",
+      "addToQueue": "Sıraya ekle",
+      "addToPlaylist": "Oynatma listesine ekle",
+      "editTags": "Tags & Kapak resmini düzenle",
+      "openInEditor": "Düzenleyicide aç",
+      "toggleFavorite": "Favorilere ekle/çıkar",
+      "removeFromLibrary": "Kitaplıktan kaldır"
+    },
+    "playlists": {
+      "title": "Oynatma Listeleri",
+      "create": "Yeni Oynatma Listesi",
+      "namePlaceholder": "Oynatma listesi adı",
+      "empty": "Henüz oynatma listesi yok",
+      "itemsCount_one": "{{count}} parça",
+      "itemsCount_other": "{{count}} parça"
+    },
+    "importSuccess_one": "{{count}} dosya kitaplığa eklendi.",
+    "importSuccess_other": "{{count}} dosya kitaplığa eklendi.",
+    "sharedReceived": "Paylaşılan medya dosyası içe aktarıldı."
+  },
+  "player": {
+    "nowPlaying": "Şu An Çalınan",
+    "queue": "Sıra",
+    "clearQueue": "Sırayı temizle",
+    "speed": "Hız",
+    "repeatOff": "Tekrar kapalı",
+    "repeatAll": "Tümünü tekrarla",
+    "repeatOne": "Parçayı tekrarla",
+    "shuffleOn": "Karıştır açık",
+    "shuffleOff": "Karıştır kapalı",
+    "pipMode": "PiP",
+    "fullscreen": "Tam ekran",
+    "noMediaSelected": "Medya seçilmedi"
+  },
+  "editor": {
+    "title": "Ses ve Video Düzenleyici",
+    "selectMedia": "Kitaplıktan medya seç",
+    "noMediaHint": "Kırpmak veya ses kanalını düzenlemek için bir ses veya video dosyası seçin.",
+    "trimRange": "Kırpma aralığı",
+    "startPoint": "Başlangıç",
+    "endPoint": "Bitiş",
+    "selectionDuration": "Seçim süresi",
+    "previewSelection": "Seçimi önizle",
+    "audioTrack": {
+      "title": "Ses kanalı seçenekleri",
+      "keep": "Orijinal sesi koru",
+      "mute": "Ses kanalını kaldır (Sessiz)",
+      "replace": "Ses kanalını değiştir",
+      "pickReplacement": "Ses dosyası seç",
+      "extractOnly": "Yalnızca sesi dışarı aktar (M4A/AAC)"
+    },
+    "output": {
+      "title": "Dışa aktarma ayarları",
+      "fileName": "Hedef dosya adı",
+      "format": "Hedef biçim",
+      "saveToLibrary": "Dışa aktar ve medya kütüphanesine kaydet",
+      "exportAndShare": "Dışa aktar ve paylaş",
+      "processing": "Medya dosyası işleniyor...",
+      "exportSuccess": "Dışa aktarma tamamlandı ve medya kütüphanesine kaydedildi."
+    }
+  },
+  "metadata": {
+    "title": "Tags ve Kapak Düzenle",
+    "fileName": "Dosya adı",
+    "mediaTitle": "Başlık",
+    "artist": "Sanatçı",
+    "album": "Albüm",
+    "albumArtist": "Albüm Sanatçısı",
+    "year": "Yıl",
+    "trackNumber": "Parça numarası",
+    "genre": "Tür",
+    "comment": "Yorum / Açıklama",
+    "coverArt": {
+      "title": "Kapak Resmi (Album Art)",
+      "pickGallery": "Galeriden seç",
+      "takePhoto": "Kamera",
+      "remove": "Kapağı kaldır",
+      "videoUnsupported": "Kapak resmi ekleme yalnızca ses dosyaları için kullanılabilir."
+    },
+    "writeSuccess": "Meta veriler doğrudan dosyaya yazıldı.",
+    "writeError": "Meta veriler kaydedilemedi."
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "sections": {
+      "appearance": "Görünüm ve Tema Stüdyosu",
+      "language": "Dil",
+      "proVersion": "Tam sürüm ve lisans durumu",
+      "legal": "Yasal ve açık kaynak",
+      "about": "Uygulama hakkında"
+    },
+    "theme": {
+      "openEditor": "Canlı tema düzenleyiciyi aç",
+      "presets": "Şablonlar",
+      "presetDark": "Koyu",
+      "presetLight": "Açık",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Özel",
+      "colors": "Renkler (Hex / HSL)",
+      "hue": "Renk tonu (H)",
+      "saturation": "Doygunluk (S)",
+      "lightness": "Parlaklık (L)",
+      "borderRadius": "Köşe yarıçapı",
+      "fontScale": "Metin ölçeklendirme",
+      "exportJson": "Theme-JSON dışa aktar",
+      "importJson": "Tema JSON'unu içe aktar",
+      "importPlaceholder": "Tema JSON'unu buraya yapıştırın...",
+      "importSuccess": "Tema başarıyla içe aktarıldı.",
+      "importError": "Geçersiz tema JSON'u.",
+      "tokens": {
+        "background": "Arka plan",
+        "surface": "Yüzey",
+        "surfaceElevated": "Yükseltilmiş yüzey",
+        "text": "Ana metin",
+        "textMuted": "İkincil metin",
+        "primary": "Birincil renk",
+        "accent": "Vurgu rengi",
+        "border": "Kenar çizgisi"
+      }
+    },
+    "language": {
+      "system": "Sistem dili",
+      "de": "Almanca",
+      "en": "İngilizce"
+    },
+    "pro": {
+      "unlockedTitle": "Tam sürüm etkin",
+      "unlockedSubtitle": "Tüm düzenleme, dışa aktarma ve Tags özellikleri kalıcı olarak etkinleştirildi.",
+      "trialTitle": "Deneme süresi etkin",
+      "trialDaysLeft_one": "{{count}} gün kaldı",
+      "trialDaysLeft_other": "{{count}} gün kaldı",
+      "trialQuota": "Düzenlemeler: {{editsUsed}}/{{editsLimit}} · Dışa aktarmalar: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Deneme süresi sona erdi",
+      "unlockButton": "Tam sürümün kilidini aç",
+      "restoreButton": "Satın alımı geri yükle",
+      "devBypassEnabled": "Geliştirici modu etkin (Tam erişim)",
+      "devBypassDisabled": "Geliştirici modu devre dışı"
+    },
+    "legal": {
+      "privacyPolicy": "Gizlilik politikası",
+      "imprint": "Künye",
+      "openSourceLicenses": "Açık kaynak lisansları",
+      "licensesSubtitle": "Kullanılan JavaScript ve Android kütüphaneleri",
+      "localOnlyNote": "%100 yerel: Sunuculara hiçbir kullanım verisi, medya veya meta veri aktarılmaz."
+    },
+    "versionLabel": "Sürüm {{version}}"
+  }
+}

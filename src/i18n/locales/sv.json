@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline-spelare, trimmer & taggredigerare"
+  },
+  "common": {
+    "cancel": "Avbryt",
+    "save": "Spara",
+    "delete": "Ta bort",
+    "edit": "Redigera",
+    "share": "Dela",
+    "close": "Stäng",
+    "reset": "Återställ",
+    "apply": "Verkställ",
+    "export": "Exportera",
+    "import": "Importera",
+    "search": "Sök",
+    "ok": "OK",
+    "error": "Fel",
+    "success": "Lyckades",
+    "loading": "Läser in...",
+    "unknown": "Okänd",
+    "untitled": "Namnlös"
+  },
+  "tabs": {
+    "library": "Bibliotek",
+    "editor": "Editor",
+    "settings": "Inställningar"
+  },
+  "library": {
+    "title": "Bibliotek",
+    "importFiles": "Importera filer",
+    "scanDevice": "Sök igenom enhet",
+    "searchPlaceholder": "Titel, artist, album eller filnamn...",
+    "emptyTitle": "Inga media ännu",
+    "emptySubtitle": "Importera lokala ljud- eller videofiler eller dela media direkt hit från en annan app.",
+    "filters": {
+      "all": "Alla",
+      "audio": "Ljud",
+      "video": "Video",
+      "favorites": "Favoriter",
+      "playlists": "Spellistor"
+    },
+    "viewMode": {
+      "list": "Listvy",
+      "grid": "Rutnätsvy"
+    },
+    "actions": {
+      "playNow": "Spela upp nu",
+      "addToQueue": "Lägg till i kö",
+      "addToPlaylist": "Lägg till i spellista",
+      "editTags": "Redigera Tags & omslag",
+      "openInEditor": "Öppna i editor",
+      "toggleFavorite": "Växla favorit",
+      "removeFromLibrary": "Ta bort från biblioteket"
+    },
+    "playlists": {
+      "title": "Spellistor",
+      "create": "Ny spellista",
+      "namePlaceholder": "Spellistans namn",
+      "empty": "Inga spellistor tillgängliga",
+      "itemsCount_one": "{{count}} spår",
+      "itemsCount_other": "{{count}} spår"
+    },
+    "importSuccess_one": "{{count}} fil har lagts till i biblioteket.",
+    "importSuccess_other": "{{count}} filer har lagts till i biblioteket.",
+    "sharedReceived": "Delad mediafil har importerats."
+  },
+  "player": {
+    "nowPlaying": "Spelas nu",
+    "queue": "Kö",
+    "clearQueue": "Töm kö",
+    "speed": "Hastighet",
+    "repeatOff": "Upprepning avstängd",
+    "repeatAll": "Upprepa alla",
+    "repeatOne": "Upprepa spår",
+    "shuffleOn": "Blandning på",
+    "shuffleOff": "Blandning av",
+    "pipMode": "Bild-i-bild",
+    "fullscreen": "Helskärm",
+    "noMediaSelected": "Inget medium valt"
+  },
+  "editor": {
+    "title": "Ljud- och videoredigerare",
+    "selectMedia": "Välj medium från biblioteket",
+    "noMediaHint": "Välj en ljud- eller videofil för att trimma den eller redigera ljudspåret.",
+    "trimRange": "Trimningsintervall",
+    "startPoint": "Start",
+    "endPoint": "Slut",
+    "selectionDuration": "Markeringens längd",
+    "previewSelection": "Förhandsgranska markering",
+    "audioTrack": {
+      "title": "Alternativ för ljudspår",
+      "keep": "Behåll originalljud",
+      "mute": "Ta bort ljudspår (tyst)",
+      "replace": "Ersätt ljudspår",
+      "pickReplacement": "Välj ljudfil",
+      "extractOnly": "Exportera endast ljud (M4A/AAC)"
+    },
+    "output": {
+      "title": "Exportinställningar",
+      "fileName": "Filnamn",
+      "format": "Format",
+      "saveToLibrary": "Exportera och spara i biblioteket",
+      "exportAndShare": "Exportera och dela",
+      "processing": "Bearbetar mediefil...",
+      "exportSuccess": "Exporten är klar och har sparats i biblioteket."
+    }
+  },
+  "metadata": {
+    "title": "Redigera Tags och omslag",
+    "fileName": "Filnamn",
+    "mediaTitle": "Titel",
+    "artist": "Artist",
+    "album": "Album",
+    "albumArtist": "Albumartist",
+    "year": "År",
+    "trackNumber": "Spårnummer",
+    "genre": "Genre",
+    "comment": "Kommentar / Beskrivning",
+    "coverArt": {
+      "title": "Omslagsbild (Album Art)",
+      "pickGallery": "Från galleri",
+      "takePhoto": "Kamera",
+      "remove": "Ta bort omslag",
+      "videoUnsupported": "Inbäddning av omslag är endast tillgängligt för ljudfiler."
+    },
+    "writeSuccess": "Metadata har skrivits direkt till filen.",
+    "writeError": "Metadata kunde inte sparas."
+  },
+  "settings": {
+    "title": "Inställningar",
+    "sections": {
+      "appearance": "Utseende och temastudio",
+      "language": "Språk",
+      "proVersion": "Fullversion och licensstatus",
+      "legal": "Juridiskt och öppen källkod",
+      "about": "Om appen"
+    },
+    "theme": {
+      "openEditor": "Öppna live-temaredigerare",
+      "presets": "Förinställningar",
+      "presetDark": "Mörkt",
+      "presetLight": "Ljust",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Anpassat",
+      "colors": "Färger (Hex / HSL)",
+      "hue": "Färgton (H)",
+      "saturation": "Mättnad (S)",
+      "lightness": "Ljusstyrka (L)",
+      "borderRadius": "Hörnradie",
+      "fontScale": "Textskalning",
+      "exportJson": "Exportera tema-JSON",
+      "importJson": "Importera tema-JSON",
+      "importPlaceholder": "Klistra in tema-JSON här...",
+      "importSuccess": "Temat har importerats.",
+      "importError": "Ogiltig tema-JSON.",
+      "tokens": {
+        "background": "Bakgrund",
+        "surface": "Yta",
+        "surfaceElevated": "Upphöjd yta",
+        "text": "Huvudtext",
+        "textMuted": "Sekundärtext",
+        "primary": "Primärfärg",
+        "accent": "Accentfärg",
+        "border": "Ramlinje"
+      }
+    },
+    "language": {
+      "system": "Systemspråk",
+      "de": "Tyska",
+      "en": "Engelska"
+    },
+    "pro": {
+      "unlockedTitle": "Fullversion aktiv",
+      "unlockedSubtitle": "Alla redigerings-, export- och Tags-funktioner är permanent upplåsta.",
+      "trialTitle": "Testperiod aktiv",
+      "trialDaysLeft_one": "{{count}} dag kvar",
+      "trialDaysLeft_other": "{{count}} dagar kvar",
+      "trialQuota": "Redigeringar: {{editsUsed}}/{{editsLimit}} · Exporter: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Testperioden har löpt ut",
+      "unlockButton": "Lås upp fullversion",
+      "restoreButton": "Återställ köp",
+      "devBypassEnabled": "Utvecklarläge aktivt (full åtkomst)",
+      "devBypassDisabled": "Utvecklarläge inaktiverat"
+    },
+    "legal": {
+      "privacyPolicy": "Integritetspolicy",
+      "imprint": "Impressum",
+      "openSourceLicenses": "Open Source-licenser",
+      "licensesSubtitle": "Använda JavaScript- och Android-bibliotek",
+      "localOnlyNote": "100 % lokalt: Inga användardata, media eller metadata skickas till servrar."
+    },
+    "versionLabel": "Version {{version}}"
+  }
+}

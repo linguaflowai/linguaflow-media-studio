@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Odtwarzacz offline, przycinanie i edytor Tags"
+  },
+  "common": {
+    "cancel": "Anuluj",
+    "save": "Zapisz",
+    "delete": "Usuń",
+    "edit": "Edytuj",
+    "share": "Udostępnij",
+    "close": "Zamknij",
+    "reset": "Resetuj",
+    "apply": "Zastosuj",
+    "export": "Eksportuj",
+    "import": "Importuj",
+    "search": "Szukaj",
+    "ok": "OK",
+    "error": "Błąd",
+    "success": "Sukces",
+    "loading": "Ładowanie...",
+    "unknown": "Nieznane",
+    "untitled": "Bez tytułu"
+  },
+  "tabs": {
+    "library": "Biblioteka",
+    "editor": "Edytor",
+    "settings": "Ustawienia"
+  },
+  "library": {
+    "title": "Biblioteka",
+    "importFiles": "Importuj pliki",
+    "scanDevice": "Skanuj urządzenie",
+    "searchPlaceholder": "Tytuł, wykonawca, album lub nazwa pliku...",
+    "emptyTitle": "Brak plików multimedialnych",
+    "emptySubtitle": "Zaimportuj lokalne pliki audio lub wideo albo udostępnij media bezpośrednio z innej aplikacji.",
+    "filters": {
+      "all": "Wszystkie",
+      "audio": "Audio",
+      "video": "Wideo",
+      "favorites": "Ulubione",
+      "playlists": "Playlisty"
+    },
+    "viewMode": {
+      "list": "Widok listy",
+      "grid": "Widok siatki"
+    },
+    "actions": {
+      "playNow": "Odtwórz teraz",
+      "addToQueue": "Dodaj do kolejki",
+      "addToPlaylist": "Dodaj do playlisty",
+      "editTags": "Edytuj Tags i okładkę",
+      "openInEditor": "Otwórz w edytorze",
+      "toggleFavorite": "Dodaj/usuń z ulubionych",
+      "removeFromLibrary": "Usuń z biblioteki"
+    },
+    "playlists": {
+      "title": "Playlisty",
+      "create": "Nowa playlista",
+      "namePlaceholder": "Nazwa playlisty",
+      "empty": "Brak playlist",
+      "itemsCount_one": "{{count}} utwór",
+      "itemsCount_other": "{{count}} utworów"
+    },
+    "importSuccess_one": "Dodano {{count}} plik do biblioteki.",
+    "importSuccess_other": "Dodano {{count}} plików do biblioteki.",
+    "sharedReceived": "Udostępniony plik multimedialny został zaimportowany."
+  },
+  "player": {
+    "nowPlaying": "Teraz odtwarzane",
+    "queue": "Kolejka",
+    "clearQueue": "Wyczyść kolejkę",
+    "speed": "Prędkość",
+    "repeatOff": "Powtarzanie wyłączone",
+    "repeatAll": "Powtarzaj wszystko",
+    "repeatOne": "Powtarzaj utwór",
+    "shuffleOn": "Odtwarzanie losowe włączone",
+    "shuffleOff": "Odtwarzanie losowe wyłączone",
+    "pipMode": "PiP",
+    "fullscreen": "Pełny ekran",
+    "noMediaSelected": "Nie wybrano pliku"
+  },
+  "editor": {
+    "title": "Edytor audio i wideo",
+    "selectMedia": "Wybierz plik z biblioteki",
+    "noMediaHint": "Wybierz plik audio lub wideo, aby go przyciąć lub edytować ścieżkę dźwiękową.",
+    "trimRange": "Zakres przycinania",
+    "startPoint": "Początek",
+    "endPoint": "Koniec",
+    "selectionDuration": "Czas trwania zaznaczenia",
+    "previewSelection": "Podgląd zaznaczenia",
+    "audioTrack": {
+      "title": "Opcje ścieżki dźwiękowej",
+      "keep": "Zachowaj oryginalny dźwięk",
+      "mute": "Usuń ścieżkę dźwiękową (wycisz)",
+      "replace": "Zastąp ścieżkę dźwiękową",
+      "pickReplacement": "Wybierz plik audio",
+      "extractOnly": "Wyodrębnij tylko audio (M4A/AAC)"
+    },
+    "output": {
+      "title": "Ustawienia eksportu",
+      "fileName": "Nazwa pliku docelowego",
+      "format": "Format docelowy",
+      "saveToLibrary": "Eksportuj i zapisz w bibliotece",
+      "exportAndShare": "Eksportuj i udostępnij",
+      "processing": "Przetwarzanie pliku multimedialnego...",
+      "exportSuccess": "Eksport zakończony, plik zapisano w bibliotece."
+    }
+  },
+  "metadata": {
+    "title": "Edytuj Tags i okładkę",
+    "fileName": "Nazwa pliku",
+    "mediaTitle": "Tytuł",
+    "artist": "Wykonawca / Artysta",
+    "album": "Album",
+    "albumArtist": "Wykonawca albumu",
+    "year": "Rok",
+    "trackNumber": "Numer utworu",
+    "genre": "Gatunek",
+    "comment": "Komentarz / Opis",
+    "coverArt": {
+      "title": "Okładka (Album Art)",
+      "pickGallery": "Z galerii",
+      "takePhoto": "Aparat",
+      "remove": "Usuń okładkę",
+      "videoUnsupported": "Osadzanie okładek jest dostępne tylko dla plików audio."
+    },
+    "writeSuccess": "Metadane zostały zapisane bezpośrednio w pliku.",
+    "writeError": "Nie udało się zapisać metadanych."
+  },
+  "settings": {
+    "title": "Ustawienia",
+    "sections": {
+      "appearance": "Wygląd i studio motywów",
+      "language": "Język",
+      "proVersion": "Pełna wersja i status licencji",
+      "legal": "Informacje prawne i Open Source",
+      "about": "O aplikacji"
+    },
+    "theme": {
+      "openEditor": "Otwórz edytor motywów na żywo",
+      "presets": "Szablony",
+      "presetDark": "Ciemny",
+      "presetLight": "Jasny",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Niestandardowy",
+      "colors": "Kolory (Hex / HSL)",
+      "hue": "Odcień (H)",
+      "saturation": "Nasycenie (S)",
+      "lightness": "Jasność (L)",
+      "borderRadius": "Promień zaokrąglenia",
+      "fontScale": "Skala tekstu",
+      "exportJson": "Eksportuj motyw jako JSON",
+      "importJson": "Importuj JSON motywu",
+      "importPlaceholder": "Wklej tutaj JSON motywu...",
+      "importSuccess": "Pomyślnie zaimportowano motyw.",
+      "importError": "Nieprawidłowy JSON motywu.",
+      "tokens": {
+        "background": "Tło",
+        "surface": "Powierzchnia",
+        "surfaceElevated": "Wyróżniona powierzchnia",
+        "text": "Tekst główny",
+        "textMuted": "Tekst pomocniczy",
+        "primary": "Kolor główny",
+        "accent": "Kolor akcentu",
+        "border": "Linia obramowania"
+      }
+    },
+    "language": {
+      "system": "Język systemu",
+      "de": "Niemiecki",
+      "en": "Angielski"
+    },
+    "pro": {
+      "unlockedTitle": "Wersja pełna aktywna",
+      "unlockedSubtitle": "Wszystkie funkcje edycji, eksportu i Tags są trwale odblokowane.",
+      "trialTitle": "Okres próbny aktywny",
+      "trialDaysLeft_one": "Pozostał {{count}} dzień",
+      "trialDaysLeft_other": "Pozostało {{count}} dni",
+      "trialQuota": "Edycje: {{editsUsed}}/{{editsLimit}} · Eksporty: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Okres próbny wygasł",
+      "unlockButton": "Odblokuj pełną wersję",
+      "restoreButton": "Przywróć zakup",
+      "devBypassEnabled": "Tryb deweloperski aktywny (pełny dostęp)",
+      "devBypassDisabled": "Tryb deweloperski wyłączony"
+    },
+    "legal": {
+      "privacyPolicy": "Polityka prywatności",
+      "imprint": "Impressum",
+      "openSourceLicenses": "Licencje open source",
+      "licensesSubtitle": "Użyte biblioteki JavaScript i Android",
+      "localOnlyNote": "100% lokalnie: żadne dane o użytkowaniu, pliki multimedialne ani metadane nie są przesyłane na serwery."
+    },
+    "versionLabel": "Wersja {{version}}"
+  }
+}

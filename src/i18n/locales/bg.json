@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Офлайн плеър, инструмент за изрязване и редактор на Tags"
+  },
+  "common": {
+    "cancel": "Отказ",
+    "save": "Запазване",
+    "delete": "Изтриване",
+    "edit": "Редактиране",
+    "share": "Споделяне",
+    "close": "Затваряне",
+    "reset": "Нулиране",
+    "apply": "Прилагане",
+    "export": "Експортиране",
+    "import": "Импортиране",
+    "search": "Търсене",
+    "ok": "OK",
+    "error": "Грешка",
+    "success": "Успешно",
+    "loading": "Зареждане...",
+    "unknown": "Неизвестно",
+    "untitled": "Без заглавие"
+  },
+  "tabs": {
+    "library": "Библиотека",
+    "editor": "Редактор",
+    "settings": "Настройки"
+  },
+  "library": {
+    "title": "Библиотека",
+    "importFiles": "Импортиране на файлове",
+    "scanDevice": "Сканиране на устройството",
+    "searchPlaceholder": "Заглавие, изпълнител, албум или име на файл...",
+    "emptyTitle": "Все още няма налични медии",
+    "emptySubtitle": "Импортирайте локални аудио или видео файлове или споделете медия директно от друго приложение тук.",
+    "filters": {
+      "all": "Всички",
+      "audio": "Аудио",
+      "video": "Видео",
+      "favorites": "Любими",
+      "playlists": "Плейлисти"
+    },
+    "viewMode": {
+      "list": "Списък",
+      "grid": "Мрежа"
+    },
+    "actions": {
+      "playNow": "Възпроизвеждане сега",
+      "addToQueue": "Към опашката",
+      "addToPlaylist": "Добавяне към плейлист",
+      "editTags": "Редактиране на Tags и корица",
+      "openInEditor": "Отваряне в редактора",
+      "toggleFavorite": "Добавяне/премахване от любими",
+      "removeFromLibrary": "Премахване от библиотеката"
+    },
+    "playlists": {
+      "title": "Плейлисти",
+      "create": "Нова плейлиста",
+      "namePlaceholder": "Име на плейлистата",
+      "empty": "Няма налични плейлисти",
+      "itemsCount_one": "{{count}} запис",
+      "itemsCount_other": "{{count}} записа"
+    },
+    "importSuccess_one": "{{count}} файл е добавен в библиотеката.",
+    "importSuccess_other": "{{count}} файла са добавени в библиотеката.",
+    "sharedReceived": "Споделеният медиен файл беше импортиран."
+  },
+  "player": {
+    "nowPlaying": "Сега се възпроизвежда",
+    "queue": "Опашка",
+    "clearQueue": "Изчистване на опашката",
+    "speed": "Скорост",
+    "repeatOff": "Повторението е изключено",
+    "repeatAll": "Повтаряне на всички",
+    "repeatOne": "Повтаряне на записа",
+    "shuffleOn": "Разбъркването е включено",
+    "shuffleOff": "Разбъркването е изключено",
+    "pipMode": "Картина в картината (PiP)",
+    "fullscreen": "Цял екран",
+    "noMediaSelected": "Няма избрана медия"
+  },
+  "editor": {
+    "title": "Аудио и видео редактор",
+    "selectMedia": "Избор на медия от библиотеката",
+    "noMediaHint": "Изберете аудио или видео файл, за да го изрежете или да редактирате аудио записа.",
+    "trimRange": "Обхват на изрязване",
+    "startPoint": "Начало",
+    "endPoint": "Край",
+    "selectionDuration": "Продължителност на селекцията",
+    "previewSelection": "Преглед на селекцията",
+    "audioTrack": {
+      "title": "Опции за аудио записа",
+      "keep": "Запазване на оригиналния звук",
+      "mute": "Премахване на аудио записа (Без звук)",
+      "replace": "Замяна на аудио записа",
+      "pickReplacement": "Избор на аудио файл",
+      "extractOnly": "Извличане само на аудио (M4A/AAC)"
+    },
+    "output": {
+      "title": "Настройки за експортиране",
+      "fileName": "Име на файла",
+      "format": "Целеви формат",
+      "saveToLibrary": "Експортиране и запазване в библиотеката",
+      "exportAndShare": "Експортиране и споделяне",
+      "processing": "Обработка на медийния файл...",
+      "exportSuccess": "Експортирането приключи и файлът е запазен в библиотеката."
+    }
+  },
+  "metadata": {
+    "title": "Редактиране на Tags и обложка",
+    "fileName": "Име на файл",
+    "mediaTitle": "Заглавие",
+    "artist": "Изпълнител",
+    "album": "Албум",
+    "albumArtist": "Изпълнител на албума",
+    "year": "Година",
+    "trackNumber": "Номер на песен",
+    "genre": "Жанр",
+    "comment": "Коментар / Описание",
+    "coverArt": {
+      "title": "Обложка (Cover Art)",
+      "pickGallery": "От галерията",
+      "takePhoto": "Камера",
+      "remove": "Премахване на обложката",
+      "videoUnsupported": "Вграждането на обложки е достъпно само за аудио файлове."
+    },
+    "writeSuccess": "Метаданните бяха записани директно във файла.",
+    "writeError": "Метаданните не можаха да бъдат записани."
+  },
+  "settings": {
+    "title": "Настройки",
+    "sections": {
+      "appearance": "Външен вид и Theme-Studio",
+      "language": "Език",
+      "proVersion": "Пълна версия и лицензионен статус",
+      "legal": "Правни условия и Open Source",
+      "about": "За приложението"
+    },
+    "theme": {
+      "openEditor": "Отваряне на редактора на теми на живо",
+      "presets": "Предварителни настройки",
+      "presetDark": "Тъмна",
+      "presetLight": "Светла",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Потребителска",
+      "colors": "Цветове (Hex / HSL)",
+      "hue": "Нюанс (H)",
+      "saturation": "Наситеност (S)",
+      "lightness": "Яркост (L)",
+      "borderRadius": "Радиус на ъглите",
+      "fontScale": "Мащаб на текста",
+      "exportJson": "Експортиране на JSON на темата",
+      "importJson": "Импортиране на JSON на тема",
+      "importPlaceholder": "Поставете JSON на темата тук...",
+      "importSuccess": "Темата е импортирана успешно.",
+      "importError": "Невалиден JSON на тема.",
+      "tokens": {
+        "background": "Фон",
+        "surface": "Повърхност",
+        "surfaceElevated": "Издигната повърхност",
+        "text": "Основен текст",
+        "textMuted": "Вторичен текст",
+        "primary": "Основен цвят",
+        "accent": "Акцентен цвят",
+        "border": "Рамка"
+      }
+    },
+    "language": {
+      "system": "Системен език",
+      "de": "Немски",
+      "en": "Английски"
+    },
+    "pro": {
+      "unlockedTitle": "Пълната версия е активна",
+      "unlockedSubtitle": "Всички функции за редактиране, експортиране и Tags са постоянно отключени.",
+      "trialTitle": "Пробният период е активен",
+      "trialDaysLeft_one": "Остава {{count}} ден",
+      "trialDaysLeft_other": "Остават {{count}} дни",
+      "trialQuota": "Редакции: {{editsUsed}}/{{editsLimit}} · Експортирания: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Пробният период изтече",
+      "unlockButton": "Отключване на пълната версия",
+      "restoreButton": "Възстановяване на покупката",
+      "devBypassEnabled": "Режим за разработчици: активен (пълен достъп)",
+      "devBypassDisabled": "Режим за разработчици: деактивиран"
+    },
+    "legal": {
+      "privacyPolicy": "Политика за поверителност",
+      "imprint": "Правна информация",
+      "openSourceLicenses": "Лицензи с отворен код",
+      "licensesSubtitle": "Използвани JavaScript и Android библиотеки",
+      "localOnlyNote": "100% локално: никакви данни за употреба, медийни файлове или метаданни не се изпращат към сървъри."
+    },
+    "versionLabel": "Версия {{version}}"
+  }
+}
