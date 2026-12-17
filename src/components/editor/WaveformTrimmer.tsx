@@ -1,52 +1,59 @@
-import React from 'react';
+import React, { useMemo } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import Slider from '@react-native-community/slider';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
+import { AppSlider } from '@/components/common/AppSlider';
 import { useTheme } from '@/context/ThemeContext';
 import { formatDuration } from '@/utils/formatters';
 
 interface WaveformTrimmerProps {
-  peaks: number[];
   durationMs: number;
   startMs: number;
   endMs: number;
   onChangeRange: (nextStartMs: number, nextEndMs: number) => void;
+  onPreviewSelection: () => void;
 }
 
-const MIN_SELECTION_MS = 250;
+const BAR_COUNT = 44;
 
 export const WaveformTrimmer: React.FC<WaveformTrimmerProps> = ({
-  peaks,
   durationMs,
   startMs,
   endMs,
   onChangeRange,
+  onPreviewSelection,
 }) => {
   const { t } = useTranslation();
   const { theme, scaledFont } = useTheme();
 
-  const safeDuration = Math.max(durationMs, MIN_SELECTION_MS);
-  const clampedStart = Math.max(0, Math.min(startMs, safeDuration - MIN_SELECTION_MS));
-  const clampedEnd = Math.max(clampedStart + MIN_SELECTION_MS, Math.min(endMs, safeDuration));
+  const safeDuration = Math.max(1000, durationMs);
+  const minGapMs = Math.min(500, Math.floor(safeDuration * 0.05));
 
-  const startRatio = clampedStart / safeDuration;
-  const endRatio = clampedEnd / safeDuration;
+  const bars = useMemo(() => {
+    return Array.from({ length: BAR_COUNT }, (_, idx) => {
+      const wave =
+        0.28 +
+        0.52 * Math.abs(Math.sin(idx * 0.43 + 0.7)) +
+        0.2 * Math.abs(Math.cos(idx * 1.15));
+      return Math.min(1, Math.max(0.18, wave));
+    });
+  }, []);
+
+  const startRatio = startMs / safeDuration;
+  const endRatio = endMs / safeDuration;
+  const selectionDuration = Math.max(0, endMs - startMs);
 
   const nudgeStart = (deltaMs: number) => {
-    const nextStart = Math.max(
-      0,
-      Math.min(clampedStart + deltaMs, clampedEnd - MIN_SELECTION_MS)
-    );
-    onChangeRange(nextStart, clampedEnd);
+    const nextStart = Math.max(0, Math.min(endMs - minGapMs, startMs + deltaMs));
+    onChangeRange(nextStart, endMs);
   };
 
   const nudgeEnd = (deltaMs: number) => {
-    const nextEnd = Math.max(
-      clampedStart + MIN_SELECTION_MS,
-      Math.min(clampedEnd + deltaMs, safeDuration)
+    const nextEnd = Math.min(
+      safeDuration,
+      Math.max(startMs + minGapMs, endMs + deltaMs)
     );
-    onChangeRange(clampedStart, nextEnd);
+    onChangeRange(startMs, nextEnd);
   };
 
   return (
@@ -77,7 +84,7 @@ export const WaveformTrimmer: React.FC<WaveformTrimmerProps> = ({
             fontWeight: '700',
           }}
         >
-          {t('editor.selectionDuration')}: {formatDuration(clampedEnd - clampedStart, true)}
+          {t('editor.selectionDuration')}: {formatDuration(selectionDuration)}
         </Text>
       </View>
 
@@ -87,35 +94,32 @@ export const WaveformTrimmer: React.FC<WaveformTrimmerProps> = ({
           {
             backgroundColor: theme.colors.background,
             borderColor: theme.colors.border,
-            borderRadius: Math.max(6, theme.borderRadius - 4),
+            borderRadius: Math.max(8, theme.borderRadius - 4),
           },
         ]}
       >
-        <View style={styles.barsRow}>
-          {peaks.map((peak, index) => {
-            const barPos = peaks.length > 1 ? index / (peaks.length - 1) : 0;
-            const inSelection = barPos >= startRatio && barPos <= endRatio;
-            const barHeight = Math.max(8, Math.round(peak * 68));
-            return (
-              <View
-                key={`bar_${index}`}
-                style={[
-                  styles.bar,
-                  {
-                    height: barHeight,
-                    backgroundColor: inSelection
-                      ? theme.colors.primary
-                      : theme.colors.border,
-                  },
-                ]}
-              />
-            );
-          })}
-        </View>
+        {bars.map((heightRatio, index) => {
+          const barPos = (index + 0.5) / BAR_COUNT;
+          const insideRange = barPos >= startRatio && barPos <= endRatio;
+          return (
+            <View
+              key={index}
+              style={[
+                styles.waveBar,
+                {
+                  height: `${Math.round(heightRatio * 84)}%`,
+                  backgroundColor: insideRange
+                    ? theme.colors.primary
+                    : theme.colors.border,
+                },
+              ]}
+            />
+          );
+        })}
       </View>
 
-      <View style={styles.controlBlock}>
-        <View style={styles.pointHeader}>
+      <View style={styles.sliderBlock}>
+        <View style={styles.sliderLabelRow}>
           <Text
             style={{
               color: theme.colors.textMuted,
@@ -123,11 +127,11 @@ export const WaveformTrimmer: React.FC<WaveformTrimmerProps> = ({
               fontWeight: '600',
             }}
           >
-            {t('editor.startPoint')}: {formatDuration(clampedStart, true)}
+            {t('editor.startPoint')}: {formatDuration(startMs)}
           </Text>
-          <View style={styles.nudgeGroup}>
+          <View style={styles.nudgeRow}>
             <TouchableOpacity
-              onPress={() => nudgeStart(-100)}
+              onPress={() => nudgeStart(-1000)}
               style={[
                 styles.nudgeBtn,
                 {
@@ -136,11 +140,12 @@ export const WaveformTrimmer: React.FC<WaveformTrimmerProps> = ({
                 },
               ]}
             >
-              <Ionicons name="remove" size={14} color={theme.colors.text} />
-              <Text style={{ color: theme.colors.text, fontSize: 11 }}>100ms</Text>
+              <Text style={{ color: theme.colors.text, fontSize: 11, fontWeight: '700' }}>
+                -1s
+              </Text>
             </TouchableOpacity>
             <TouchableOpacity
-              onPress={() => nudgeStart(100)}
+              onPress={() => nudgeStart(1000)}
               style={[
                 styles.nudgeBtn,
                 {
@@ -149,85 +154,110 @@ export const WaveformTrimmer: React.FC<WaveformTrimmerProps> = ({
                 },
               ]}
             >
-              <Ionicons name="add" size={14} color={theme.colors.text} />
-              <Text style={{ color: theme.colors.text, fontSize: 11 }}>100ms</Text>
+              <Text style={{ color: theme.colors.text, fontSize: 11, fontWeight: '700' }}>
+                +1s
+              </Text>
             </TouchableOpacity>
           </View>
         </View>
-
-        <Slider
+        <AppSlider
           style={{ width: '100%', height: 34 }}
           minimumValue={0}
           maximumValue={safeDuration}
-          value={clampedStart}
-          minimumTrackTintColor={theme.colors.border}
-          maximumTrackTintColor={theme.colors.primary}
-          thumbTintColor={theme.colors.primary}
-          onValueChange={(val) => {
-            const next = Math.min(Math.round(val), clampedEnd - MIN_SELECTION_MS);
-            onChangeRange(Math.max(0, next), clampedEnd);
-          }}
-        />
-      </View>
-
-      <View style={styles.controlBlock}>
-        <View style={styles.pointHeader}>
-          <Text
-            style={{
-              color: theme.colors.textMuted,
-              fontSize: scaledFont(12),
-              fontWeight: '600',
-            }}
-          >
-            {t('editor.endPoint')}: {formatDuration(clampedEnd, true)}
-          </Text>
-          <View style={styles.nudgeGroup}>
-            <TouchableOpacity
-              onPress={() => nudgeEnd(-100)}
-              style={[
-                styles.nudgeBtn,
-                {
-                  backgroundColor: theme.colors.surfaceElevated,
-                  borderColor: theme.colors.border,
-                },
-              ]}
-            >
-              <Ionicons name="remove" size={14} color={theme.colors.text} />
-              <Text style={{ color: theme.colors.text, fontSize: 11 }}>100ms</Text>
-            </TouchableOpacity>
-            <TouchableOpacity
-              onPress={() => nudgeEnd(100)}
-              style={[
-                styles.nudgeBtn,
-                {
-                  backgroundColor: theme.colors.surfaceElevated,
-                  borderColor: theme.colors.border,
-                },
-              ]}
-            >
-              <Ionicons name="add" size={14} color={theme.colors.text} />
-              <Text style={{ color: theme.colors.text, fontSize: 11 }}>100ms</Text>
-            </TouchableOpacity>
-          </View>
-        </View>
-
-        <Slider
-          style={{ width: '100%', height: 34 }}
-          minimumValue={0}
-          maximumValue={safeDuration}
-          value={clampedEnd}
+          value={startMs}
           minimumTrackTintColor={theme.colors.primary}
           maximumTrackTintColor={theme.colors.border}
-          thumbTintColor={theme.colors.accent}
-          onValueChange={(val) => {
-            const next = Math.max(Math.round(val), clampedStart + MIN_SELECTION_MS);
-            onChangeRange(clampedStart, Math.min(safeDuration, next));
+          thumbTintColor={theme.colors.primary}
+          onValueChange={(val: number) => {
+            const clamped = Math.min(val, Math.max(0, endMs - minGapMs));
+            onChangeRange(Math.round(clamped), endMs);
           }}
         />
       </View>
+
+      <View style={styles.sliderBlock}>
+        <View style={styles.sliderLabelRow}>
+          <Text
+            style={{
+              color: theme.colors.textMuted,
+              fontSize: scaledFont(12),
+              fontWeight: '600',
+            }}
+          >
+            {t('editor.endPoint')}: {formatDuration(endMs)}
+          </Text>
+          <View style={styles.nudgeRow}>
+            <TouchableOpacity
+              onPress={() => nudgeEnd(-1000)}
+              style={[
+                styles.nudgeBtn,
+                {
+                  backgroundColor: theme.colors.surfaceElevated,
+                  borderColor: theme.colors.border,
+                },
+              ]}
+            >
+              <Text style={{ color: theme.colors.text, fontSize: 11, fontWeight: '700' }}>
+                -1s
+              </Text>
+            </TouchableOpacity>
+            <TouchableOpacity
+              onPress={() => nudgeEnd(1000)}
+              style={[
+                styles.nudgeBtn,
+                {
+                  backgroundColor: theme.colors.surfaceElevated,
+                  borderColor: theme.colors.border,
+                },
+              ]}
+            >
+              <Text style={{ color: theme.colors.text, fontSize: 11, fontWeight: '700' }}>
+                +1s
+              </Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+        <AppSlider
+          style={{ width: '100%', height: 34 }}
+          minimumValue={0}
+          maximumValue={safeDuration}
+          value={endMs}
+          minimumTrackTintColor={theme.colors.accent}
+          maximumTrackTintColor={theme.colors.border}
+          thumbTintColor={theme.colors.accent}
+          onValueChange={(val: number) => {
+            const clamped = Math.max(val, Math.min(safeDuration, startMs + minGapMs));
+            onChangeRange(startMs, Math.round(clamped));
+          }}
+        />
+      </View>
+
+      <TouchableOpacity
+        onPress={onPreviewSelection}
+        style={[
+          styles.previewBtn,
+          {
+            backgroundColor: theme.colors.surfaceElevated,
+            borderColor: theme.colors.border,
+            borderRadius: Math.max(8, theme.borderRadius - 2),
+          },
+        ]}
+      >
+        <Ionicons name="play-outline" size={18} color={theme.colors.primary} />
+        <Text
+          style={{
+            color: theme.colors.text,
+            fontSize: scaledFont(13),
+            fontWeight: '600',
+          }}
+        >
+          {t('editor.previewSelection')}
+        </Text>
+      </TouchableOpacity>
     </View>
   );
 };
+
 const styles = StyleSheet.create({
   card: {
     borderWidth: 1,
@@ -236,49 +266,49 @@ const styles = StyleSheet.create({
   },
   headerRow: {
     flexDirection: 'row',
-    alignItems: 'center',
     justifyContent: 'space-between',
+    alignItems: 'center',
     marginBottom: 10,
   },
   waveformBox: {
-    height: 88,
+    height: 68,
     borderWidth: 1,
     paddingHorizontal: 8,
-    justifyContent: 'center',
-    marginBottom: 14,
-  },
-  barsRow: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    height: 72,
     gap: 2,
+    marginBottom: 10,
   },
-  bar: {
+  waveBar: {
     flex: 1,
     borderRadius: 2,
   },
-  controlBlock: {
-    marginTop: 6,
+  sliderBlock: {
+    marginTop: 4,
   },
-  pointHeader: {
+  sliderLabelRow: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: 2,
   },
-  nudgeGroup: {
+  nudgeRow: {
     flexDirection: 'row',
-    alignItems: 'center',
     gap: 6,
   },
   nudgeBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 2,
     borderWidth: 1,
     borderRadius: 6,
-    paddingHorizontal: 7,
+    paddingHorizontal: 8,
     paddingVertical: 3,
+  },
+  previewBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    borderWidth: 1,
+    paddingVertical: 11,
+    marginTop: 6,
   },
 });
