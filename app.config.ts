@@ -13,7 +13,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   orientation: 'default',
   icon: './assets/icon.png',
   userInterfaceStyle: 'automatic',
-  newArchEnabled: false,
+  newArchEnabled: true,
   scheme: 'linguaflowmediastudio',
   splash: {
     image: './assets/splash-icon.png',
