@@ -1,0 +1,34 @@
+[
+  {
+    "name": "AndroidX Media3 (ExoPlayer, Transformer, Session)",
+    "version": "1.5.1",
+    "license": "Apache-2.0",
+    "repository": "https://github.com",
+    "publisher": "The Android Open Source Project",
+    "source": "android"
+  },
+  {
+    "name": "JAudioTagger",
+    "version": "3.0.1",
+    "license": "LGPL-2.1-or-later",
+    "repository": "https://bitbucket.org",
+    "publisher": "Paul Taylor",
+    "source": "android"
+  },
+  {
+    "name": "Kotlinx Coroutines Android",
+    "version": "1.8.1",
+    "license": "Apache-2.0",
+    "repository": "https://github.com",
+    "publisher": "JetBrains",
+    "source": "android"
+  },
+  {
+    "name": "AndroidX Core KTX",
+    "version": "1.15.0",
+    "license": "Apache-2.0",
+    "repository": "https://github.com",
+    "publisher": "The Android Open Source Project",
+    "source": "android"
+  }
+]
