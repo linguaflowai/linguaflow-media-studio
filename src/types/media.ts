@@ -39,6 +39,7 @@ export interface MediaItem {
   isFavorite: boolean;
   playCount?: number;
   lastPlayedAt?: number | null;
+  createdAt?: number;
   addedAt: number;
   updatedAt: number;
 }
@@ -136,6 +137,7 @@ export interface AppTheme {
 
 export interface TrialAndPurchaseStatus {
   installTimestampMs: number;
+  trialStartedAtMs?: number;
   daysElapsed: number;
   daysRemaining: number;
   editsUsed: number;
