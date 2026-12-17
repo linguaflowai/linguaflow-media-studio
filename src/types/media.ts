@@ -1,10 +1,12 @@
 export type MediaKind = 'audio' | 'video';
 
-export type RepeatMode = 'off' | 'one' | 'all';
+export type RepeatMode = 'off' | 'all' | 'one';
+
+export type LibraryFilterKind = 'all' | 'audio' | 'video' | 'favorites';
 
 export type LibraryViewMode = 'list' | 'grid';
 
-export type MediaFilterKind = 'all' | 'audio' | 'video' | 'favorites';
+export type AudioTrackMode = 'keep' | 'mute' | 'replace';
 
 export interface MediaTags {
   title: string;
@@ -32,24 +34,37 @@ export interface MediaItem {
   coverUri?: string | null;
   tags: MediaTags;
   isFavorite: boolean;
-  playCount: number;
-  lastPlayedAt?: number | null;
-  createdAt: number;
+  addedAt: number;
   updatedAt: number;
 }
 
 export interface Playlist {
   id: string;
   name: string;
-  description?: string;
-  itemIds: string[];
   createdAt: number;
   updatedAt: number;
+  itemIds: string[];
 }
 
-export type AudioTrackMode = 'keep' | 'mute' | 'replace';
+export interface CoverArtPayload {
+  base64OrUri: string;
+  mimeType: string;
+  removeExisting?: boolean;
+}
 
-export type ExportOutputFormat = 'auto' | 'm4a' | 'mp3' | 'mp4';
+export interface WriteMetadataRequest {
+  uri: string;
+  newFileName?: string;
+  tags: MediaTags;
+  cover?: CoverArtPayload;
+}
+
+export interface WriteMetadataResult {
+  uri: string;
+  fileName: string;
+  tags: MediaTags;
+  coverUri?: string | null;
+}
 
 export interface TrimExportRequest {
   sourceUri: string;
@@ -57,13 +72,13 @@ export interface TrimExportRequest {
   startMs: number;
   endMs: number;
   outputFileName: string;
-  outputFormat: ExportOutputFormat;
+  outputFormat?: 'auto' | 'm4a' | 'mp4';
   audioTrackMode: AudioTrackMode;
   replacementAudioUri?: string;
   extractAudioOnly?: boolean;
 }
 
-export interface ExportResult {
+export interface TrimExportResult {
   outputUri: string;
   fileName: string;
   mimeType: string;
@@ -72,20 +87,20 @@ export interface ExportResult {
   sizeBytes: number;
 }
 
-export interface CoverArtPayload {
-  base64OrUri: string;
-  mimeType: 'image/jpeg' | 'image/png';
-  removeExisting?: boolean;
-}
-
-export interface MetadataWriteRequest {
+export interface NativeProbeResult {
   uri: string;
-  newFileName?: string;
+  fileName: string;
+  mimeType: string;
+  kind: MediaKind;
+  durationMs: number;
+  sizeBytes: number;
+  width?: number;
+  height?: number;
+  bitrate?: number;
+  sampleRate?: number;
+  coverUri?: string | null;
   tags: MediaTags;
-  cover?: CoverArtPayload;
 }
-
-export type ThemePresetId = 'dark' | 'light' | 'amoled' | 'custom';
 
 export interface AppThemeColors {
   background: string;
@@ -97,13 +112,13 @@ export interface AppThemeColors {
   primaryContrast: string;
   accent: string;
   border: string;
+  danger: string;
   success: string;
   warning: string;
-  danger: string;
 }
 
 export interface AppTheme {
-  id: ThemePresetId;
+  id: 'dark' | 'light' | 'amoled' | 'custom';
   name: string;
   isDark: boolean;
   borderRadius: number;
@@ -111,19 +126,17 @@ export interface AppTheme {
   colors: AppThemeColors;
 }
 
-export interface TrialStatus {
-  isProUnlocked: boolean;
-  isDebugBuild: boolean;
-  devBypassActive: boolean;
-  trialStartedAtMs: number | null;
-  trialExpiresAtMs: number | null;
+export interface TrialAndPurchaseStatus {
+  installTimestampMs: number;
+  daysElapsed: number;
   daysRemaining: number;
-  isTrialExpired: boolean;
   editsUsed: number;
   editsLimit: number;
   exportsUsed: number;
   exportsLimit: number;
-  keystoreAnchored: boolean;
+  isTrialExpired: boolean;
+  isProUnlocked: boolean;
+  devBypassActive: boolean;
 }
 
 export interface LicenseEntry {
