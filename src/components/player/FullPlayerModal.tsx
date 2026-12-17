@@ -11,18 +11,16 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
-import { NativeVideoSurface } from 'native-media-engine';
+import { enterPictureInPicture, NativeVideoView } from 'native-media-engine';
 import { AppSlider } from '@/components/common/AppSlider';
-import { usePlayer } from '@/context/PlayerContext';
+import { PLAYBACK_SPEEDS, usePlayer } from '@/context/PlayerContext';
 import { useTheme } from '@/context/ThemeContext';
-import { formatDurationMs, getDisplayTitle } from '@/utils/formatters';
+import { formatDuration, stripExtension } from '@/utils/formatters';
 
 interface FullPlayerModalProps {
   onNavigateToEditor: () => void;
   onNavigateToMetadata: () => void;
 }
-
-const PLAYBACK_SPEEDS = [0.75, 1.0, 1.25, 1.5, 2.0];
 
 export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   onNavigateToEditor,
@@ -36,22 +34,21 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
     isPlaying,
     positionMs,
     durationMs,
-    playbackRate,
+    playbackSpeed,
     repeatMode,
     shuffleEnabled,
-    isFullPlayerVisible,
-    setFullPlayerVisible,
+    isPlayerModalVisible,
+    closePlayerModal,
     togglePlayPause,
-    seekTo,
+    requestSeek,
     playNext,
     playPrevious,
-    setPlaybackRate,
+    setPlaybackSpeed,
     cycleRepeatMode,
     toggleShuffle,
     playItem,
     removeFromQueue,
     clearQueue,
-    enterVideoPip,
     openInEditor,
     openInMetadataEditor,
   } = usePlayer();
@@ -66,11 +63,21 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
 
   const effectiveDuration = durationMs > 0 ? durationMs : currentItem.durationMs || 1;
   const activePosition = isSeeking ? scrubPositionMs : positionMs;
+  const displayTitle =
+    currentItem.tags.title?.trim() || stripExtension(currentItem.fileName);
 
   const cycleSpeed = () => {
-    const idx = PLAYBACK_SPEEDS.findIndex((s) => Math.abs(s - playbackRate) < 0.05);
+    const idx = PLAYBACK_SPEEDS.findIndex((s) => Math.abs(s - playbackSpeed) < 0.05);
     const next = PLAYBACK_SPEEDS[(idx + 1) % PLAYBACK_SPEEDS.length];
-    setPlaybackRate(next);
+    setPlaybackSpeed(next);
+  };
+
+  const handleEnterPip = async () => {
+    try {
+      await enterPictureInPicture();
+    } catch {
+      // PiP not supported on current device/window state
+    }
   };
 
   const repeatIconName =
@@ -78,19 +85,16 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
 
   return (
     <Modal
-      visible={isFullPlayerVisible}
+      visible={isPlayerModalVisible}
       animationType="slide"
       presentationStyle="fullScreen"
-      onRequestClose={() => setFullPlayerVisible(false)}
+      onRequestClose={closePlayerModal}
     >
       <SafeAreaView
         style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
       >
         <View style={styles.topHeader}>
-          <TouchableOpacity
-            onPress={() => setFullPlayerVisible(false)}
-            style={styles.headerBtn}
-          >
+          <TouchableOpacity onPress={closePlayerModal} style={styles.headerBtn}>
             <Ionicons name="chevron-down" size={26} color={theme.colors.text} />
           </TouchableOpacity>
 
@@ -140,6 +144,8 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
               keyExtractor={(item, idx) => `${item.id}_${idx}`}
               renderItem={({ item }) => {
                 const active = item.id === currentItem.id;
+                const rowTitle =
+                  item.tags.title?.trim() || stripExtension(item.fileName);
                 return (
                   <TouchableOpacity
                     onPress={() => playItem(item)}
@@ -163,7 +169,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                           fontWeight: active ? '700' : '500',
                         }}
                       >
-                        {getDisplayTitle(item)}
+                        {rowTitle}
                       </Text>
                       <Text
                         numberOfLines={1}
@@ -203,7 +209,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
               ]}
             >
               {currentItem.kind === 'video' ? (
-                <NativeVideoSurface
+                <NativeVideoView
                   style={styles.videoSurface}
                   resizeMode="contain"
                 />
@@ -229,7 +235,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                   { color: theme.colors.text, fontSize: scaledFont(20) },
                 ]}
               >
-                {getDisplayTitle(currentItem)}
+                {displayTitle}
               </Text>
               <Text
                 numberOfLines={1}
@@ -258,17 +264,17 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                   setScrubPositionMs(val);
                 }}
                 onValueChange={(val) => setScrubPositionMs(val)}
-                onSlidingComplete={async (val) => {
-                  await seekTo(val);
+                onSlidingComplete={(val) => {
+                  requestSeek(val);
                   setIsSeeking(false);
                 }}
               />
               <View style={styles.timeRow}>
                 <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(12) }}>
-                  {formatDurationMs(activePosition)}
+                  {formatDuration(activePosition)}
                 </Text>
                 <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(12) }}>
-                  {formatDurationMs(effectiveDuration)}
+                  {formatDuration(effectiveDuration)}
                 </Text>
               </View>
             </View>
@@ -352,13 +358,13 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                     fontWeight: '700',
                   }}
                 >
-                  {playbackRate.toFixed(2).replace(/\.00$/, '.0')}x
+                  {playbackSpeed.toFixed(2).replace(/\.00$/, '.0')}x
                 </Text>
               </TouchableOpacity>
 
               {currentItem.kind === 'video' && (
                 <TouchableOpacity
-                  onPress={enterVideoPip}
+                  onPress={handleEnterPip}
                   style={[
                     styles.actionChip,
                     {
@@ -560,5 +566,5 @@ const styles = StyleSheet.create({
     padding: 12,
     marginBottom: 8,
     gap: 10,
-},
+  },
 });
