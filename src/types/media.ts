@@ -38,6 +38,7 @@ export interface MediaItem {
   tags: MediaTags;
   isFavorite: boolean;
   playCount?: number;
+  lastPlayedAt?: number | null;
   addedAt: number;
   updatedAt: number;
 }
@@ -144,6 +145,7 @@ export interface TrialAndPurchaseStatus {
   isTrialExpired: boolean;
   isProUnlocked: boolean;
   devBypassActive: boolean;
+  isDebugBuild?: boolean;
 }
 export type TrialStatus = TrialAndPurchaseStatus;
 
