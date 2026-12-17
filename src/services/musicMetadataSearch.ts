@@ -86,58 +86,6 @@ async function resolveCoverArtArchiveUrl(releaseId: string): Promise<string | nu
     return null;
   }
 }
-
-async function searchItunesFallback(
-  term: string,
-  limit = 6
-): Promise<OnlineMetadataCandidate[]> {
-  try {
-    const url = `${ITUNES_BASE}?term=${encodeURIComponent(term)}&entity=song&limit=${limit}`;
-    const res = await fetch(url);
-    if (!res.ok) return [];
-    const json = (await res.json()) as {
-      results?: Array<{
-        trackId?: number;
-        trackName?: string;
-        artistName?: string;
-        collectionName?: string;
-        collectionArtistName?: string;
-        releaseDate?: string;
-        trackNumber?: number;
-        primaryGenreName?: string;
-        artworkUrl100?: string;
-      }>;
-    };
-
-    return (json.results || []).map((item, idx) => {
-      const highResCover = item.artworkUrl100
-        ? item.artworkUrl100.replace(/100x100bb\.(jpg|png)$/i, '600x600bb.$1')
-        : null;
-      const year = item.releaseDate ? item.releaseDate.slice(0, 4) : '';
-      return {
-        id: `itunes_${item.trackId ?? idx}`,
-        source: 'itunes',
-        score: Math.max(50, 90 - idx * 5),
-        coverPreviewUrl: highResCover,
-        tags: {
-          title: item.trackName || '',
-          artist: item.artistName || '',
-          album: item.collectionName || '',
-          albumArtist: item.collectionArtistName || item.artistName || '',
-          year,
-          trackNumber: item.trackNumber ? String(item.trackNumber) : '',
-          genre: item.primaryGenreName || '',
-          comment: '',
-        },
-      };
-    });
-  } catch {
-    return [];
-  }
-}
-const MB_API_URL = ['https://', 'musicbrainz.org', '/ws/2/recording'].join('');
-const ITUNES_API_URL = ['https://', 'itunes.', 'apple.com', '/search'].join('');
-
 interface MbRecordingResponse {
   recordings?: Array<{
     id: string;
