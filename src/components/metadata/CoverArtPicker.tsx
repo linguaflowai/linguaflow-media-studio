@@ -83,7 +83,7 @@ export const CoverArtPicker: React.FC<CoverArtPickerProps> = ({
     const result = await ImagePicker.launchImageLibraryAsync({
       mediaTypes: ['images'],
       allowsEditing: true,
-      aspect:,
+      aaspect:[1, 1],
       quality: 0.9,
     });
 
