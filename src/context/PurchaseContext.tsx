@@ -93,8 +93,9 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
           skus: [DEFAULT_PRODUCT_ID],
           type: 'in-app',
         });
-        if (active && items.length > 0) {
-          setProduct(items[0]);
+        const firstItem = items?.[0];
+        if (active && firstItem && firstItem.type === 'in-app') {
+          setProduct(firstItem);
         }
 
         updateSub = purchaseUpdatedListener(async (purchase: Purchase) => {
