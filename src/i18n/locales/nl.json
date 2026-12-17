@@ -126,7 +126,17 @@
       "videoUnsupported": "Het insluiten van covers is alleen beschikbaar voor audiobestanden."
     },
     "writeSuccess": "Metadata zijn rechtstreeks naar het bestand geschreven.",
-    "writeError": "Metadata konden niet worden opgeslagen."
+    "writeError": "Metadata konden niet worden opgeslagen.",
+    "onlineSearch": {
+      "title": "Online zoeken naar tags & covers",
+      "button": "Online zoeken naar tags & covers",
+      "searching": "Zoeken in MusicBrainz...",
+      "missingQuery": "Voer ten minste een titel, artiest of album in.",
+      "noResults": "Geen overeenkomende resultaten gevonden.",
+      "searchError": "Online zoeken mislukt. Controleer je internetverbinding.",
+      "downloadingCover": "Coverafbeelding wordt gedownload...",
+      "attribution": "Metagegevens via MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Instellingen",

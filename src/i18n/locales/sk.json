@@ -126,7 +126,17 @@
       "videoUnsupported": "Vkladanie obalu je dostupné iba pre zvukové súbory."
     },
     "writeSuccess": "Metadáta boli úspešne zapísané do súboru.",
-    "writeError": "Metadáta sa nepodarilo uložiť."
+    "writeError": "Metadáta sa nepodarilo uložiť.",
+    "onlineSearch": {
+      "title": "Online vyhľadávanie tagov a obalov",
+      "button": "Hľadať tagy a obaly online",
+      "searching": "Prehľadáva sa MusicBrainz...",
+      "missingQuery": "Zadajte aspoň názov skladby, interpreta alebo albumu.",
+      "noResults": "Nenašli sa žiadne zodpovedajúce položky.",
+      "searchError": "Online vyhľadávanie zlyhalo. Skontrolujte svoje internetové pripojenie.",
+      "downloadingCover": "Sťahuje sa obrázok obalu...",
+      "attribution": "Metadáta cez MusicBrainz (CC0) a Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Nastavenia",

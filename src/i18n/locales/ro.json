@@ -126,7 +126,17 @@
       "videoUnsupported": "Încorporarea coperților este disponibilă doar pentru fișierele audio."
     },
     "writeSuccess": "Metadatele au fost scrise direct în fișier.",
-    "writeError": "Metadatele nu au putut fi salvate."
+    "writeError": "Metadatele nu au putut fi salvate.",
+    "onlineSearch": {
+      "title": "Căutare online de etichete și coperți",
+      "button": "Caută online etichete și coperți",
+      "searching": "Se caută în MusicBrainz...",
+      "missingQuery": "Te rugăm să introduci cel puțin un titlu, un artist sau un album.",
+      "noResults": "Nu s-au găsit rezultate potrivite.",
+      "searchError": "Căutarea online a eșuat. Te rugăm să verifici conexiunea la internet.",
+      "downloadingCover": "Se descarcă coperta...",
+      "attribution": "Metadate prin MusicBrainz (CC0) și Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Setări",

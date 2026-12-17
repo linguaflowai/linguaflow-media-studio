@@ -126,7 +126,17 @@
       "videoUnsupported": "A borító beágyazása csak hangfájlok esetén érhető el."
     },
     "writeSuccess": "A metaadatok sikeresen a fájlba írva.",
-    "writeError": "A metaadatokat nem sikerült elmenteni."
+    "writeError": "A metaadatokat nem sikerült elmenteni.",
+    "onlineSearch": {
+      "title": "Online címke- és borítókép-keresés",
+      "button": "Online címkék és borítók keresése",
+      "searching": "Keresés a MusicBrainz rendszerében...",
+      "missingQuery": "Kérlek, adj meg legalább egy címet, előadót vagy albumot.",
+      "noResults": "Nem találhatók megfelelő bejegyzések.",
+      "searchError": "Az online keresés sikertelen. Kérlek, ellenőrizd az internetkapcsolatot.",
+      "downloadingCover": "Borítókép letöltése...",
+      "attribution": "Metaadatok a MusicBrainz (CC0) és a Cover Art Archive révén"
+    }
   },
   "settings": {
     "title": "Beállítások",

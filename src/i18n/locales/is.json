@@ -126,7 +126,17 @@
       "videoUnsupported": "Innbyggð umslög eru aðeins í boði fyrir hljóðskrár."
     },
     "writeSuccess": "Lýsigögn voru skrifuð beint í skrána.",
-    "writeError": "Ekki tókst að vista lýsigögn."
+    "writeError": "Ekki tókst að vista lýsigögn.",
+    "onlineSearch": {
+      "title": "Leit að Tags og umslögum á netinu",
+      "button": "Leita að Tags og umslögum á netinu",
+      "searching": "Leita í MusicBrainz...",
+      "missingQuery": "Vinsamlegast sláðu inn að minnsta kosti lag, flytjanda eða plötu.",
+      "noResults": "Engar samsvarandi færslur fundust.",
+      "searchError": "Netleit mistókst. Vinsamlegast athugaðu nettenginguna þína.",
+      "downloadingCover": "Sæki umslag...",
+      "attribution": "Lýsigögn í gegnum MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Stillingar",

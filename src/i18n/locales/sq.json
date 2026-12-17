@@ -126,7 +126,17 @@
       "videoUnsupported": "Shtimi i kopertinës është i disponueshëm vetëm për skedarët audio."
     },
     "writeSuccess": "Metadatat u shkruan direkt në skedar.",
-    "writeError": "Metadatat nuk mund të ruheshin."
+    "writeError": "Metadatat nuk mund të ruheshin.",
+    "onlineSearch": {
+      "title": "Kërkimi online i Tags & Cover",
+      "button": "Kërko online për Tags & Cover",
+      "searching": "Po kërkohet në MusicBrainz...",
+      "missingQuery": "Ju lutemi shkruani të paktën një titull, artist ose album.",
+      "noResults": "Nuk u gjetën rezultate përkatëse.",
+      "searchError": "Kërkimi online dështoi. Ju lutemi kontrolloni lidhjen tuaj të internetit.",
+      "downloadingCover": "Po shkarkohet imazhi i kopertinës...",
+      "attribution": "Metadatat përmes MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Cilësimet",

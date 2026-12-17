@@ -126,7 +126,17 @@
       "videoUnsupported": "Innebygging av cover er kun tilgjengelig for lydfiler."
     },
     "writeSuccess": "Metadata ble skrevet direkte til filen.",
-    "writeError": "Kunne ikke lagre metadata."
+    "writeError": "Kunne ikke lagre metadata.",
+    "onlineSearch": {
+      "title": "Online-søk etter Tags og cover",
+      "button": "Søk etter Tags og cover på nett",
+      "searching": "Søker i MusicBrainz...",
+      "missingQuery": "Vennligst skriv inn minst én tittel, artist eller ett album.",
+      "noResults": "Ingen treff funnet.",
+      "searchError": "Online-søk mislyktes. Vennligst sjekk internettforbindelsen din.",
+      "downloadingCover": "Laster ned coverbilde...",
+      "attribution": "Metadata via MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Innstillinger",

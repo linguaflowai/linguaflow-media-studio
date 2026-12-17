@@ -126,7 +126,17 @@
       "videoUnsupported": "Vdelava naslovnice je na voljo samo za zvočne datoteke."
     },
     "writeSuccess": "Metapodatki so bili zapisani neposredno v datoteko.",
-    "writeError": "Metapodatkov ni bilo mogoče shraniti."
+    "writeError": "Metapodatkov ni bilo mogoče shraniti.",
+    "onlineSearch": {
+      "title": "Spletno iskanje oznak in naslovnic",
+      "button": "Poišči oznake in naslovnice v spletu",
+      "searching": "Iskanje v zbirki MusicBrainz...",
+      "missingQuery": "Vnesite vsaj naslov, izvajalca ali album.",
+      "noResults": "Ni najdenih ustreznih zadetkov.",
+      "searchError": "Spletno iskanje ni uspelo. Preverite internetno povezavo.",
+      "downloadingCover": "Prenašanje slike naslovnice...",
+      "attribution": "Metapodatki prek MusicBrainz (CC0) in Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Nastavitve",

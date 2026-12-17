@@ -126,7 +126,17 @@
       "videoUnsupported": "Kaanepildi lisamine on võimalik ainult helifailide puhul."
     },
     "writeSuccess": "Metaandmed kirjutati otse faili.",
-    "writeError": "Metaandmete salvestamine ebaõnnestus."
+    "writeError": "Metaandmete salvestamine ebaõnnestus.",
+    "onlineSearch": {
+      "title": "Veebipõhine siltide ja kaanepildi otsing",
+      "button": "Otsi silte ja kaanepilti veebist",
+      "searching": "Otsimine andmebaasist MusicBrainz...",
+      "missingQuery": "Palun sisesta vähemalt pealkiri, esitaja või album.",
+      "noResults": "Sobivaid kirjeid ei leitud.",
+      "searchError": "Veebiotsing ebaõnnestus. Palun kontrolli oma internetiühendust.",
+      "downloadingCover": "Kaanepildi allalaadimine...",
+      "attribution": "Metadanded: MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Seaded",

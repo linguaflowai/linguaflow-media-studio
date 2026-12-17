@@ -126,7 +126,17 @@
       "videoUnsupported": "A incorporación de portadas só está dispoñible para ficheiros de audio."
     },
     "writeSuccess": "Os metadatos escribíronse directamente no ficheiro.",
-    "writeError": "Non se puideron gardar os metadatos."
+    "writeError": "Non se puideron gardar os metadatos.",
+    "onlineSearch": {
+      "title": "Busca en liña de Tags e portadas",
+      "button": "Buscar Tags e portadas en liña",
+      "searching": "Buscando en MusicBrainz...",
+      "missingQuery": "Introduce polo menos un título, artista ou álbum.",
+      "noResults": "Non se atoparon resultados coincidentes.",
+      "searchError": "Erro na busca en liña. Comproba a túa conexión a internet.",
+      "downloadingCover": "Descargando a imaxe da portada...",
+      "attribution": "Metadatos a través de MusicBrainz (CC0) e Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Axustes",

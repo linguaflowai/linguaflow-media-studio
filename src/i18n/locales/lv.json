@@ -126,7 +126,17 @@
       "videoUnsupported": "Vāka attēla pievienošana ir pieejama tikai audio failiem."
     },
     "writeSuccess": "Metadati tika ierakstīti tieši failā.",
-    "writeError": "Metadatus neizdevās saglabāt."
+    "writeError": "Metadatus neizdevās saglabāt.",
+    "onlineSearch": {
+      "title": "Tiešsaistes tagu un vāciņu meklēšana",
+      "button": "Meklēt tagus un vāciņus tiešsaistē",
+      "searching": "Notiek meklēšana MusicBrainz...",
+      "missingQuery": "Lūdzu, ievadi vismaz dziesmas nosaukumu, izpildītāju vai albumu.",
+      "noResults": "Nav atrasti atbilstoši ieraksti.",
+      "searchError": "Tiešsaistes meklēšana neizdevās. Lūdzu, pārbaudi interneta savienojumu.",
+      "downloadingCover": "Notiek vāciņa attēla lejupielāde...",
+      "attribution": "Metadati no MusicBrainz (CC0) un Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Iestatījumi",

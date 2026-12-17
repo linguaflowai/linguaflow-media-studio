@@ -126,7 +126,17 @@
       "videoUnsupported": "Cover-indlejring er kun tilgængelig for lydfiler."
     },
     "writeSuccess": "Metadata blev skrevet direkte til filen.",
-    "writeError": "Metadata kunne ikke gemmes."
+    "writeError": "Metadata kunne ikke gemmes.",
+    "onlineSearch": {
+      "title": "Online-søgning af Tags & Cover",
+      "button": "Søg efter Tags & Cover online",
+      "searching": "Søger i MusicBrainz...",
+      "missingQuery": "Indtast venligst mindst én titel, kunstner eller et album.",
+      "noResults": "Ingen matchende resultater fundet.",
+      "searchError": "Onlinesøgning mislykkedes. Tjek venligst din internetforbindelse.",
+      "downloadingCover": "Downloader coverbillede...",
+      "attribution": "Metadata via MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Indstillinger",

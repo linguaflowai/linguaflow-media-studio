@@ -126,7 +126,17 @@
       "videoUnsupported": "Inbäddning av omslag är endast tillgängligt för ljudfiler."
     },
     "writeSuccess": "Metadata har skrivits direkt till filen.",
-    "writeError": "Metadata kunde inte sparas."
+    "writeError": "Metadata kunde inte sparas.",
+    "onlineSearch": {
+      "title": "Online-sökning efter taggar och omslag",
+      "button": "Sök online efter taggar och omslag",
+      "searching": "Söker i MusicBrainz...",
+      "missingQuery": "Ange minst en titel, en artist eller ett album.",
+      "noResults": "Inga matchande poster hittades.",
+      "searchError": "Onlinesökningen misslyckades. Kontrollera din internetanslutning.",
+      "downloadingCover": "Laddar ner omslagsbild...",
+      "attribution": "Metadata via MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Inställningar",

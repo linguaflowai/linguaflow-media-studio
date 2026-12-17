@@ -126,7 +126,17 @@
       "videoUnsupported": "Umetanje naslovnice dostupno je samo za audio datoteke."
     },
     "writeSuccess": "Metapodatci su upisani izravno u datoteku.",
-    "writeError": "Metapodatci nisu mogli biti spremljeni."
+    "writeError": "Metapodatci nisu mogli biti spremljeni.",
+    "onlineSearch": {
+      "title": "Online pretraga oznaka i naslovnica",
+      "button": "Potraži oznake i naslovnice na mreži",
+      "searching": "Pretraživanje u sustavu MusicBrainz...",
+      "missingQuery": "Molimo unesite barem naziv pjesme, izvođača ili album.",
+      "noResults": "Nisu pronađeni odgovarajući rezultati.",
+      "searchError": "Online pretraga nije uspjela. Provjerite internetsku vezu.",
+      "downloadingCover": "Preuzimanje naslovnice...",
+      "attribution": "Metapodaci putem sustava MusicBrainz (CC0) i Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Postavke",

@@ -126,7 +126,17 @@
       "videoUnsupported": "A incorporação de capa está disponível apenas para arquivos de áudio."
     },
     "writeSuccess": "Metadados gravados diretamente no arquivo.",
-    "writeError": "Não foi possível salvar os metadados."
+    "writeError": "Não foi possível salvar os metadados.",
+    "onlineSearch": {
+      "title": "Pesquisa online de Tags e capas",
+      "button": "Pesquisar Tags e capas online",
+      "searching": "A pesquisar no MusicBrainz...",
+      "missingQuery": "Introduza pelo menos um título, artista ou álbum.",
+      "noResults": "Não foram encontrados resultados correspondentes.",
+      "searchError": "A pesquisa online falhou. Verifique a sua ligação à internet.",
+      "downloadingCover": "A transferir a imagem da capa...",
+      "attribution": "Metadados via MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Configurações",

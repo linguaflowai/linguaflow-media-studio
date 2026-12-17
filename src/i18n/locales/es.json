@@ -126,7 +126,17 @@
       "videoUnsupported": "La incrustación de carátulas solo está disponible para archivos de audio."
     },
     "writeSuccess": "Los metadatos se han escrito directamente en el archivo.",
-    "writeError": "No se pudieron guardar los metadatos."
+    "writeError": "No se pudieron guardar los metadatos.",
+    "onlineSearch": {
+      "title": "Búsqueda online de Tags y carátulas",
+      "button": "Buscar Tags y carátulas online",
+      "searching": "Buscando en MusicBrainz...",
+      "missingQuery": "Por favor, introduce al menos un título, artista o álbum.",
+      "noResults": "No se han encontrado resultados coincidentes.",
+      "searchError": "La búsqueda online ha fallado. Por favor, comprueba tu conexión a internet.",
+      "downloadingCover": "Descargando la carátula...",
+      "attribution": "Metadatos vía MusicBrainz (CC0) y Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Ajustes",

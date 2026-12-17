@@ -126,7 +126,17 @@
       "videoUnsupported": "Osadzanie okładek jest dostępne tylko dla plików audio."
     },
     "writeSuccess": "Metadane zostały zapisane bezpośrednio w pliku.",
-    "writeError": "Nie udało się zapisać metadanych."
+    "writeError": "Nie udało się zapisać metadanych.",
+    "onlineSearch": {
+      "title": "Wyszukiwanie tagów i okładek online",
+      "button": "Szukaj tagów i okładek online",
+      "searching": "Wyszukiwanie w MusicBrainz...",
+      "missingQuery": "Wpisz co najmniej tytuł, wykonawcę lub album.",
+      "noResults": "Nie znaleziono pasujących wyników.",
+      "searchError": "Wyszukiwanie online nie powiodło się. Sprawdź połączenie z internetem.",
+      "downloadingCover": "Pobieranie okładki...",
+      "attribution": "Metadane dzięki MusicBrainz (CC0) i Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Ustawienia",

@@ -126,7 +126,17 @@
       "videoUnsupported": "Kansikuvan upottaminen on mahdollista vain äänitiedostoille."
     },
     "writeSuccess": "Metatiedot kirjoitettiin suoraan tiedostoon.",
-    "writeError": "Metatietojen tallennus epäonnistui."
+    "writeError": "Metatietojen tallennus epäonnistui.",
+    "onlineSearch": {
+      "title": "Online-tunnisteiden ja kansikuvien haku",
+      "button": "Hae tunnisteita ja kansikuvia verkosta",
+      "searching": "Haetaan MusicBrainz-palvelusta...",
+      "missingQuery": "Syötä vähintään kappaleen nimi, esittäjä tai albumi.",
+      "noResults": "Vastaavia tuloksia ei löytynyt.",
+      "searchError": "Verkkohaku epäonnistui. Tarkista internet-yhteytesi.",
+      "downloadingCover": "Ladataan kansikuvaa...",
+      "attribution": "Metatiedot: MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Asetukset",

@@ -126,7 +126,17 @@
       "videoUnsupported": "Viršelio įterpimas galimas tik garso failams."
     },
     "writeSuccess": "Metaduomenys sėkmingai įrašyti į failą.",
-    "writeError": "Nepavyko išsaugoti metaduomenų."
+    "writeError": "Nepavyko išsaugoti metaduomenų.",
+    "onlineSearch": {
+      "title": "Internetinė „Tags“ ir viršelių paieška",
+      "button": "Ieškoti „Tags“ ir viršelių internete",
+      "searching": "Ieškoma „MusicBrainz“...",
+      "missingQuery": "Įveskite bent kūrinio pavadinimą, atlikėją arba albumą.",
+      "noResults": "Atitinkančių įrašų nerasta.",
+      "searchError": "Paieška internete nepavyko. Patikrinkite interneto ryšį.",
+      "downloadingCover": "Atsisiunčiamas viršelis...",
+      "attribution": "Metaduomenys per „MusicBrainz“ (CC0) ir „Cover Art Archive“"
+    }
   },
   "settings": {
     "title": "Nustatymai",

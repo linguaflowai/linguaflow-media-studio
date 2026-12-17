@@ -126,7 +126,17 @@
       "videoUnsupported": "Ugrađivanje omota dostupno je samo za audio datoteke."
     },
     "writeSuccess": "Metapodaci su uspješno upisani direktno u datoteku.",
-    "writeError": "Metapodaci nisu mogli biti sačuvani."
+    "writeError": "Metapodaci nisu mogli biti sačuvani.",
+    "onlineSearch": {
+      "title": "Online pretraga oznaka i omota",
+      "button": "Potraži oznake i omote online",
+      "searching": "Pretraživanje MusicBrainz baze...",
+      "missingQuery": "Molimo unesite barem naslov, izvođača ili album.",
+      "noResults": "Nisu pronađeni odgovarajući rezultati.",
+      "searchError": "Online pretraga nije uspjela. Molimo provjerite internetsku vezu.",
+      "downloadingCover": "Preuzimanje slike omota...",
+      "attribution": "Metapodaci putem MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Postavke",

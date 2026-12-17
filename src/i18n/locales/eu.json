@@ -126,7 +126,17 @@
       "videoUnsupported": "Azala txertatzea audio-fitxategietarako soilik dago erabilgarri."
     },
     "writeSuccess": "Metadatuak zuzenean idatzi dira fitxategian.",
-    "writeError": "Ezin izan dira metadatuak gorde."
+    "writeError": "Ezin izan dira metadatuak gorde.",
+    "onlineSearch": {
+      "title": "Lineako etiketa eta azal-bilaketa",
+      "button": "Bilatu etiketak eta azalak linean",
+      "searching": "MusicBrainz-en bilatzen...",
+      "missingQuery": "Mesedez, idatzi gutxienez izenburu, artista edo album bat.",
+      "noResults": "Ez da emaitzarik aurkitu.",
+      "searchError": "Lineako bilaketak huts egin du. Mesedez, egiaztatu zure interneteko konexioa.",
+      "downloadingCover": "Azaleko irudia deskargatzen...",
+      "attribution": "Metadatuak MusicBrainz (CC0) eta Cover Art Archive bidez"
+    }
   },
   "settings": {
     "title": "Ezarpenak",

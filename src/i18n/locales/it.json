@@ -126,7 +126,17 @@
       "videoUnsupported": "L'incorporamento della copertina è disponibile solo per i file audio."
     },
     "writeSuccess": "Metadati scritti direttamente nel file.",
-    "writeError": "Impossibile salvare i metadati."
+    "writeError": "Impossibile salvare i metadati.",
+    "onlineSearch": {
+      "title": "Ricerca online di tag e copertine",
+      "button": "Cerca online tag e copertine",
+      "searching": "Ricerca su MusicBrainz in corso...",
+      "missingQuery": "Inserisci almeno un titolo, un artista o un album.",
+      "noResults": "Nessun risultato trovato.",
+      "searchError": "Ricerca online non riuscita. Controlla la tua connessione a Internet.",
+      "downloadingCover": "Download dell'immagine di copertina in corso...",
+      "attribution": "Metadati via MusicBrainz (CC0) e Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Impostazioni",

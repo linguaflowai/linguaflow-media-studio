@@ -126,7 +126,17 @@
       "videoUnsupported": "L'intégration de pochette n'est disponible que pour les fichiers audio."
     },
     "writeSuccess": "Les métadonnées ont été écrites directement dans le fichier.",
-    "writeError": "Impossible d'enregistrer les métadonnées."
+    "writeError": "Impossible d'enregistrer les métadonnées.",
+    "onlineSearch": {
+      "title": "Recherche en ligne de tags et de pochettes",
+      "button": "Rechercher des tags et des pochettes en ligne",
+      "searching": "Recherche en cours sur MusicBrainz...",
+      "missingQuery": "Veuillez saisir au moins un titre, un artiste ou un album.",
+      "noResults": "Aucun résultat trouvé.",
+      "searchError": "La recherche en ligne a échoué. Veuillez vérifier votre connexion Internet.",
+      "downloadingCover": "Téléchargement de la pochette en cours...",
+      "attribution": "Métadonnées via MusicBrainz (CC0) et Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Paramètres",

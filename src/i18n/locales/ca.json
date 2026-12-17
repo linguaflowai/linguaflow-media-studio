@@ -126,7 +126,17 @@
       "videoUnsupported": "La inserció de portades només està disponible per a fitxers d'àudio."
     },
     "writeSuccess": "Les metadades s'han escrit directament al fitxer.",
-    "writeError": "No s'han pogut desar les metadades."
+    "writeError": "No s'han pogut desar les metadades.",
+    "onlineSearch": {
+      "title": "Cerca en línia d'etiquetes i caràtules",
+      "button": "Cerca etiquetes i caràtules en línia",
+      "searching": "S'està cercant a MusicBrainz...",
+      "missingQuery": "Introduïu almenys un títol, un artista o un àlbum.",
+      "noResults": "No s'han trobat resultats coincidents.",
+      "searchError": "La cerca en línia ha fallat. Comproveu la vostra connexió a Internet.",
+      "downloadingCover": "S'està descarregant la caràtula...",
+      "attribution": "Metadades via MusicBrainz (CC0) i Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Configuració",

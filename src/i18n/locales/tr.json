@@ -126,7 +126,17 @@
       "videoUnsupported": "Kapak resmi ekleme yalnızca ses dosyaları için kullanılabilir."
     },
     "writeSuccess": "Meta veriler doğrudan dosyaya yazıldı.",
-    "writeError": "Meta veriler kaydedilemedi."
+    "writeError": "Meta veriler kaydedilemedi.",
+    "onlineSearch": {
+      "title": "Çevrimiçi Etiket ve Kapak Araması",
+      "button": "Etiketleri ve kapağı çevrimiçi ara",
+      "searching": "MusicBrainz'de aranıyor...",
+      "missingQuery": "Lütfen en az bir başlık, sanatçı veya albüm adı girin.",
+      "noResults": "Eşleşen sonuç bulunamadı.",
+      "searchError": "Çevrimiçi arama başarısız oldu. Lütfen internet bağlantınızı kontrol edin.",
+      "downloadingCover": "Kapak resmi indiriliyor...",
+      "attribution": "Meta veriler MusicBrainz (CC0) ve Cover Art Archive aracılığıyla sağlanmaktadır"
+    }
   },
   "settings": {
     "title": "Ayarlar",
