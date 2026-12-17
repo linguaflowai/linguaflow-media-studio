@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline Player, Trimmer & Tag-Editor"
+  },
+  "common": {
+    "cancel": "မလုပ်တော့ပါ",
+    "save": "သိမ်းဆည်းရန်",
+    "delete": "ဖျက်ရန်",
+    "edit": "ပြင်ဆင်ရန်",
+    "share": "မျှဝေရန်",
+    "close": "ပိတ်ရန်",
+    "reset": "မူလအတိုင်းပြန်ထားရန်",
+    "apply": "အတည်ပြုရန်",
+    "export": "Export ထုတ်ရန်",
+    "import": "Import လုပ်ရန်",
+    "search": "ရှာဖွေရန်",
+    "ok": "OK",
+    "error": "အမှားအယွင်း",
+    "success": "အောင်မြင်သည်",
+    "loading": "တင်နေသည်...",
+    "unknown": "မသိရှိရ",
+    "untitled": "အမည်မရှိ"
+  },
+  "tabs": {
+    "library": "မီဒီယာစာကြည့်တိုက်",
+    "editor": "Editor",
+    "settings": "ဆက်တင်များ"
+  },
+  "library": {
+    "title": "မီဒီယာစာကြည့်တိုက်",
+    "importFiles": "ဖိုင်များ Import လုပ်ရန်",
+    "scanDevice": "စက်ပစ္စည်းကို စကင်ဖတ်ရန်",
+    "searchPlaceholder": "သီချင်းခေါင်းစဉ်၊ အဆိုတော်၊ အယ်လ်ဘမ် သို့မဟုတ် ဖိုင်အမည်...",
+    "emptyTitle": "မီဒီယာဖိုင်များ မရှိသေးပါ",
+    "emptySubtitle": "သင်၏ဖုန်းထဲမှ အသံ သို့မဟုတ် ဗီဒီယိုဖိုင်များကို Import လုပ်ပါ သို့မဟုတ် အခြား App များမှတဆင့် မျှဝေပေးပို့ပါ။",
+    "filters": {
+      "all": "အားလုံး",
+      "audio": "အသံ",
+      "video": "ဗီဒီယို",
+      "favorites": "အနှစ်သက်ဆုံးများ",
+      "playlists": "Playlist များ"
+    },
+    "viewMode": {
+      "list": "စာရင်းပုံစံ",
+      "grid": "ကွက်လပ်ပုံစံ"
+    },
+    "actions": {
+      "playNow": "ယခုဖွင့်မည်",
+      "addToQueue": "တန်းစီစာရင်းသို့ ထည့်ရန်",
+      "addToPlaylist": "Playlist သို့ ထည့်ရန်",
+      "editTags": "Tags & Cover ပြင်ဆင်ရန်",
+      "openInEditor": "Editor တွင်ဖွင့်ရန်",
+      "toggleFavorite": "အနှစ်သက်ဆုံးအဖြစ် သတ်မှတ်ရန်",
+      "removeFromLibrary": "စာကြည့်တိုက်မှ ဖယ်ရှားရန်"
+    },
+    "playlists": {
+      "title": "Playlists များ",
+      "create": "Playlist အသစ်",
+      "namePlaceholder": "Playlist အမည်",
+      "empty": "Playlist များ မရှိသေးပါ",
+      "itemsCount_one": "{{count}} ပုဒ်",
+      "itemsCount_other": "{{count}} ပုဒ်"
+    },
+    "importSuccess_one": "ဖိုင် {{count}} ခုကို စာကြည့်တိုက်သို့ ထည့်သွင်းပြီးပါပြီ။",
+    "importSuccess_other": "ဖိုင် {{count}} ခုကို စာကြည့်တိုက်သို့ ထည့်သွင်းပြီးပါပြီ။",
+    "sharedReceived": "မျှဝေထားသော မီဒီယာဖိုင်ကို ထည့်သွင်းပြီးပါပြီ။"
+  },
+  "player": {
+    "nowPlaying": "လက်ရှိဖွင့်နေသည်",
+    "queue": "တန်းစီစာရင်း",
+    "clearQueue": "တန်းစီစာရင်းကို ရှင်းလင်းရန်",
+    "speed": "အမြန်နှုန်း",
+    "repeatOff": "ပြန်ဖွင့်ခြင်း ပိတ်ထားသည်",
+    "repeatAll": "အားလုံး ပြန်ဖွင့်ရန်",
+    "repeatOne": "တစ်ပုဒ်ချင်း ပြန်ဖွင့်ရန်",
+    "shuffleOn": "ကျပန်းဖွင့်ခြင်း ဖွင့်ထားသည်",
+    "shuffleOff": "ကျပန်းဖွင့်ခြင်း ပိတ်ထားသည်",
+    "pipMode": "PiP မုဒ်",
+    "fullscreen": "မျက်နှာပြင်အပြည့်",
+    "noMediaSelected": "မီဒီယာ ရွေးချယ်ထားခြင်း မရှိပါ"
+  },
+  "editor": {
+    "title": "အသံနှင့် ဗီဒီယို တည်းဖြတ်စနစ်",
+    "selectMedia": "စာကြည့်တိုက်မှ မီဒီယာကို ရွေးချယ်ပါ",
+    "noMediaHint": "ဖြတ်တောက်ရန် သို့မဟုတ် အသံလမ်းကြောင်းကို တည်းဖြတ်ရန် အသံ သို့မဟုတ် ဗီဒီယိုဖိုင်တစ်ခုကို ရွေးချယ်ပါ။",
+    "trimRange": "ဖြတ်တောက်မည့်အပိုင်း",
+    "startPoint": "အစ",
+    "endPoint": "အဆုံး",
+    "selectionDuration": "ရွေးချယ်ထားသည့် ကြာချိန်",
+    "previewSelection": "ရွေးချယ်ထားသည်ကို နားဆင်ကြည့်ရန်",
+    "audioTrack": {
+      "title": "အသံလမ်းကြောင်း ရွေးချယ်စရာများ",
+      "keep": "မူရင်းအသံကို ထားရှိရန်",
+      "mute": "အသံလမ်းကြောင်းကို ဖယ်ရှားရန် (အသံပိတ်)",
+      "replace": "အသံလမ်းကြောင်းကို အစားထိုးရန်",
+      "pickReplacement": "အသံဖိုင်ကို ရွေးချယ်ပါ",
+      "extractOnly": "အသံကိုသာ ထုတ်ယူရန် (M4A/AAC)"
+    },
+    "output": {
+      "title": "Export ဆက်တင်များ",
+      "fileName": "ဖိုင်အမည်",
+      "format": "ဖိုင်အမျိုးအစား",
+      "saveToLibrary": "Export ပြုလုပ်ပြီး စာကြည့်တိုက်သို့ သိမ်းဆည်းရန်",
+      "exportAndShare": "Export ပြုလုပ်ပြီး မျှဝေရန်",
+      "processing": "မီဒီယာဖိုင်ကို လုပ်ဆောင်နေသည်...",
+      "exportSuccess": "Export ပြုလုပ်မှု ပြီးမြောက်ပြီး စာကြည့်တိုက်တွင် သိမ်းဆည်းပြီးပါပြီ။"
+    }
+  },
+  "metadata": {
+    "title": "Tags နှင့် အဖုံးပုံများကို တည်းဖြတ်ရန်",
+    "fileName": "ဖိုင်အမည်",
+    "mediaTitle": "ခေါင်းစဉ်",
+    "artist": "အဆိုတော် / အနုပညာရှင်",
+    "album": "အယ်လ်ဘမ်",
+    "albumArtist": "အယ်လ်ဘမ် အနုပညာရှင်",
+    "year": "ခုနှစ်",
+    "trackNumber": "တေးသွား နံပါတ်",
+    "genre": "အမျိုးအစား",
+    "comment": "မှတ်ချက် / ဖော်ပြချက်",
+    "coverArt": {
+      "title": "အဖုံးပုံ (Album Art)",
+      "pickGallery": "ဂယ်လာရီမှ ရွေးရန်",
+      "takePhoto": "ကင်မရာ",
+      "remove": "အဖုံးပုံကို ဖယ်ရှားရန်",
+      "videoUnsupported": "အဖုံးပုံ ထည့်သွင်းခြင်းကို အသံဖိုင်များအတွက်သာ ရရှိနိုင်ပါသည်။"
+    },
+    "writeSuccess": "မီတာဒေတာများကို ဖိုင်ထဲသို့ တိုက်ရိုက် ရေးသားပြီးပါပြီ။",
+    "writeError": "မီတာဒေတာများကို သိမ်းဆည်း၍မရပါ။"
+  },
+  "settings": {
+    "title": "ဆက်တင်များ",
+    "sections": {
+      "appearance": "မျက်နှာပြင်နှင့် Theme-Studio",
+      "language": "ဘာသာစကား",
+      "proVersion": "ဗားရှင်းအပြည့်အစုံနှင့် လိုင်စင်အခြေအနေ",
+      "legal": "ဥပဒေရေးရာနှင့် Open Source",
+      "about": "အက်ပ်အကြောင်း"
+    },
+    "theme": {
+      "openEditor": "Theme တည်းဖြတ်စနစ်ကို ဖွင့်ရန်",
+      "presets": "ပုံစံအသင့်များ",
+      "presetDark": "အမှောင်",
+      "presetLight": "အလင်း",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "စိတ်ကြိုက်",
+      "colors": "အရောင်များ (Hex / HSL)",
+      "hue": "အရောင် (H)",
+      "saturation": "အရောင်စူးရှမှု (S)",
+      "lightness": "အလင်းအမှောင် (L)",
+      "borderRadius": "ထောင့်ကွေး ပမာဏ",
+      "fontScale": "စာသားအရွယ်အစား",
+      "exportJson": "Theme-JSON ကို Export ထုတ်ရန်",
+      "importJson": "Theme-JSON တင်သွင်းရန်",
+      "importPlaceholder": "Theme-JSON ကို ဤနေရာတွင် ကူးထည့်ပါ...",
+      "importSuccess": "Theme ကို အောင်မြင်စွာ တင်သွင်းပြီးပါပြီ။",
+      "importError": "မမှန်ကန်သော Theme-JSON ဖြစ်ပါသည်။",
+      "tokens": {
+        "background": "နောက်ခံ",
+        "surface": "ကတ်မျက်နှာပြင်",
+        "surfaceElevated": "ပေါ်လွင်သောမျက်နှာပြင်",
+        "text": "ပင်မစာသား",
+        "textMuted": "ဒုတိယစာသား",
+        "primary": "ပင်မအရောင်",
+        "accent": "အသားပေးအရောင်",
+        "border": "ဘောင်မျဉ်း"
+      }
+    },
+    "language": {
+      "system": "စနစ်ဘာသာစကား",
+      "de": "ဂျာမန်",
+      "en": "အင်္ဂလိပ်"
+    },
+    "pro": {
+      "unlockedTitle": "ဗားရှင်းအပြည့်အစုံကို အသုံးပြုနိုင်ပါပြီ",
+      "unlockedSubtitle": "တည်းဖြတ်ခြင်း၊ Export ထုတ်ခြင်းနှင့် Tag လုပ်ဆောင်ချက်အားလုံးကို အပြီးအပိုင် ဖွင့်ထားပေးလိုက်ပါပြီ။",
+      "trialTitle": "စမ်းသပ်ကာလ အသုံးပြုနေသည်",
+      "trialDaysLeft_one": "{{count}} ရက်သာ ကျန်ရှိတော့သည်",
+      "trialDaysLeft_other": "{{count}} ရက် ကျန်ရှိတော့သည်",
+      "trialQuota": "တည်းဖြတ်မှုများ: {{editsUsed}}/{{editsLimit}} · Export ထုတ်မှုများ: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "စမ်းသပ်ကာလ ကုန်ဆုံးသွားပါပြီ",
+      "unlockButton": "ဗားရှင်းအပြည့်အစုံကို ဝယ်ယူရန်",
+      "restoreButton": "ဝယ်ယူမှုကို ပြန်လည်ရယူရန်",
+      "devBypassEnabled": "Developer မုဒ် ဖွင့်ထားသည် (အပြည့်အဝ ဝင်ရောက်ခွင့်)",
+      "devBypassDisabled": "Developer မုဒ် ပိတ်ထားသည်"
+    },
+    "legal": {
+      "privacyPolicy": "ကိုယ်ရေးကိုယ်တာ မူဝါဒ",
+      "imprint": "ထုတ်ဝေသူအချက်အလက်",
+      "openSourceLicenses": "Open-Source လိုင်စင်များ",
+      "licensesSubtitle": "အသုံးပြုထားသော JavaScript နှင့် Android လိုင်ဘရီများ",
+      "localOnlyNote": "၁၀၀% ဒေသတွင်းသာ - အသုံးပြုမှု အချက်အလက်များ၊ မီဒီယာ သို့မဟုတ် မက်တာဒေတာများကို ဆာဗာသို့ ပေးပို့ခြင်း မရှိပါ။"
+    },
+    "versionLabel": "ဗားရှင်း {{version}}"
+  }
+}

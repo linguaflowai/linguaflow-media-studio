@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "अफलाइन प्लेयर, ट्रिमर र ट्याग-सम्पादक"
+  },
+  "common": {
+    "cancel": "रद्द गर्नुहोस्",
+    "save": "सेभ गर्नुहोस्",
+    "delete": "मेटाउनुहोस्",
+    "edit": "सम्पादन गर्नुहोस्",
+    "share": "सेयर गर्नुहोस्",
+    "close": "बन्द गर्नुहोस्",
+    "reset": "रिसेट गर्नुहोस्",
+    "apply": "लागू गर्नुहोस्",
+    "export": "निर्यात गर्नुहोस्",
+    "import": "आयात गर्नुहोस्",
+    "search": "खोज्नुहोस्",
+    "ok": "ठिक छ",
+    "error": "त्रुटि",
+    "success": "सफल",
+    "loading": "लोड हुँदैछ...",
+    "unknown": "अज्ञात",
+    "untitled": "शीर्षक नभएको"
+  },
+  "tabs": {
+    "library": "मिडिया लाइब्रेरी",
+    "editor": "सम्पादक",
+    "settings": "सेटिङहरू"
+  },
+  "library": {
+    "title": "मिडिया लाइब्रेरी",
+    "importFiles": "फाइलहरू आयात गर्नुहोस्",
+    "scanDevice": "यन्त्र स्क्यान गर्नुहोस्",
+    "searchPlaceholder": "शीर्षक, कलाकार, एल्बम वा फाइलको नाम...",
+    "emptyTitle": "कुनै मिडिया छैन",
+    "emptySubtitle": "स्थानीय अडियो वा भिडियो फाइलहरू आयात गर्नुहोस् वा अन्य एपबाट सिधै यहाँ मिडिया सेयर गर्नुहोस्।",
+    "filters": {
+      "all": "सबै",
+      "audio": "अडियो",
+      "video": "भिडियो",
+      "favorites": "मनपर्ने",
+      "playlists": "प्लेलिस्टहरू"
+    },
+    "viewMode": {
+      "list": "सूची दृश्य",
+      "grid": "ग्रिड दृश्य"
+    },
+    "actions": {
+      "playNow": "अहिले बजाउनुहोस्",
+      "addToQueue": "लाममा थप्नुहोस्",
+      "addToPlaylist": "प्लेलिस्टमा थप्नुहोस्",
+      "editTags": "ट्याग र कभर सम्पादन गर्नुहोस्",
+      "openInEditor": "सम्पादकमा खोल्नुहोस्",
+      "toggleFavorite": "मनपर्नेमा थप्नुहोस्/हटाउनुहोस्",
+      "removeFromLibrary": "लाइब्रेरीबाट हटाउनुहोस्"
+    },
+    "playlists": {
+      "title": "प्लेलिस्टहरू",
+      "create": "नयाँ प्लेलिस्ट",
+      "namePlaceholder": "प्लेलिस्टको नाम",
+      "empty": "कुनै प्लेलिस्ट छैन",
+      "itemsCount_one": "{{count}} ट्र्याक",
+      "itemsCount_other": "{{count}} ट्र्याकहरू"
+    },
+    "importSuccess_one": "{{count}} फाइल लाइब्रेरीमा थपियो।",
+    "importSuccess_other": "{{count}} फाइलहरू लाइब्रेरीमा थपिए।",
+    "sharedReceived": "सेयर गरिएको मिडिया फाइल आयात गरियो।"
+  },
+  "player": {
+    "nowPlaying": "अहिले बजिरहेको",
+    "queue": "प्लेब्याक क्यु",
+    "clearQueue": "प्लेब्याक क्यु खाली गर्नुहोस्",
+    "speed": "गति",
+    "repeatOff": "दोहोर्याउने सुविधा बन्द",
+    "repeatAll": "सबै दोहोर्याउनुहोस्",
+    "repeatOne": "ट्र्याक दोहोर्याउनुहोस्",
+    "shuffleOn": "सफल (Shuffle) चालू",
+    "shuffleOff": "सफल (Shuffle) बन्द",
+    "pipMode": "PiP (पिक्चर-इन-पिक्चर)",
+    "fullscreen": "पूरा स्क्रिन",
+    "noMediaSelected": "कुनै मिडिया चयन गरिएको छैन"
+  },
+  "editor": {
+    "title": "अडियो र भिडियो सम्पादक",
+    "selectMedia": "लाइब्रेरीबाट मिडिया चयन गर्नुहोस्",
+    "noMediaHint": "ट्रिम गर्न वा अडियो ट्र्याक सम्पादन गर्न अडियो वा भिडियो फाइल चयन गर्नुहोस्।",
+    "trimRange": "ट्रिम गर्ने दायरा",
+    "startPoint": "सुरु",
+    "endPoint": "अन्त्य",
+    "selectionDuration": "चयन गरिएको अवधि",
+    "previewSelection": "चयनको पूर्ववलोकन",
+    "audioTrack": {
+      "title": "अडियो ट्र्याक विकल्पहरू",
+      "keep": "मूल अडियो राख्नुहोस्",
+      "mute": "अडियो ट्र्याक हटाउनुहोस् (म्युट)",
+      "replace": "अडियो ट्र्याक बदल्नुहोस्",
+      "pickReplacement": "अडियो फाइल चयन गर्नुहोस्",
+      "extractOnly": "केवल अडियो निकाल्नुहोस् (M4A/AAC)"
+    },
+    "output": {
+      "title": "निर्यात सेटिङहरू",
+      "fileName": "फाइलको नाम",
+      "format": "फाइल ढाँचा",
+      "saveToLibrary": "एक्सपोर्ट गर्नुहोस् र लाइब्रेरीमा सेभ गर्नुहोस्",
+      "exportAndShare": "एक्सपोर्ट र शेयर गर्नुहोस्",
+      "processing": "मिडिया फाइल प्रशोधन हुँदैछ...",
+      "exportSuccess": "एक्सपोर्ट पूरा भयो र लाइब्रेरीमा सेभ गरियो।"
+    }
+  },
+  "metadata": {
+    "title": "Tags र कभर सम्पादन गर्नुहोस्",
+    "fileName": "फाइलको नाम",
+    "mediaTitle": "शीर्षक",
+    "artist": "कलाकार",
+    "album": "एल्बम",
+    "albumArtist": "एल्बम कलाकार",
+    "year": "वर्ष",
+    "trackNumber": "ट्र्याक नम्बर",
+    "genre": "विधा",
+    "comment": "टिप्पणी / विवरण",
+    "coverArt": {
+      "title": "कभर-चित्र (Album Art)",
+      "pickGallery": "ग्यालरीबाट छान्नुहोस्",
+      "takePhoto": "क्यामेरा",
+      "remove": "कभर हटाउनुहोस्",
+      "videoUnsupported": "कभर इम्बेडिङ केवल अडियो फाइलहरूको लागि मात्र उपलब्ध छ।"
+    },
+    "writeSuccess": "मेटाडाटा फाइलमा सफलतापूर्वक लेखियो।",
+    "writeError": "मेटाडाटा सेभ गर्न सकिएन।"
+  },
+  "settings": {
+    "title": "सेटिङहरू",
+    "sections": {
+      "appearance": "देखाइ र थिम स्टुडियो",
+      "language": "भाषा",
+      "proVersion": "पूर्ण संस्करण र लाइसेन्स स्थिति",
+      "legal": "कानूनी र ओपन सोर्स",
+      "about": "एपको बारेमा"
+    },
+    "theme": {
+      "openEditor": "लाइभ थिम इडिटर खोल्नुहोस्",
+      "presets": "प्रिसेटहरू",
+      "presetDark": "गाढा",
+      "presetLight": "उज्यालो",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "अनुकूलित",
+      "colors": "रङहरू (Hex / HSL)",
+      "hue": "ह्यु (H)",
+      "saturation": "स्याचुरेसन (S)",
+      "lightness": "लाइटनेस (L)",
+      "borderRadius": "कर्नर रेडियस",
+      "fontScale": "फन्ट स्केल",
+      "exportJson": "थिम JSON एक्सपोर्ट गर्नुहोस्",
+      "importJson": "थिम JSON आयात गर्नुहोस्",
+      "importPlaceholder": "थिम JSON यहाँ टाँस्नुहोस्...",
+      "importSuccess": "थिम सफलतापूर्वक आयात गरियो।",
+      "importError": "अमान्य थिम JSON।",
+      "tokens": {
+        "background": "पृष्ठभूमि",
+        "surface": "सतह",
+        "surfaceElevated": "उन्नत सतह",
+        "text": "मुख्य पाठ",
+        "textMuted": "गौण पाठ",
+        "primary": "प्राथमिक रङ्ग",
+        "accent": "एक्सेन्ट रङ्ग",
+        "border": "किनारा"
+      }
+    },
+    "language": {
+      "system": "प्रणाली भाषा",
+      "de": "जर्मन",
+      "en": "अंग्रेजी"
+    },
+    "pro": {
+      "unlockedTitle": "पूर्ण संस्करण सक्रिय",
+      "unlockedSubtitle": "सबै सम्पादन, निर्यात र Tags सुविधाहरू स्थायी रूपमा अनलक गरिएका छन्।",
+      "trialTitle": "परीक्षण अवधि सक्रिय",
+      "trialDaysLeft_one": "{{count}} दिन बाँकी",
+      "trialDaysLeft_other": "{{count}} दिन बाँकी",
+      "trialQuota": "सम्पादन: {{editsUsed}}/{{editsLimit}} · निर्यात: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "परीक्षण अवधि समाप्त भयो",
+      "unlockButton": "पूर्ण संस्करण अनलक गर्नुहोस्",
+      "restoreButton": "खरिद पुनर्स्थापना गर्नुहोस्",
+      "devBypassEnabled": "विकासकर्ता मोड सक्रिय (पूर्ण पहुँच)",
+      "devBypassDisabled": "विकासकर्ता मोड निष्क्रिय"
+    },
+    "legal": {
+      "privacyPolicy": "गोपनीयता नीति",
+      "imprint": "इम्प्रिन्ट",
+      "openSourceLicenses": "ओपन-सोर्स इजाजतपत्रहरू",
+      "licensesSubtitle": "प्रयोग गरिएका JavaScript र Android लाइब्रेरीहरू",
+      "localOnlyNote": "१००% स्थानीय: कुनै पनि प्रयोग डेटा, मिडिया वा मेटाडाटा सर्भरमा पठाइँदैन।"
+    },
+    "versionLabel": "संस्करण {{version}}"
+  }
+}

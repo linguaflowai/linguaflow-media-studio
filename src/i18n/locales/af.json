@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Vanlyn speler, snyer & Tag-redigeerder"
+  },
+  "common": {
+    "cancel": "Kanselleer",
+    "save": "Stoor",
+    "delete": "Vee uit",
+    "edit": "Wysig",
+    "share": "Deel",
+    "close": "Maak toe",
+    "reset": "Stel terug",
+    "apply": "Pas toe",
+    "export": "Eksporteer",
+    "import": "Invoer",
+    "search": "Soek",
+    "ok": "OK",
+    "error": "Fout",
+    "success": "Suksesvol",
+    "loading": "Laai tans...",
+    "unknown": "Onbekend",
+    "untitled": "Sonder titel"
+  },
+  "tabs": {
+    "library": "Mediatheek",
+    "editor": "Redigeerder",
+    "settings": "Instellings"
+  },
+  "library": {
+    "title": "Mediatheek",
+    "importFiles": "Lêers invoer",
+    "scanDevice": "Skandeer toestel",
+    "searchPlaceholder": "Titel, kunstenaar, album of lêernaam...",
+    "emptyTitle": "Nog geen media beskikbaar nie",
+    "emptySubtitle": "Voer plaaslike oudio- of videolêers in of deel media direk vanaf 'n ander toepassing hierheen.",
+    "filters": {
+      "all": "Alles",
+      "audio": "Oudio",
+      "video": "Video",
+      "favorites": "Gunstelinge",
+      "playlists": "Snitlyste"
+    },
+    "viewMode": {
+      "list": "Lysaansig",
+      "grid": "Roosteraansig"
+    },
+    "actions": {
+      "playNow": "Speel nou",
+      "addToQueue": "Voeg by tou",
+      "addToPlaylist": "Voeg by snitlys",
+      "editTags": "Wysig Tags & omslag",
+      "openInEditor": "Maak oop in redigeerder",
+      "toggleFavorite": "Wissel gunsteling",
+      "removeFromLibrary": "Verwyder uit mediabiblioteek"
+    },
+    "playlists": {
+      "title": "Snitlyste",
+      "create": "Nuwe snitlys",
+      "namePlaceholder": "Snitlysnaam",
+      "empty": "Geen snitlyste beskikbaar nie",
+      "itemsCount_one": "{{count}} snit",
+      "itemsCount_other": "{{count}} snitte"
+    },
+    "importSuccess_one": "{{count}} lêer by mediabiblioteek gevoeg.",
+    "importSuccess_other": "{{count}} lêers by mediabiblioteek gevoeg.",
+    "sharedReceived": "Gedeelde medialêer is geïmporteer."
+  },
+  "player": {
+    "nowPlaying": "Speel nou",
+    "queue": "Waglys",
+    "clearQueue": "Maak waglys skoon",
+    "speed": "Spoed",
+    "repeatOff": "Herhaal af",
+    "repeatAll": "Herhaal alles",
+    "repeatOne": "Herhaal snit",
+    "shuffleOn": "Skuifel aan",
+    "shuffleOff": "Skuifel af",
+    "pipMode": "Prent-in-prent",
+    "fullscreen": "Volskerm",
+    "noMediaSelected": "Geen media gekies nie"
+  },
+  "editor": {
+    "title": "Oudio- en videoredigeerder",
+    "selectMedia": "Kies media uit biblioteek",
+    "noMediaHint": "Kies 'n oudio- of videolêer om dit te knip of die klankbaan te redigeer.",
+    "trimRange": "Knipbereik",
+    "startPoint": "Begin",
+    "endPoint": "Einde",
+    "selectionDuration": "Seleksieduur",
+    "previewSelection": "Voorskou van seleksie",
+    "audioTrack": {
+      "title": "Klankbaanopsies",
+      "keep": "Behou oorspronklike klank",
+      "mute": "Verwyder klankbaan (Stil)",
+      "replace": "Vervang klankbaan",
+      "pickReplacement": "Kies oudiolêer",
+      "extractOnly": "Eksporteer slegs oudio (M4A/AAC)"
+    },
+    "output": {
+      "title": "Eksportinstellings",
+      "fileName": "Teikenlêernaam",
+      "format": "Teikenformaat",
+      "saveToLibrary": "Eksporteer & stoor in mediabiblioteek",
+      "exportAndShare": "Eksporteer & deel",
+      "processing": "Medialêer word verwerk...",
+      "exportSuccess": "Eksport voltooi en in die mediabiblioteek gestoor."
+    }
+  },
+  "metadata": {
+    "title": "Tags & omslag wysig",
+    "fileName": "Lêernaam",
+    "mediaTitle": "Titel",
+    "artist": "Kunstenaar",
+    "album": "Album",
+    "albumArtist": "Albumkunstenaar",
+    "year": "Jaar",
+    "trackNumber": "Snitnommer",
+    "genre": "Genre",
+    "comment": "Kommentaar / Beskrywing",
+    "coverArt": {
+      "title": "Omslagbeeld (Album Art)",
+      "pickGallery": "Kies uit gallery",
+      "takePhoto": "Neem foto",
+      "remove": "Verwyder omslag",
+      "videoUnsupported": "Omslaginbedding is slegs vir oudiolêers beskikbaar."
+    },
+    "writeSuccess": "Metadata is direk na die lêer geskryf.",
+    "writeError": "Kon nie metadata stoor nie."
+  },
+  "settings": {
+    "title": "Instellings",
+    "sections": {
+      "appearance": "Voorkoms & Temastudio",
+      "language": "Taal",
+      "proVersion": "Volle weergawe & lisensiestatus",
+      "legal": "Regs & Open Source",
+      "about": "Oor die toepassing"
+    },
+    "theme": {
+      "openEditor": "Maak lewendige temaredigeerder oop",
+      "presets": "Voorinstellings",
+      "presetDark": "Donker",
+      "presetLight": "Lig",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Pasgemaak",
+      "colors": "Kleure (Hex / HSL)",
+      "hue": "Tint (H)",
+      "saturation": "Versadiging (S)",
+      "lightness": "Helderheid (L)",
+      "borderRadius": "Hoekradius",
+      "fontScale": "Teksskaal",
+      "exportJson": "Eksporteer tema-JSON",
+      "importJson": "Voer tema-JSON in",
+      "importPlaceholder": "Plak tema-JSON hier...",
+      "importSuccess": "Tema suksesvol ingevoer.",
+      "importError": "Ongeldige tema-JSON.",
+      "tokens": {
+        "background": "Agtergrond",
+        "surface": "Oppervlak",
+        "surfaceElevated": "Verhoogde oppervlak",
+        "text": "Hoofteks",
+        "textMuted": "Sekondêre teks",
+        "primary": "Primêre kleur",
+        "accent": "Aksentkleur",
+        "border": "Randlyn"
+      }
+    },
+    "language": {
+      "system": "Stelseltaal",
+      "de": "Duits",
+      "en": "Engels"
+    },
+    "pro": {
+      "unlockedTitle": "Volledige weergawe aktief",
+      "unlockedSubtitle": "Alle redigeer-, uitvoer- en Tag-funksies is permanent ontsluit.",
+      "trialTitle": "Proeftydperk aktief",
+      "trialDaysLeft_one": "{{count}} dag oor",
+      "trialDaysLeft_other": "{{count}} dae oor",
+      "trialQuota": "Wysigings: {{editsUsed}}/{{editsLimit}} · Uitvoere: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Proeftydperk het verval",
+      "unlockButton": "Ontsluit volledige weergawe",
+      "restoreButton": "Herstel aankoop",
+      "devBypassEnabled": "Ontwikkelaarmodus aktief (volle toegang)",
+      "devBypassDisabled": "Ontwikkelaarmodus gedeaktiveer"
+    },
+    "legal": {
+      "privacyPolicy": "Privaatheidsbeleid",
+      "imprint": "Regsinligting",
+      "openSourceLicenses": "Openbron-lisensies",
+      "licensesSubtitle": "Gebruikte JavaScript- en Android-biblioteke",
+      "localOnlyNote": "100% lokaal: Geen gebruiksdata, media of metadata word na bedieners oorgedra nie."
+    },
+    "versionLabel": "Weergawe {{version}}"
+  }
+}

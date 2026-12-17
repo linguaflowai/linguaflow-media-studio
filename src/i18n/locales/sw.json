@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Kicheza Nje ya Mtandao, Kikataji na Kihariri cha Tags"
+  },
+  "common": {
+    "cancel": "Ghairi",
+    "save": "Hifadhi",
+    "delete": "Futa",
+    "edit": "Hariri",
+    "share": "Shiriki",
+    "close": "Funga",
+    "reset": "Weka upya",
+    "apply": "Tumia",
+    "export": "Hamisha",
+    "import": "Ingiza",
+    "search": "Tafuta",
+    "ok": "Sawa",
+    "error": "Hitilafu",
+    "success": "Imefanikiwa",
+    "loading": "Inapakia...",
+    "unknown": "Haijulikani",
+    "untitled": "Bila jina"
+  },
+  "tabs": {
+    "library": "Maktaba",
+    "editor": "Kihariri",
+    "settings": "Mipangilio"
+  },
+  "library": {
+    "title": "Maktaba",
+    "importFiles": "Ingiza faili",
+    "scanDevice": "Changanua kifaa",
+    "searchPlaceholder": "Kichwa, msanii, albamu au jina la faili...",
+    "emptyTitle": "Hakuna maudhui bado",
+    "emptySubtitle": "Ingiza faili za sauti au video kutoka kwenye kifaa chako au shiriki maudhui moja kwa moja kutoka programu nyingine hapa.",
+    "filters": {
+      "all": "Zote",
+      "audio": "Sauti",
+      "video": "Video",
+      "favorites": "Vipendwa",
+      "playlists": "Orodha za kucheza"
+    },
+    "viewMode": {
+      "list": "Mwonekano wa orodha",
+      "grid": "Mwonekano wa gridi"
+    },
+    "actions": {
+      "playNow": "Cheza sasa",
+      "addToQueue": "Ongeza kwenye foleni",
+      "addToPlaylist": "Ongeza kwenye orodha ya kucheza",
+      "editTags": "Hariri Tags na jalada",
+      "openInEditor": "Fungua kwenye kihariri",
+      "toggleFavorite": "Badili hali ya kipendwa",
+      "removeFromLibrary": "Ondoa kwenye maktaba"
+    },
+    "playlists": {
+      "title": "Orodha za kucheza",
+      "create": "Orodha mpya ya kucheza",
+      "namePlaceholder": "Jina la orodha ya kucheza",
+      "empty": "Hakuna orodha za kucheza",
+      "itemsCount_one": "{{count}} wimbo",
+      "itemsCount_other": "{{count}} nyimbo"
+    },
+    "importSuccess_one": "Faili {{count}} imeongezwa kwenye maktaba.",
+    "importSuccess_other": "Faili {{count}} zimeongezwa kwenye maktaba.",
+    "sharedReceived": "Faili ya midia iliyoshirikiwa imeingizwa."
+  },
+  "player": {
+    "nowPlaying": "Inacheza sasa",
+    "queue": "Orodha ya kusubiri",
+    "clearQueue": "Futa orodha ya kusubiri",
+    "speed": "Kasi",
+    "repeatOff": "Rudia kumezimwa",
+    "repeatAll": "Rudia zote",
+    "repeatOne": "Rudia wimbo mmoja",
+    "shuffleOn": "Changanya imewashwa",
+    "shuffleOff": "Changanya imezimwa",
+    "pipMode": "PiP",
+    "fullscreen": "Skrini nzima",
+    "noMediaSelected": "Hakuna midia iliyochaguliwa"
+  },
+  "editor": {
+    "title": "Mhariri wa Sauti na Video",
+    "selectMedia": "Chagua midia kutoka kwenye maktaba",
+    "noMediaHint": "Chagua faili ya sauti au video ili kuikata au kuhariri wimbo wa sauti.",
+    "trimRange": "Masafa ya kukata",
+    "startPoint": "Mwanzo",
+    "endPoint": "Mwisho",
+    "selectionDuration": "Muda wa uteuzi",
+    "previewSelection": "Hakiki uteuzi",
+    "audioTrack": {
+      "title": "Chaguo za wimbo wa sauti",
+      "keep": "Weka sauti ya asili",
+      "mute": "Ondoa wimbo wa sauti (Kimya)",
+      "replace": "Badilisha wimbo wa sauti",
+      "pickReplacement": "Chagua faili ya sauti",
+      "extractOnly": "Toa sauti pekee (M4A/AAC)"
+    },
+    "output": {
+      "title": "Mipangilio ya kusafirisha",
+      "fileName": "Jina la faili lengwa",
+      "format": "Umbizo lengwa",
+      "saveToLibrary": "Hamisha & hifadhi kwenye maktaba",
+      "exportAndShare": "Hamisha & shiriki",
+      "processing": "Faili la midia linachakatwa...",
+      "exportSuccess": "Uhamishaji umekamilika na kuhifadhiwa kwenye maktaba."
+    }
+  },
+  "metadata": {
+    "title": "Hariri Tags & Cover",
+    "fileName": "Jina la faili",
+    "mediaTitle": "Kichwa",
+    "artist": "Msanii",
+    "album": "Albamu",
+    "albumArtist": "Msanii wa albamu",
+    "year": "Mwaka",
+    "trackNumber": "Nambari ya wimbo",
+    "genre": "Aina ya muziki",
+    "comment": "Maoni / Maelezo",
+    "coverArt": {
+      "title": "Picha ya jalada (Cover Art)",
+      "pickGallery": "Kutoka kwenye ghala",
+      "takePhoto": "Kamera",
+      "remove": "Ondoa jalada",
+      "videoUnsupported": "Uwekaji wa jalada unapatikana kwa faili za sauti pekee."
+    },
+    "writeSuccess": "Metadata imeandikwa moja kwa moja kwenye faili.",
+    "writeError": "Metadata haikuweza kuhifadhiwa."
+  },
+  "settings": {
+    "title": "Mipangilio",
+    "sections": {
+      "appearance": "Muonekano & Theme-Studio",
+      "language": "Lugha",
+      "proVersion": "Toleo kamili & Hali ya leseni",
+      "legal": "Kisheria & Open Source",
+      "about": "Kuhusu programu"
+    },
+    "theme": {
+      "openEditor": "Fungua kihariri cha mandhari (Live-Themeneditor)",
+      "presets": "Violezo",
+      "presetDark": "Giza",
+      "presetLight": "Nuru",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Maalum",
+      "colors": "Rangi (Hex / HSL)",
+      "hue": "Farbton (H)",
+      "saturation": "Sättigung (S)",
+      "lightness": "Helligkeit (L)",
+      "borderRadius": "Eckenradius",
+      "fontScale": "Ukubwa wa maandishi",
+      "exportJson": "Hamisha JSON ya mandhari",
+      "importJson": "Ingiza JSON ya mandhari",
+      "importPlaceholder": "Bandika JSON ya mandhari hapa...",
+      "importSuccess": "Mandhari yameingizwa kwa mafanikio.",
+      "importError": "JSON ya mandhari si sahihi.",
+      "tokens": {
+        "background": "Mandhari ya nyuma",
+        "surface": "Eneo la kadi",
+        "surfaceElevated": "Eneo lililoinuliwa",
+        "text": "Maandishi makuu",
+        "textMuted": "Maandishi hafifu",
+        "primary": "Rangi kuu",
+        "accent": "Rangi ya msisitizo",
+        "border": "Mstari wa mpaka"
+      }
+    },
+    "language": {
+      "system": "Lugha ya mfumo",
+      "de": "Kijerumani",
+      "en": "Kiingereza"
+    },
+    "pro": {
+      "unlockedTitle": "Toleo kamili limewashwa",
+      "unlockedSubtitle": "Vipengele vyote vya kuhariri, kusafirisha, na Tags vimefunguliwa kikamilifu.",
+      "trialTitle": "Kipindi cha majaribio kimewashwa",
+      "trialDaysLeft_one": "Imesalia siku {{count}}",
+      "trialDaysLeft_other": "Zimesalia siku {{count}}",
+      "trialQuota": "Uhariri: {{editsUsed}}/{{editsLimit}} · Usafirishaji: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Kipindi cha majaribio kimekwisha",
+      "unlockButton": "Fungua toleo kamili",
+      "restoreButton": "Rejesha ununuzi",
+      "devBypassEnabled": "Hali ya msanidi programu imewashwa (Ufikiaji kamili)",
+      "devBypassDisabled": "Hali ya msanidi programu imezimwa"
+    },
+    "legal": {
+      "privacyPolicy": "Sera ya Faragha",
+      "imprint": "Taarifa za kisheria",
+      "openSourceLicenses": "Leseni za Open-Source",
+      "licensesSubtitle": "Maktaba za JavaScript na Android zilizotumiwa",
+      "localOnlyNote": "100% ndani ya kifaa: Hakuna data ya matumizi, media, au metadata inayotumwa kwa seva."
+    },
+    "versionLabel": "Toleo {{version}}"
+  }
+}

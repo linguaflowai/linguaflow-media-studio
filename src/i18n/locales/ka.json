@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "ოფლაინ პლეერი, ტრიმერი და Tags-რედაქტორი"
+  },
+  "common": {
+    "cancel": "გაუქმება",
+    "save": "შენახვა",
+    "delete": "წაშლა",
+    "edit": "რედაქტირება",
+    "share": "გაზიარება",
+    "close": "დახურვა",
+    "reset": "საწყის პარამეტრებზე დაბრუნება",
+    "apply": "გამოყენება",
+    "export": "ექსპორტი",
+    "import": "იმპორტი",
+    "search": "ძიება",
+    "ok": "OK",
+    "error": "შეცდომა",
+    "success": "წარმატებით დასრულდა",
+    "loading": "იტვირთება...",
+    "unknown": "უცნობი",
+    "untitled": "უსათაურო"
+  },
+  "tabs": {
+    "library": "მედიათეკა",
+    "editor": "რედაქტორი",
+    "settings": "პარამეტრები"
+  },
+  "library": {
+    "title": "მედიათეკა",
+    "importFiles": "ფაილების იმპორტი",
+    "scanDevice": "მოწყობილობის სკანირება",
+    "searchPlaceholder": "სათაური, შემსრულებელი, ალბომი ან ფაილის სახელი...",
+    "emptyTitle": "მედია ფაილები არ არის",
+    "emptySubtitle": "მოახდინეთ ადგილობრივი აუდიო ან ვიდეო ფაილების იმპორტი ან გააზიარეთ მედია სხვა აპლიკაციიდან პირდაპირ აქ.",
+    "filters": {
+      "all": "ყველა",
+      "audio": "აუდიო",
+      "video": "ვიდეო",
+      "favorites": "რჩეულები",
+      "playlists": "ფლეილისტები"
+    },
+    "viewMode": {
+      "list": "სიის ხედი",
+      "grid": "ბადის ხედი"
+    },
+    "actions": {
+      "playNow": "დაკვრა",
+      "addToQueue": "რიგში დამატება",
+      "addToPlaylist": "ფლეილისტში დამატება",
+      "editTags": "Tags-ისა და ქავერის რედაქტირება",
+      "openInEditor": "რედაქტორში გახსნა",
+      "toggleFavorite": "რჩეულებში დამატება/ამოშლა",
+      "removeFromLibrary": "მედიათეკიდან წაშლა"
+    },
+    "playlists": {
+      "title": "პლეილისტები",
+      "create": "ახალი პლეილისტი",
+      "namePlaceholder": "პლეილისტის სახელი",
+      "empty": "პლეილისტები არ არის",
+      "itemsCount_one": "{{count}} ტრეკი",
+      "itemsCount_other": "{{count}} ტრეკი"
+    },
+    "importSuccess_one": "{{count}} ფაილი დაემატა მედიათეკას.",
+    "importSuccess_other": "{{count}} ფაილი დაემატა მედიათეკას.",
+    "sharedReceived": "გაზიარებული მედიაფაილი იმპორტირებულია."
+  },
+  "player": {
+    "nowPlaying": "მიმდინარე დაკვრა",
+    "queue": "რიგი",
+    "clearQueue": "რიგის გასუფთავება",
+    "speed": "სიჩქარე",
+    "repeatOff": "გამეორება გამორთულია",
+    "repeatAll": "ყველას გამეორება",
+    "repeatOne": "ტრეკის გამეორება",
+    "shuffleOn": "შემთხვევითი დაკვრა ჩართულია",
+    "shuffleOff": "შემთხვევითი დაკვრა გამორთულია",
+    "pipMode": "PiP",
+    "fullscreen": "მთელ ეკრანზე",
+    "noMediaSelected": "მედია არ არის არჩეული"
+  },
+  "editor": {
+    "title": "აუდიო და ვიდეო რედაქტორი",
+    "selectMedia": "მედიის არჩევა მედიათეკიდან",
+    "noMediaHint": "აირჩიეთ აუდიო ან ვიდეოფაილი, რათა დაჭრათ ან დაარედაქტიროთ აუდიო ბილიკი.",
+    "trimRange": "დაჭრის დიაპაზონი",
+    "startPoint": "დასაწყისი",
+    "endPoint": "დასასრული",
+    "selectionDuration": "არჩეული მონაკვეთის ხანგრძლივობა",
+    "previewSelection": "არჩეული მონაკვეთის მოსმენა",
+    "audioTrack": {
+      "title": "აუდიო ბილიკის პარამეტრები",
+      "keep": "ორიგინალი ხმის შენარჩუნება",
+      "mute": "აუდიო ბილიკის წაშლა (დამუნჯება)",
+      "replace": "აუდიო ბილიკის შეცვლა",
+      "pickReplacement": "აუდიოფაილის არჩევა",
+      "extractOnly": "მხოლოდ აუდიოს ექსტრაქცია (M4A/AAC)"
+    },
+    "output": {
+      "title": "ექსპორტის პარამეტრები",
+      "fileName": "ფაილის სახელი",
+      "format": "ფორმატი",
+      "saveToLibrary": "ექსპორტი და ბიბლიოთეკაში შენახვა",
+      "exportAndShare": "ექსპორტი და გაზიარება",
+      "processing": "მედიაფაილის დამუშავება...",
+      "exportSuccess": "ექსპორტი დასრულდა და შეინახა ბიბლიოთეკაში."
+    }
+  },
+  "metadata": {
+    "title": "Tags-ისა და გარეკანის რედაქტირება",
+    "fileName": "ფაილის სახელი",
+    "mediaTitle": "სათაური",
+    "artist": "შემსრულებელი / არტისტი",
+    "album": "ალბომი",
+    "albumArtist": "ალბომის შემსრულებელი",
+    "year": "წელი",
+    "trackNumber": "ტრეკის ნომერი",
+    "genre": "ჟანრი",
+    "comment": "კომენტარი / აღწერა",
+    "coverArt": {
+      "title": "გარეკანის სურათი (Album Art)",
+      "pickGallery": "გალერეიდან",
+      "takePhoto": "კამერა",
+      "remove": "გარეკანის წაშლა",
+      "videoUnsupported": "გარეკანის ჩასმა ხელმისაწვდომია მხოლოდ აუდიოფაილებისთვის."
+    },
+    "writeSuccess": "მეტამონაცემები წარმატებით ჩაიწერა ფაილში.",
+    "writeError": "მეტამონაცემების შენახვა ვერ მოხერხდა."
+  },
+  "settings": {
+    "title": "პარამეტრები",
+    "sections": {
+      "appearance": "ვიზუალი და თემების სტუდია",
+      "language": "ენა",
+      "proVersion": "სრული ვერსია და ლიცენზიის სტატუსი",
+      "legal": "სამართლებრივი და ღია კოდი",
+      "about": "აპლიკაციის შესახებ"
+    },
+    "theme": {
+      "openEditor": "თემების რედაქტორის გახსნა",
+      "presets": "ნიმუშები",
+      "presetDark": "მუქი",
+      "presetLight": "ნათელი",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "მორგებული",
+      "colors": "ფერები (Hex / HSL)",
+      "hue": "ფერის ტონი (H)",
+      "saturation": "გაჯერება (S)",
+      "lightness": "სინათლე (L)",
+      "borderRadius": "კუთხის რადიუსი",
+      "fontScale": "ტექსტის მასშტაბი",
+      "exportJson": "თემის JSON-ის ექსპორტი",
+      "importJson": "Theme-JSON-ის იმპორტი",
+      "importPlaceholder": "ჩასვით Theme-JSON აქ...",
+      "importSuccess": "Theme წარმატებით დაიმპორტდა.",
+      "importError": "არასწორი Theme-JSON.",
+      "tokens": {
+        "background": "ფონი",
+        "surface": "ზედაპირი",
+        "surfaceElevated": "ამაღლებული ზედაპირი",
+        "text": "ძირითადი ტექსტი",
+        "textMuted": "მეორადი ტექსტი",
+        "primary": "ძირითადი ფერი",
+        "accent": "აქცენტის ფერი",
+        "border": "ჩარჩო"
+      }
+    },
+    "language": {
+      "system": "სისტემური ენა",
+      "de": "გერმანული",
+      "en": "ინგლისური"
+    },
+    "pro": {
+      "unlockedTitle": "სრული ვერსია აქტიურია",
+      "unlockedSubtitle": "რედაქტირების, ექსპორტისა და Tags-ის ყველა ფუნქცია მუდმივად განბლოკილია.",
+      "trialTitle": "საცდელი პერიოდი აქტიურია",
+      "trialDaysLeft_one": "დარჩენილია {{count}} დღე",
+      "trialDaysLeft_other": "დარჩენილია {{count}} დღე",
+      "trialQuota": "რედაქტირება: {{editsUsed}}/{{editsLimit}} · ექსპორტი: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "საცდელი პერიოდი ამოიწურა",
+      "unlockButton": "სრული ვერსიის განბლოკვა",
+      "restoreButton": "შესყიდვის აღდგენა",
+      "devBypassEnabled": "დეველოპერის რეჟიმი აქტიურია (სრული წვდომა)",
+      "devBypassDisabled": "დეველოპერის რეჟიმი გამორთულია"
+    },
+    "legal": {
+      "privacyPolicy": "კონფიდენციალურობის პოლიტიკა",
+      "imprint": "იურიდიული ინფორმაცია",
+      "openSourceLicenses": "ღია კოდის ლიცენზიები",
+      "licensesSubtitle": "გამოყენებული JavaScript და Android ბიბლიოთეკები",
+      "localOnlyNote": "100% ლოკალური: სერვერზე არ იგზავნება არანაირი მონაცემი, მედია ან მეტამონაცემი."
+    },
+    "versionLabel": "ვერსია {{version}}"
+  }
+}

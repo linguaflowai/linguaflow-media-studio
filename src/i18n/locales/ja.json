@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "オフラインプレーヤー、トリマー & タグエディター"
+  },
+  "common": {
+    "cancel": "キャンセル",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "share": "共有",
+    "close": "閉じる",
+    "reset": "リセット",
+    "apply": "適用",
+    "export": "エクスポート",
+    "import": "インポート",
+    "search": "検索",
+    "ok": "OK",
+    "error": "エラー",
+    "success": "成功",
+    "loading": "読み込み中...",
+    "unknown": "不明",
+    "untitled": "無題"
+  },
+  "tabs": {
+    "library": "ライブラリ",
+    "editor": "エディター",
+    "settings": "設定"
+  },
+  "library": {
+    "title": "ライブラリ",
+    "importFiles": "ファイルをインポート",
+    "scanDevice": "デバイスをスキャン",
+    "searchPlaceholder": "タイトル、アーティスト、アルバム、またはファイル名...",
+    "emptyTitle": "メディアがありません",
+    "emptySubtitle": "ローカルのオーディオ/ビデオファイルをインポートするか、他のアプリから直接メディアをここに共有してください。",
+    "filters": {
+      "all": "すべて",
+      "audio": "オーディオ",
+      "video": "ビデオ",
+      "favorites": "お気に入り",
+      "playlists": "プレイリスト"
+    },
+    "viewMode": {
+      "list": "リスト表示",
+      "grid": "グリッド表示"
+    },
+    "actions": {
+      "playNow": "今すぐ再生",
+      "addToQueue": "再生キューに追加",
+      "addToPlaylist": "プレイリストに追加",
+      "editTags": "Tags & Coverを編集",
+      "openInEditor": "エディターで開く",
+      "toggleFavorite": "お気に入り登録/解除",
+      "removeFromLibrary": "ライブラリから削除"
+    },
+    "playlists": {
+      "title": "プレイリスト",
+      "create": "新規プレイリスト",
+      "namePlaceholder": "プレイリスト名",
+      "empty": "プレイリストはありません",
+      "itemsCount_one": "{{count}} 曲",
+      "itemsCount_other": "{{count}} 曲"
+    },
+    "importSuccess_one": "{{count}} 件のファイルをライブラリに追加しました。",
+    "importSuccess_other": "{{count}} 件のファイルをライブラリに追加しました。",
+    "sharedReceived": "共有されたメディアファイルをインポートしました。"
+  },
+  "player": {
+    "nowPlaying": "再生中",
+    "queue": "再生キュー",
+    "clearQueue": "キューをクリア",
+    "speed": "再生速度",
+    "repeatOff": "リピート：オフ",
+    "repeatAll": "リピート：すべて",
+    "repeatOne": "リピート：1曲",
+    "shuffleOn": "シャッフル：オン",
+    "shuffleOff": "シャッフル：オフ",
+    "pipMode": "PiP",
+    "fullscreen": "全画面表示",
+    "noMediaSelected": "メディアが選択されていません"
+  },
+  "editor": {
+    "title": "オーディオ＆ビデオエディター",
+    "selectMedia": "ライブラリからメディアを選択",
+    "noMediaHint": "トリミングや音声編集を行うオーディオまたはビデオファイルを選択してください。",
+    "trimRange": "トリミング範囲",
+    "startPoint": "開始位置",
+    "endPoint": "終了位置",
+    "selectionDuration": "選択範囲の長さ",
+    "previewSelection": "選択範囲をプレビュー",
+    "audioTrack": {
+      "title": "音声トラック設定",
+      "keep": "元の音声を保持",
+      "mute": "音声を削除（ミュート）",
+      "replace": "音声を置き換え",
+      "pickReplacement": "音声ファイルを選択",
+      "extractOnly": "音声のみ抽出 (M4A/AAC)"
+    },
+    "output": {
+      "title": "エクスポート設定",
+      "fileName": "ファイル名",
+      "format": "出力形式",
+      "saveToLibrary": "エクスポートしてライブラリに保存",
+      "exportAndShare": "エクスポートして共有",
+      "processing": "メディアファイルを処理中...",
+      "exportSuccess": "エクスポートが完了し、ライブラリに保存されました。"
+    }
+  },
+  "metadata": {
+    "title": "Tags & カバーを編集",
+    "fileName": "ファイル名",
+    "mediaTitle": "タイトル",
+    "artist": "アーティスト",
+    "album": "アルバム",
+    "albumArtist": "アルバムアーティスト",
+    "year": "年",
+    "trackNumber": "トラック番号",
+    "genre": "ジャンル",
+    "comment": "コメント / 説明",
+    "coverArt": {
+      "title": "カバー画像 (Album Art)",
+      "pickGallery": "ギャラリーから選択",
+      "takePhoto": "カメラで撮影",
+      "remove": "カバーを削除",
+      "videoUnsupported": "カバーの埋め込みは音声ファイルでのみ利用可能です。"
+    },
+    "writeSuccess": "メタデータがファイルに直接書き込まれました。",
+    "writeError": "メタデータを保存できませんでした。"
+  },
+  "settings": {
+    "title": "設定",
+    "sections": {
+      "appearance": "外観 & テーマスタジオ",
+      "language": "言語",
+      "proVersion": "フルバージョン & ライセンス状況",
+      "legal": "法的情報 & オープンソース",
+      "about": "アプリについて"
+    },
+    "theme": {
+      "openEditor": "ライブテーマエディターを開く",
+      "presets": "プリセット",
+      "presetDark": "ダーク",
+      "presetLight": "ライト",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "カスタム",
+      "colors": "カラー (Hex / HSL)",
+      "hue": "色相 (H)",
+      "saturation": "彩度 (S)",
+      "lightness": "明度 (L)",
+      "borderRadius": "角丸",
+      "fontScale": "テキストサイズ",
+      "exportJson": "テーマJSONをエクスポート",
+      "importJson": "テーマJSONをインポート",
+      "importPlaceholder": "ここにテーマJSONを貼り付け...",
+      "importSuccess": "テーマをインポートしました。",
+      "importError": "無効なテーマJSONです。",
+      "tokens": {
+        "background": "背景",
+        "surface": "サーフェス",
+        "surfaceElevated": "ハイライトサーフェス",
+        "text": "メインテキスト",
+        "textMuted": "サブテキスト",
+        "primary": "プライマリカラー",
+        "accent": "アクセントカラー",
+        "border": "境界線"
+      }
+    },
+    "language": {
+      "system": "システム言語",
+      "de": "ドイツ語",
+      "en": "英語"
+    },
+    "pro": {
+      "unlockedTitle": "フルバージョン有効",
+      "unlockedSubtitle": "すべての編集、エクスポート、Tags機能が無期限で利用可能です。",
+      "trialTitle": "試用期間中",
+      "trialDaysLeft_one": "残り {{count}} 日",
+      "trialDaysLeft_other": "残り {{count}} 日",
+      "trialQuota": "編集: {{editsUsed}}/{{editsLimit}} · エクスポート: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "試用期間が終了しました",
+      "unlockButton": "フルバージョンをアンロック",
+      "restoreButton": "購入を復元",
+      "devBypassEnabled": "開発者モード有効（フルアクセス）",
+      "devBypassDisabled": "開発者モード無効"
+    },
+    "legal": {
+      "privacyPolicy": "プライバシーポリシー",
+      "imprint": "インプリント",
+      "openSourceLicenses": "オープンソースライセンス",
+      "licensesSubtitle": "使用されているJavaScriptおよびAndroidライブラリ",
+      "localOnlyNote": "100%ローカル処理: 利用データ、メディア、メタデータはサーバーに送信されません。"
+    },
+    "versionLabel": "バージョン {{version}}"
+  }
+}

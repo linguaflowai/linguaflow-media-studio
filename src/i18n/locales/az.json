@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline Pleyer, Trimmer və Tag Redaktoru"
+  },
+  "common": {
+    "cancel": "Ləğv et",
+    "save": "Yadda saxla",
+    "delete": "Sil",
+    "edit": "Redaktə et",
+    "share": "Paylaş",
+    "close": "Bağla",
+    "reset": "Sıfırla",
+    "apply": "Tətbiq et",
+    "export": "İxrac et",
+    "import": "İdxal et",
+    "search": "Axtar",
+    "ok": "OK",
+    "error": "Xəta",
+    "success": "Uğurlu",
+    "loading": "Yüklənir...",
+    "unknown": "Naməlum",
+    "untitled": "Adsız"
+  },
+  "tabs": {
+    "library": "Media kitabxanası",
+    "editor": "Redaktor",
+    "settings": "Parametrlər"
+  },
+  "library": {
+    "title": "Media kitabxanası",
+    "importFiles": "Faylları idxal et",
+    "scanDevice": "Cihazı skan et",
+    "searchPlaceholder": "Ad, ifaçı, albom və ya fayl adı...",
+    "emptyTitle": "Hələlik media yoxdur",
+    "emptySubtitle": "Yerli audio və ya video faylları idxal edin və ya medianı birbaşa başqa tətbiqdən bura paylaşın.",
+    "filters": {
+      "all": "Hamısı",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Seçilmişlər",
+      "playlists": "Pleylistlər"
+    },
+    "viewMode": {
+      "list": "Siyahı görünüşü",
+      "grid": "Şəbəkə görünüşü"
+    },
+    "actions": {
+      "playNow": "İndi oynat",
+      "addToQueue": "Növbəyə əlavə et",
+      "addToPlaylist": "Pleylistə əlavə et",
+      "editTags": "Tags və üzlükləri redaktə et",
+      "openInEditor": "Redaktorda aç",
+      "toggleFavorite": "Seçilmişlərə əlavə et/sil",
+      "removeFromLibrary": "Media kitabxanasından sil"
+    },
+    "playlists": {
+      "title": "Pleylistlər",
+      "create": "Yeni pleylist",
+      "namePlaceholder": "Pleylist adı",
+      "empty": "Heç bir pleylist yoxdur",
+      "itemsCount_one": "{{count}} trek",
+      "itemsCount_other": "{{count}} trek"
+    },
+    "importSuccess_one": "{{count}} fayl media kitabxanasına əlavə edildi.",
+    "importSuccess_other": "{{count}} fayl media kitabxanasına əlavə edildi.",
+    "sharedReceived": "Paylaşılan media faylı idxal edildi."
+  },
+  "player": {
+    "nowPlaying": "İndi oxunur",
+    "queue": "Növbə",
+    "clearQueue": "Növbəni təmizlə",
+    "speed": "Sürət",
+    "repeatOff": "Təkrar söndürülüb",
+    "repeatAll": "Hamısını təkrarla",
+    "repeatOne": "Treki təkrarla",
+    "shuffleOn": "Qarışıq oxutma aktivdir",
+    "shuffleOff": "Qarışıq oxutma söndürülüb",
+    "pipMode": "Şəkildə-şəkil (PiP)",
+    "fullscreen": "Tam ekran",
+    "noMediaSelected": "Heç bir media seçilməyib"
+  },
+  "editor": {
+    "title": "Audio və video redaktoru",
+    "selectMedia": "Media kitabxanasından media seçin",
+    "noMediaHint": "Kəsmək və ya səs parçasını redaktə etmək üçün audio və ya video fayl seçin.",
+    "trimRange": "Kəsmə aralığı",
+    "startPoint": "Başlanğıc",
+    "endPoint": "Son",
+    "selectionDuration": "Seçim müddəti",
+    "previewSelection": "Seçimi önizlə",
+    "audioTrack": {
+      "title": "Səs parçası seçimləri",
+      "keep": "Orijinal səsi saxla",
+      "mute": "Səs parçasını sil (Səssiz)",
+      "replace": "Səs parçasını əvəz et",
+      "pickReplacement": "Audio fayl seç",
+      "extractOnly": "Yalnız audio çıxar (M4A/AAC)"
+    },
+    "output": {
+      "title": "İxrac ayarları",
+      "fileName": "Faylın adı",
+      "format": "Format",
+      "saveToLibrary": "İxrac et və kitabxanada saxla",
+      "exportAndShare": "İxrac et və paylaş",
+      "processing": "Media faylı işlənir...",
+      "exportSuccess": "İxrac tamamlandı və kitabxanada saxlanıldı."
+    }
+  },
+  "metadata": {
+    "title": "Tags və üz qabığını redaktə et",
+    "fileName": "Fayl adı",
+    "mediaTitle": "Başlıq",
+    "artist": "İfaçı / Sənətçi",
+    "album": "Albom",
+    "albumArtist": "Albom ifaçısı",
+    "year": "İl",
+    "trackNumber": "Trek nömrəsi",
+    "genre": "Janr",
+    "comment": "Şərh / Təsvir",
+    "coverArt": {
+      "title": "Üz qabığı (Album Art)",
+      "pickGallery": "Qalereyadan seç",
+      "takePhoto": "Kamera",
+      "remove": "Üz qabığını sil",
+      "videoUnsupported": "Üz qabığının əlavə edilməsi yalnız audio fayllar üçün mümkündür."
+    },
+    "writeSuccess": "Metadatalar birbaşa fayla yazıldı.",
+    "writeError": "Metadataları yadda saxlamaq mümkün olmadı."
+  },
+  "settings": {
+    "title": "Parametrlər",
+    "sections": {
+      "appearance": "Görünüş və Theme-studio",
+      "language": "Dil",
+      "proVersion": "Tam versiya və lisenziya statusu",
+      "legal": "Hüquqi məlumat və Open Source",
+      "about": "Tətbiq haqqında"
+    },
+    "theme": {
+      "openEditor": "Canlı mövzu redaktorunu aç",
+      "presets": "Şablonlar",
+      "presetDark": "Tünd",
+      "presetLight": "Açıq",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Xüsusi",
+      "colors": "Rənglər (Hex / HSL)",
+      "hue": "Rəng tonu (H)",
+      "saturation": "Doyğunluq (S)",
+      "lightness": "Parlaqlıq (L)",
+      "borderRadius": "Künc radiusu",
+      "fontScale": "Mətn miqyası",
+      "exportJson": "Theme JSON ixrac et",
+      "importJson": "Theme-JSON idxal et",
+      "importPlaceholder": "Theme-JSON-u bura yapışdırın...",
+      "importSuccess": "Theme uğurla idxal edildi.",
+      "importError": "Etibarsız Theme-JSON.",
+      "tokens": {
+        "background": "Fon",
+        "surface": "Səth",
+        "surfaceElevated": "Yüksəldilmiş səth",
+        "text": "Əsas mətn",
+        "textMuted": "İkincili mətn",
+        "primary": "Əsas rəng",
+        "accent": "Aksent rəngi",
+        "border": "Çərçivə xətti"
+      }
+    },
+    "language": {
+      "system": "Sistem dili",
+      "de": "Alman dili",
+      "en": "İngilis dili"
+    },
+    "pro": {
+      "unlockedTitle": "Tam versiya aktivdir",
+      "unlockedSubtitle": "Bütün redaktə, ixrac və Tag funksiyaları daimi olaraq aktivləşdirilib.",
+      "trialTitle": "Sınaq müddəti aktivdir",
+      "trialDaysLeft_one": "{{count}} gün qaldı",
+      "trialDaysLeft_other": "{{count}} gün qaldı",
+      "trialQuota": "Redaktələr: {{editsUsed}}/{{editsLimit}} · İxraclar: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Sınaq müddəti bitib",
+      "unlockButton": "Tam versiyanı aktivləşdir",
+      "restoreButton": "Alışı bərpa et",
+      "devBypassEnabled": "Tərtibatçı rejimi aktivdir (Tam giriş)",
+      "devBypassDisabled": "Tərtibatçı rejimi deaktiv edilib"
+    },
+    "legal": {
+      "privacyPolicy": "Məxfilik siyasəti",
+      "imprint": "İmprint",
+      "openSourceLicenses": "Açıq mənbə lisenziyaları",
+      "licensesSubtitle": "İstifadə olunan JavaScript və Android kitabxanaları",
+      "localOnlyNote": "100% yerli: Heç bir istifadəçi məlumatı, media və ya metadatalar serverlərə ötürülmür."
+    },
+    "versionLabel": "Versiya {{version}}"
+  }
+}

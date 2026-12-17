@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline pleyer, qirqish va Tags muharriri"
+  },
+  "common": {
+    "cancel": "Bekor qilish",
+    "save": "Saqlash",
+    "delete": "O‘chirish",
+    "edit": "Tahrirlash",
+    "share": "Ulashish",
+    "close": "Yopish",
+    "reset": "Tiklash",
+    "apply": "Qo‘llash",
+    "export": "Eksport qilish",
+    "import": "Import qilish",
+    "search": "Qidirish",
+    "ok": "OK",
+    "error": "Xatolik",
+    "success": "Muvaffaqiyatli",
+    "loading": "Yuklanmoqda...",
+    "unknown": "Noma’lum",
+    "untitled": "Sarlavhasiz"
+  },
+  "tabs": {
+    "library": "Media kutubxona",
+    "editor": "Muharrir",
+    "settings": "Sozlamalar"
+  },
+  "library": {
+    "title": "Media kutubxona",
+    "importFiles": "Fayllarni import qilish",
+    "scanDevice": "Qurilmani skanerlash",
+    "searchPlaceholder": "Nomi, ijrochi, albom yoki fayl nomi...",
+    "emptyTitle": "Media fayllar hali mavjud emas",
+    "emptySubtitle": "Mahalliy audio yoki video fayllarni import qiling yoki boshqa ilovadan to‘g‘ridan-to‘g‘ri shu yerga ulashing.",
+    "filters": {
+      "all": "Hammasi",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Saralanganlar",
+      "playlists": "Pleylistlar"
+    },
+    "viewMode": {
+      "list": "Ro‘yxat ko‘rinishi",
+      "grid": "Katak ko‘rinishi"
+    },
+    "actions": {
+      "playNow": "Hozir ijro etish",
+      "addToQueue": "Navbatga qo‘shish",
+      "addToPlaylist": "Pleylistga qo‘shish",
+      "editTags": "Tags va muqovani tahrirlash",
+      "openInEditor": "Muharrirda ochish",
+      "toggleFavorite": "Sevimlilarga qo'shish/olib tashlash",
+      "removeFromLibrary": "Mediatekadan o'chirish"
+    },
+    "playlists": {
+      "title": "Pley-listlar",
+      "create": "Yangi pley-list",
+      "namePlaceholder": "Pley-list nomi",
+      "empty": "Pley-listlar mavjud emas",
+      "itemsCount_one": "{{count}} ta trek",
+      "itemsCount_other": "{{count}} ta trek"
+    },
+    "importSuccess_one": "{{count}} ta fayl mediatekaga qo'shildi.",
+    "importSuccess_other": "{{count}} ta fayl mediatekaga qo'shildi.",
+    "sharedReceived": "Ulashilgan mediafayl import qilindi."
+  },
+  "player": {
+    "nowPlaying": "Hozir ijro etilmoqda",
+    "queue": "Navbat",
+    "clearQueue": "Navbatni tozalash",
+    "speed": "Tezlik",
+    "repeatOff": "Takrorlash o'chirilgan",
+    "repeatAll": "Barchasini takrorlash",
+    "repeatOne": "Trekni takrorlash",
+    "shuffleOn": "Aralashtirib ijro etish yoqilgan",
+    "shuffleOff": "Aralashtirib ijro etish o'chirilgan",
+    "pipMode": "PiP",
+    "fullscreen": "To'liq ekran",
+    "noMediaSelected": "Media tanlanmagan"
+  },
+  "editor": {
+    "title": "Audio va video muharriri",
+    "selectMedia": "Mediatekadan media tanlash",
+    "noMediaHint": "Kesish yoki audio yo'lakni tahrirlash uchun audio yoki videofaylni tanlang.",
+    "trimRange": "Kesish oralig'i",
+    "startPoint": "Boshlanishi",
+    "endPoint": "Tugashi",
+    "selectionDuration": "Tanlov davomiyligi",
+    "previewSelection": "Tanlovni oldindan ko'rish",
+    "audioTrack": {
+      "title": "Audio yo'lak sozlamalari",
+      "keep": "Asl tovushni saqlash",
+      "mute": "Audio yo'lakni olib tashlash (Ovozsiz)",
+      "replace": "Audio yo'lakni almashtirish",
+      "pickReplacement": "Audiofaylni tanlash",
+      "extractOnly": "Faqat audioni chiqarib olish (M4A/AAC)"
+    },
+    "output": {
+      "title": "Eksport sozlamalari",
+      "fileName": "Fayl nomi",
+      "format": "Format",
+      "saveToLibrary": "Eksport qilish va kutubxonaga saqlash",
+      "exportAndShare": "Eksport qilish va ulashish",
+      "processing": "Mediafayl qayta ishlanmoqda...",
+      "exportSuccess": "Eksport yakunlandi va kutubxonaga saqlandi."
+    }
+  },
+  "metadata": {
+    "title": "Tags va muqovani tahrirlash",
+    "fileName": "Fayl nomi",
+    "mediaTitle": "Sarlavha",
+    "artist": "Ijrochi",
+    "album": "Albom",
+    "albumArtist": "Albom ijrochisi",
+    "year": "Yil",
+    "trackNumber": "Trek raqami",
+    "genre": "Janr",
+    "comment": "Izoh / Tavsif",
+    "coverArt": {
+      "title": "Muqova rasmi (Album Art)",
+      "pickGallery": "Galereyadan tanlash",
+      "takePhoto": "Kamera",
+      "remove": "Muqovani olib tashlash",
+      "videoUnsupported": "Muqova qo'shish faqat audio fayllar uchun mavjud."
+    },
+    "writeSuccess": "Metama'lumotlar faylga muvaffaqiyatli yozildi.",
+    "writeError": "Metama'lumotlarni saqlab bo'lmadi."
+  },
+  "settings": {
+    "title": "Sozlamalar",
+    "sections": {
+      "appearance": "Tashqi ko'rinish va mavzu studiyasi",
+      "language": "Til",
+      "proVersion": "To'liq versiya va litsenziya holati",
+      "legal": "Huquqiy ma'lumotlar va ochiq kodli dasturlar",
+      "about": "Ilova haqida"
+    },
+    "theme": {
+      "openEditor": "Mavzu muharririni ochish",
+      "presets": "Andozalar",
+      "presetDark": "To'q",
+      "presetLight": "Yorug'",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Maxsus",
+      "colors": "Ranglar (Hex / HSL)",
+      "hue": "Rang tusi (H)",
+      "saturation": "To'yinganlik (S)",
+      "lightness": "Yorqinlik (L)",
+      "borderRadius": "Burchak radiusi",
+      "fontScale": "Matn masshtabi",
+      "exportJson": "Mavzu JSON faylini eksport qilish",
+      "importJson": "Mavzu JSON faylini import qilish",
+      "importPlaceholder": "Mavzu JSON faylini shu yerga joylashtiring...",
+      "importSuccess": "Mavzu muvaffaqiyatli import qilindi.",
+      "importError": "Noto‘g‘ri mavzu JSON fayli.",
+      "tokens": {
+        "background": "Orqa fon",
+        "surface": "Karta yuzasi",
+        "surfaceElevated": "Ko‘tarilgan yuza",
+        "text": "Asosiy matn",
+        "textMuted": "Ikkilamchi matn",
+        "primary": "Asosiy rang",
+        "accent": "Akzent rangi",
+        "border": "Chegara chizig‘i"
+      }
+    },
+    "language": {
+      "system": "Tizim tili",
+      "de": "Olmon tili",
+      "en": "Ingliz tili"
+    },
+    "pro": {
+      "unlockedTitle": "To‘liq versiya faol",
+      "unlockedSubtitle": "Barcha tahrirlash, eksport va Tags funksiyalari doimiy ravishda ochilgan.",
+      "trialTitle": "Sinov muddati faol",
+      "trialDaysLeft_one": "{{count}} kun qoldi",
+      "trialDaysLeft_other": "{{count}} kun qoldi",
+      "trialQuota": "Tahrirlar: {{editsUsed}}/{{editsLimit}} · Eksportlar: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Sinov muddati tugadi",
+      "unlockButton": "To‘liq versiyani ochish",
+      "restoreButton": "Xaridni tiklash",
+      "devBypassEnabled": "Dasturchi rejimi faol (to‘liq kirish)",
+      "devBypassDisabled": "Dasturchi rejimi o‘chirildi"
+    },
+    "legal": {
+      "privacyPolicy": "Maxfiylik siyosati",
+      "imprint": "Huquqiy ma’lumot",
+      "openSourceLicenses": "Ochiq kodli litsenziyalar",
+      "licensesSubtitle": "Foydalanilgan JavaScript va Android kutubxonalari",
+      "localOnlyNote": "100% lokal: Hech qanday foydalanish ma’lumotlari, media yoki metama’lumotlar serverlarga uzatilmaydi."
+    },
+    "versionLabel": "Versiya {{version}}"
+  }
+}

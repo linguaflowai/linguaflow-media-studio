@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "โปรแกรมเล่นสื่อออฟไลน์, ตัดต่อ และแก้ไข Tags"
+  },
+  "common": {
+    "cancel": "ยกเลิก",
+    "save": "บันทึก",
+    "delete": "ลบ",
+    "edit": "แก้ไข",
+    "share": "แชร์",
+    "close": "ปิด",
+    "reset": "รีเซ็ต",
+    "apply": "ตกลง",
+    "export": "ส่งออก",
+    "import": "นำเข้า",
+    "search": "ค้นหา",
+    "ok": "ตกลง",
+    "error": "ข้อผิดพลาด",
+    "success": "สำเร็จ",
+    "loading": "กำลังโหลด...",
+    "unknown": "ไม่ทราบ",
+    "untitled": "ไม่มีชื่อ"
+  },
+  "tabs": {
+    "library": "คลังสื่อ",
+    "editor": "โปรแกรมแก้ไข",
+    "settings": "การตั้งค่า"
+  },
+  "library": {
+    "title": "คลังสื่อ",
+    "importFiles": "นำเข้าไฟล์",
+    "scanDevice": "สแกนอุปกรณ์",
+    "searchPlaceholder": "ชื่อเพลง, ศิลปิน, อัลบั้ม หรือชื่อไฟล์...",
+    "emptyTitle": "ยังไม่มีสื่อในขณะนี้",
+    "emptySubtitle": "นำเข้าไฟล์เสียงหรือวิดีโอในเครื่อง หรือแชร์สื่อจากแอปอื่นมาที่นี่โดยตรง",
+    "filters": {
+      "all": "ทั้งหมด",
+      "audio": "เสียง",
+      "video": "วิดีโอ",
+      "favorites": "รายการโปรด",
+      "playlists": "เพลย์ลิสต์"
+    },
+    "viewMode": {
+      "list": "มุมมองรายการ",
+      "grid": "มุมมองตาราง"
+    },
+    "actions": {
+      "playNow": "เล่นทันที",
+      "addToQueue": "เพิ่มไปยังคิว",
+      "addToPlaylist": "เพิ่มไปยังเพลย์ลิสต์",
+      "editTags": "แก้ไข Tags และปก",
+      "openInEditor": "เปิดในโปรแกรมแก้ไข",
+      "toggleFavorite": "สลับสถานะรายการโปรด",
+      "removeFromLibrary": "ลบออกจากคลังสื่อ"
+    },
+    "playlists": {
+      "title": "เพลย์ลิสต์",
+      "create": "สร้างเพลย์ลิสต์ใหม่",
+      "namePlaceholder": "ชื่อเพลย์ลิสต์",
+      "empty": "ไม่มีเพลย์ลิสต์",
+      "itemsCount_one": "{{count}} รายการ",
+      "itemsCount_other": "{{count}} รายการ"
+    },
+    "importSuccess_one": "เพิ่มไฟล์ {{count}} รายการลงในคลังสื่อแล้ว",
+    "importSuccess_other": "เพิ่มไฟล์ {{count}} รายการลงในคลังสื่อแล้ว",
+    "sharedReceived": "นำเข้าสื่อที่แชร์เรียบร้อยแล้ว"
+  },
+  "player": {
+    "nowPlaying": "กำลังเล่น",
+    "queue": "คิวการเล่น",
+    "clearQueue": "ล้างคิว",
+    "speed": "ความเร็ว",
+    "repeatOff": "ปิดการเล่นซ้ำ",
+    "repeatAll": "เล่นซ้ำทั้งหมด",
+    "repeatOne": "เล่นซ้ำรายการเดียว",
+    "shuffleOn": "เปิดการเล่นแบบสุ่ม",
+    "shuffleOff": "ปิดการเล่นแบบสุ่ม",
+    "pipMode": "PiP",
+    "fullscreen": "เต็มหน้าจอ",
+    "noMediaSelected": "ไม่ได้เลือกสื่อ"
+  },
+  "editor": {
+    "title": "เครื่องมือแก้ไขเสียงและวิดีโอ",
+    "selectMedia": "เลือกสื่อจากคลัง",
+    "noMediaHint": "เลือกไฟล์เสียงหรือวิดีโอเพื่อตัดต่อหรือแก้ไขแทร็กเสียง",
+    "trimRange": "ช่วงที่ตัด",
+    "startPoint": "จุดเริ่มต้น",
+    "endPoint": "จุดสิ้นสุด",
+    "selectionDuration": "ระยะเวลาที่เลือก",
+    "previewSelection": "ดูตัวอย่างส่วนที่เลือก",
+    "audioTrack": {
+      "title": "ตัวเลือกแทร็กเสียง",
+      "keep": "เก็บเสียงต้นฉบับ",
+      "mute": "ลบแทร็กเสียง (ปิดเสียง)",
+      "replace": "แทนที่แทร็กเสียง",
+      "pickReplacement": "เลือกไฟล์เสียง",
+      "extractOnly": "แยกเฉพาะเสียง (M4A/AAC)"
+    },
+    "output": {
+      "title": "การตั้งค่าการส่งออก",
+      "fileName": "ชื่อไฟล์ปลายทาง",
+      "format": "รูปแบบไฟล์ปลายทาง",
+      "saveToLibrary": "ส่งออกและบันทึกลงในคลังสื่อ",
+      "exportAndShare": "ส่งออกและแชร์",
+      "processing": "กำลังประมวลผลไฟล์สื่อ...",
+      "exportSuccess": "ส่งออกเสร็จสมบูรณ์และบันทึกลงในคลังสื่อแล้ว"
+    }
+  },
+  "metadata": {
+    "title": "แก้ไข Tags และรูปปก",
+    "fileName": "ชื่อไฟล์",
+    "mediaTitle": "ชื่อ",
+    "artist": "ศิลปิน",
+    "album": "อัลบั้ม",
+    "albumArtist": "ศิลปินอัลบั้ม",
+    "year": "ปี",
+    "trackNumber": "หมายเลขเพลง",
+    "genre": "แนวเพลง",
+    "comment": "ความคิดเห็น / คำอธิบาย",
+    "coverArt": {
+      "title": "รูปปก (Album Art)",
+      "pickGallery": "เลือกจากแกลเลอรี",
+      "takePhoto": "ถ่ายภาพ",
+      "remove": "ลบรูปปก",
+      "videoUnsupported": "การฝังรูปปกใช้ได้เฉพาะกับไฟล์เสียงเท่านั้น"
+    },
+    "writeSuccess": "บันทึกเมทาดาทาลงในไฟล์เรียบร้อยแล้ว",
+    "writeError": "ไม่สามารถบันทึกเมทาดาทาได้"
+  },
+  "settings": {
+    "title": "การตั้งค่า",
+    "sections": {
+      "appearance": "ลักษณะปรากฏและ Theme-Studio",
+      "language": "ภาษา",
+      "proVersion": "เวอร์ชันเต็มและสถานะใบอนุญาต",
+      "legal": "ข้อมูลทางกฎหมายและโอเพนซอร์ส",
+      "about": "เกี่ยวกับแอป"
+    },
+    "theme": {
+      "openEditor": "เปิดโปรแกรมแก้ไขธีมแบบสด",
+      "presets": "ค่าที่ตั้งไว้ล่วงหน้า",
+      "presetDark": "มืด",
+      "presetLight": "สว่าง",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "กำหนดเอง",
+      "colors": "สี (Hex / HSL)",
+      "hue": "โทนสี (H)",
+      "saturation": "ความอิ่มตัวสี (S)",
+      "lightness": "ความสว่าง (L)",
+      "borderRadius": "รัศมีมุม",
+      "fontScale": "การปรับขนาดตัวอักษร",
+      "exportJson": "ส่งออก JSON ของธีม",
+      "importJson": "นำเข้า Theme-JSON",
+      "importPlaceholder": "วาง Theme-JSON ที่นี่...",
+      "importSuccess": "นำเข้าธีมสำเร็จแล้ว",
+      "importError": "Theme-JSON ไม่ถูกต้อง",
+      "tokens": {
+        "background": "พื้นหลัง",
+        "surface": "พื้นผิวการ์ด",
+        "surfaceElevated": "พื้นผิวส่วนยกสูง",
+        "text": "ข้อความหลัก",
+        "textMuted": "ข้อความรอง",
+        "primary": "สีหลัก",
+        "accent": "สีเน้น",
+        "border": "เส้นขอบ"
+      }
+    },
+    "language": {
+      "system": "ภาษาตามระบบ",
+      "de": "ภาษาเยอรมัน",
+      "en": "ภาษาอังกฤษ"
+    },
+    "pro": {
+      "unlockedTitle": "เวอร์ชันเต็มใช้งานอยู่",
+      "unlockedSubtitle": "ฟังก์ชันการตัดต่อ การส่งออก และ Tags ทั้งหมดถูกปลดล็อกถาวรแล้ว",
+      "trialTitle": "ช่วงทดลองใช้งาน",
+      "trialDaysLeft_one": "เหลือเวลาอีก {{count}} วัน",
+      "trialDaysLeft_other": "เหลือเวลาอีก {{count}} วัน",
+      "trialQuota": "การแก้ไข: {{editsUsed}}/{{editsLimit}} · การส่งออก: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "หมดช่วงทดลองใช้งานแล้ว",
+      "unlockButton": "ปลดล็อกเวอร์ชันเต็ม",
+      "restoreButton": "กู้คืนการซื้อ",
+      "devBypassEnabled": "โหมดนักพัฒนาเปิดใช้งานอยู่ (เข้าถึงได้ทั้งหมด)",
+      "devBypassDisabled": "โหมดนักพัฒนาปิดใช้งานอยู่"
+    },
+    "legal": {
+      "privacyPolicy": "นโยบายความเป็นส่วนตัว",
+      "imprint": "ข้อมูลทางกฎหมาย",
+      "openSourceLicenses": "ไลเซนส์โอเพนซอร์ส",
+      "licensesSubtitle": "ไลบรารี JavaScript และ Android ที่ใช้",
+      "localOnlyNote": "ทำงานบนเครื่อง 100%: ไม่มีการส่งข้อมูลการใช้งาน สื่อ หรือเมทาดาตาใดๆ ไปยังเซิร์ฟเวอร์"
+    },
+    "versionLabel": "เวอร์ชัน {{version}}"
+  }
+}

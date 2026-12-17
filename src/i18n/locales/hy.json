@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Օֆլայն նվագարկիչ, կտրող գործիք և թեգերի խմբագրիչ"
+  },
+  "common": {
+    "cancel": "Չեղարկել",
+    "save": "Պահպանել",
+    "delete": "Ջնջել",
+    "edit": "Խմբագրել",
+    "share": "Կիսվել",
+    "close": "Փակել",
+    "reset": "Վերակարգավորել",
+    "apply": "Կիրառել",
+    "export": "Արտահանել",
+    "import": "Ներմուծել",
+    "search": "Որոնել",
+    "ok": "OK",
+    "error": "Սխալ",
+    "success": "Հաջողվեց",
+    "loading": "Բեռնվում է...",
+    "unknown": "Անհայտ",
+    "untitled": "Առանց վերնագրի"
+  },
+  "tabs": {
+    "library": "Գրադարան",
+    "editor": "Խմբագրիչ",
+    "settings": "Կարգավորումներ"
+  },
+  "library": {
+    "title": "Գրադարան",
+    "importFiles": "Ներմուծել ֆայլեր",
+    "scanDevice": "Սկանավորել սարքը",
+    "searchPlaceholder": "Վերնագիր, կատարող, ալբոմ կամ ֆայլի անուն...",
+    "emptyTitle": "Մեդիաֆայլեր դեռևս չկան",
+    "emptySubtitle": "Ներմուծեք տեղական աուդիո կամ վիդեո ֆայլեր կամ կիսվեք մեդիայով ուղղակիորեն այլ հավելվածից այստեղ։",
+    "filters": {
+      "all": "Բոլորը",
+      "audio": "Աուդիո",
+      "video": "Վիդեո",
+      "favorites": "Ընտրյալներ",
+      "playlists": "Նվագացանկեր"
+    },
+    "viewMode": {
+      "list": "Ցանկի տեսք",
+      "grid": "Ցանցի տեսք"
+    },
+    "actions": {
+      "playNow": "Նվագարկել հիմա",
+      "addToQueue": "Ավելացնել հերթին",
+      "addToPlaylist": "Ավելացնել նվագացանկին",
+      "editTags": "Խմբագրել Tags և շապիկը",
+      "openInEditor": "Բացել խմբագրիչում",
+      "toggleFavorite": "Ավելացնել/հեռացնել ընտրյալներից",
+      "removeFromLibrary": "Հեռացնել մեդիադարանից"
+    },
+    "playlists": {
+      "title": "Նվագացանկեր",
+      "create": "Նոր նվագացանկ",
+      "namePlaceholder": "Նվագացանկի անունը",
+      "empty": "Նվագացանկեր չկան",
+      "itemsCount_one": "{{count}} երգ",
+      "itemsCount_other": "{{count}} երգ"
+    },
+    "importSuccess_one": "{{count}} ֆայլ ավելացվեց մեդիադարանին։",
+    "importSuccess_other": "{{count}} ֆայլ ավելացվեց մեդիադարանին։",
+    "sharedReceived": "Համօգտագործվող մեդիաֆայլը ներմուծվել է։"
+  },
+  "player": {
+    "nowPlaying": "Նվագարկվում է",
+    "queue": "Հերթ",
+    "clearQueue": "Մաքրել հերթը",
+    "speed": "Արագություն",
+    "repeatOff": "Կրկնումն անջատված է",
+    "repeatAll": "Կրկնել բոլորը",
+    "repeatOne": "Կրկնել երգը",
+    "shuffleOn": "Խառնումը միացված է",
+    "shuffleOff": "Խառնումն անջատված է",
+    "pipMode": "PiP",
+    "fullscreen": "Ամբողջ էկրանով",
+    "noMediaSelected": "Մեդիա ընտրված չէ"
+  },
+  "editor": {
+    "title": "Աուդիո և վիդեո խմբագրիչ",
+    "selectMedia": "Ընտրել մեդիա մեդիադարանից",
+    "noMediaHint": "Ընտրեք աուդիո կամ վիդեոֆայլ՝ այն կտրելու կամ ձայնային ուղին խմբագրելու համար։",
+    "trimRange": "Կտրման տիրույթ",
+    "startPoint": "Սկիզբ",
+    "endPoint": "Վերջ",
+    "selectionDuration": "Ընտրված հատվածի տևողությունը",
+    "previewSelection": "Նախադիտել ընտրվածը",
+    "audioTrack": {
+      "title": "Ձայնային ուղու կարգավորումներ",
+      "keep": "Պահպանել բնօրինակ ձայնը",
+      "mute": "Հեռացնել ձայնային ուղին (լռեցնել)",
+      "replace": "Փոխարինել ձայնային ուղին",
+      "pickReplacement": "Ընտրել աուդիոֆայլ",
+      "extractOnly": "Արդյունահանել միայն աուդիոն (M4A/AAC)"
+    },
+    "output": {
+      "title": "Արտահանման կարգավորումներ",
+      "fileName": "Ֆայլի անունը",
+      "format": "Ձևաչափը",
+      "saveToLibrary": "Արտահանել և պահել մեդիադարանում",
+      "exportAndShare": "Արտահանել և կիսվել",
+      "processing": "Մեդիաֆայլը մշակվում է...",
+      "exportSuccess": "Արտահանումն ավարտված է, ֆայլը պահված է մեդիադարանում։"
+    }
+  },
+  "metadata": {
+    "title": "Խմբագրել Tags և շապիկը",
+    "fileName": "Ֆայլի անունը",
+    "mediaTitle": "Վերնագիր",
+    "artist": "Կատարող",
+    "album": "Ալբոմ",
+    "albumArtist": "Ալբոմի կատարող",
+    "year": "Տարեթիվ",
+    "trackNumber": "Ստեղծագործության համարը",
+    "genre": "Ժանր",
+    "comment": "Մեկնաբանություն / Նկարագրություն",
+    "coverArt": {
+      "title": "Շապիկի նկար (Album Art)",
+      "pickGallery": "Պատկերասրահից",
+      "takePhoto": "Տեսախցիկ",
+      "remove": "Հեռացնել շապիկը",
+      "videoUnsupported": "Շապիկի ավելացումը հասանելի է միայն աուդիոֆայլերի համար։"
+    },
+    "writeSuccess": "Մետատվյալները հաջողությամբ գրվեցին ֆայլի մեջ։",
+    "writeError": "Մետատվյալները չհաջողվեց պահել։"
+  },
+  "settings": {
+    "title": "Կարգավորումներ",
+    "sections": {
+      "appearance": "Տեսք և թեմաների ստուդիա",
+      "language": "Լեզու",
+      "proVersion": "Լրիվ տարբերակ և արտոնագրի կարգավիճակ",
+      "legal": "Իրավական տեղեկատվություն և Open Source",
+      "about": "Հավելվածի մասին"
+    },
+    "theme": {
+      "openEditor": "Բացել թեմաների խմբագրիչը",
+      "presets": "Ձևանմուշներ",
+      "presetDark": "Մուգ",
+      "presetLight": "Բաց",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Հարմարեցված",
+      "colors": "Գույներ (Hex / HSL)",
+      "hue": "Գունային երանգ (H)",
+      "saturation": "Հագեցվածություն (S)",
+      "lightness": "Պայծառություն (L)",
+      "borderRadius": "Անկյան շառավիղ",
+      "fontScale": "Տեքստի մասշտաբ",
+      "exportJson": "Արտահանել թեմայի JSON-ը",
+      "importJson": "Ներմուծել Theme-JSON",
+      "importPlaceholder": "Տեղադրեք Theme-JSON-ն այստեղ...",
+      "importSuccess": "Թեման հաջողությամբ ներմուծվեց:",
+      "importError": "Անվավեր Theme-JSON:",
+      "tokens": {
+        "background": "Ֆոն",
+        "surface": "Մակերես",
+        "surfaceElevated": "Բարձրացված մակերես",
+        "text": "Հիմնական տեքստ",
+        "textMuted": "Երկրորդական տեքստ",
+        "primary": "Հիմնական գույն",
+        "accent": "Շեշտադրման գույն",
+        "border": "Շրջագիծ"
+      }
+    },
+    "language": {
+      "system": "Համակարգի լեզու",
+      "de": "Գերմաներեն",
+      "en": "Անգլերեն"
+    },
+    "pro": {
+      "unlockedTitle": "Ամբողջական տարբերակն ակտիվ է",
+      "unlockedSubtitle": "Խմբագրման, արտահանման և Tags-ի բոլոր գործառույթները մշտապես ապակողպված են:",
+      "trialTitle": "Փորձաշրջանն ակտիվ է",
+      "trialDaysLeft_one": "Մնացել է {{count}} օր",
+      "trialDaysLeft_other": "Մնացել է {{count}} օր",
+      "trialQuota": "Խմբագրումներ՝ {{editsUsed}}/{{editsLimit}} · Արտահանումներ՝ {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Փորձաշրջանն ավարտվել է",
+      "unlockButton": "Ապակողպել ամբողջական տարբերակը",
+      "restoreButton": "Վերականգնել գնումը",
+      "devBypassEnabled": "Ծրագրավորողի ռեժիմն ակտիվ է (լիարժեք հասանելիություն)",
+      "devBypassDisabled": "Ծրագրավորողի ռեժիմն անջատված է"
+    },
+    "legal": {
+      "privacyPolicy": "Գաղտնիության քաղաքականություն",
+      "imprint": "Իրավական տեղեկատվություն",
+      "openSourceLicenses": "Open-Source լիցենզիաներ",
+      "licensesSubtitle": "Օգտագործվող JavaScript և Android գրադարաններ",
+      "localOnlyNote": "100% տեղային. օգտագործման որևէ տվյալ, մեդիա կամ մետատվյալ չի ուղարկվում սերվերներ:"
+    },
+    "versionLabel": "Տարբերակ {{version}}"
+  }
+}

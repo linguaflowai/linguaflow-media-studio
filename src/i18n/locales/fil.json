@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline Player, Trimmer at Tag-Editor"
+  },
+  "common": {
+    "cancel": "Kanselahin",
+    "save": "I-save",
+    "delete": "Burahin",
+    "edit": "I-edit",
+    "share": "I-share",
+    "close": "Isara",
+    "reset": "I-reset",
+    "apply": "Ilapat",
+    "export": "I-export",
+    "import": "I-import",
+    "search": "Maghanap",
+    "ok": "OK",
+    "error": "Error",
+    "success": "Matagumpay",
+    "loading": "Naglo-load...",
+    "unknown": "Hindi kilala",
+    "untitled": "Walang pamagat"
+  },
+  "tabs": {
+    "library": "Library",
+    "editor": "Editor",
+    "settings": "Mga setting"
+  },
+  "library": {
+    "title": "Library",
+    "importFiles": "Mag-import ng mga file",
+    "scanDevice": "I-scan ang device",
+    "searchPlaceholder": "Pamagat, artist, album, o pangalan ng file...",
+    "emptyTitle": "Wala pang media",
+    "emptySubtitle": "Mag-import ng mga lokal na audio o video file, o direktang mag-share ng media mula sa ibang app patungo rito.",
+    "filters": {
+      "all": "Lahat",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Mga paborito",
+      "playlists": "Mga playlist"
+    },
+    "viewMode": {
+      "list": "Listahan",
+      "grid": "Grid"
+    },
+    "actions": {
+      "playNow": "I-play ngayon",
+      "addToQueue": "Idagdag sa queue",
+      "addToPlaylist": "Idagdag sa playlist",
+      "editTags": "I-edit ang Tags at Cover",
+      "openInEditor": "Buksan sa Editor",
+      "toggleFavorite": "I-toggle ang paborito",
+      "removeFromLibrary": "Alisin sa library"
+    },
+    "playlists": {
+      "title": "Mga Playlist",
+      "create": "Bagong playlist",
+      "namePlaceholder": "Pangalan ng playlist",
+      "empty": "Walang mga playlist",
+      "itemsCount_one": "{{count}} track",
+      "itemsCount_other": "{{count}} na track"
+    },
+    "importSuccess_one": "Naidagdag ang {{count}} file sa library.",
+    "importSuccess_other": "Naidagdag ang {{count}} na file sa library.",
+    "sharedReceived": "Na-import ang ibinahaging media file."
+  },
+  "player": {
+    "nowPlaying": "Kasalukuyang pinatutugtog",
+    "queue": "Queue",
+    "clearQueue": "I-clear ang queue",
+    "speed": "Bilis",
+    "repeatOff": "Naka-off ang repeat",
+    "repeatAll": "I-repeat lahat",
+    "repeatOne": "I-repeat ang track",
+    "shuffleOn": "Naka-on ang shuffle",
+    "shuffleOff": "Naka-off ang shuffle",
+    "pipMode": "PiP",
+    "fullscreen": "Full screen",
+    "noMediaSelected": "Walang napiling media"
+  },
+  "editor": {
+    "title": "Audio at Video Editor",
+    "selectMedia": "Pumili ng media mula sa library",
+    "noMediaHint": "Pumili ng audio o video file para i-trim o i-edit ang audio track.",
+    "trimRange": "Saklaw ng pag-trim",
+    "startPoint": "Simula",
+    "endPoint": "Dulo",
+    "selectionDuration": "Tagal ng pinili",
+    "previewSelection": "I-preview ang pinili",
+    "audioTrack": {
+      "title": "Mga opsyon sa audio track",
+      "keep": "Panatilihin ang orihinal na tunog",
+      "mute": "Alisin ang audio track (I-mute)",
+      "replace": "Palitan ang audio track",
+      "pickReplacement": "Pumili ng audio file",
+      "extractOnly": "I-extract lamang ang audio (M4A/AAC)"
+    },
+    "output": {
+      "title": "Mga setting ng pag-export",
+      "fileName": "Pangalan ng output file",
+      "format": "Format ng output",
+      "saveToLibrary": "I-export at i-save sa library",
+      "exportAndShare": "I-export at ibahagi",
+      "processing": "Pinoproseso ang media file...",
+      "exportSuccess": "Tapos na ang pag-export at nai-save na sa library."
+    }
+  },
+  "metadata": {
+    "title": "I-edit ang Tags at Cover",
+    "fileName": "Pangalan ng file",
+    "mediaTitle": "Pamagat",
+    "artist": "Artist / Mang-aawit",
+    "album": "Album",
+    "albumArtist": "Artist ng Album",
+    "year": "Taon",
+    "trackNumber": "Numero ng track",
+    "genre": "Genre",
+    "comment": "Komento / Paglalarawan",
+    "coverArt": {
+      "title": "Cover Art",
+      "pickGallery": "Mula sa gallery",
+      "takePhoto": "Kamera",
+      "remove": "Alisin ang cover",
+      "videoUnsupported": "Ang pag-embed ng cover ay para sa mga audio file lamang."
+    },
+    "writeSuccess": "Direktang naisulat ang metadata sa file.",
+    "writeError": "Hindi na-save ang metadata."
+  },
+  "settings": {
+    "title": "Mga setting",
+    "sections": {
+      "appearance": "Hitsura at Theme Studio",
+      "language": "Wika",
+      "proVersion": "Buong bersyon at status ng lisensya",
+      "legal": "Legal at Open Source",
+      "about": "Tungkol sa app"
+    },
+    "theme": {
+      "openEditor": "Buksan ang live theme editor",
+      "presets": "Mga template",
+      "presetDark": "Madilim",
+      "presetLight": "Maliwanag",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Custom",
+      "colors": "Mga kulay (Hex / HSL)",
+      "hue": "Kulay (Hue / H)",
+      "saturation": "Saturasyon (S)",
+      "lightness": "Liwanag (L)",
+      "borderRadius": "Radius ng kanto",
+      "fontScale": "Laki ng teksto",
+      "exportJson": "I-export ang Theme JSON",
+      "importJson": "Mag-import ng Theme-JSON",
+      "importPlaceholder": "I-paste ang Theme-JSON dito...",
+      "importSuccess": "Matagumpay na na-import ang tema.",
+      "importError": "Hindi wastong Theme-JSON.",
+      "tokens": {
+        "background": "Background",
+        "surface": "Surface",
+        "surfaceElevated": "Elevated surface",
+        "text": "Pangunahing teksto",
+        "textMuted": "Sekundaryang teksto",
+        "primary": "Pangunahing kulay",
+        "accent": "Kulay ng accent",
+        "border": "Border"
+      }
+    },
+    "language": {
+      "system": "Wika ng system",
+      "de": "Aleman",
+      "en": "Ingles"
+    },
+    "pro": {
+      "unlockedTitle": "Aktibo ang buong bersyon",
+      "unlockedSubtitle": "Ang lahat ng feature sa pag-edit, pag-export, at Tags ay permanenteng naka-unlock.",
+      "trialTitle": "Aktibo ang trial",
+      "trialDaysLeft_one": "{{count}} araw na lang ang natitira",
+      "trialDaysLeft_other": "{{count}} araw na lang ang natitira",
+      "trialQuota": "Mga edit: {{editsUsed}}/{{editsLimit}} · Mga export: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Nag-expire na ang trial",
+      "unlockButton": "I-unlock ang buong bersyon",
+      "restoreButton": "I-restore ang binili",
+      "devBypassEnabled": "Aktibo ang developer mode (Full access)",
+      "devBypassDisabled": "Hindi aktibo ang developer mode"
+    },
+    "legal": {
+      "privacyPolicy": "Patakaran sa Pagkapribado",
+      "imprint": "Imprenta",
+      "openSourceLicenses": "Mga lisensya ng Open-Source",
+      "licensesSubtitle": "Mga ginamit na library ng JavaScript at Android",
+      "localOnlyNote": "100% lokal: Walang data ng paggamit, media, o metadata ang ipinapadala sa mga server."
+    },
+    "versionLabel": "Bersyon {{version}}"
+  }
+}

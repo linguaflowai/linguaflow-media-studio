@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "오프라인 플레이어, 트리머 및 태그 편집기"
+  },
+  "common": {
+    "cancel": "취소",
+    "save": "저장",
+    "delete": "삭제",
+    "edit": "편집",
+    "share": "공유",
+    "close": "닫기",
+    "reset": "초기화",
+    "apply": "적용",
+    "export": "내보내기",
+    "import": "가져오기",
+    "search": "검색",
+    "ok": "확인",
+    "error": "오류",
+    "success": "성공",
+    "loading": "불러오는 중...",
+    "unknown": "알 수 없음",
+    "untitled": "제목 없음"
+  },
+  "tabs": {
+    "library": "보관함",
+    "editor": "편집기",
+    "settings": "설정"
+  },
+  "library": {
+    "title": "보관함",
+    "importFiles": "파일 가져오기",
+    "scanDevice": "기기 검색",
+    "searchPlaceholder": "제목, 아티스트, 앨범 또는 파일 이름...",
+    "emptyTitle": "미디어 파일이 없습니다",
+    "emptySubtitle": "로컬 오디오 또는 비디오 파일을 가져오거나 다른 앱에서 미디어를 바로 공유하세요.",
+    "filters": {
+      "all": "전체",
+      "audio": "오디오",
+      "video": "비디오",
+      "favorites": "즐겨찾기",
+      "playlists": "재생목록"
+    },
+    "viewMode": {
+      "list": "목록 보기",
+      "grid": "격자 보기"
+    },
+    "actions": {
+      "playNow": "지금 재생",
+      "addToQueue": "대기열에 추가",
+      "addToPlaylist": "재생목록에 추가",
+      "editTags": "태그 및 커버 편집",
+      "openInEditor": "편집기에서 열기",
+      "toggleFavorite": "즐겨찾기 설정/해제",
+      "removeFromLibrary": "보관함에서 제거"
+    },
+    "playlists": {
+      "title": "재생목록",
+      "create": "새 재생목록",
+      "namePlaceholder": "재생목록 이름",
+      "empty": "재생목록이 없습니다",
+      "itemsCount_one": "트랙 {{count}}개",
+      "itemsCount_other": "트랙 {{count}}개"
+    },
+    "importSuccess_one": "파일 {{count}}개가 보관함에 추가되었습니다.",
+    "importSuccess_other": "파일 {{count}}개가 보관함에 추가되었습니다.",
+    "sharedReceived": "공유된 미디어 파일이 가져와졌습니다."
+  },
+  "player": {
+    "nowPlaying": "재생 중",
+    "queue": "재생 대기열",
+    "clearQueue": "재생 대기열 비우기",
+    "speed": "속도",
+    "repeatOff": "반복 끄기",
+    "repeatAll": "전체 반복",
+    "repeatOne": "트랙 반복",
+    "shuffleOn": "셔플 켜기",
+    "shuffleOff": "셔플 끄기",
+    "pipMode": "PiP",
+    "fullscreen": "전체 화면",
+    "noMediaSelected": "선택된 미디어 없음"
+  },
+  "editor": {
+    "title": "오디오 및 비디오 편집기",
+    "selectMedia": "보관함에서 미디어 선택",
+    "noMediaHint": "편집할 오디오 또는 비디오 파일을 선택하여 자르거나 트랙을 수정하세요.",
+    "trimRange": "자르기 범위",
+    "startPoint": "시작",
+    "endPoint": "끝",
+    "selectionDuration": "선택 길이",
+    "previewSelection": "선택 구간 미리듣기",
+    "audioTrack": {
+      "title": "트랙 옵션",
+      "keep": "원본 트랙 유지",
+      "mute": "트랙 제거 (음소거)",
+      "replace": "트랙 교체",
+      "pickReplacement": "오디오 파일 선택",
+      "extractOnly": "오디오만 추출 (M4A/AAC)"
+    },
+    "output": {
+      "title": "내보내기 설정",
+      "fileName": "파일 이름",
+      "format": "파일 형식",
+      "saveToLibrary": "내보내기 및 라이브러리에 저장",
+      "exportAndShare": "내보내기 및 공유",
+      "processing": "미디어 파일 처리 중...",
+      "exportSuccess": "내보내기가 완료되었으며 라이브러리에 저장되었습니다."
+    }
+  },
+  "metadata": {
+    "title": "Tags 및 커버 편집",
+    "fileName": "파일 이름",
+    "mediaTitle": "제목",
+    "artist": "아티스트",
+    "album": "앨범",
+    "albumArtist": "앨범 아티스트",
+    "year": "연도",
+    "trackNumber": "트랙 번호",
+    "genre": "장르",
+    "comment": "코멘트 / 설명",
+    "coverArt": {
+      "title": "커버 이미지 (Album Art)",
+      "pickGallery": "갤러리에서 선택",
+      "takePhoto": "카메라",
+      "remove": "커버 제거",
+      "videoUnsupported": "커버 삽입은 오디오 파일에서만 가능합니다."
+    },
+    "writeSuccess": "메타데이터가 파일에 직접 기록되었습니다.",
+    "writeError": "메타데이터를 저장할 수 없습니다."
+  },
+  "settings": {
+    "title": "설정",
+    "sections": {
+      "appearance": "외관 및 테마 스튜디오",
+      "language": "언어",
+      "proVersion": "프로 버전 및 라이선스 상태",
+      "legal": "법적 고지 및 오픈 소스",
+      "about": "앱 정보"
+    },
+    "theme": {
+      "openEditor": "라이브 테마 편집기 열기",
+      "presets": "프리셋",
+      "presetDark": "다크",
+      "presetLight": "라이트",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "사용자 정의",
+      "colors": "색상 (Hex / HSL)",
+      "hue": "색조 (H)",
+      "saturation": "채도 (S)",
+      "lightness": "명도 (L)",
+      "borderRadius": "모서리 반경",
+      "fontScale": "텍스트 크기 조절",
+      "exportJson": "테마 JSON 내보내기",
+      "importJson": "테마 JSON 가져오기",
+      "importPlaceholder": "여기에 테마 JSON을 붙여넣으세요...",
+      "importSuccess": "테마를 성공적으로 가져왔습니다.",
+      "importError": "유효하지 않은 테마 JSON입니다.",
+      "tokens": {
+        "background": "배경",
+        "surface": "표면",
+        "surfaceElevated": "강조된 표면",
+        "text": "본문 텍스트",
+        "textMuted": "보조 텍스트",
+        "primary": "기본 색상",
+        "accent": "강조 색상",
+        "border": "테두리"
+      }
+    },
+    "language": {
+      "system": "시스템 언어",
+      "de": "독일어",
+      "en": "영어"
+    },
+    "pro": {
+      "unlockedTitle": "정식 버전 활성화됨",
+      "unlockedSubtitle": "모든 편집, 내보내기 및 Tags 기능이 영구적으로 잠금 해제되었습니다.",
+      "trialTitle": "체험판 활성화됨",
+      "trialDaysLeft_one": "{{count}}일 남음",
+      "trialDaysLeft_other": "{{count}}일 남음",
+      "trialQuota": "편집: {{editsUsed}}/{{editsLimit}} · 내보내기: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "체험 기간 만료",
+      "unlockButton": "정식 버전 잠금 해제",
+      "restoreButton": "구매 내역 복원",
+      "devBypassEnabled": "개발자 모드 활성화됨 (전체 액세스)",
+      "devBypassDisabled": "개발자 모드 비활성화됨"
+    },
+    "legal": {
+      "privacyPolicy": "개인정보 처리방침",
+      "imprint": "법적 고지",
+      "openSourceLicenses": "오픈 소스 라이선스",
+      "licensesSubtitle": "사용된 JavaScript 및 Android 라이브러리",
+      "localOnlyNote": "100% 로컬: 사용 데이터, 미디어 또는 메타데이터가 서버로 전송되지 않습니다."
+    },
+    "versionLabel": "버전 {{version}}"
+  }
+}

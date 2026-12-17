@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Pemain Luar Talian, Pemotong & Editor Tag"
+  },
+  "common": {
+    "cancel": "Batal",
+    "save": "Simpan",
+    "delete": "Padam",
+    "edit": "Sunting",
+    "share": "Kongsi",
+    "close": "Tutup",
+    "reset": "Tetapkan Semula",
+    "apply": "Guna",
+    "export": "Eksport",
+    "import": "Import",
+    "search": "Cari",
+    "ok": "OK",
+    "error": "Ralat",
+    "success": "Berjaya",
+    "loading": "Sedang dimuatkan...",
+    "unknown": "Tidak diketahui",
+    "untitled": "Tanpa Tajuk"
+  },
+  "tabs": {
+    "library": "Pustaka",
+    "editor": "Editor",
+    "settings": "Tetapan"
+  },
+  "library": {
+    "title": "Pustaka",
+    "importFiles": "Import fail",
+    "scanDevice": "Imbas peranti",
+    "searchPlaceholder": "Tajuk, artis, album atau nama fail...",
+    "emptyTitle": "Tiada media lagi",
+    "emptySubtitle": "Import fail audio atau video tempatan atau kongsi media terus dari aplikasi lain ke sini.",
+    "filters": {
+      "all": "Semua",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Kegemaran",
+      "playlists": "Senarai Main"
+    },
+    "viewMode": {
+      "list": "Paparan Senarai",
+      "grid": "Paparan Grid"
+    },
+    "actions": {
+      "playNow": "Main sekarang",
+      "addToQueue": "Tambah ke baris gilir",
+      "addToPlaylist": "Tambah ke senarai main",
+      "editTags": "Sunting Tags & Cover",
+      "openInEditor": "Buka dalam editor",
+      "toggleFavorite": "Tukar kegemaran",
+      "removeFromLibrary": "Alih keluar daripada pustaka"
+    },
+    "playlists": {
+      "title": "Senarai main",
+      "create": "Senarai main baharu",
+      "namePlaceholder": "Nama senarai main",
+      "empty": "Tiada senarai main",
+      "itemsCount_one": "{{count}} trek",
+      "itemsCount_other": "{{count}} trek"
+    },
+    "importSuccess_one": "{{count}} fail ditambah ke pustaka.",
+    "importSuccess_other": "{{count}} fail ditambah ke pustaka.",
+    "sharedReceived": "Fail media yang dikongsi telah diimport."
+  },
+  "player": {
+    "nowPlaying": "Sedang dimainkan",
+    "queue": "Baris gilir",
+    "clearQueue": "Kosongkan baris gilir",
+    "speed": "Kelajuan",
+    "repeatOff": "Ulang dimatikan",
+    "repeatAll": "Ulang semua",
+    "repeatOne": "Ulang trek",
+    "shuffleOn": "Main rawak dihidupkan",
+    "shuffleOff": "Main rawak dimatikan",
+    "pipMode": "PiP",
+    "fullscreen": "Skrin penuh",
+    "noMediaSelected": "Tiada media dipilih"
+  },
+  "editor": {
+    "title": "Editor Audio & Video",
+    "selectMedia": "Pilih media daripada pustaka",
+    "noMediaHint": "Pilih fail audio atau video untuk memotong atau mengedit runut audio.",
+    "trimRange": "Julat potongan",
+    "startPoint": "Mula",
+    "endPoint": "Tamat",
+    "selectionDuration": "Tempoh pilihan",
+    "previewSelection": "Pratonton pilihan",
+    "audioTrack": {
+      "title": "Pilihan runut audio",
+      "keep": "Kekalkan audio asal",
+      "mute": "Alih keluar runut audio (Senyap)",
+      "replace": "Ganti runut audio",
+      "pickReplacement": "Pilih fail audio",
+      "extractOnly": "Ekstrak audio sahaja (M4A/AAC)"
+    },
+    "output": {
+      "title": "Tetapan eksport",
+      "fileName": "Nama fail sasaran",
+      "format": "Format sasaran",
+      "saveToLibrary": "Eksport & simpan ke pustaka",
+      "exportAndShare": "Eksport & kongsi",
+      "processing": "Memproses fail media...",
+      "exportSuccess": "Eksport selesai dan disimpan ke dalam pustaka."
+    }
+  },
+  "metadata": {
+    "title": "Edit Tags & Cover",
+    "fileName": "Nama fail",
+    "mediaTitle": "Tajuk",
+    "artist": "Artis",
+    "album": "Album",
+    "albumArtist": "Artis Album",
+    "year": "Tahun",
+    "trackNumber": "Nombor trek",
+    "genre": "Genre",
+    "comment": "Komen / Penerangan",
+    "coverArt": {
+      "title": "Gambar Cover (Album Art)",
+      "pickGallery": "Dari Galeri",
+      "takePhoto": "Kamera",
+      "remove": "Buang cover",
+      "videoUnsupported": "Penyertaan cover hanya tersedia untuk fail audio."
+    },
+    "writeSuccess": "Metadata telah berjaya ditulis ke dalam fail.",
+    "writeError": "Metadata gagal disimpan."
+  },
+  "settings": {
+    "title": "Tetapan",
+    "sections": {
+      "appearance": "Paparan & Studio Tema",
+      "language": "Bahasa",
+      "proVersion": "Versi Penuh & Status Lesen",
+      "legal": "Perundangan & Sumber Terbuka",
+      "about": "Tentang Aplikasi"
+    },
+    "theme": {
+      "openEditor": "Buka editor tema langsung",
+      "presets": "Pratetap",
+      "presetDark": "Gelap",
+      "presetLight": "Cerah",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Tersuai",
+      "colors": "Warna (Hex / HSL)",
+      "hue": "Rona (H)",
+      "saturation": "Ketepuan (S)",
+      "lightness": "Kecerahan (L)",
+      "borderRadius": "Jejari bucu",
+      "fontScale": "Skala teks",
+      "exportJson": "Eksport JSON Tema",
+      "importJson": "Import JSON tema",
+      "importPlaceholder": "Tampal JSON tema di sini...",
+      "importSuccess": "Tema berjaya diimport.",
+      "importError": "JSON tema tidak sah.",
+      "tokens": {
+        "background": "Latar belakang",
+        "surface": "Permukaan",
+        "surfaceElevated": "Permukaan ditinggikan",
+        "text": "Teks utama",
+        "textMuted": "Teks sekunder",
+        "primary": "Warna utama",
+        "accent": "Warna aksen",
+        "border": "Garis sempadan"
+      }
+    },
+    "language": {
+      "system": "Bahasa sistem",
+      "de": "Jerman",
+      "en": "Inggeris"
+    },
+    "pro": {
+      "unlockedTitle": "Versi penuh aktif",
+      "unlockedSubtitle": "Semua ciri suntingan, eksport dan Tags telah dibuka kunci secara kekal.",
+      "trialTitle": "Tempoh percubaan aktif",
+      "trialDaysLeft_one": "{{count}} hari lagi",
+      "trialDaysLeft_other": "{{count}} hari lagi",
+      "trialQuota": "Suntingan: {{editsUsed}}/{{editsLimit}} · Eksport: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Tempoh percubaan tamat",
+      "unlockButton": "Buka kunci versi penuh",
+      "restoreButton": "Pulihkan pembelian",
+      "devBypassEnabled": "Mod pembangun aktif (Akses penuh)",
+      "devBypassDisabled": "Mod pembangun dinyahaktifkan"
+    },
+    "legal": {
+      "privacyPolicy": "Dasar Privasi",
+      "imprint": "Imprint",
+      "openSourceLicenses": "Lesen Sumber Terbuka",
+      "licensesSubtitle": "Pustaka JavaScript & Android yang digunakan",
+      "localOnlyNote": "100% setempat: Tiada data penggunaan, media atau metadata dihantar ke pelayan."
+    },
+    "versionLabel": "Versi {{version}}"
+  }
+}

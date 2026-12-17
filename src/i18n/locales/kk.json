@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Офлайн-плеер, кескіш және тег редакторы"
+  },
+  "common": {
+    "cancel": "Болдырмау",
+    "save": "Сақтау",
+    "delete": "Жою",
+    "edit": "Өңдеу",
+    "share": "Бөлісу",
+    "close": "Жабу",
+    "reset": "Қалпына келтіру",
+    "apply": "Қолдану",
+    "export": "Экспорттау",
+    "import": "Импорттау",
+    "search": "Іздеу",
+    "ok": "OK",
+    "error": "Қате",
+    "success": "Сәтті орындалды",
+    "loading": "Жүктелуде...",
+    "unknown": "Белгісіз",
+    "untitled": "Атаусыз"
+  },
+  "tabs": {
+    "library": "Медиатека",
+    "editor": "Редактор",
+    "settings": "Параметрлер"
+  },
+  "library": {
+    "title": "Медиатека",
+    "importFiles": "Файлдарды импорттау",
+    "scanDevice": "Құрылғыны сканерлеу",
+    "searchPlaceholder": "Тақырып, орындаушы, альбом немесе файл аты...",
+    "emptyTitle": "Әзірге медиафайлдар жоқ",
+    "emptySubtitle": "Жергілікті аудио немесе видеофайлдарды импорттаңыз немесе басқа қолданбадан тікелей осында бөлісіңіз.",
+    "filters": {
+      "all": "Барлығы",
+      "audio": "Аудио",
+      "video": "Видео",
+      "favorites": "Таңдаулылар",
+      "playlists": "Плейлистер"
+    },
+    "viewMode": {
+      "list": "Тізім көрінісі",
+      "grid": "Тор көрінісі"
+    },
+    "actions": {
+      "playNow": "Қазір ойнату",
+      "addToQueue": "Кезекке қосу",
+      "addToPlaylist": "Плейлистке қосу",
+      "editTags": "Tags & Cover өңдеу",
+      "openInEditor": "Редакторда ашу",
+      "toggleFavorite": "Таңдаулыларға қосу/алып тастау",
+      "removeFromLibrary": "Медиатекадан жою"
+    },
+    "playlists": {
+      "title": "Плейлистер",
+      "create": "Жаңа плейлист",
+      "namePlaceholder": "Плейлист атауы",
+      "empty": "Плейлистер жоқ",
+      "itemsCount_one": "{{count}} трек",
+      "itemsCount_other": "{{count}} трек"
+    },
+    "importSuccess_one": "Медиатекаға {{count}} файл қосылды.",
+    "importSuccess_other": "Медиатекаға {{count}} файл қосылды.",
+    "sharedReceived": "Бөлісілген медиафайл импортталды."
+  },
+  "player": {
+    "nowPlaying": "Қазір ойнатылуда",
+    "queue": "Кезек",
+    "clearQueue": "Кезек тізімін тазарту",
+    "speed": "Жылдамдық",
+    "repeatOff": "Қайталау өшірулі",
+    "repeatAll": "Барлығын қайталау",
+    "repeatOne": "Тректі қайталау",
+    "shuffleOn": "Кездейсоқ ойнату қосулы",
+    "shuffleOff": "Кездейсоқ ойнату өшірулі",
+    "pipMode": "PiP",
+    "fullscreen": "Толық экран",
+    "noMediaSelected": "Медиа таңдалмады"
+  },
+  "editor": {
+    "title": "Аудио және видео редакторы",
+    "selectMedia": "Медиатекадан таңдау",
+    "noMediaHint": "Қырқу немесе дыбыс жолын өңдеу үшін аудио немесе видео файлды таңдаңыз.",
+    "trimRange": "Қырқу ауқымы",
+    "startPoint": "Басы",
+    "endPoint": "Соңы",
+    "selectionDuration": "Таңдау ұзақтығы",
+    "previewSelection": "Таңдалғанды тыңдау",
+    "audioTrack": {
+      "title": "Дыбыс жолының параметрлері",
+      "keep": "Бастапқы дыбысты сақтау",
+      "mute": "Дыбыс жолын алып тастау (Үнсіз)",
+      "replace": "Дыбыс жолын ауыстыру",
+      "pickReplacement": "Аудиофайлды таңдау",
+      "extractOnly": "Тек аудионы шығарып алу (M4A/AAC)"
+    },
+    "output": {
+      "title": "Экспорт параметрлері",
+      "fileName": "Файл атауы",
+      "format": "Формат",
+      "saveToLibrary": "Экспорттау және медиатекаға сақтау",
+      "exportAndShare": "Экспорттау және бөлісу",
+      "processing": "Медиафайл өңделуде...",
+      "exportSuccess": "Экспорт аяқталды және медиатекаға сақталды."
+    }
+  },
+  "metadata": {
+    "title": "Tags және мұқабаны өңдеу",
+    "fileName": "Файл атауы",
+    "mediaTitle": "Атауы",
+    "artist": "Орындаушы",
+    "album": "Альбом",
+    "albumArtist": "Альбом орындаушысы",
+    "year": "Жыл",
+    "trackNumber": "Трек нөмірі",
+    "genre": "Жанр",
+    "comment": "Пікір / Сипаттама",
+    "coverArt": {
+      "title": "Мұқаба суреті (Album Art)",
+      "pickGallery": "Галереядан таңдау",
+      "takePhoto": "Камера",
+      "remove": "Мұқабаны жою",
+      "videoUnsupported": "Мұқабаны енгізу тек аудиофайлдар үшін қолжетімді."
+    },
+    "writeSuccess": "Метадеректер файлға сәтті жазылды.",
+    "writeError": "Метадеректерді сақтау мүмкін болмады."
+  },
+  "settings": {
+    "title": "Параметрлер",
+    "sections": {
+      "appearance": "Сыртқы түрі және тақырып студиясы",
+      "language": "Тіл",
+      "proVersion": "Толық нұсқа және лицензия күйі",
+      "legal": "Құқықтық ақпарат және Open Source",
+      "about": "Қолданба туралы"
+    },
+    "theme": {
+      "openEditor": "Тақырып редакторын ашу",
+      "presets": "Үлгілер",
+      "presetDark": "Қараңғы",
+      "presetLight": "Ашық",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Арнайы",
+      "colors": "Түстер (Hex / HSL)",
+      "hue": "Түс реңкі (H)",
+      "saturation": "Қанықтық (S)",
+      "lightness": "Жарықтық (L)",
+      "borderRadius": "Бұрыш радиусы",
+      "fontScale": "Мәтін масштабы",
+      "exportJson": "Theme-JSON экспорттау",
+      "importJson": "Theme-JSON импорттау",
+      "importPlaceholder": "Theme-JSON осында енгізіңіз...",
+      "importSuccess": "Theme сәтті импортталды.",
+      "importError": "Жарамсыз Theme-JSON.",
+      "tokens": {
+        "background": "Фон",
+        "surface": "Беткі қабат",
+        "surfaceElevated": "Көтеріңкі қабат",
+        "text": "Негізгі мәтін",
+        "textMuted": "Қосымша мәтін",
+        "primary": "Негізгі түс",
+        "accent": "Акцент түсі",
+        "border": "Жиек сызығы"
+      }
+    },
+    "language": {
+      "system": "Жүйе тілі",
+      "de": "Неміс тілі",
+      "en": "Ағылшын тілі"
+    },
+    "pro": {
+      "unlockedTitle": "Толық нұсқа белсенді",
+      "unlockedSubtitle": "Барлық кесу, экспорттау және Tags функциялары тұрақты түрде ашылған.",
+      "trialTitle": "Сынақ кезеңі белсенді",
+      "trialDaysLeft_one": "{{count}} күн қалды",
+      "trialDaysLeft_other": "{{count}} күн қалды",
+      "trialQuota": "Өңдеулер: {{editsUsed}}/{{editsLimit}} · Экспорттар: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Сынақ кезеңі аяқталды",
+      "unlockButton": "Толық нұсқаны ашу",
+      "restoreButton": "Сатып алуды қалпына келтіру",
+      "devBypassEnabled": "Әзірлеуші режимі белсенді (толық қолжетімділік)",
+      "devBypassDisabled": "Әзірлеуші режимі өшірілген"
+    },
+    "legal": {
+      "privacyPolicy": "Құпиялылық саясаты",
+      "imprint": "Баспа деректері",
+      "openSourceLicenses": "Ашық бастапқы код лицензиялары",
+      "licensesSubtitle": "Пайдаланылған JavaScript және Android кітапханалары",
+      "localOnlyNote": "100% жергілікті: Серверге ешқандай пайдалану деректері, медиа немесе метадеректер жіберілмейді."
+    },
+    "versionLabel": "{{version}} нұсқасы"
+  }
+}

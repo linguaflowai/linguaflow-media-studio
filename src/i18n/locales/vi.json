@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Trình phát ngoại tuyến, cắt & chỉnh sửa Tags"
+  },
+  "common": {
+    "cancel": "Hủy",
+    "save": "Lưu",
+    "delete": "Xóa",
+    "edit": "Chỉnh sửa",
+    "share": "Chia sẻ",
+    "close": "Đóng",
+    "reset": "Đặt lại",
+    "apply": "Áp dụng",
+    "export": "Xuất",
+    "import": "Nhập",
+    "search": "Tìm kiếm",
+    "ok": "OK",
+    "error": "Lỗi",
+    "success": "Thành công",
+    "loading": "Đang tải...",
+    "unknown": "Không xác định",
+    "untitled": "Không có tiêu đề"
+  },
+  "tabs": {
+    "library": "Thư viện",
+    "editor": "Trình chỉnh sửa",
+    "settings": "Cài đặt"
+  },
+  "library": {
+    "title": "Thư viện",
+    "importFiles": "Nhập tệp",
+    "scanDevice": "Quét thiết bị",
+    "searchPlaceholder": "Tiêu đề, nghệ sĩ, album hoặc tên tệp...",
+    "emptyTitle": "Chưa có phương tiện nào",
+    "emptySubtitle": "Nhập các tệp âm thanh hoặc video cục bộ hoặc chia sẻ phương tiện trực tiếp từ ứng dụng khác vào đây.",
+    "filters": {
+      "all": "Tất cả",
+      "audio": "Âm thanh",
+      "video": "Video",
+      "favorites": "Yêu thích",
+      "playlists": "Danh sách phát"
+    },
+    "viewMode": {
+      "list": "Chế độ xem danh sách",
+      "grid": "Chế độ xem lưới"
+    },
+    "actions": {
+      "playNow": "Phát ngay",
+      "addToQueue": "Thêm vào hàng đợi",
+      "addToPlaylist": "Thêm vào danh sách phát",
+      "editTags": "Chỉnh sửa Tags & ảnh bìa",
+      "openInEditor": "Mở trong trình chỉnh sửa",
+      "toggleFavorite": "Thêm/Xóa yêu thích",
+      "removeFromLibrary": "Xóa khỏi thư viện"
+    },
+    "playlists": {
+      "title": "Danh sách phát",
+      "create": "Danh sách phát mới",
+      "namePlaceholder": "Tên danh sách phát",
+      "empty": "Không có danh sách phát nào",
+      "itemsCount_one": "{{count}} bài",
+      "itemsCount_other": "{{count}} bài"
+    },
+    "importSuccess_one": "Đã thêm {{count}} tệp vào thư viện.",
+    "importSuccess_other": "Đã thêm {{count}} tệp vào thư viện.",
+    "sharedReceived": "Đã nhập tệp phương tiện được chia sẻ."
+  },
+  "player": {
+    "nowPlaying": "Đang phát",
+    "queue": "Hàng đợi",
+    "clearQueue": "Xóa hàng đợi",
+    "speed": "Tốc độ",
+    "repeatOff": "Tắt lặp lại",
+    "repeatAll": "Lặp lại tất cả",
+    "repeatOne": "Lặp lại một bài",
+    "shuffleOn": "Bật phát ngẫu nhiên",
+    "shuffleOff": "Tắt phát ngẫu nhiên",
+    "pipMode": "PiP",
+    "fullscreen": "Toàn màn hình",
+    "noMediaSelected": "Chưa chọn phương tiện nào"
+  },
+  "editor": {
+    "title": "Trình chỉnh sửa âm thanh & video",
+    "selectMedia": "Chọn phương tiện từ thư viện",
+    "noMediaHint": "Chọn một tệp âm thanh hoặc video để cắt hoặc chỉnh sửa bản âm thanh.",
+    "trimRange": "Khoảng cắt",
+    "startPoint": "Bắt đầu",
+    "endPoint": "Kết thúc",
+    "selectionDuration": "Thời lượng chọn",
+    "previewSelection": "Xem trước lựa chọn",
+    "audioTrack": {
+      "title": "Tùy chọn âm thanh",
+      "keep": "Giữ âm thanh gốc",
+      "mute": "Xóa âm thanh (Tắt tiếng)",
+      "replace": "Thay thế âm thanh",
+      "pickReplacement": "Chọn tệp âm thanh",
+      "extractOnly": "Chỉ trích xuất âm thanh (M4A/AAC)"
+    },
+    "output": {
+      "title": "Cài đặt xuất",
+      "fileName": "Tên tệp đích",
+      "format": "Định dạng đích",
+      "saveToLibrary": "Xuất & lưu vào thư viện",
+      "exportAndShare": "Xuất & chia sẻ",
+      "processing": "Đang xử lý tệp phương tiện...",
+      "exportSuccess": "Đã xuất và lưu vào thư viện."
+    }
+  },
+  "metadata": {
+    "title": "Chỉnh sửa Tags & ảnh bìa",
+    "fileName": "Tên tệp",
+    "mediaTitle": "Tiêu đề",
+    "artist": "Nghệ sĩ",
+    "album": "Album",
+    "albumArtist": "Nghệ sĩ album",
+    "year": "Năm",
+    "trackNumber": "Số thứ tự bài",
+    "genre": "Thể loại",
+    "comment": "Bình luận / Mô tả",
+    "coverArt": {
+      "title": "Ảnh bìa (Album Art)",
+      "pickGallery": "Chọn từ thư viện",
+      "takePhoto": "Chụp ảnh",
+      "remove": "Xóa ảnh bìa",
+      "videoUnsupported": "Tính năng chèn ảnh bìa chỉ khả dụng cho tệp âm thanh."
+    },
+    "writeSuccess": "Đã ghi siêu dữ liệu trực tiếp vào tệp.",
+    "writeError": "Không thể lưu siêu dữ liệu."
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "sections": {
+      "appearance": "Giao diện & Studio chủ đề",
+      "language": "Ngôn ngữ",
+      "proVersion": "Phiên bản đầy đủ & Trạng thái giấy phép",
+      "legal": "Pháp lý & Mã nguồn mở",
+      "about": "Giới thiệu ứng dụng"
+    },
+    "theme": {
+      "openEditor": "Mở trình chỉnh sửa chủ đề trực tiếp",
+      "presets": "Mẫu có sẵn",
+      "presetDark": "Tối",
+      "presetLight": "Sáng",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Tùy chỉnh",
+      "colors": "Màu sắc (Hex / HSL)",
+      "hue": "Tông màu (H)",
+      "saturation": "Độ bão hòa (S)",
+      "lightness": "Độ sáng (L)",
+      "borderRadius": "Bán kính góc",
+      "fontScale": "Tỷ lệ văn bản",
+      "exportJson": "Xuất JSON chủ đề",
+      "importJson": "Nhập JSON giao diện",
+      "importPlaceholder": "Dán JSON giao diện vào đây...",
+      "importSuccess": "Đã nhập giao diện thành công.",
+      "importError": "JSON giao diện không hợp lệ.",
+      "tokens": {
+        "background": "Nền",
+        "surface": "Bề mặt",
+        "surfaceElevated": "Bề mặt nổi",
+        "text": "Văn bản chính",
+        "textMuted": "Văn bản phụ",
+        "primary": "Màu chính",
+        "accent": "Màu nhấn",
+        "border": "Đường viền"
+      }
+    },
+    "language": {
+      "system": "Ngôn ngữ hệ thống",
+      "de": "Tiếng Đức",
+      "en": "Tiếng Anh"
+    },
+    "pro": {
+      "unlockedTitle": "Phiên bản đầy đủ đã kích hoạt",
+      "unlockedSubtitle": "Tất cả tính năng chỉnh sửa, xuất và Tags đã được mở khóa vĩnh viễn.",
+      "trialTitle": "Đang trong thời gian dùng thử",
+      "trialDaysLeft_one": "Còn lại {{count}} ngày",
+      "trialDaysLeft_other": "Còn lại {{count}} ngày",
+      "trialQuota": "Chỉnh sửa: {{editsUsed}}/{{editsLimit}} · Xuất: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Đã hết thời gian dùng thử",
+      "unlockButton": "Mở khóa phiên bản đầy đủ",
+      "restoreButton": "Khôi phục giao dịch mua",
+      "devBypassEnabled": "Chế độ nhà phát triển đang bật (Toàn quyền truy cập)",
+      "devBypassDisabled": "Chế độ nhà phát triển đã tắt"
+    },
+    "legal": {
+      "privacyPolicy": "Chính sách quyền riêng tư",
+      "imprint": "Thông tin pháp lý",
+      "openSourceLicenses": "Giấy phép mã nguồn mở",
+      "licensesSubtitle": "Các thư viện JavaScript & Android được sử dụng",
+      "localOnlyNote": "100% cục bộ: Không có dữ liệu sử dụng, phương tiện hoặc siêu dữ liệu nào được gửi đến máy chủ."
+    },
+    "versionLabel": "Phiên bản {{version}}"
+  }
+}

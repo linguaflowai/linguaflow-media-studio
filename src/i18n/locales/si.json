@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline Player, Trimmer සහ Tag-Editor"
+  },
+  "common": {
+    "cancel": "අවලංගු කරන්න",
+    "save": "සුරකින්න",
+    "delete": "මකා දමන්න",
+    "edit": "සංස්කරණය කරන්න",
+    "share": "බෙදාගන්න",
+    "close": "වසන්න",
+    "reset": "යථා තත්ත්වයට පත් කරන්න",
+    "apply": "යොදන්න",
+    "export": "අපනයනය කරන්න",
+    "import": "ආනයනය කරන්න",
+    "search": "සොයන්න",
+    "ok": "හරි",
+    "error": "දෝෂයකි",
+    "success": "සාර්ථකයි",
+    "loading": "පූරණය වෙමින් පවතී...",
+    "unknown": "නොදන්නා",
+    "untitled": "ශීර්ෂයක් නොමැත"
+  },
+  "tabs": {
+    "library": "පුස්තකාලය",
+    "editor": "සංස්කාරකය",
+    "settings": "සැකසුම්"
+  },
+  "library": {
+    "title": "පුස්තකාලය",
+    "importFiles": "ගොනු ආනයනය කරන්න",
+    "scanDevice": "උපකරණය පරිලෝකනය කරන්න",
+    "searchPlaceholder": "ශීර්ෂය, කලාකරු, ඇල්බමය හෝ ගොනු නම...",
+    "emptyTitle": "තවම මාධ්‍ය ගොනු නොමැත",
+    "emptySubtitle": "දේශීය ශ්‍රව්‍ය හෝ දෘශ්‍ය ගොනු ආනයනය කරන්න හෝ වෙනත් යෙදුමකින් කෙලින්ම මෙහි මාධ්‍ය බෙදා ගන්න.",
+    "filters": {
+      "all": "සියල්ල",
+      "audio": "ශ්‍රව්‍ය",
+      "video": "දෘශ්‍ය",
+      "favorites": "ප්‍රියතම",
+      "playlists": "ධාවන ලැයිස්තු"
+    },
+    "viewMode": {
+      "list": "ලැයිස්තු දසුන",
+      "grid": "ජාල දසුන"
+    },
+    "actions": {
+      "playNow": "දැන් ධාවනය කරන්න",
+      "addToQueue": "පෝලිමට එක් කරන්න",
+      "addToPlaylist": "ධාවන ලැයිස්තුවට එක් කරන්න",
+      "editTags": "Tags සහ කවරය සංස්කරණය කරන්න",
+      "openInEditor": "සංස්කාරකයේ විවෘත කරන්න",
+      "toggleFavorite": "ප්‍රියතම ලෙස සලකුණු කරන්න",
+      "removeFromLibrary": "පුස්තකාලයෙන් ඉවත් කරන්න"
+    },
+    "playlists": {
+      "title": "ධාවන ලැයිස්තු",
+      "create": "නව ධාවන ලැයිස්තුවක්",
+      "namePlaceholder": "ධාවන ලැයිස්තුවේ නම",
+      "empty": "ධාවන ලැයිස්තු නොමැත",
+      "itemsCount_one": "අයිතම {{count}}යි",
+      "itemsCount_other": "අයිතම {{count}}යි"
+    },
+    "importSuccess_one": "ගොනුව {{count}}ක් පුස්තකාලයට එක් කරන ලදී.",
+    "importSuccess_other": "ගොනු {{count}}ක් පුස්තකාලයට එක් කරන ලදී.",
+    "sharedReceived": "බෙදාගත් මාධ්‍ය ගොනුව ආනයනය කරන ලදී."
+  },
+  "player": {
+    "nowPlaying": "දැන් වාදනය වෙමින් පවතී",
+    "queue": "පෝලිම",
+    "clearQueue": "පෝලිම හිස් කරන්න",
+    "speed": "වේගය",
+    "repeatOff": "පුනරාවර්තනය අක්‍රියයි",
+    "repeatAll": "සියල්ල පුනරාවර්තනය කරන්න",
+    "repeatOne": "තනි පථය පුනරාවර්තනය කරන්න",
+    "shuffleOn": "අහඹු වාදනය සක්‍රියයි",
+    "shuffleOff": "අහඹු වාදනය අක්‍රියයි",
+    "pipMode": "PiP",
+    "fullscreen": "පූර්ණ තිරය",
+    "noMediaSelected": "කිසිදු මාධ්‍යයක් තෝරා නැත"
+  },
+  "editor": {
+    "title": "ශ්‍රව්‍ය සහ දෘශ්‍ය සංස්කාරකය",
+    "selectMedia": "පුස්තකාලයෙන් මාධ්‍යයක් තෝරන්න",
+    "noMediaHint": "කැපීමට හෝ ශ්‍රව්‍ය පථය සංස්කරණය කිරීමට ශ්‍රව්‍ය හෝ දෘශ්‍ය ගොනුවක් තෝරන්න.",
+    "trimRange": "කැපුම් පරාසය",
+    "startPoint": "ආරම්භය",
+    "endPoint": "අවසානය",
+    "selectionDuration": "තෝරාගත් කාලය",
+    "previewSelection": "තේරීම පෙරදසුන් කරන්න",
+    "audioTrack": {
+      "title": "ශ්‍රව්‍ය පථ විකල්ප",
+      "keep": "මුල් ශ්‍රව්‍ය තබා ගන්න",
+      "mute": "ශ්‍රව්‍ය පථය ඉවත් කරන්න (නිහඬයි)",
+      "replace": "ශ්‍රව්‍ය පථය ප්‍රතිස්ථාපනය කරන්න",
+      "pickReplacement": "ශ්‍රව්‍ය ගොනුවක් තෝරන්න",
+      "extractOnly": "ශ්‍රව්‍ය පමණක් උපුටා ගන්න (M4A/AAC)"
+    },
+    "output": {
+      "title": "නිමැවුම් සැකසුම්",
+      "fileName": "ගොනු නාමය",
+      "format": "ආකෘතිය",
+      "saveToLibrary": "අපනයනය කර පුස්තකාලයට සුරකින්න",
+      "exportAndShare": "අපනයනය කර බෙදා ගන්න",
+      "processing": "මාධ්‍ය ගොනුව සකසමින් පවතී...",
+      "exportSuccess": "අපනයනය සාර්ථකයි සහ පුස්තකාලයට සුරකින ලදී."
+    }
+  },
+  "metadata": {
+    "title": "Tags සහ කවරය සංස්කරණය කරන්න",
+    "fileName": "ගොනු නාමය",
+    "mediaTitle": "මාතෘකාව",
+    "artist": "කලාකරු",
+    "album": "ඇල්බමය",
+    "albumArtist": "ඇල්බම කලාකරු",
+    "year": "වසර",
+    "trackNumber": "පථ අංකය",
+    "genre": "ප්‍රභේදය",
+    "comment": "අදහස් / විස්තරය",
+    "coverArt": {
+      "title": "කවරයේ පින්තූරය (Album Art)",
+      "pickGallery": "ගැලරියෙන් තෝරන්න",
+      "takePhoto": "කැමරාව",
+      "remove": "කවරය ඉවත් කරන්න",
+      "videoUnsupported": "කවරය ඇතුළත් කිරීම ශ්‍රව්‍ය ගොනු සඳහා පමණක් ලබා ගත හැක."
+    },
+    "writeSuccess": "පාර-දත්ත කෙළින්ම ගොනුවට ලියන ලදී.",
+    "writeError": "පාර-දත්ත සුරැකීමට නොහැකි විය."
+  },
+  "settings": {
+    "title": "සැකසුම්",
+    "sections": {
+      "appearance": "පෙනුම සහ තේමා ස්ටුඩියෝව",
+      "language": "භාෂාව",
+      "proVersion": "පූර්ණ සංස්කරණය සහ බලපත්‍ර තත්ත්වය",
+      "legal": "නීතිමය සහ Open Source",
+      "about": "යෙදුම ගැන"
+    },
+    "theme": {
+      "openEditor": "සජීවී තේමා සංස්කාරකය විවෘත කරන්න",
+      "presets": "පෙරසැකසුම්",
+      "presetDark": "අඳුරු",
+      "presetLight": "දීප්තිමත්",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "අභිරුචි",
+      "colors": "වර්ණ (Hex / HSL)",
+      "hue": "වර්ණ ಛායාව (H)",
+      "saturation": "සන්තෘප්තිය (S)",
+      "lightness": "දීප්තිය (L)",
+      "borderRadius": "කොන් වල අරය",
+      "fontScale": "අකුරු පරිමාණය",
+      "exportJson": "තේමා JSON අපනයනය කරන්න",
+      "importJson": "Theme-JSON ආනයනය කරන්න",
+      "importPlaceholder": "Theme-JSON මෙහි අලවන්න...",
+      "importSuccess": "Theme සාර්ථකව ආනයනය කරන ලදී.",
+      "importError": "වලංගු නොවන Theme-JSON එකකි.",
+      "tokens": {
+        "background": "පසුබිම",
+        "surface": "පෘෂ්ඨය",
+        "surfaceElevated": "උස් කළ පෘෂ්ඨය",
+        "text": "ප්‍රධාන පෙළ",
+        "textMuted": "ද්විතියික පෙළ",
+        "primary": "ප්‍රාථමික වර්ණය",
+        "accent": "අවධාරණ වර්ණය",
+        "border": "මායිම් රේඛාව"
+      }
+    },
+    "language": {
+      "system": "පද්ධති භාෂාව",
+      "de": "ජර්මානු",
+      "en": "ඉංග්‍රීසි"
+    },
+    "pro": {
+      "unlockedTitle": "සම්පූර්ණ අනුවාදය සක්‍රීයයි",
+      "unlockedSubtitle": "සියලුම සංස්කරණ, අපනයන සහ Tags විශේෂාංග ස්ථිරවම අගුළු හරින ලදී.",
+      "trialTitle": "අත්හදා බැලීමේ කාලය සක්‍රීයයි",
+      "trialDaysLeft_one": "තවත් දින {{count}}ක් ඉතිරිව ඇත",
+      "trialDaysLeft_other": "තවත් දින {{count}}ක් ඉතිරිව ඇත",
+      "trialQuota": "සංස්කරණ: {{editsUsed}}/{{editsLimit}} · අපනයන: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "අත්හදා බැලීමේ කාලය අවසන්",
+      "unlockButton": "සම්පූර්ණ අනුවාදය අගුළු හරින්න",
+      "restoreButton": "මිලදී ගැනීම ප්‍රතිසාධනය කරන්න",
+      "devBypassEnabled": "සංවර්ධක ප්‍රකාරය සක්‍රීයයි (සම්පූර්ණ ප්‍රවේශය)",
+      "devBypassDisabled": "සංවර්ධක ප්‍රකාරය අක්‍රීය කර ඇත"
+    },
+    "legal": {
+      "privacyPolicy": "රහස්‍යතා ප්‍රතිපත්තිය",
+      "imprint": "Impressum",
+      "openSourceLicenses": "විවෘත මූලාශ්‍ර බලපත්‍ර",
+      "licensesSubtitle": "භාවිතා කරන ලද JavaScript සහ Android පුස්තකාල",
+      "localOnlyNote": "100% දේශීයයි: කිසිදු භාවිත දත්තයක්, මාධ්‍යයක් හෝ පාරදත්ත සේවාදායක වෙත සම්ප්‍රේෂණය නොකෙරේ."
+    },
+    "versionLabel": "අනුවාදය {{version}}"
+  }
+}

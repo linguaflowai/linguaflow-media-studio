@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "កម្មវិធីចាក់ក្រៅបណ្ដាញ កាត់ត និងកែសម្រួល Tags"
+  },
+  "common": {
+    "cancel": "បោះបង់",
+    "save": "រក្សាទុក",
+    "delete": "លុប",
+    "edit": "កែសម្រួល",
+    "share": "ចែករំលែក",
+    "close": "បិទ",
+    "reset": "កំណត់ឡើងវិញ",
+    "apply": "អនុវត្ត",
+    "export": "នាំចេញ",
+    "import": "នាំចូល",
+    "search": "ស្វែងរក",
+    "ok": "យល់ព្រម",
+    "error": "កំហុស",
+    "success": "ជោគជ័យ",
+    "loading": "កំពុងផ្ទុក...",
+    "unknown": "មិនស្គាល់",
+    "untitled": "គ្មានចំណងជើង"
+  },
+  "tabs": {
+    "library": "បណ្ណាល័យ",
+    "editor": "កម្មវិធីកែសម្រួល",
+    "settings": "ការកំណត់"
+  },
+  "library": {
+    "title": "បណ្ណាល័យ",
+    "importFiles": "នាំចូលឯកសារ",
+    "scanDevice": "ស្កេនឧបករណ៍",
+    "searchPlaceholder": "ចំណងជើង សិល្បករ អាល់ប៊ុម ឬឈ្មោះឯកសារ...",
+    "emptyTitle": "មិនទាន់មានមេឌៀនៅឡើយទេ",
+    "emptySubtitle": "នាំចូលឯកសារអូឌីយ៉ូ ឬវីដេអូក្នុងឧបករណ៍ ឬចែករំលែកមេឌៀដោយផ្ទាល់ពីកម្មវិធីផ្សេងមកទីនេះ។",
+    "filters": {
+      "all": "ទាំងអស់",
+      "audio": "អូឌីយ៉ូ",
+      "video": "វីដេអូ",
+      "favorites": "សំណព្វ",
+      "playlists": "បញ្ជីចាក់"
+    },
+    "viewMode": {
+      "list": "ទិដ្ឋភាពបញ្ជី",
+      "grid": "ទិដ្ឋភាពក្រឡាចត្រង្គ"
+    },
+    "actions": {
+      "playNow": "ចាក់ឥឡូវនេះ",
+      "addToQueue": "បន្ថែមទៅជួររង់ចាំ",
+      "addToPlaylist": "បន្ថែមទៅបញ្ជីចាក់",
+      "editTags": "កែសម្រួល Tags និងរូបក្រប",
+      "openInEditor": "បើកក្នុងកម្មវិធីកែសម្រួល",
+      "toggleFavorite": "ប្តូរចំណូលចិត្ត",
+      "removeFromLibrary": "លុបចេញពីបណ្ណាល័យ"
+    },
+    "playlists": {
+      "title": "បញ្ជីចាក់",
+      "create": "បង្កើតបញ្ជីចាក់ថ្មី",
+      "namePlaceholder": "ឈ្មោះបញ្ជីចាក់",
+      "empty": "គ្មានបញ្ជីចាក់ទេ",
+      "itemsCount_one": "{{count}} បទ",
+      "itemsCount_other": "{{count}} បទ"
+    },
+    "importSuccess_one": "បានបន្ថែម {{count}} ឯកសារទៅក្នុងបណ្ណាល័យ។",
+    "importSuccess_other": "បានបន្ថែម {{count}} ឯកសារទៅក្នុងបណ្ណាល័យ។",
+    "sharedReceived": "ឯកសារមេឌៀដែលបានចែករំលែកត្រូវបាននាំចូល។"
+  },
+  "player": {
+    "nowPlaying": "កំពុងចាក់",
+    "queue": "បញ្ជីរង់ចាំ",
+    "clearQueue": "សម្អាតបញ្ជីរង់ចាំ",
+    "speed": "ល្បឿន",
+    "repeatOff": "បិទការចាក់សារថ្មី",
+    "repeatAll": "ចាក់សារថ្មីទាំងអស់",
+    "repeatOne": "ចាក់សារថ្មីបទនេះ",
+    "shuffleOn": "បើកការចាក់ចៃដន្យ",
+    "shuffleOff": "បិទការចាក់ចៃដន្យ",
+    "pipMode": "PiP",
+    "fullscreen": "ពេញអេក្រង់",
+    "noMediaSelected": "មិនបានជ្រើសរើសមេឌៀទេ"
+  },
+  "editor": {
+    "title": "កម្មវិធីកែសម្រួលអូឌីយ៉ូ និងវីដេអូ",
+    "selectMedia": "ជ្រើសរើសមេឌៀពីបណ្ណាល័យ",
+    "noMediaHint": "ជ្រើសរើសឯកសារអូឌីយ៉ូ ឬវីដេអូ ដើម្បីកាត់ ឬកែសម្រួលបទសំឡេង។",
+    "trimRange": "ចន្លោះពេលវេលាកាត់",
+    "startPoint": "ចាប់ផ្តើម",
+    "endPoint": "បញ្ចប់",
+    "selectionDuration": "រយៈពេលដែលបានជ្រើសរើស",
+    "previewSelection": "មើលការជ្រើសរើសជាមុន",
+    "audioTrack": {
+      "title": "ជម្រើសបទសំឡេង",
+      "keep": "រក្សាសំឡេងដើម",
+      "mute": "លុបបទសំឡេង (ស្ងាត់)",
+      "replace": "ជំនួសបទសំឡេង",
+      "pickReplacement": "ជ្រើសរើសឯកសារអូឌីយ៉ូ",
+      "extractOnly": "ទាញយកតែអូឌីយ៉ូ (M4A/AAC)"
+    },
+    "output": {
+      "title": "ការកំណត់ការនាំចេញ",
+      "fileName": "ឈ្មោះឯកសារគោលដៅ",
+      "format": "ទម្រង់គោលដៅ",
+      "saveToLibrary": "នាំចេញ & រក្សាទុកក្នុងបណ្ណាល័យ",
+      "exportAndShare": "នាំចេញ & ចែករំលែក",
+      "processing": "កំពុងដំណើរការឯកសារមេឌៀ...",
+      "exportSuccess": "ការនាំចេញបានបញ្ចប់ ហើយត្រូវបានរក្សាទុកក្នុងបណ្ណាល័យ។"
+    }
+  },
+  "metadata": {
+    "title": "កែសម្រួល Tags និងរូបភាពគម្រប",
+    "fileName": "ឈ្មោះឯកសារ",
+    "mediaTitle": "ចំណងជើង",
+    "artist": "សិល្បករ / អ្នកចម្រៀង",
+    "album": "អាល់ប៊ុម",
+    "albumArtist": "សិល្បករអាល់ប៊ុម",
+    "year": "ឆ្នាំ",
+    "trackNumber": "លេខបទ",
+    "genre": "ប្រភេទតន្ត្រី",
+    "comment": "មតិយោបល់ / ការពិពណ៌នា",
+    "coverArt": {
+      "title": "រូបភាពគម្រប (Album Art)",
+      "pickGallery": "ពីវិចិត្រសាល",
+      "takePhoto": "កាមេរ៉ា",
+      "remove": "លុបរូបភាពគម្របចេញ",
+      "videoUnsupported": "ការបញ្ចូលរូបភាពគម្របអាចប្រើបានតែសម្រាប់ឯកសារអូឌីយ៉ូតែប៉ុណ្ណោះ។"
+    },
+    "writeSuccess": "ទិន្នន័យមេតាត្រូវបានសរសេរចូលទៅក្នុងឯកសារដោយផ្ទាល់។",
+    "writeError": "មិនអាចរក្សាទុកទិន្នន័យមេតាបានទេ។"
+  },
+  "settings": {
+    "title": "ការកំណត់",
+    "sections": {
+      "appearance": "រូបរាង & Theme-Studio",
+      "language": "ភាសា",
+      "proVersion": "កំណែពេញលេញ & ស្ថានភាពអាជ្ញាប័ណ្ណ",
+      "legal": "ផ្លូវច្បាប់ & ប្រភពបើកចំហ",
+      "about": "អំពីកម្មវិធី"
+    },
+    "theme": {
+      "openEditor": "បើកកម្មវិធីកែសម្រួល Theme",
+      "presets": "គំរូ",
+      "presetDark": "ងងឹត",
+      "presetLight": "ភ្លឺ",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "ផ្ទាល់ខ្លួន",
+      "colors": "ពណ៌ (Hex / HSL)",
+      "hue": "ពណ៌ (H)",
+      "saturation": "តិត្ថិភាព (S)",
+      "lightness": "ពន្លឺ (L)",
+      "borderRadius": "កាំជ្រុង",
+      "fontScale": "ទំហំពុម្ពអក្សរ",
+      "exportJson": "នាំចេញ Theme-JSON",
+      "importJson": "នាំចូល Theme-JSON",
+      "importPlaceholder": "បិទភ្ជាប់ Theme-JSON នៅទីនេះ...",
+      "importSuccess": "បាននាំចូល Theme ដោយជោគជ័យ។",
+      "importError": "Theme-JSON មិនត្រឹមត្រូវ។",
+      "tokens": {
+        "background": "ផ្ទៃខាងក្រោយ",
+        "surface": "ផ្ទៃកាត",
+        "surfaceElevated": "ផ្ទៃកម្រិតខ្ពស់",
+        "text": "អត្ថបទមេ",
+        "textMuted": "អត្ថបទបន្ទាប់បន្សំ",
+        "primary": "ពណ៌ចម្បង",
+        "accent": "ពណ៌រំលេច",
+        "border": "បន្ទាត់ព្រំដែន"
+      }
+    },
+    "language": {
+      "system": "ភាសាប្រព័ន្ធ",
+      "de": "ភាសាអាល្លឺម៉ង់",
+      "en": "ភាសាអង់គ្លេស"
+    },
+    "pro": {
+      "unlockedTitle": "កំណែពេញលេញសកម្ម",
+      "unlockedSubtitle": "មុខងារកាត់ត ការនាំចេញ និង Tags ទាំងអស់ត្រូវបានដោះសោជាអចិន្ត្រៃយ៍។",
+      "trialTitle": "រយៈពេលសាកល្បងសកម្ម",
+      "trialDaysLeft_one": "នៅសល់ {{count}} ថ្ងៃទៀត",
+      "trialDaysLeft_other": "នៅសល់ {{count}} ថ្ងៃទៀត",
+      "trialQuota": "ការកាត់ត៖ {{editsUsed}}/{{editsLimit}} · ការនាំចេញ៖ {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "រយៈពេលសាកល្បងបានផុតកំណត់",
+      "unlockButton": "ដោះសោកំណែពេញលេញ",
+      "restoreButton": "ស្តារការទិញឡើងវិញ",
+      "devBypassEnabled": "មុខងារអ្នកអភិវឌ្ឍន៍សកម្ម (ចូលប្រើពេញលេញ)",
+      "devBypassDisabled": "មុខងារអ្នកអភិវឌ្ឍន៍ត្រូវបានបិទ"
+    },
+    "legal": {
+      "privacyPolicy": "គោលការណ៍ឯកជនភាព",
+      "imprint": "ព័ត៌មានច្បាប់",
+      "openSourceLicenses": "អាជ្ញាប័ណ្ណប្រភពបើកចំហ",
+      "licensesSubtitle": "បណ្ណាល័យ JavaScript និង Android ដែលបានប្រើប្រាស់",
+      "localOnlyNote": "១០០% ក្នុងមូលដ្ឋាន៖ គ្មានទិន្នន័យប្រើប្រាស់ មេឌៀ ឬទិន្នន័យមេតាត្រូវបានបញ្ជូនទៅម៉ាស៊ីនមេឡើយ។"
+    },
+    "versionLabel": "ជំនាន់ {{version}}"
+  }
+}

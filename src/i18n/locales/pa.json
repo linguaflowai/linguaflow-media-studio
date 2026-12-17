@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "ਆਫ਼ਲਾਈਨ ਪਲੇਅਰ, ਟ੍ਰਿਮਰ ਅਤੇ ਟੈਗ-ਐਡੀਟਰ"
+  },
+  "common": {
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "save": "ਸੇਵ ਕਰੋ",
+    "delete": "ਮਿਟਾਓ",
+    "edit": "ਸੋਧੋ",
+    "share": "ਸਾਂਝਾ ਕਰੋ",
+    "close": "ਬੰਦ ਕਰੋ",
+    "reset": "ਰੀਸੈੱਟ ਕਰੋ",
+    "apply": "ਲਾਗੂ ਕਰੋ",
+    "export": "ਐਕਸਪੋਰਟ ਕਰੋ",
+    "import": "ਇੰਪੋਰਟ ਕਰੋ",
+    "search": "ਖੋਜੋ",
+    "ok": "ਠੀਕ ਹੈ",
+    "error": "ਗਲਤੀ",
+    "success": "ਸਫਲਤਾ",
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+    "unknown": "ਅਗਿਆਤ",
+    "untitled": "ਬਿਨਾਂ ਸਿਰਲੇਖ"
+  },
+  "tabs": {
+    "library": "ਲਾਈਬ੍ਰੇਰੀ",
+    "editor": "ਐਡੀਟਰ",
+    "settings": "ਸੈਟਿੰਗਾਂ"
+  },
+  "library": {
+    "title": "ਲਾਈਬ੍ਰੇਰੀ",
+    "importFiles": "ਫਾਈਲਾਂ ਇੰਪੋਰਟ ਕਰੋ",
+    "scanDevice": "ਡਿਵਾਈਸ ਸਕੈਨ ਕਰੋ",
+    "searchPlaceholder": "ਸਿਰਲੇਖ, ਕਲਾਕਾਰ, ਐਲਬਮ ਜਾਂ ਫਾਈਲ ਦਾ ਨਾਮ...",
+    "emptyTitle": "ਅਜੇ ਕੋਈ ਮੀਡੀਆ ਨਹੀਂ ਹੈ",
+    "emptySubtitle": "ਸਥਾਨਕ ਆਡੀਓ ਜਾਂ ਵੀਡੀਓ ਫਾਈਲਾਂ ਇੰਪੋਰਟ ਕਰੋ ਜਾਂ ਕਿਸੇ ਹੋਰ ਐਪ ਤੋਂ ਮੀਡੀਆ ਸਿੱਧਾ ਇੱਥੇ ਸਾਂਝਾ ਕਰੋ।",
+    "filters": {
+      "all": "ਸਾਰੇ",
+      "audio": "ਆਡੀਓ",
+      "video": "ਵੀਡੀਓ",
+      "favorites": "ਮਨਪਸੰਦ",
+      "playlists": "ਪਲੇਲਿਸਟਸ"
+    },
+    "viewMode": {
+      "list": "ਸੂਚੀ ਦ੍ਰਿਸ਼",
+      "grid": "ਗ੍ਰਿਡ ਦ੍ਰਿਸ਼"
+    },
+    "actions": {
+      "playNow": "ਹੁਣੇ ਚਲਾਓ",
+      "addToQueue": "ਕਤਾਰ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ",
+      "addToPlaylist": "ਪਲੇਲਿਸਟ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ",
+      "editTags": "Tags ਅਤੇ ਕਵਰ ਸੋਧੋ",
+      "openInEditor": "ਐਡੀਟਰ ਵਿੱਚ ਖੋਲ੍ਹੋ",
+      "toggleFavorite": "ਮਨਪਸੰਦ ਵਿੱਚ ਬਦਲੋ",
+      "removeFromLibrary": "ਲਾਇਬ੍ਰੇਰੀ ਤੋਂ ਹਟਾਓ"
+    },
+    "playlists": {
+      "title": "ਪਲੇਲਿਸਟਾਂ",
+      "create": "ਨਵੀਂ ਪਲੇਲਿਸਟ",
+      "namePlaceholder": "ਪਲੇਲਿਸਟ ਦਾ ਨਾਮ",
+      "empty": "ਕੋਈ ਪਲੇਲਿਸਟ ਨਹੀਂ ਹੈ",
+      "itemsCount_one": "{{count}} ਟ੍ਰੈਕ",
+      "itemsCount_other": "{{count}} ਟ੍ਰੈਕ"
+    },
+    "importSuccess_one": "{{count}} ਫਾਈਲ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੀ ਗਈ।",
+    "importSuccess_other": "{{count}} ਫਾਈਲਾਂ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੀਆਂ ਗਈਆਂ।",
+    "sharedReceived": "ਸਾਂਝੀ ਕੀਤੀ ਮੀਡੀਆ ਫਾਈਲ ਇੰਪੋਰਟ ਕੀਤੀ ਗਈ।"
+  },
+  "player": {
+    "nowPlaying": "ਹੁਣ ਚੱਲ ਰਿਹਾ ਹੈ",
+    "queue": "ਕਤਾਰ",
+    "clearQueue": "ਕਤਾਰ ਖਾਲੀ ਕਰੋ",
+    "speed": "ਗਤੀ",
+    "repeatOff": "ਦੁਹਰਾਓ ਬੰਦ",
+    "repeatAll": "ਸਭ ਦੁਹਰਾਓ",
+    "repeatOne": "ਟ੍ਰੈਕ ਦੁਹਰਾਓ",
+    "shuffleOn": "ਰੈਂਡਮ ਪਲੇ ਚਾਲੂ",
+    "shuffleOff": "ਰੈਂਡਮ ਪਲੇ ਬੰਦ",
+    "pipMode": "PiP ਮੋਡ",
+    "fullscreen": "ਪੂਰੀ ਸਕ੍ਰੀਨ",
+    "noMediaSelected": "ਕੋਈ ਮੀਡੀਆ ਨਹੀਂ ਚੁਣਿਆ ਗਿਆ"
+  },
+  "editor": {
+    "title": "ਆਡੀਓ ਅਤੇ ਵੀਡੀਓ ਐਡੀਟਰ",
+    "selectMedia": "ਲਾਇਬ੍ਰੇਰੀ ਤੋਂ ਮੀਡੀਆ ਚੁਣੋ",
+    "noMediaHint": "ਕੱਟਣ ਜਾਂ ਆਡੀਓ ਟ੍ਰੈਕ ਨੂੰ ਐਡਿਟ ਕਰਨ ਲਈ ਇੱਕ ਆਡੀਓ ਜਾਂ ਵੀਡੀਓ ਫਾਈਲ ਚੁਣੋ।",
+    "trimRange": "ਕੱਟਣ ਦਾ ਦਾਇਰਾ",
+    "startPoint": "ਸ਼ੁਰੂਆਤ",
+    "endPoint": "ਅੰਤ",
+    "selectionDuration": "ਚੋਣ ਦੀ ਮਿਆਦ",
+    "previewSelection": "ਚੋਣ ਦਾ ਪ੍ਰੀਵਿਊ",
+    "audioTrack": {
+      "title": "ਆਡੀਓ ਟ੍ਰੈਕ ਵਿਕਲਪ",
+      "keep": "ਅਸਲ ਆਡੀਓ ਰੱਖੋ",
+      "mute": "ਆਡੀਓ ਟ੍ਰੈਕ ਹਟਾਓ (ਮਿਊਟ)",
+      "replace": "ਆਡੀਓ ਟ੍ਰੈਕ ਬਦਲੋ",
+      "pickReplacement": "ਆਡੀਓ ਫਾਈਲ ਚੁਣੋ",
+      "extractOnly": "ਸਿਰਫ਼ ਆਡੀਓ ਐਕਸਟਰੈਕਟ ਕਰੋ (M4A/AAC)"
+    },
+    "output": {
+      "title": "ਐਕਸਪੋਰਟ ਸੈਟਿੰਗਾਂ",
+      "fileName": "ਫਾਈਲ ਦਾ ਨਾਮ",
+      "format": "ਫਾਰਮੈਟ",
+      "saveToLibrary": "ਐਕਸਪੋਰਟ ਕਰੋ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸੇਵ ਕਰੋ",
+      "exportAndShare": "ਐਕਸਪੋਰਟ ਕਰੋ ਅਤੇ ਸਾਂਝਾ ਕਰੋ",
+      "processing": "ਮੀਡੀਆ ਫ਼ਾਈਲ ਪ੍ਰੋਸੈਸ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ...",
+      "exportSuccess": "ਐਕਸਪੋਰਟ ਪੂਰਾ ਹੋਇਆ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸੇਵ ਹੋ ਗਿਆ।"
+    }
+  },
+  "metadata": {
+    "title": "Tags ਅਤੇ ਕਵਰ ਐਡਿਟ ਕਰੋ",
+    "fileName": "ਫ਼ਾਈਲ ਦਾ ਨਾਮ",
+    "mediaTitle": "ਟਾਈਟਲ",
+    "artist": "ਕਲਾਕਾਰ",
+    "album": "ਐਲਬਮ",
+    "albumArtist": "ਐਲਬਮ ਕਲਾਕਾਰ",
+    "year": "ਸਾਲ",
+    "trackNumber": "ਟ੍ਰੈਕ ਨੰਬਰ",
+    "genre": "ਸ਼ੈਲੀ",
+    "comment": "ਟਿੱਪਣੀ / ਵੇਰਵਾ",
+    "coverArt": {
+      "title": "ਕਵਰ-ਚਿੱਤਰ (Album Art)",
+      "pickGallery": "ਗੈਲਰੀ ਵਿੱਚੋਂ ਚੁਣੋ",
+      "takePhoto": "ਕੈਮਰਾ",
+      "remove": "ਕਵਰ ਹਟਾਓ",
+      "videoUnsupported": "ਕਵਰ ਐਂਬੈਡਿੰਗ ਸਿਰਫ਼ ਆਡੀਓ ਫ਼ਾਈਲਾਂ ਲਈ ਉਪਲਬਧ ਹੈ।"
+    },
+    "writeSuccess": "ਮੈਟਾਡਾਟਾ ਸਿੱਧਾ ਫ਼ਾਈਲ ਵਿੱਚ ਲਿਖ ਦਿੱਤਾ ਗਿਆ ਹੈ।",
+    "writeError": "ਮੈਟਾਡਾਟਾ ਸੇਵ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।"
+  },
+  "settings": {
+    "title": "ਸੈਟਿੰਗਾਂ",
+    "sections": {
+      "appearance": "ਦਿੱਖ ਅਤੇ ਥੀਮ-ਸਟੂਡੀਓ",
+      "language": "ਭਾਸ਼ਾ",
+      "proVersion": "ਪੂਰਾ ਸੰਸਕਰਣ ਅਤੇ ਲਾਇਸੈਂਸ ਸਥਿਤੀ",
+      "legal": "ਕਾਨੂੰਨੀ ਅਤੇ ਓਪਨ ਸੋਰਸ",
+      "about": "ਐਪ ਬਾਰੇ"
+    },
+    "theme": {
+      "openEditor": "ਲਾਈਵ ਥੀਮ-ਐਡੀਟਰ ਖੋਲ੍ਹੋ",
+      "presets": "ਪ੍ਰੀਸੈੱਟ",
+      "presetDark": "ਗੂੜ੍ਹਾ",
+      "presetLight": "ਹਲਕਾ",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "ਕਸਟਮ",
+      "colors": "ਰੰਗ (Hex / HSL)",
+      "hue": "ਰੰਗਤ (H)",
+      "saturation": "ਸੰਤ੍ਰਿਪਤਾ (S)",
+      "lightness": "ਚਮਕ (L)",
+      "borderRadius": "ਕੋਨੇ ਦਾ ਰੇਡੀਅਸ",
+      "fontScale": "ਟੈਕਸਟ ਸਕੇਲਿੰਗ",
+      "exportJson": "Theme-JSON ਐਕਸਪੋਰਟ ਕਰੋ",
+      "importJson": "Theme-JSON ਆਯਾਤ ਕਰੋ",
+      "importPlaceholder": "Theme-JSON ਇੱਥੇ ਪੇਸਟ ਕਰੋ...",
+      "importSuccess": "Theme ਸਫਲਤਾਪੂਰਵਕ ਆਯਾਤ ਕੀਤਾ ਗਿਆ।",
+      "importError": "ਅਵੈਧ Theme-JSON।",
+      "tokens": {
+        "background": "ਪਿਛੋਕੜ",
+        "surface": "ਸਤ੍ਹਾ",
+        "surfaceElevated": "ਉੱਭਰੀ ਹੋਈ ਸਤ੍ਹਾ",
+        "text": "ਮੁੱਖ ਟੈਕਸਟ",
+        "textMuted": "ਸੈਕੰਡਰੀ ਟੈਕਸਟ",
+        "primary": "ਪ੍ਰਾਇਮਰੀ ਰੰਗ",
+        "accent": "ਐਕਸੈਂਟ ਰੰਗ",
+        "border": "ਬਾਰਡਰ ਰੇਖਾ"
+      }
+    },
+    "language": {
+      "system": "ਸਿਸਟਮ ਭਾਸ਼ਾ",
+      "de": "ਜਰਮਨ",
+      "en": "ਅੰਗਰੇਜ਼ੀ"
+    },
+    "pro": {
+      "unlockedTitle": "ਪੂਰਾ ਸੰਸਕਰਣ ਕਿਰਿਆਸ਼ੀਲ ਹੈ",
+      "unlockedSubtitle": "ਸਾਰੇ ਐਡਿਟ, ਐਕਸਪੋਰਟ ਅਤੇ Tag ਫੰਕਸ਼ਨ ਸਥਾਈ ਤੌਰ 'ਤੇ ਅਨਲੌਕ ਹਨ।",
+      "trialTitle": "ਅਜ਼ਮਾਇਸ਼ ਪੜਾਅ ਕਿਰਿਆਸ਼ੀਲ ਹੈ",
+      "trialDaysLeft_one": "{{count}} ਦਿਨ ਬਾਕੀ ਹੈ",
+      "trialDaysLeft_other": "{{count}} ਦਿਨ ਬਾਕੀ ਹਨ",
+      "trialQuota": "ਐਡਿਟ: {{editsUsed}}/{{editsLimit}} · ਐਕਸਪੋਰਟ: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "ਅਜ਼ਮਾਇਸ਼ ਪੜਾਅ ਸਮਾਪਤ ਹੋ ਗਿਆ ਹੈ",
+      "unlockButton": "ਪੂਰਾ ਸੰਸਕਰਣ ਅਨਲੌਕ ਕਰੋ",
+      "restoreButton": "ਖਰੀਦ ਬਹਾਲ ਕਰੋ",
+      "devBypassEnabled": "ਡਿਵੈਲਪਰ ਮੋਡ ਕਿਰਿਆਸ਼ੀਲ (ਪੂਰੀ ਪਹੁੰਚ)",
+      "devBypassDisabled": "ਡਿਵੈਲਪਰ ਮੋਡ ਅਕਿਰਿਆਸ਼ੀਲ"
+    },
+    "legal": {
+      "privacyPolicy": "ਗੋਪਨੀਯਤਾ ਨੀਤੀ",
+      "imprint": "ਇੰਪ੍ਰਿੰਟ",
+      "openSourceLicenses": "ਓਪਨ-ਸੋਰਸ ਲਾਇਸੰਸ",
+      "licensesSubtitle": "ਵਰਤੀਆਂ ਗਈਆਂ JavaScript ਅਤੇ Android ਲਾਇਬ੍ਰੇਰੀਆਂ",
+      "localOnlyNote": "100% ਸਥਾਨਕ: ਕੋਈ ਵੀ ਵਰਤੋਂ ਡਾਟਾ, ਮੀਡੀਆ ਜਾਂ ਮੈਟਾਡਾਟਾ ਸਰਵਰਾਂ 'ਤੇ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।"
+    },
+    "versionLabel": "ਸੰਸਕਰਣ {{version}}"
+  }
+}

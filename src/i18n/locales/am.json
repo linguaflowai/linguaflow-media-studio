@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "ከመስመር ውጭ ማጫወቻ፣ መቁረጫ እና የTags አርታኢ"
+  },
+  "common": {
+    "cancel": "ሰርዝ",
+    "save": "አስቀምጥ",
+    "delete": "ሰርዝ",
+    "edit": "አስተካክል",
+    "share": "አጋራ",
+    "close": "ዝጋ",
+    "reset": "እንደነበረ አድርግ",
+    "apply": "ተግብር",
+    "export": "ላክ",
+    "import": "አስገባ",
+    "search": "ፈልግ",
+    "ok": "እሺ",
+    "error": "ስህተት",
+    "success": "ተሳክቷል",
+    "loading": "እየጫነ ነው...",
+    "unknown": "ያልታወቀ",
+    "untitled": "ርዕስ የሌለው"
+  },
+  "tabs": {
+    "library": "ቤተ-መጽሐፍት",
+    "editor": "አርታኢ",
+    "settings": "ቅንብሮች"
+  },
+  "library": {
+    "title": "ቤተ-መጽሐፍት",
+    "importFiles": "ፋይሎችን አስገባ",
+    "scanDevice": "መሣሪያውን ቃኝ",
+    "searchPlaceholder": "ርዕስ፣ አርቲስት፣ አልበም ወይም የፋይል ስም...",
+    "emptyTitle": "እስካሁን ምንም ሚዲያ የለም",
+    "emptySubtitle": "የአካባቢያዊ ኦዲዮ ወይም ቪዲዮ ፋይሎችን ያስገቡ ወይም ሚዲያዎችን በቀጥታ ከሌላ መተግበሪያ ወደዚህ ያጋሩ።",
+    "filters": {
+      "all": "ሁሉም",
+      "audio": "ኦዲዮ",
+      "video": "ቪዲዮ",
+      "favorites": "ተወዳጆች",
+      "playlists": "የማጫወቻ ዝርዝሮች"
+    },
+    "viewMode": {
+      "list": "የዝርዝር እይታ",
+      "grid": "የፍርግርግ እይታ"
+    },
+    "actions": {
+      "playNow": "አሁን አጫውት",
+      "addToQueue": "ወደ ተራ ጨምር",
+      "addToPlaylist": "ወደ ማጫወቻ ዝርዝር ጨምር",
+      "editTags": "Tags እና ሽፋን አርትዕ",
+      "openInEditor": "በአርታኢ ውስጥ ክፈት",
+      "toggleFavorite": "ተወዳጅነትን ቀያይር",
+      "removeFromLibrary": "ከቤተ-መጽሐፍት አስወግድ"
+    },
+    "playlists": {
+      "title": "የማጫወቻ ዝርዝሮች",
+      "create": "አዲስ ማጫወቻ ዝርዝር",
+      "namePlaceholder": "የማጫወቻ ዝርዝር ስም",
+      "empty": "ምንም የማጫወቻ ዝርዝሮች የሉም",
+      "itemsCount_one": "{{count}} ርዕስ",
+      "itemsCount_other": "{{count}} ርዕሶች"
+    },
+    "importSuccess_one": "{{count}} ፋይል ወደ ቤተ-መጽሐፍት ታክሏል።",
+    "importSuccess_other": "{{count}} ፋይሎች ወደ ቤተ-መጽሐፍት ታክለዋል።",
+    "sharedReceived": "የተጋራ የሚዲያ ፋይል ገብቷል።"
+  },
+  "player": {
+    "nowPlaying": "አሁን በመጫወት ላይ",
+    "queue": "ተራ",
+    "clearQueue": "ተራውን ባዶ አድርግ",
+    "speed": "ፍጥነት",
+    "repeatOff": "ድግግሞሽ ጠፍቷል",
+    "repeatAll": "ሁሉንም መድገም",
+    "repeatOne": "አንድን ርዕስ መድገም",
+    "shuffleOn": "በውዝ ማጫወት በርቷል",
+    "shuffleOff": "በውዝ ማጫወት ጠፍቷል",
+    "pipMode": "PiP",
+    "fullscreen": "ሙሉ ማያ ገጽ",
+    "noMediaSelected": "ምንም የሚዲያ ፋይል አልተመረጠም"
+  },
+  "editor": {
+    "title": "የኦዲዮ እና ቪዲዮ አርታኢ",
+    "selectMedia": "ከቤተ-መጽሐፍት ሚዲያ ምረጥ",
+    "noMediaHint": "ለመቁረጥ ወይም የድምፅ ትራኩን ለማስተካከል የኦዲዮ ወይም የቪዲዮ ፋይል ይምረጡ።",
+    "trimRange": "የመቁረጫ ክልል",
+    "startPoint": "መጀመሪያ",
+    "endPoint": "መጨረሻ",
+    "selectionDuration": "የምርጫ ቆይታ",
+    "previewSelection": "ምርጫውን አስቀድመው ያዳምጡ",
+    "audioTrack": {
+      "title": "የድምፅ ትራክ አማራጮች",
+      "keep": "ዋናውን ድምፅ ጠብቆ ማቆየት",
+      "mute": "የድምፅ ትራክ አስወግድ (ድምጸ-አልባ)",
+      "replace": "የድምፅ ትራክ ተካ",
+      "pickReplacement": "የኦዲዮ ፋይል ምረጥ",
+      "extractOnly": "ኦዲዮ ብቻ ማውጣት (M4A/AAC)"
+    },
+    "output": {
+      "title": "የኤክስፖርት ቅንብሮች",
+      "fileName": "የመድረሻ ፋይል ስም",
+      "format": "የመድረሻ ቅርጸት",
+      "saveToLibrary": "ወደ ቤተ-መጽሐፍት ላክ እና አስቀምጥ",
+      "exportAndShare": "ላክ እና አጋራ",
+      "processing": "የሚዲያ ፋይል እየተሰራ ነው...",
+      "exportSuccess": "መላክ ተጠናቋል እና ወደ ቤተ-መጽሐፍት ተቀምጧል።"
+    }
+  },
+  "metadata": {
+    "title": "Tags እና ሽፋን ማስተካከያ",
+    "fileName": "የፋይል ስም",
+    "mediaTitle": "ርዕስ",
+    "artist": "አርቲስት",
+    "album": "አልበም",
+    "albumArtist": "የአልበም አርቲስት",
+    "year": "ዓመት",
+    "trackNumber": "የትራክ ቁጥር",
+    "genre": "ዘውግ",
+    "comment": "አስተያየት / መግለጫ",
+    "coverArt": {
+      "title": "የሽፋን ምስል (Album Art)",
+      "pickGallery": "ከጋለሪ ምረጥ",
+      "takePhoto": "ካሜራ",
+      "remove": "ሽፋኑን አስወግድ",
+      "videoUnsupported": "የሽፋን ምስል ማስገባት የሚቻለው ለድምጽ ፋይሎች ብቻ ነው።"
+    },
+    "writeSuccess": "ሜታዳታው በቀጥታ ወደ ፋይሉ ተጽፏል።",
+    "writeError": "ሜታዳታውን ማስቀመጥ አልተቻለም።"
+  },
+  "settings": {
+    "title": "ቅንብሮች",
+    "sections": {
+      "appearance": "መልክ እና የገጽታ ስቱዲዮ",
+      "language": "ቋንቋ",
+      "proVersion": "ሙሉ ስሪት እና የፈቃድ ሁኔታ",
+      "legal": "ህጋዊ እና ክፍት ምንጭ",
+      "about": "ስለ መተግበሪያው"
+    },
+    "theme": {
+      "openEditor": "የገጽታ አርታዒን ክፈት",
+      "presets": "ቅድመ-ቅምጦች",
+      "presetDark": "ጨለማ",
+      "presetLight": "ብሩህ",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "ብጁ",
+      "colors": "ቀለሞች (Hex / HSL)",
+      "hue": "የቀለም ቅንብር (H)",
+      "saturation": "የቀለም ጥንካሬ (S)",
+      "lightness": "ብሩህነት (L)",
+      "borderRadius": "የማዕዘን ራዲየስ",
+      "fontScale": "የጽሑፍ ልኬት",
+      "exportJson": "Theme-JSON ላክ",
+      "importJson": "Theme JSON አስመጣ",
+      "importPlaceholder": "Theme JSON እዚህ ይለጥፉ...",
+      "importSuccess": "Theme በተሳካ ሁኔታ ገብቷል።",
+      "importError": "ልክ ያልሆነ የTheme JSON።",
+      "tokens": {
+        "background": "መደብ",
+        "surface": "የገጽታ ክፍል",
+        "surfaceElevated": "የከፍታ ገጽታ",
+        "text": "ዋና ጽሑፍ",
+        "textMuted": "ሁለተኛ ደረጃ ጽሑፍ",
+        "primary": "ዋና ቀለም",
+        "accent": "የማድመቂያ ቀለም",
+        "border": "የድንበር መስመር"
+      }
+    },
+    "language": {
+      "system": "የስርዓት ቋንቋ",
+      "de": "ጀርመንኛ",
+      "en": "እንግሊዝኛ"
+    },
+    "pro": {
+      "unlockedTitle": "ሙሉ ስሪት ገቢር ሆኗል",
+      "unlockedSubtitle": "ሁሉም የመቁረጥ፣ የኤክስፖርት እና የTags ተግባራት በቋሚነት ተከፍተዋል።",
+      "trialTitle": "የሙከራ ጊዜ ገቢር ሆኗል",
+      "trialDaysLeft_one": "{{count}} ቀን ቀርቷል",
+      "trialDaysLeft_other": "{{count}} ቀናት ቀርተዋል",
+      "trialQuota": "እርማቶች፡ {{editsUsed}}/{{editsLimit}} · ኤክስፖርቶች፡ {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "የሙከራ ጊዜው አልፏል",
+      "unlockButton": "ሙሉ ስሪት ክፈት",
+      "restoreButton": "ግዢን መልስ",
+      "devBypassEnabled": "የገንቢ ሁነታ ገቢር ሆኗል (ሙሉ መዳረሻ)",
+      "devBypassDisabled": "የገንቢ ሁነታ ተሰናክሏል"
+    },
+    "legal": {
+      "privacyPolicy": "የግል መረጃ ፖሊሲ",
+      "imprint": "ህጋዊ ማስታወሻ",
+      "openSourceLicenses": "የክፍት ምንጭ ፈቃዶች",
+      "licensesSubtitle": "ጥቅም ላይ የዋሉ የJavaScript እና Android ቤተ-መጻሕፍት",
+      "localOnlyNote": "100% በአካባቢያዊ መሣሪያ ላይ፡ ምንም ዓይነት የአጠቃቀም ውሂብ፣ ሚዲያ ወይም ሜታዳታ ወደ አገልጋዮች አይተላለፍም።"
+    },
+    "versionLabel": "ስሪት {{version}}"
+  }
+}

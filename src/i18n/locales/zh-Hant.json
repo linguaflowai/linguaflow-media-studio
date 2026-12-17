@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "離線播放器、剪輯與 Tags 編輯器"
+  },
+  "common": {
+    "cancel": "取消",
+    "save": "儲存",
+    "delete": "刪除",
+    "edit": "編輯",
+    "share": "分享",
+    "close": "關閉",
+    "reset": "重設",
+    "apply": "套用",
+    "export": "匯出",
+    "import": "匯入",
+    "search": "搜尋",
+    "ok": "確定",
+    "error": "錯誤",
+    "success": "成功",
+    "loading": "載入中...",
+    "unknown": "未知",
+    "untitled": "未命名"
+  },
+  "tabs": {
+    "library": "媒體庫",
+    "editor": "編輯器",
+    "settings": "設定"
+  },
+  "library": {
+    "title": "媒體庫",
+    "importFiles": "匯入檔案",
+    "scanDevice": "掃描裝置",
+    "searchPlaceholder": "標題、演出者、專輯或檔名...",
+    "emptyTitle": "尚無媒體內容",
+    "emptySubtitle": "請匯入本機音訊或視訊檔案，或直接從其他應用程式分享至此處。",
+    "filters": {
+      "all": "全部",
+      "audio": "音訊",
+      "video": "視訊",
+      "favorites": "最愛",
+      "playlists": "播放清單"
+    },
+    "viewMode": {
+      "list": "清單檢視",
+      "grid": "網格檢視"
+    },
+    "actions": {
+      "playNow": "立即播放",
+      "addToQueue": "加入至播放佇列",
+      "addToPlaylist": "加入至播放清單",
+      "editTags": "編輯 Tags 與封面",
+      "openInEditor": "在編輯器中開啟",
+      "toggleFavorite": "切換喜愛",
+      "removeFromLibrary": "從媒體庫移除"
+    },
+    "playlists": {
+      "title": "播放清單",
+      "create": "新增播放清單",
+      "namePlaceholder": "播放清單名稱",
+      "empty": "沒有播放清單",
+      "itemsCount_one": "{{count}} 首曲目",
+      "itemsCount_other": "{{count}} 首曲目"
+    },
+    "importSuccess_one": "已將 {{count}} 個檔案新增至媒體庫。",
+    "importSuccess_other": "已將 {{count}} 個檔案新增至媒體庫。",
+    "sharedReceived": "已匯入共用的媒體檔案。"
+  },
+  "player": {
+    "nowPlaying": "現正播放",
+    "queue": "播放佇列",
+    "clearQueue": "清除播放佇列",
+    "speed": "速度",
+    "repeatOff": "關閉重複",
+    "repeatAll": "全部重複",
+    "repeatOne": "單曲重複",
+    "shuffleOn": "開啟隨機播放",
+    "shuffleOff": "關閉隨機播放",
+    "pipMode": "PiP",
+    "fullscreen": "全螢幕",
+    "noMediaSelected": "未選取媒體"
+  },
+  "editor": {
+    "title": "音訊與影片編輯器",
+    "selectMedia": "從媒體庫選取媒體",
+    "noMediaHint": "選取音訊或影片檔案以進行剪輯或編輯音軌。",
+    "trimRange": "剪輯範圍",
+    "startPoint": "起點",
+    "endPoint": "終點",
+    "selectionDuration": "選取長度",
+    "previewSelection": "預覽選取範圍",
+    "audioTrack": {
+      "title": "音軌選項",
+      "keep": "保留原始聲音",
+      "mute": "移除音軌（靜音）",
+      "replace": "替換音軌",
+      "pickReplacement": "選取音訊檔案",
+      "extractOnly": "僅萃取音訊 (M4A/AAC)"
+    },
+    "output": {
+      "title": "匯出設定",
+      "fileName": "目標檔案名稱",
+      "format": "目標格式",
+      "saveToLibrary": "匯出並儲存至媒體庫",
+      "exportAndShare": "匯出並分享",
+      "processing": "正在處理媒體檔案...",
+      "exportSuccess": "匯出完成並已儲存至媒體庫。"
+    }
+  },
+  "metadata": {
+    "title": "編輯 Tags 與封面",
+    "fileName": "檔案名稱",
+    "mediaTitle": "標題",
+    "artist": "演出者 / 歌手",
+    "album": "專輯",
+    "albumArtist": "專輯演出者",
+    "year": "年份",
+    "trackNumber": "音軌編號",
+    "genre": "曲風",
+    "comment": "註解 / 說明",
+    "coverArt": {
+      "title": "封面圖片 (Album Art)",
+      "pickGallery": "從相簿選取",
+      "takePhoto": "相機",
+      "remove": "移除封面",
+      "videoUnsupported": "封面嵌入僅適用於音訊檔案。"
+    },
+    "writeSuccess": "中繼資料已直接寫入檔案。",
+    "writeError": "無法儲存中繼資料。"
+  },
+  "settings": {
+    "title": "設定",
+    "sections": {
+      "appearance": "外觀與主題工作室",
+      "language": "語言",
+      "proVersion": "完整版與授權狀態",
+      "legal": "法律與開源資訊",
+      "about": "關於本應用程式"
+    },
+    "theme": {
+      "openEditor": "開啟即時主題編輯器",
+      "presets": "預設集",
+      "presetDark": "深色",
+      "presetLight": "淺色",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "自訂",
+      "colors": "顏色 (Hex / HSL)",
+      "hue": "色相 (H)",
+      "saturation": "飽和度 (S)",
+      "lightness": "亮度 (L)",
+      "borderRadius": "圓角半徑",
+      "fontScale": "文字縮放",
+      "exportJson": "匯出 Theme-JSON",
+      "importJson": "匯入主題 JSON",
+      "importPlaceholder": "在此貼上主題 JSON...",
+      "importSuccess": "主題匯入成功。",
+      "importError": "無效的主題 JSON。",
+      "tokens": {
+        "background": "背景",
+        "surface": "卡片表面",
+        "surfaceElevated": "浮動表面",
+        "text": "主文字",
+        "textMuted": "次要文字",
+        "primary": "主要顏色",
+        "accent": "強調顏色",
+        "border": "邊框線"
+      }
+    },
+    "language": {
+      "system": "系統語言",
+      "de": "德語",
+      "en": "英語"
+    },
+    "pro": {
+      "unlockedTitle": "完整版已啟用",
+      "unlockedSubtitle": "所有剪輯、匯出和 Tags 功能已永久解鎖。",
+      "trialTitle": "試用期進行中",
+      "trialDaysLeft_one": "剩餘 {{count}} 天",
+      "trialDaysLeft_other": "剩餘 {{count}} 天",
+      "trialQuota": "編輯：{{editsUsed}}/{{editsLimit}} · 匯出：{{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "試用期已過期",
+      "unlockButton": "解鎖完整版",
+      "restoreButton": "恢復購買",
+      "devBypassEnabled": "開發者模式已啟用（完整存取權）",
+      "devBypassDisabled": "開發者模式已停用"
+    },
+    "legal": {
+      "privacyPolicy": "隱私權政策",
+      "imprint": "法律聲明",
+      "openSourceLicenses": "開源授權",
+      "licensesSubtitle": "使用的 JavaScript 與 Android 程式庫",
+      "localOnlyNote": "100% 本地運作：不會將任何使用資料、媒體或元資料傳輸至伺服器。"
+    },
+    "versionLabel": "版本 {{version}}"
+  }
+}
