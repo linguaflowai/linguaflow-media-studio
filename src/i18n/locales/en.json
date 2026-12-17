@@ -113,27 +113,37 @@
     "mediaTitle": "Title",
     "artist": "Artist",
     "album": "Album",
-    "albumArtist": "Album artist",
+    "albumArtist": "Album Artist",
     "year": "Year",
-    "trackNumber": "Track number",
+    "trackNumber": "Track Number",
     "genre": "Genre",
     "comment": "Comment / Description",
     "coverArt": {
-      "title": "Cover Art",
+      "title": "Cover Image (Album Art)",
       "pickGallery": "From Gallery",
       "takePhoto": "Camera",
-      "remove": "Remove cover",
-      "videoUnsupported": "Cover embedding is only available for audio files."
+      "remove": "Remove Cover",
+      "videoUnsupported": "Cover art embedding is only supported for audio files."
     },
-    "writeSuccess": "Metadata written directly into the media file.",
-    "writeError": "Failed to save metadata."
+    "writeSuccess": "Metadata written directly to file.",
+    "writeError": "Failed to save metadata.",
+    "onlineSearch": {
+      "title": "Online Tag & Cover Search",
+      "button": "Search online for tags & cover",
+      "searching": "Searching MusicBrainz...",
+      "missingQuery": "Please enter at least a title, artist or album.",
+      "noResults": "No matching releases found.",
+      "searchError": "Online search failed. Please check your internet connection.",
+      "downloadingCover": "Downloading cover artwork...",
+      "attribution": "Metadata via MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Settings",
     "sections": {
       "appearance": "Appearance & Theme Studio",
       "language": "Language",
-      "proVersion": "Full Version & License Status",
+      "proVersion": "Full Version & License",
       "legal": "Legal & Open Source",
       "about": "About"
     },
@@ -148,37 +158,37 @@
       "hue": "Hue (H)",
       "saturation": "Saturation (S)",
       "lightness": "Lightness (L)",
-      "borderRadius": "Corner radius",
-      "fontScale": "Text scaling",
+      "borderRadius": "Corner Radius",
+      "fontScale": "Text Scale",
       "exportJson": "Export Theme JSON",
       "importJson": "Import Theme JSON",
-      "importPlaceholder": "Paste Theme JSON here...",
+      "importPlaceholder": "Paste theme JSON here...",
       "importSuccess": "Theme imported successfully.",
-      "importError": "Invalid Theme JSON.",
+      "importError": "Invalid theme JSON.",
       "tokens": {
         "background": "Background",
-        "surface": "Card surface",
-        "surfaceElevated": "Elevated surface",
-        "text": "Primary text",
-        "textMuted": "Muted text",
-        "primary": "Primary color",
-        "accent": "Accent color",
+        "surface": "Card Surface",
+        "surfaceElevated": "Elevated Surface",
+        "text": "Primary Text",
+        "textMuted": "Muted Text",
+        "primary": "Primary Color",
+        "accent": "Accent Color",
         "border": "Border"
       }
     },
     "language": {
-      "system": "System language",
+      "system": "System Language",
       "de": "German",
       "en": "English"
     },
     "pro": {
       "unlockedTitle": "Full Version Active",
-      "unlockedSubtitle": "All trimming, export, and tag editing features are permanently unlocked.",
+      "unlockedSubtitle": "All trimming, export and tag editing features are permanently unlocked.",
       "trialTitle": "Trial Period Active",
       "trialDaysLeft_one": "{{count}} day remaining",
       "trialDaysLeft_other": "{{count}} days remaining",
       "trialQuota": "Edits: {{editsUsed}}/{{editsLimit}} · Exports: {{exportsUsed}}/{{exportsLimit}}",
-      "trialExpired": "Trial period expired",
+      "trialExpired": "Trial Period Expired",
       "unlockButton": "Unlock Full Version",
       "restoreButton": "Restore Purchase",
       "devBypassEnabled": "Developer mode active (full access)",
@@ -188,9 +198,10 @@
       "privacyPolicy": "Privacy Policy",
       "imprint": "Imprint",
       "openSourceLicenses": "Open-Source Licenses",
-      "licensesSubtitle": "Used JavaScript & Android libraries",
-      "localOnlyNote": "100% local: No usage data, media files, or metadata are ever sent to any server."
+      "licensesSubtitle": "Included JavaScript & Android libraries",
+      "localOnlyNote": "100% local: No usage analytics, media files or metadata are sent to external servers."
     },
     "versionLabel": "Version {{version}}"
   }
 }
+
