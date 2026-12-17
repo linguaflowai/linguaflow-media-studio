@@ -2,11 +2,14 @@ export type MediaKind = 'audio' | 'video';
 
 export type RepeatMode = 'off' | 'all' | 'one';
 
-export type LibraryFilterKind = 'all' | 'audio' | 'video' | 'favorites';
+export type LibraryFilterKind = 'all' | 'audio' | 'video' | 'favorites' | 'playlists';
+export type MediaFilterKind = LibraryFilterKind;
 
 export type LibraryViewMode = 'list' | 'grid';
 
 export type AudioTrackMode = 'keep' | 'mute' | 'replace';
+
+export type ThemePresetId = 'dark' | 'light' | 'amoled' | 'custom';
 
 export interface MediaTags {
   title: string;
@@ -34,6 +37,7 @@ export interface MediaItem {
   coverUri?: string | null;
   tags: MediaTags;
   isFavorite: boolean;
+  playCount?: number;
   addedAt: number;
   updatedAt: number;
 }
@@ -41,6 +45,7 @@ export interface MediaItem {
 export interface Playlist {
   id: string;
   name: string;
+  description?: string;
   createdAt: number;
   updatedAt: number;
   itemIds: string[];
@@ -58,6 +63,7 @@ export interface WriteMetadataRequest {
   tags: MediaTags;
   cover?: CoverArtPayload;
 }
+export type MetadataWriteRequest = WriteMetadataRequest;
 
 export interface WriteMetadataResult {
   uri: string;
@@ -86,6 +92,7 @@ export interface TrimExportResult {
   durationMs: number;
   sizeBytes: number;
 }
+export type ExportResult = TrimExportResult;
 
 export interface NativeProbeResult {
   uri: string;
@@ -118,7 +125,7 @@ export interface AppThemeColors {
 }
 
 export interface AppTheme {
-  id: 'dark' | 'light' | 'amoled' | 'custom';
+  id: ThemePresetId;
   name: string;
   isDark: boolean;
   borderRadius: number;
@@ -138,6 +145,7 @@ export interface TrialAndPurchaseStatus {
   isProUnlocked: boolean;
   devBypassActive: boolean;
 }
+export type TrialStatus = TrialAndPurchaseStatus;
 
 export interface LicenseEntry {
   name: string;
