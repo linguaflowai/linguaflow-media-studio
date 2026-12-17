@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "آف لائن پلیئر، ٹرمر اور ٹیگ ایڈیٹر"
+  },
+  "common": {
+    "cancel": "منسوخ کریں",
+    "save": "محفوظ کریں",
+    "delete": "حذف کریں",
+    "edit": "ترمیم کریں",
+    "share": "شیئر کریں",
+    "close": "بند کریں",
+    "reset": "ری سیٹ کریں",
+    "apply": "لاگو کریں",
+    "export": "برآمد کریں",
+    "import": "درآمد کریں",
+    "search": "تلاش کریں",
+    "ok": "ٹھیک ہے",
+    "error": "خرابی",
+    "success": "کامیاب",
+    "loading": "لوڈ ہو رہا ہے...",
+    "unknown": "نامعلوم",
+    "untitled": "بغیر عنوان"
+  },
+  "tabs": {
+    "library": "لائبریری",
+    "editor": "ایڈیٹر",
+    "settings": "ترتیبات"
+  },
+  "library": {
+    "title": "لائبریری",
+    "importFiles": "فائلیں درآمد کریں",
+    "scanDevice": "ڈیوائس اسکین کریں",
+    "searchPlaceholder": "عنوان، فنکار، البم یا فائل کا نام...",
+    "emptyTitle": "ابھی تک کوئی میڈیا موجود نہیں",
+    "emptySubtitle": "مقامی آڈیو یا ویڈیو فائلیں درآمد کریں یا کسی دوسری ایپ سے براہ راست یہاں میڈیا شیئر کریں۔",
+    "filters": {
+      "all": "سب",
+      "audio": "آڈیو",
+      "video": "ویڈیو",
+      "favorites": "پسندیدہ",
+      "playlists": "پلے لسٹس"
+    },
+    "viewMode": {
+      "list": "فہرست کا منظر",
+      "grid": "گرڈ کا منظر"
+    },
+    "actions": {
+      "playNow": "ابھی چلائیں",
+      "addToQueue": "قطار میں شامل کریں",
+      "addToPlaylist": "پلے لسٹ میں شامل کریں",
+      "editTags": "Tags اور کور میں ترمیم کریں",
+      "openInEditor": "ایڈیٹر میں کھولیں",
+      "toggleFavorite": "پسندیدہ شامل/ختم کریں",
+      "removeFromLibrary": "لائبریری سے ہٹائیں"
+    },
+    "playlists": {
+      "title": "پلے لسٹس",
+      "create": "نئی پلے لسٹ",
+      "namePlaceholder": "پلے لسٹ کا نام",
+      "empty": "کوئی پلے لسٹ موجود نہیں",
+      "itemsCount_one": "{{count}} ٹریک",
+      "itemsCount_other": "{{count}} ٹریکس"
+    },
+    "importSuccess_one": "{{count}} فائل لائبریری میں شامل کر دی گئی ہے۔",
+    "importSuccess_other": "{{count}} فائلیں لائبریری میں شامل کر دی گئی ہیں۔",
+    "sharedReceived": "شیئر کی گئی میڈیا فائل درآمد کر لی گئی ہے۔"
+  },
+  "player": {
+    "nowPlaying": "ابھی چل رہا ہے",
+    "queue": "قطار",
+    "clearQueue": "قطار خالی کریں",
+    "speed": "رفتار",
+    "repeatOff": "دہرانا بند",
+    "repeatAll": "سب دہرائیں",
+    "repeatOne": "ٹریک دہرائیں",
+    "shuffleOn": "شفل آن",
+    "shuffleOff": "شفل آف",
+    "pipMode": "PiP",
+    "fullscreen": "فل سکرین",
+    "noMediaSelected": "کوئی میڈیا منتخب نہیں ہے"
+  },
+  "editor": {
+    "title": "آڈیو اور ویڈیو ایڈیٹر",
+    "selectMedia": "لائبریری سے میڈیا منتخب کریں",
+    "noMediaHint": "ایڈٹ یا ٹرم کرنے کے لیے کوئی آڈیو یا ویڈیو فائل منتخب کریں۔",
+    "trimRange": "کٹائی کا رینج",
+    "startPoint": "شروع",
+    "endPoint": "اختتام",
+    "selectionDuration": "منتخب حصہ کا دورانیہ",
+    "previewSelection": "منتخب حصہ کا پیش نظارہ",
+    "audioTrack": {
+      "title": "آڈیو ٹریک کے اختیارات",
+      "keep": "اصل آڈیو رکھیں",
+      "mute": "آڈیو ٹریک ہٹائیں (میوٹ)",
+      "replace": "آڈیو ٹریک تبدیل کریں",
+      "pickReplacement": "آڈیو فائل منتخب کریں",
+      "extractOnly": "صرف آڈیو نکالیں (M4A/AAC)"
+    },
+    "output": {
+      "title": "ایکسپورٹ کی ترتیبات",
+      "fileName": "فائل کا نام",
+      "format": "فارمیٹ",
+      "saveToLibrary": "ایکسپورٹ کریں اور لائبریری میں محفوظ کریں",
+      "exportAndShare": "ایکسپورٹ اور شیئر کریں",
+      "processing": "میڈیا فائل پروسیس ہو رہی ہے...",
+      "exportSuccess": "ایکسپورٹ مکمل ہو گیا اور لائبریری میں محفوظ کر لیا گیا۔"
+    }
+  },
+  "metadata": {
+    "title": "Tags اور کور میں ترمیم کریں",
+    "fileName": "فائل کا نام",
+    "mediaTitle": "عنوان",
+    "artist": "فنکار / آرٹسٹ",
+    "album": "البم",
+    "albumArtist": "البم کا فنکار",
+    "year": "سال",
+    "trackNumber": "ٹریک نمبر",
+    "genre": "صنف (Genre)",
+    "comment": "تبصرہ / تفصیل",
+    "coverArt": {
+      "title": "کور امیج (البم آرٹ)",
+      "pickGallery": "گیلری سے منتخب کریں",
+      "takePhoto": "کیمرہ",
+      "remove": "کور ہٹائیں",
+      "videoUnsupported": "کور ایمبیڈنگ صرف آڈیو فائلوں کے لیے دستیاب ہے۔"
+    },
+    "writeSuccess": "میٹا ڈیٹا براہ راست فائل میں محفوظ کر دیا گیا ہے۔",
+    "writeError": "میٹا ڈیٹا محفوظ نہیں کیا جا سکا۔"
+  },
+  "settings": {
+    "title": "ترتیبات",
+    "sections": {
+      "appearance": "ظاہری شکل اور تھیم اسٹوڈیو",
+      "language": "زبان",
+      "proVersion": "پرو ورژن اور لائسنس کی حیثیت",
+      "legal": "قانونی اور اوپن سورس",
+      "about": "ایپ کے بارے میں"
+    },
+    "theme": {
+      "openEditor": "لائیو تھیم ایڈیٹر کھولیں",
+      "presets": "پیش سیٹس",
+      "presetDark": "ڈارک",
+      "presetLight": "لائٹ",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "حسب ضرورت",
+      "colors": "رنگ (Hex / HSL)",
+      "hue": "ہیو (H)",
+      "saturation": "سیچوریشن (S)",
+      "lightness": "لائٹنس (L)",
+      "borderRadius": "کارنر ریڈیس",
+      "fontScale": "ٹیکسٹ اسکیلنگ",
+      "exportJson": "تھیم JSON ایکسپورٹ کریں",
+      "importJson": "Theme JSON درآمد کریں",
+      "importPlaceholder": "Theme JSON یہاں پیسٹ کریں...",
+      "importSuccess": "Theme کامیابی سے درآمد ہو گیا۔",
+      "importError": "غلط Theme JSON۔",
+      "tokens": {
+        "background": "پس منظر",
+        "surface": "سطح",
+        "surfaceElevated": "ابھری ہوئی سطح",
+        "text": "مرکزی متن",
+        "textMuted": "ثانوی متن",
+        "primary": "بنیادی رنگ",
+        "accent": "ایکسنٹ رنگ",
+        "border": "بارڈر"
+      }
+    },
+    "language": {
+      "system": "سسٹم کی زبان",
+      "de": "جرمن",
+      "en": "انگریزی"
+    },
+    "pro": {
+      "unlockedTitle": "مکمل ورژن فعال ہے",
+      "unlockedSubtitle": "تمام ایڈیٹنگ، ایکسپورٹ اور Tags کے فیچرز مستقل طور پر ان لاک ہیں۔",
+      "trialTitle": "آزمائشی دورانیہ فعال ہے",
+      "trialDaysLeft_one": "{{count}} دن باقی ہے",
+      "trialDaysLeft_other": "{{count}} دن باقی ہیں",
+      "trialQuota": "ایڈیٹس: {{editsUsed}}/{{editsLimit}} · ایکسپورٹس: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "آزمائشی دورانیہ ختم ہو چکا ہے",
+      "unlockButton": "مکمل ورژن ان لاک کریں",
+      "restoreButton": "خریداری بحال کریں",
+      "devBypassEnabled": "ڈویلپر موڈ فعال ہے (مکمل رسائی)",
+      "devBypassDisabled": "ڈویلپر موڈ غیر فعال ہے"
+    },
+    "legal": {
+      "privacyPolicy": "رازداری کی پالیسی",
+      "imprint": "امپرنٹ",
+      "openSourceLicenses": "اوپن سورس لائسنس",
+      "licensesSubtitle": "استعمال شدہ JavaScript اور Android لائبریریاں",
+      "localOnlyNote": "100% مقامی: کوئی بھی استعمال کا ڈیٹا، میڈیا یا میٹا ڈیٹا سرورز پر منتقل نہیں کیا جاتا۔"
+    },
+    "versionLabel": "ورژن {{version}}"
+  }
+}

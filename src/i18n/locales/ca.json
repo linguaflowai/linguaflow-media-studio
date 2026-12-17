@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Reproductor fora de línia, retallador i editor de Tags"
+  },
+  "common": {
+    "cancel": "Cancel·lar",
+    "save": "Desar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "share": "Compartir",
+    "close": "Tancar",
+    "reset": "Restablir",
+    "apply": "Aplicar",
+    "export": "Exportar",
+    "import": "Importar",
+    "search": "Cercar",
+    "ok": "D'acord",
+    "error": "Error",
+    "success": "Èxit",
+    "loading": "S'està carregant...",
+    "unknown": "Desconegut",
+    "untitled": "Sense títol"
+  },
+  "tabs": {
+    "library": "Biblioteca",
+    "editor": "Editor",
+    "settings": "Configuració"
+  },
+  "library": {
+    "title": "Biblioteca",
+    "importFiles": "Importar fitxers",
+    "scanDevice": "Cercar al dispositiu",
+    "searchPlaceholder": "Títol, artista, àlbum o nom de fitxer...",
+    "emptyTitle": "Encara no hi ha contingut multimèdia",
+    "emptySubtitle": "Importa fitxers locals d'àudio o vídeo, o comparteix contingut multimèdia directament des d'una altra aplicació.",
+    "filters": {
+      "all": "Tots",
+      "audio": "Àudio",
+      "video": "Vídeo",
+      "favorites": "Preferits",
+      "playlists": "Llistes de reproducció"
+    },
+    "viewMode": {
+      "list": "Vista de llista",
+      "grid": "Vista de graella"
+    },
+    "actions": {
+      "playNow": "Reproduir ara",
+      "addToQueue": "Afegir a la cua",
+      "addToPlaylist": "Afegir a la llista de reproducció",
+      "editTags": "Editar Tags i portada",
+      "openInEditor": "Obrir a l'editor",
+      "toggleFavorite": "Canvia l'estat de favorit",
+      "removeFromLibrary": "Elimina de la biblioteca"
+    },
+    "playlists": {
+      "title": "Llistes de reproducció",
+      "create": "Nova llista de reproducció",
+      "namePlaceholder": "Nom de la llista de reproducció",
+      "empty": "No hi ha cap llista de reproducció",
+      "itemsCount_one": "{{count}} pista",
+      "itemsCount_other": "{{count}} pistes"
+    },
+    "importSuccess_one": "S'ha afegit {{count}} fitxer a la biblioteca.",
+    "importSuccess_other": "S'han afegit {{count}} fitxers a la biblioteca.",
+    "sharedReceived": "S'ha importat el fitxer multimèdia compartit."
+  },
+  "player": {
+    "nowPlaying": "S'està reproduint",
+    "queue": "Cua de reproducció",
+    "clearQueue": "Buida la cua",
+    "speed": "Velocitat",
+    "repeatOff": "Repetició desactivada",
+    "repeatAll": "Repeteix-ho tot",
+    "repeatOne": "Repeteix la pista",
+    "shuffleOn": "Reproducció aleatòria activada",
+    "shuffleOff": "Reproducció aleatòria desactivada",
+    "pipMode": "Imatge en imatge",
+    "fullscreen": "Pantalla completa",
+    "noMediaSelected": "Cap element multimèdia seleccionat"
+  },
+  "editor": {
+    "title": "Editor d'àudio i vídeo",
+    "selectMedia": "Selecciona un element de la biblioteca",
+    "noMediaHint": "Selecciona un fitxer d'àudio o vídeo per retallar-lo o editar la pista d'àudio.",
+    "trimRange": "Interval de tall",
+    "startPoint": "Inici",
+    "endPoint": "Final",
+    "selectionDuration": "Durada de la selecció",
+    "previewSelection": "Previsualitza la selecció",
+    "audioTrack": {
+      "title": "Opcions de la pista d'àudio",
+      "keep": "Mantén l'àudio original",
+      "mute": "Elimina la pista d'àudio (silenci)",
+      "replace": "Substitueix la pista d'àudio",
+      "pickReplacement": "Selecciona un fitxer d'àudio",
+      "extractOnly": "Extreu només l'àudio (M4A/AAC)"
+    },
+    "output": {
+      "title": "Configuració d'exportació",
+      "fileName": "Nom del fitxer de destinació",
+      "format": "Format de destinació",
+      "saveToLibrary": "Exportar i desar a la biblioteca",
+      "exportAndShare": "Exportar i compartir",
+      "processing": "S'està processant el fitxer multimèdia...",
+      "exportSuccess": "Exportació completada i desada a la biblioteca."
+    }
+  },
+  "metadata": {
+    "title": "Edita Tags i caràtula",
+    "fileName": "Nom del fitxer",
+    "mediaTitle": "Títol",
+    "artist": "Intèrpret / Artista",
+    "album": "Àlbum",
+    "albumArtist": "Intèrpret de l'àlbum",
+    "year": "Any",
+    "trackNumber": "Número de pista",
+    "genre": "Gènere",
+    "comment": "Comentari / Descripció",
+    "coverArt": {
+      "title": "Imatge de portada (Cover Art)",
+      "pickGallery": "Des de la galeria",
+      "takePhoto": "Càmera",
+      "remove": "Elimina la portada",
+      "videoUnsupported": "La inserció de portades només està disponible per a fitxers d'àudio."
+    },
+    "writeSuccess": "Les metadades s'han escrit directament al fitxer.",
+    "writeError": "No s'han pogut desar les metadades."
+  },
+  "settings": {
+    "title": "Configuració",
+    "sections": {
+      "appearance": "Aparença i estudi de temes",
+      "language": "Idioma",
+      "proVersion": "Versió completa i estat de la llicència",
+      "legal": "Avís legal i codi obert",
+      "about": "Sobre l'aplicació"
+    },
+    "theme": {
+      "openEditor": "Obre l'editor de temes en directe",
+      "presets": "Plantilles",
+      "presetDark": "Fosc",
+      "presetLight": "Clar",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Personalitzat",
+      "colors": "Colors (Hex / HSL)",
+      "hue": "To (H)",
+      "saturation": "Saturació (S)",
+      "lightness": "Lluminositat (L)",
+      "borderRadius": "Radi de les cantonades",
+      "fontScale": "Escala del text",
+      "exportJson": "Exporta el JSON del tema",
+      "importJson": "Importa el JSON del tema",
+      "importPlaceholder": "Enganxa el JSON del tema aquí...",
+      "importSuccess": "Tema importat correctament.",
+      "importError": "JSON del tema no vàlid.",
+      "tokens": {
+        "background": "Fons",
+        "surface": "Superfície",
+        "surfaceElevated": "Superfície elevada",
+        "text": "Text principal",
+        "textMuted": "Text secundari",
+        "primary": "Color primari",
+        "accent": "Color d'accent",
+        "border": "Vora"
+      }
+    },
+    "language": {
+      "system": "Idioma del sistema",
+      "de": "Alemany",
+      "en": "Anglès"
+    },
+    "pro": {
+      "unlockedTitle": "Versió completa activa",
+      "unlockedSubtitle": "Totes les funcions d'edició, exportació i Tags estan desbloquejades permanentment.",
+      "trialTitle": "Període de prova actiu",
+      "trialDaysLeft_one": "Queda {{count}} dia",
+      "trialDaysLeft_other": "Queden {{count}} dies",
+      "trialQuota": "Edicions: {{editsUsed}}/{{editsLimit}} · Exportacions: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Període de prova caducat",
+      "unlockButton": "Desbloqueja la versió completa",
+      "restoreButton": "Restaura la compra",
+      "devBypassEnabled": "Mode de desenvolupador actiu (accés total)",
+      "devBypassDisabled": "Mode de desenvolupador desactivat"
+    },
+    "legal": {
+      "privacyPolicy": "Política de privadesa",
+      "imprint": "Avís legal",
+      "openSourceLicenses": "Llicències de codi obert",
+      "licensesSubtitle": "Biblioteques de JavaScript i Android utilitzades",
+      "localOnlyNote": "100 % local: no s'envia cap dada d'ús, fitxer multimèdia ni metadades a cap servidor."
+    },
+    "versionLabel": "Versió {{version}}"
+  }
+}

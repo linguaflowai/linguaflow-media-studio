@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Võrguühenduseta pleier, trimmer ja siltide redaktor"
+  },
+  "common": {
+    "cancel": "Tühista",
+    "save": "Salvesta",
+    "delete": "Kustuta",
+    "edit": "Muuda",
+    "share": "Jaga",
+    "close": "Sulge",
+    "reset": "Lähtesta",
+    "apply": "Rakenda",
+    "export": "Ekspordi",
+    "import": "Impordi",
+    "search": "Otsi",
+    "ok": "OK",
+    "error": "Viga",
+    "success": "Õnnestus",
+    "loading": "Laadimine...",
+    "unknown": "Teadmata",
+    "untitled": "Pealkirjata"
+  },
+  "tabs": {
+    "library": "Meediateek",
+    "editor": "Redaktor",
+    "settings": "Seaded"
+  },
+  "library": {
+    "title": "Meediateek",
+    "importFiles": "Impordi failid",
+    "scanDevice": "Otsi seadmest",
+    "searchPlaceholder": "Pealkiri, esitaja, album või failinimi...",
+    "emptyTitle": "Meediat pole veel lisatud",
+    "emptySubtitle": "Impordi kohalikud audio- või videofailid või jaga meediat siia otse teisest rakendusest.",
+    "filters": {
+      "all": "Kõik",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Lemmikud",
+      "playlists": "Esitusloendid"
+    },
+    "viewMode": {
+      "list": "Loendivaade",
+      "grid": "Ruudustikuvaade"
+    },
+    "actions": {
+      "playNow": "Esita kohe",
+      "addToQueue": "Lisa ootejärjekorda",
+      "addToPlaylist": "Lisa esitusloendisse",
+      "editTags": "Muuda silte ja kaant",
+      "openInEditor": "Ava redaktoris",
+      "toggleFavorite": "Lisa/eemalda lemmikutest",
+      "removeFromLibrary": "Eemalda meediateegist"
+    },
+    "playlists": {
+      "title": "Esitusloendid",
+      "create": "Uus esitusloend",
+      "namePlaceholder": "Esitusloendi nimi",
+      "empty": "Esitusloendeid pole",
+      "itemsCount_one": "{{count}} lugu",
+      "itemsCount_other": "{{count}} lugu"
+    },
+    "importSuccess_one": "{{count}} fail lisatud meediateeki.",
+    "importSuccess_other": "{{count}} faili lisatud meediateeki.",
+    "sharedReceived": "Jagatud meediafail imporditi."
+  },
+  "player": {
+    "nowPlaying": "Praegu esitatakse",
+    "queue": "Järjekord",
+    "clearQueue": "Tühjenda järjekord",
+    "speed": "Kiirus",
+    "repeatOff": "Kordamine väljas",
+    "repeatAll": "Korda kõiki",
+    "repeatOne": "Korda lugu",
+    "shuffleOn": "Juhuesitus sees",
+    "shuffleOff": "Juhuesitus väljas",
+    "pipMode": "PiP",
+    "fullscreen": "Täisekraan",
+    "noMediaSelected": "Meediat pole valitud"
+  },
+  "editor": {
+    "title": "Heli- ja videoredaktor",
+    "selectMedia": "Vali meedia meediateegist",
+    "noMediaHint": "Vali heli- või videofail, et seda lõigata või helirada redigeerida.",
+    "trimRange": "Lõikevahemik",
+    "startPoint": "Algus",
+    "endPoint": "Lõpp",
+    "selectionDuration": "Valiku kestus",
+    "previewSelection": "Eelkuula valikut",
+    "audioTrack": {
+      "title": "Heliraja valikud",
+      "keep": "Säilita originaalheli",
+      "mute": "Eemalda helirada (vaigista)",
+      "replace": "Asenda helirada",
+      "pickReplacement": "Vali helifail",
+      "extractOnly": "Ekstrakti ainult heli (M4A/AAC)"
+    },
+    "output": {
+      "title": "Ekspordisätted",
+      "fileName": "Faili nimi",
+      "format": "Vorming",
+      "saveToLibrary": "Ekspordi ja salvesta meediakogusse",
+      "exportAndShare": "Ekspordi ja jaga",
+      "processing": "Meediumifaili töödeldakse...",
+      "exportSuccess": "Eksport on lõpetatud ja fail on salvestatud meediakogusse."
+    }
+  },
+  "metadata": {
+    "title": "Muuda silte (Tags) ja kaanepilti",
+    "fileName": "Failinimi",
+    "mediaTitle": "Pealkiri",
+    "artist": "Esitaja / artist",
+    "album": "Album",
+    "albumArtist": "Albumi esitaja",
+    "year": "Aasta",
+    "trackNumber": "Loo number",
+    "genre": "Žanr",
+    "comment": "Kommentaar / kirjeldus",
+    "coverArt": {
+      "title": "Kaanepilt (Album Art)",
+      "pickGallery": "Vali galeriist",
+      "takePhoto": "Kaamera",
+      "remove": "Eemalda kaanepilt",
+      "videoUnsupported": "Kaanepildi lisamine on võimalik ainult helifailide puhul."
+    },
+    "writeSuccess": "Metaandmed kirjutati otse faili.",
+    "writeError": "Metaandmete salvestamine ebaõnnestus."
+  },
+  "settings": {
+    "title": "Seaded",
+    "sections": {
+      "appearance": "Välimus ja teemastuudio",
+      "language": "Keel",
+      "proVersion": "Täisversioon ja litsentsi olek",
+      "legal": "Õiguslik teave ja avatud lähtekood",
+      "about": "Teave rakenduse kohta"
+    },
+    "theme": {
+      "openEditor": "Ava reaalajas teemaredaktor",
+      "presets": "Eelseadistused",
+      "presetDark": "Tume",
+      "presetLight": "Hele",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Kohandatud",
+      "colors": "Värvid (Hex / HSL)",
+      "hue": "Toon (H)",
+      "saturation": "Küllastus (S)",
+      "lightness": "Heledus (L)",
+      "borderRadius": "Nurga raadius",
+      "fontScale": "Teksti skaleerimine",
+      "exportJson": "Ekspordi teema JSON-failina",
+      "importJson": "Impordi teema JSON",
+      "importPlaceholder": "Kleebi teema JSON siia...",
+      "importSuccess": "Teema edukalt imporditud.",
+      "importError": "Vigane teema JSON.",
+      "tokens": {
+        "background": "Taust",
+        "surface": "Pind",
+        "surfaceElevated": "Kõrgendatud pind",
+        "text": "Põhitekst",
+        "textMuted": "Teisene tekst",
+        "primary": "Põhivärv",
+        "accent": "Aktsentvärv",
+        "border": "Ääris"
+      }
+    },
+    "language": {
+      "system": "Süsteemi keel",
+      "de": "Saksa",
+      "en": "Inglise"
+    },
+    "pro": {
+      "unlockedTitle": "Täisversioon on aktiivne",
+      "unlockedSubtitle": "Kõik redigeerimis-, eksportimis- ja Tags-funktsioonid on jäädavalt avatud.",
+      "trialTitle": "Prooviperiood on aktiivne",
+      "trialDaysLeft_one": "Jäänud on {{count}} päev",
+      "trialDaysLeft_other": "Jäänud on {{count}} päeva",
+      "trialQuota": "Redigeerimisi: {{editsUsed}}/{{editsLimit}} · Eksporte: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Prooviperiood on aegunud",
+      "unlockButton": "Ava täisversioon",
+      "restoreButton": "Taasta ost",
+      "devBypassEnabled": "Arendajarežiim on aktiivne (täielik juurdepääs)",
+      "devBypassDisabled": "Arendajarežiim on keelatud"
+    },
+    "legal": {
+      "privacyPolicy": "Privaatsuspoliitika",
+      "imprint": "Impressum",
+      "openSourceLicenses": "Avatud lähtekoodiga litsentsid",
+      "licensesSubtitle": "Kasutatud JavaScripti ja Androidi teegid",
+      "localOnlyNote": "100% kohalik: ühtegi kasutusandmet, meediumit ega metainfot ei edastata serveritesse."
+    },
+    "versionLabel": "Versioon {{version}}"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Spilari, klippari og merkjaritill án nettengingar"
+  },
+  "common": {
+    "cancel": "Hætta við",
+    "save": "Vista",
+    "delete": "Eyða",
+    "edit": "Breyta",
+    "share": "Deila",
+    "close": "Loka",
+    "reset": "Endurstilla",
+    "apply": "Virkja",
+    "export": "Flytja út",
+    "import": "Flytja inn",
+    "search": "Leita",
+    "ok": "Í lagi",
+    "error": "Villa",
+    "success": "Tókst",
+    "loading": "Hleður...",
+    "unknown": "Óþekkt",
+    "untitled": "Án titils"
+  },
+  "tabs": {
+    "library": "Safn",
+    "editor": "Ritill",
+    "settings": "Stillingar"
+  },
+  "library": {
+    "title": "Safn",
+    "importFiles": "Flytja inn skrár",
+    "scanDevice": "Skanna tæki",
+    "searchPlaceholder": "Titill, flytjandi, plata eða skráarheiti...",
+    "emptyTitle": "Engin miðlunargögn fundust",
+    "emptySubtitle": "Flyttu inn hljóð- eða myndskrár úr tækinu eða deildu miðlum beint úr öðru forriti hingað.",
+    "filters": {
+      "all": "Allt",
+      "audio": "Hljóð",
+      "video": "Myndband",
+      "favorites": "Uppáhald",
+      "playlists": "Spilunarlistar"
+    },
+    "viewMode": {
+      "list": "Listasýn",
+      "grid": "Reitasýn"
+    },
+    "actions": {
+      "playNow": "Spila núna",
+      "addToQueue": "Bæta í biðröð",
+      "addToPlaylist": "Bæta við spilunarlista",
+      "editTags": "Breyta Tags & Cover",
+      "openInEditor": "Opna í ritli",
+      "toggleFavorite": "Breyta eftirlæti",
+      "removeFromLibrary": "Fjarlægja úr safni"
+    },
+    "playlists": {
+      "title": "Spilunarlistar",
+      "create": "Nýr spilunarlisti",
+      "namePlaceholder": "Heiti spilunarlista",
+      "empty": "Engir spilunarlistar til staðar",
+      "itemsCount_one": "{{count}} lag",
+      "itemsCount_other": "{{count}} lög"
+    },
+    "importSuccess_one": "{{count}} skrá bætt við safnið.",
+    "importSuccess_other": "{{count}} skrár bætt við safnið.",
+    "sharedReceived": "Deild miðlaskrá var flutt inn."
+  },
+  "player": {
+    "nowPlaying": "Spilar núna",
+    "queue": "Biðröð",
+    "clearQueue": "Tæma biðröð",
+    "speed": "Hraði",
+    "repeatOff": "Endurtekning af",
+    "repeatAll": "Endurtaka allt",
+    "repeatOne": "Endurtaka lag",
+    "shuffleOn": "Stokkun á",
+    "shuffleOff": "Stokkun af",
+    "pipMode": "Mynd-í-mynd",
+    "fullscreen": "Heilskjár",
+    "noMediaSelected": "Enginn miðill valinn"
+  },
+  "editor": {
+    "title": "Hljóð- og myndbandsritill",
+    "selectMedia": "Velja miðil úr safni",
+    "noMediaHint": "Veldu hljóð- eða myndskrá til að klippa hana eða breyta hljóðrásinni.",
+    "trimRange": "Klippisvæði",
+    "startPoint": "Upphaf",
+    "endPoint": "Endir",
+    "selectionDuration": "Lengd vals",
+    "previewSelection": "Forskoða val",
+    "audioTrack": {
+      "title": "Valkostir hljóðrásar",
+      "keep": "Halda upprunalegu hljóði",
+      "mute": "Fjarlægja hljóðrás (þögguð)",
+      "replace": "Skipta út hljóðrás",
+      "pickReplacement": "Velja hljóðskrá",
+      "extractOnly": "Aðeins draga út hljóð (M4A/AAC)"
+    },
+    "output": {
+      "title": "Útflutningsstillingar",
+      "fileName": "Heiti úttaksskrár",
+      "format": "Úttakssnið",
+      "saveToLibrary": "Flytja út og vista í safn",
+      "exportAndShare": "Flytja út og deila",
+      "processing": "Miðlaskrá er í vinnslu...",
+      "exportSuccess": "Útflutningi lokið og skráin vistuð í safninu."
+    }
+  },
+  "metadata": {
+    "title": "Breyta Tags og umslagi",
+    "fileName": "Skráarheiti",
+    "mediaTitle": "Titill",
+    "artist": "Flytjandi / Listamaður",
+    "album": "Plata",
+    "albumArtist": "Flytjandi plötu",
+    "year": "Ár",
+    "trackNumber": "Laganúmer",
+    "genre": "Tegund",
+    "comment": "Athugasemd / Lýsing",
+    "coverArt": {
+      "title": "Umslag (Album Art)",
+      "pickGallery": "Úr myndasafni",
+      "takePhoto": "Myndavél",
+      "remove": "Fjarlægja umslag",
+      "videoUnsupported": "Innbyggð umslög eru aðeins í boði fyrir hljóðskrár."
+    },
+    "writeSuccess": "Lýsigögn voru skrifuð beint í skrána.",
+    "writeError": "Ekki tókst að vista lýsigögn."
+  },
+  "settings": {
+    "title": "Stillingar",
+    "sections": {
+      "appearance": "Útlit og þemastúdíó",
+      "language": "Tungumál",
+      "proVersion": "Full útgáfa og leyfisstaða",
+      "legal": "Lagaleg mál og opinn kóði",
+      "about": "Um appið"
+    },
+    "theme": {
+      "openEditor": "Opna þemaritil",
+      "presets": "Forsnið",
+      "presetDark": "Dökkt",
+      "presetLight": "Ljóst",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Sérsniðið",
+      "colors": "Litir (Hex / HSL)",
+      "hue": "Litblær (H)",
+      "saturation": "Mettun (S)",
+      "lightness": "Birtustig (L)",
+      "borderRadius": "Hornradíus",
+      "fontScale": "Textastærð",
+      "exportJson": "Flytja út þema-JSON",
+      "importJson": "Flytja inn þema-JSON",
+      "importPlaceholder": "Límdu þema-JSON hér...",
+      "importSuccess": "Þema flutt inn með góðum árangri.",
+      "importError": "Ógilt þema-JSON.",
+      "tokens": {
+        "background": "Bakgrunnur",
+        "surface": "Yfirborð",
+        "surfaceElevated": "Upphækkað yfirborð",
+        "text": "Aðaltexti",
+        "textMuted": "Aukatexti",
+        "primary": "Aðallitur",
+        "accent": "Áherslulitur",
+        "border": "Ramalína"
+      }
+    },
+    "language": {
+      "system": "Kerfistungumál",
+      "de": "Þýska",
+      "en": "Enska"
+    },
+    "pro": {
+      "unlockedTitle": "Full útgáfa virk",
+      "unlockedSubtitle": "Allir eiginleikar fyrir klippingu, útflutning og Tags eru opnir.",
+      "trialTitle": "Prufutímabil virkt",
+      "trialDaysLeft_one": "{{count}} dagur eftir",
+      "trialDaysLeft_other": "{{count}} dagar eftir",
+      "trialQuota": "Breytingar: {{editsUsed}}/{{editsLimit}} · Útflutningar: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Prufutímabili er lokið",
+      "unlockButton": "Opna fulla útgáfu",
+      "restoreButton": "Endurheimta kaup",
+      "devBypassEnabled": "Þróunarstilling virk (fullur aðgangur)",
+      "devBypassDisabled": "Þróunarstilling óvirk"
+    },
+    "legal": {
+      "privacyPolicy": "Persónuverndarstefna",
+      "imprint": "Útgefandi",
+      "openSourceLicenses": "Open-Source leyfi",
+      "licensesSubtitle": "Notuð JavaScript- og Android-forritasöfn",
+      "localOnlyNote": "100% staðbundið: Engum notkunargögnum, miðlum eða lýsigögnum er miðlað til netþjóna."
+    },
+    "versionLabel": "Útgáfa {{version}}"
+  }
+}

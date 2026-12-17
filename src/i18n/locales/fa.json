@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "پخش‌کننده آفلاین، برش‌دهنده و ویرایشگر تگ"
+  },
+  "common": {
+    "cancel": "لغو",
+    "save": "ذخیره",
+    "delete": "حذف",
+    "edit": "ویرایش",
+    "share": "اشتراک‌گذاری",
+    "close": "بستن",
+    "reset": "بازنشانی",
+    "apply": "اعمال",
+    "export": "خروجی گرفتن",
+    "import": "وارد کردن",
+    "search": "جستجو",
+    "ok": "تأیید",
+    "error": "خطا",
+    "success": "موفقیت‌آمیز",
+    "loading": "در حال بارگذاری...",
+    "unknown": "ناشناس",
+    "untitled": "بدون عنوان"
+  },
+  "tabs": {
+    "library": "کتابخانه",
+    "editor": "ویرایشگر",
+    "settings": "تنظیمات"
+  },
+  "library": {
+    "title": "کتابخانه",
+    "importFiles": "وارد کردن فایل‌ها",
+    "scanDevice": "جستجوی دستگاه",
+    "searchPlaceholder": "عنوان، هنرمند، آلبوم یا نام فایل...",
+    "emptyTitle": "هنوز رسانه‌ای وجود ندارد",
+    "emptySubtitle": "فایل‌های صوتی یا تصویری محلی را وارد کنید یا رسانه‌ها را مستقیماً از برنامه‌ای دیگر به اینجا بفرستید.",
+    "filters": {
+      "all": "همه",
+      "audio": "صوتی",
+      "video": "تصویری",
+      "favorites": "علاقه‌مندی‌ها",
+      "playlists": "فهرست‌های پخش"
+    },
+    "viewMode": {
+      "list": "نمایش فهرستی",
+      "grid": "نمایش شبکه‌ای"
+    },
+    "actions": {
+      "playNow": "پخش اکنون",
+      "addToQueue": "افزودن به صف",
+      "addToPlaylist": "افزودن به فهرست پخش",
+      "editTags": "ویرایش تگ‌ها و کاور",
+      "openInEditor": "باز کردن در ویرایشگر",
+      "toggleFavorite": "افزودن/حذف از علاقه‌مندی‌ها",
+      "removeFromLibrary": "حذف از کتابخانه"
+    },
+    "playlists": {
+      "title": "فهرست‌های پخش",
+      "create": "فهرست پخش جدید",
+      "namePlaceholder": "نام فهرست پخش",
+      "empty": "هیچ فهرست پخشی موجود نیست",
+      "itemsCount_one": "{{count}} مورد",
+      "itemsCount_other": "{{count}} مورد"
+    },
+    "importSuccess_one": "{{count}} فایل به کتابخانه اضافه شد.",
+    "importSuccess_other": "{{count}} فایل به کتابخانه اضافه شد.",
+    "sharedReceived": "فایل رسانه‌ای اشتراک‌گذاری‌شده وارد شد."
+  },
+  "player": {
+    "nowPlaying": "در حال پخش",
+    "queue": "صف پخش",
+    "clearQueue": "پاک‌سازی صف پخش",
+    "speed": "سرعت",
+    "repeatOff": "تکرار خاموش",
+    "repeatAll": "تکرار همه",
+    "repeatOne": "تکرار تک‌آهنگ",
+    "shuffleOn": "پخش تصادفی روشن",
+    "shuffleOff": "پخش تصادفی خاموش",
+    "pipMode": "تصویر در تصویر",
+    "fullscreen": "تمام‌صفحه",
+    "noMediaSelected": "هیچ رسانه‌ای انتخاب نشده است"
+  },
+  "editor": {
+    "title": "ویرایشگر صوت و تصویر",
+    "selectMedia": "انتخاب رسانه از کتابخانه",
+    "noMediaHint": "برای برش یا ویرایش ترک صوتی، یک فایل صوتی یا تصویری انتخاب کنید.",
+    "trimRange": "محدوده برش",
+    "startPoint": "شروع",
+    "endPoint": "پایان",
+    "selectionDuration": "مدت زمان انتخاب",
+    "previewSelection": "پیش‌نمایش انتخاب",
+    "audioTrack": {
+      "title": "گزینه‌های ترک صوتی",
+      "keep": "حفظ صدای اصلی",
+      "mute": "حذف ترک صوتی (بی‌صدا)",
+      "replace": "جایگزینی ترک صوتی",
+      "pickReplacement": "انتخاب فایل صوتی",
+      "extractOnly": "استخراج فقط صوت (M4A/AAC)"
+    },
+    "output": {
+      "title": "تنظیمات خروجی",
+      "fileName": "نام فایل خروجی",
+      "format": "فرمت خروجی",
+      "saveToLibrary": "خروجی گرفتن و ذخیره در کتابخانه",
+      "exportAndShare": "خروجی گرفتن و اشتراک‌گذاری",
+      "processing": "در حال پردازش فایل رسانه‌ای...",
+      "exportSuccess": "خروجی با موفقیت انجام و در کتابخانه ذخیره شد."
+    }
+  },
+  "metadata": {
+    "title": "ویرایش Tags و کاور",
+    "fileName": "نام فایل",
+    "mediaTitle": "عنوان",
+    "artist": "هنرمند / خواننده",
+    "album": "آلبوم",
+    "albumArtist": "هنرمند آلبوم",
+    "year": "سال",
+    "trackNumber": "شماره Track",
+    "genre": "سبک (Genre)",
+    "comment": "توضیحات / نظر",
+    "coverArt": {
+      "title": "تصویر کاور (Album Art)",
+      "pickGallery": "انتخاب از گالری",
+      "takePhoto": "دوربین",
+      "remove": "حذف کاور",
+      "videoUnsupported": "افزودن کاور فقط برای فایل‌های صوتی امکان‌پذیر است."
+    },
+    "writeSuccess": "فراداده‌ها مستقیماً در فایل ذخیره شدند.",
+    "writeError": "ذخیره فراداده‌ها با خطا مواجه شد."
+  },
+  "settings": {
+    "title": "تنظیمات",
+    "sections": {
+      "appearance": "ظاهر و استودیوی تم",
+      "language": "زبان",
+      "proVersion": "نسخه کامل و وضعیت مجوز",
+      "legal": "قوانین و متن‌باز (Open Source)",
+      "about": "درباره برنامه"
+    },
+    "theme": {
+      "openEditor": "باز کردن ویرایشگر زنده تم",
+      "presets": "پیش‌فرض‌ها",
+      "presetDark": "تیره",
+      "presetLight": "روشن",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "سفارشی",
+      "colors": "رنگ‌ها (Hex / HSL)",
+      "hue": "فام (H)",
+      "saturation": "اشباع (S)",
+      "lightness": "روشنایی (L)",
+      "borderRadius": "شعاع گوشه‌ها",
+      "fontScale": "مقیاس متن",
+      "exportJson": "خروجی گرفتن از JSON تم",
+      "importJson": "وارد کردن JSON تم",
+      "importPlaceholder": "JSON تم را اینجا وارد کنید...",
+      "importSuccess": "تم با موفقیت وارد شد.",
+      "importError": "JSON تم نامعتبر است.",
+      "tokens": {
+        "background": "پس‌زمینه",
+        "surface": "سطح کارت",
+        "surfaceElevated": "سطح کارت برجسته",
+        "text": "متن اصلی",
+        "textMuted": "متن ثانویه",
+        "primary": "رنگ اصلی",
+        "accent": "رنگ تأکیدی",
+        "border": "خط حاشیه"
+      }
+    },
+    "language": {
+      "system": "زبان سیستم",
+      "de": "آلمانی",
+      "en": "انگلیسی"
+    },
+    "pro": {
+      "unlockedTitle": "نسخه کامل فعال است",
+      "unlockedSubtitle": "تمام قابلیت‌های ویرایش، خروجی و Tags به‌صورت دائمی فعال هستند.",
+      "trialTitle": "دوره آزمایشی فعال است",
+      "trialDaysLeft_one": "{{count}} روز باقی‌مانده",
+      "trialDaysLeft_other": "{{count}} روز باقی‌مانده",
+      "trialQuota": "ویرایش‌ها: {{editsUsed}}/{{editsLimit}} · خروجی‌ها: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "دوره آزمایشی به پایان رسیده است",
+      "unlockButton": "فعال‌سازی نسخه کامل",
+      "restoreButton": "بازیابی خرید",
+      "devBypassEnabled": "حالت توسعه‌دهنده فعال (دسترسی کامل)",
+      "devBypassDisabled": "حالت توسعه‌دهنده غیرفعال است"
+    },
+    "legal": {
+      "privacyPolicy": "سیاست حریم خصوصی",
+      "imprint": "شناسنامه برنامه",
+      "openSourceLicenses": "مجوزهای منبع‌باز",
+      "licensesSubtitle": "کتابخانه‌های استفاده‌شده جاوا اسکریپت و اندروید",
+      "localOnlyNote": "۱۰۰٪ محلی: هیچ‌گونه داده کاربری، رسانه یا فراداده‌ای به سرورها ارسال نمی‌شود."
+    },
+    "versionLabel": "نسخه {{version}}"
+  }
+}

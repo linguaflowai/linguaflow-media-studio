@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "ஆஃப்லைன் பிளேயர், ட்ரிம்மர் & டேக் எடிட்டர்"
+  },
+  "common": {
+    "cancel": "ரத்துசெய்",
+    "save": "சேமி",
+    "delete": "நீக்கு",
+    "edit": "திருத்து",
+    "share": "பகிர்",
+    "close": "மூடு",
+    "reset": "மீட்டமை",
+    "apply": "செயல்படுத்து",
+    "export": "ஏற்றுமதி",
+    "import": "இறக்குமதி",
+    "search": "தேடு",
+    "ok": "சரி",
+    "error": "பிழை",
+    "success": "வெற்றி",
+    "loading": "ஏற்றப்படுகிறது...",
+    "unknown": "தெரியவில்லை",
+    "untitled": "தலைப்பில்லாதது"
+  },
+  "tabs": {
+    "library": "நூலகம்",
+    "editor": "எடிட்டர்",
+    "settings": "அமைப்புகள்"
+  },
+  "library": {
+    "title": "நூலகம்",
+    "importFiles": "கோப்புகளை இறக்குமதி செய்",
+    "scanDevice": "சாதனத்தை ஸ்கேன் செய்",
+    "searchPlaceholder": "தலைப்பு, கலைஞர், ஆல்பம் அல்லது கோப்புப் பெயர்...",
+    "emptyTitle": "ஊடகங்கள் எதுவும் இல்லை",
+    "emptySubtitle": "உள்ளூர் ஆடியோ அல்லது வீடியோ கோப்புகளை இறக்குமதி செய்யவும் அல்லது பிற செயலிகளிலிருந்து நேரடியாக ஊடகங்களை இங்கு பகிரவும்.",
+    "filters": {
+      "all": "அனைத்தும்",
+      "audio": "ஆடியோ",
+      "video": "வீடியோ",
+      "favorites": "விருப்பமானவை",
+      "playlists": "பிளேலிஸ்ட்கள்"
+    },
+    "viewMode": {
+      "list": "பட்டியல் பார்வை",
+      "grid": "கட்டக் பார்வை"
+    },
+    "actions": {
+      "playNow": "இப்போது இயக்கு",
+      "addToQueue": "வரிசையில் சேர்",
+      "addToPlaylist": "பிளேலிஸ்ட்டில் சேர்",
+      "editTags": "Tags & Cover-ஐத் திருத்து",
+      "openInEditor": "எடிட்டரில் திற",
+      "toggleFavorite": "பிடித்தவைக்கு மாற்று",
+      "removeFromLibrary": "நூலகத்திலிருந்து நீக்கு"
+    },
+    "playlists": {
+      "title": "பிளேலிஸ்ட்கள்",
+      "create": "புதிய பிளேலிஸ்ட்",
+      "namePlaceholder": "பிளேலிஸ்ட் பெயர்",
+      "empty": "பிளேலிஸ்ட்கள் எதுவும் இல்லை",
+      "itemsCount_one": "{{count}} பாடல்",
+      "itemsCount_other": "{{count}} பாடல்கள்"
+    },
+    "importSuccess_one": "{{count}} கோப்பு நூலகத்தில் சேர்க்கப்பட்டது.",
+    "importSuccess_other": "{{count}} கோப்புகள் நூலகத்தில் சேர்க்கப்பட்டன.",
+    "sharedReceived": "பகிரப்பட்ட ஊடகக் கோப்பு இறக்குமதி செய்யப்பட்டது."
+  },
+  "player": {
+    "nowPlaying": "தற்போது ஒலிக்கிறது",
+    "queue": "வரிசை",
+    "clearQueue": "வரிசையை அழி",
+    "speed": "வேகம்",
+    "repeatOff": "மீண்டும் இயக்குதல் முடக்கப்பட்டது",
+    "repeatAll": "அனைத்தையும் மீண்டும் இயக்கு",
+    "repeatOne": "ஒன்றை மீண்டும் இயக்கு",
+    "shuffleOn": "வரிசைமாற்றி இயக்குதல் ஆன்",
+    "shuffleOff": "வரிசைமாற்றி இயக்குதல் ஆஃப்",
+    "pipMode": "பிக்சர்-இன்-பிக்சர் (PiP)",
+    "fullscreen": "முழுத்திரை",
+    "noMediaSelected": "ஊடகம் எதுவும் தேர்ந்தெடுக்கப்படவில்லை"
+  },
+  "editor": {
+    "title": "ஆடியோ & வீடியோ எடிட்டர்",
+    "selectMedia": "நூலகத்திலிருந்து ஊடகத்தைத் தேர்ந்தெடு",
+    "noMediaHint": "வெட்டுவதற்கு அல்லது ஆடியோ டிராக்கை மாற்ற ஒரு ஆடியோ அல்லது வீடியோ கோப்பைத் தேர்ந்தெடுக்கவும்.",
+    "trimRange": "வெட்டும் வரம்பு",
+    "startPoint": "தொடக்கம்",
+    "endPoint": "முடிவு",
+    "selectionDuration": "தேர்வு காலம்",
+    "previewSelection": "தேர்வை முன்னோட்டமிடு",
+    "audioTrack": {
+      "title": "ஆடியோ டிராக் விருப்பங்கள்",
+      "keep": "அசல் ஒலியை வைத்திரு",
+      "mute": "ஆடியோ டிராக்கை நீக்கு (ஒலியற்றது)",
+      "replace": "ஆடியோ டிராக்கை மாற்று",
+      "pickReplacement": "ஆடியோ கோப்பைத் தேர்ந்தெடு",
+      "extractOnly": "ஆடியோவை மட்டும் பிரித்தெடு (M4A/AAC)"
+    },
+    "output": {
+      "title": "ஏற்றுமதி அமைப்புகள்",
+      "fileName": "கோப்புப் பெயர்",
+      "format": "கோப்பு வடிவம்",
+      "saveToLibrary": "ஏற்றுமதி செய்து மீடியா லைப்ரரியில் சேமி",
+      "exportAndShare": "ஏற்றுமதி செய்து பகிரவும்",
+      "processing": "மீடியா கோப்பு செயலாக்கப்படுகிறது...",
+      "exportSuccess": "ஏற்றுமதி முடிந்தது மற்றும் மீடியா லைப்ரரியில் சேமிக்கப்பட்டது."
+    }
+  },
+  "metadata": {
+    "title": "Tags & கவர் படத்தைத் திருத்து",
+    "fileName": "கோப்புப் பெயர்",
+    "mediaTitle": "தலைப்பு",
+    "artist": "கலைஞர்",
+    "album": "ஆல்பம்",
+    "albumArtist": "ஆல்பம் கலைஞர்",
+    "year": "ஆண்டு",
+    "trackNumber": "டிராக் எண்",
+    "genre": "வகை",
+    "comment": "கருத்து / விளக்கம்",
+    "coverArt": {
+      "title": "கவர் படம் (Album Art)",
+      "pickGallery": "கேலரியிலிருந்து எடுக்கவும்",
+      "takePhoto": "கேமரா",
+      "remove": "கவர் படத்தை நீக்கு",
+      "videoUnsupported": "கவர் படத்தைச் சேர்ப்பது ஆடியோ கோப்புகளுக்கு மட்டுமே கிடைக்கும்."
+    },
+    "writeSuccess": "மெட்டாடேட்டா கோப்பில் வெற்றிகரமாகச் சேமிக்கப்பட்டது.",
+    "writeError": "மெட்டாடேட்டாவைச் சேமிக்க முடியவில்லை."
+  },
+  "settings": {
+    "title": "அமைப்புகள்",
+    "sections": {
+      "appearance": "தோற்றம் & தீம் ஸ்டுடியோ",
+      "language": "மொழி",
+      "proVersion": "புரோ பதிப்பு & உரிம நிலை",
+      "legal": "சட்டப்பூர்வத் தகவல்கள் & ஓப்பன் சோர்ஸ்",
+      "about": "செயலி பற்றி"
+    },
+    "theme": {
+      "openEditor": "லைவ் தீம் எடிட்டரைத் திற",
+      "presets": "முன்னமைப்புகள்",
+      "presetDark": "இருண்ட",
+      "presetLight": "வெளிச்சமான",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "தனிப்பயன்",
+      "colors": "நிறங்கள் (Hex / HSL)",
+      "hue": "நிறச்சாயல் (H)",
+      "saturation": "செறிவு (S)",
+      "lightness": "ஒளிர்வு (L)",
+      "borderRadius": "மூலை ஆரம்",
+      "fontScale": "எழுத்து அளவு",
+      "exportJson": "தீம் JSON-ஐ ஏற்றுமதி செய்",
+      "importJson": "Theme-JSON-ஐ இறக்குமதி செய்",
+      "importPlaceholder": "Theme-JSON-ஐ இங்கே ஒட்டவும்...",
+      "importSuccess": "Theme வெற்றிகரமாக இறக்குமதி செய்யப்பட்டது.",
+      "importError": "செல்லாத Theme-JSON.",
+      "tokens": {
+        "background": "பின்னணி",
+        "surface": "மேற்பரப்பு",
+        "surfaceElevated": "உயர்த்தப்பட்ட மேற்பரப்பு",
+        "text": "முதன்மை உரை",
+        "textMuted": "இரண்டாம் நிலை உரை",
+        "primary": "முதன்மை நிறம்",
+        "accent": "அழுத்த நிறம்",
+        "border": "எல்லைக் கோடு"
+      }
+    },
+    "language": {
+      "system": "கட்டமைப்பு மொழி",
+      "de": "ஜெர்மன்",
+      "en": "ஆங்கிலம்"
+    },
+    "pro": {
+      "unlockedTitle": "முழுப்பதிப்பு செயலில் உள்ளது",
+      "unlockedSubtitle": "அனைத்து எடிட்டிங், ஏற்றுமதி மற்றும் Tag அம்சங்களும் நிரந்தரமாகத் திறக்கப்பட்டுள்ளன.",
+      "trialTitle": "சோதனைக்காலம் செயலில் உள்ளது",
+      "trialDaysLeft_one": "{{count}} நாள் மட்டுமே மீதமுள்ளது",
+      "trialDaysLeft_other": "{{count}} நாட்கள் மட்டுமே மீதமுள்ளன",
+      "trialQuota": "திருத்தங்கள்: {{editsUsed}}/{{editsLimit}} · ஏற்றுமதிகள்: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "சோதனைக்காலம் முடிவடைந்தது",
+      "unlockButton": "முழுப்பதிப்பைத் திற",
+      "restoreButton": "வாங்கியதை மீட்டமை",
+      "devBypassEnabled": "டெவலப்பர் பயன்முறை செயலில் உள்ளது (முழு அணுகல்)",
+      "devBypassDisabled": "டெவலப்பர் பயன்முறை முடக்கப்பட்டுள்ளது"
+    },
+    "legal": {
+      "privacyPolicy": "தனியுரிமைக் கொள்கை",
+      "imprint": "பதிப்பு விவரம்",
+      "openSourceLicenses": "Open-Source உரிமங்கள்",
+      "licensesSubtitle": "பயன்படுத்தப்பட்ட JavaScript மற்றும் Android நூலகங்கள்",
+      "localOnlyNote": "100% உள்ளூர்: பயன்பாட்டுத் தரவு, ஊடகம் அல்லது மெட்டாடேட்டா எதுவும் சேவையகங்களுக்கு அனுப்பப்படுவதில்லை."
+    },
+    "versionLabel": "பதிப்பு {{version}}"
+  }
+}

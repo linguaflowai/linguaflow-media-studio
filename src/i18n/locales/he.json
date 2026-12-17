@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "נגן לא מקוון, חותך ועורך תגיות"
+  },
+  "common": {
+    "cancel": "ביטול",
+    "save": "שמירה",
+    "delete": "מחיקה",
+    "edit": "עריכה",
+    "share": "שיתוף",
+    "close": "סגירה",
+    "reset": "איפוס",
+    "apply": "החלה",
+    "export": "ייצוא",
+    "import": "ייבוא",
+    "search": "חיפוש",
+    "ok": "אישור",
+    "error": "שגיאה",
+    "success": "הושלם בהצלחה",
+    "loading": "טעינה...",
+    "unknown": "לא ידוע",
+    "untitled": "ללא כותרת"
+  },
+  "tabs": {
+    "library": "ספרייה",
+    "editor": "עורך",
+    "settings": "הגדרות"
+  },
+  "library": {
+    "title": "ספרייה",
+    "importFiles": "ייבוא קבצים",
+    "scanDevice": "סריקת המכשיר",
+    "searchPlaceholder": "חיפוש לפי כותרת, אמן, אלבום או שם קובץ...",
+    "emptyTitle": "אין עדיין מדיה",
+    "emptySubtitle": "ייבא קבצי אודיו או וידאו מקומיים או שתף מדיה ישירות מאפליקציה אחרת לכאן.",
+    "filters": {
+      "all": "הכול",
+      "audio": "אודיו",
+      "video": "וידאו",
+      "favorites": "מועדפים",
+      "playlists": "פלייליסטים"
+    },
+    "viewMode": {
+      "list": "תצוגת רשימה",
+      "grid": "תצוגת רשת"
+    },
+    "actions": {
+      "playNow": "נגן כעת",
+      "addToQueue": "הוספה לתור",
+      "addToPlaylist": "הוספה לפלייליסט",
+      "editTags": "עריכת Tags ועטיפה",
+      "openInEditor": "פתיחה בעורך",
+      "toggleFavorite": "הוספה/הסרה מהמועדפים",
+      "removeFromLibrary": "הסרה מהספרייה"
+    },
+    "playlists": {
+      "title": "פלייליסטים",
+      "create": "פלייליסט חדש",
+      "namePlaceholder": "שם הפלייליסט",
+      "empty": "אין פלייליסטים",
+      "itemsCount_one": "{{count}} רצועה",
+      "itemsCount_other": "{{count}} רצועות"
+    },
+    "importSuccess_one": "{{count}} קובץ נוסף לספרייה.",
+    "importSuccess_other": "{{count}} קבצים נוספו לספרייה.",
+    "sharedReceived": "קובץ המדיה המשותף יובא בהצלחה."
+  },
+  "player": {
+    "nowPlaying": "מתנגן כעת",
+    "queue": "תור",
+    "clearQueue": "ניקוי התור",
+    "speed": "מהירות",
+    "repeatOff": "חזרה כבויה",
+    "repeatAll": "חזרה על הכל",
+    "repeatOne": "חזרה על רצועה אחת",
+    "shuffleOn": "ערבוב מופעל",
+    "shuffleOff": "ערבוב כבוי",
+    "pipMode": "PiP",
+    "fullscreen": "מסך מלא",
+    "noMediaSelected": "לא נבחר מדיה"
+  },
+  "editor": {
+    "title": "עורך אודיו ווידאו",
+    "selectMedia": "בחר מדיה מהספרייה",
+    "noMediaHint": "בחר קובץ אודיו או וידאו כדי לחתוך אותו או לערוך את רצועת השמע.",
+    "trimRange": "טווח חיתוך",
+    "startPoint": "התחלה",
+    "endPoint": "סיום",
+    "selectionDuration": "משך הבחירה",
+    "previewSelection": "האזנה לבחירה",
+    "audioTrack": {
+      "title": "אפשרויות רצועת שמע",
+      "keep": "שמור רצועת שמע מקורית",
+      "mute": "הסר רצועת שמע (השתק)",
+      "replace": "החלף רצועת שמע",
+      "pickReplacement": "בחר קובץ אודיו",
+      "extractOnly": "חלץ אודיו בלבד (M4A/AAC)"
+    },
+    "output": {
+      "title": "הגדרות ייצוא",
+      "fileName": "שם קובץ יעד",
+      "format": "פורמט יעד",
+      "saveToLibrary": "ייצוא ושמירה בספרייה",
+      "exportAndShare": "ייצוא ושיתוף",
+      "processing": "מעבד קובץ מדיה...",
+      "exportSuccess": "הייצוא הושלם ונשמר בספרייה."
+    }
+  },
+  "metadata": {
+    "title": "עריכת Tags ותמונת עטיפה",
+    "fileName": "שם קובץ",
+    "mediaTitle": "כותרת",
+    "artist": "אמן / יוצר",
+    "album": "אלבום",
+    "albumArtist": "אמן האלבום",
+    "year": "שנה",
+    "trackNumber": "מספר רצועה",
+    "genre": "ז'אנר",
+    "comment": "הערה / תיאור",
+    "coverArt": {
+      "title": "תמונת עטיפה (Album Art)",
+      "pickGallery": "מהגלריה",
+      "takePhoto": "מצלמה",
+      "remove": "הסרת תמונה",
+      "videoUnsupported": "הטמעת תמונה זמינה עבור קובצי שמע בלבד."
+    },
+    "writeSuccess": "המטא-דאטה נכתבה ישירות לקובץ.",
+    "writeError": "שמירת המטא-דאטה נכשלה."
+  },
+  "settings": {
+    "title": "הגדרות",
+    "sections": {
+      "appearance": "מראה וסטודיו לעיצוב",
+      "language": "שפה",
+      "proVersion": "גרסה מלאה ומצב רישיון",
+      "legal": "משפטי וקוד פתוח",
+      "about": "אודות האפליקציה"
+    },
+    "theme": {
+      "openEditor": "פתיחת עורך עיצוב חי",
+      "presets": "ערכות נושא",
+      "presetDark": "כהה",
+      "presetLight": "בהיר",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "מותאם אישית",
+      "colors": "צבעים (Hex / HSL)",
+      "hue": "גוון (H)",
+      "saturation": "רוויה (S)",
+      "lightness": "בהירות (L)",
+      "borderRadius": "רדיוס פינות",
+      "fontScale": "קנה מידה של טקסט",
+      "exportJson": "ייצוא JSON של העיצוב",
+      "importJson": "ייבוא JSON של ערכת נושא",
+      "importPlaceholder": "הדבק כאן את ה-JSON של ערכת הנושא...",
+      "importSuccess": "ערכת הנושא יובאה בהצלחה.",
+      "importError": "JSON של ערכת נושא לא חוקי.",
+      "tokens": {
+        "background": "רקע",
+        "surface": "משטח כרטיס",
+        "surfaceElevated": "משטח מורם",
+        "text": "טקסט ראשי",
+        "textMuted": "טקסט משני",
+        "primary": "צבע ראשי",
+        "accent": "צבע הדגשה",
+        "border": "קו גבול"
+      }
+    },
+    "language": {
+      "system": "שפת המערכת",
+      "de": "גרמנית",
+      "en": "אנגלית"
+    },
+    "pro": {
+      "unlockedTitle": "גרסה מלאה פעילה",
+      "unlockedSubtitle": "כל תכונות החיתוך, היצוא ועריכת התגיות פתוחות לצמיתות.",
+      "trialTitle": "תקופת ניסיון פעילה",
+      "trialDaysLeft_one": "נותר יום אחד {{count}}",
+      "trialDaysLeft_other": "נותרו {{count}} ימים",
+      "trialQuota": "עריכות: {{editsUsed}}/{{editsLimit}} · ייצואים: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "תקופת הניסיון פגה",
+      "unlockButton": "פתח את הגרסה המלאה",
+      "restoreButton": "שחזר רכישה",
+      "devBypassEnabled": "מצב מפתח פעיל (גישה מלאה)",
+      "devBypassDisabled": "מצב מפתח מושבת"
+    },
+    "legal": {
+      "privacyPolicy": "מדיניות פרטיות",
+      "imprint": "הודעה משפטית",
+      "openSourceLicenses": "רישיונות קוד פתוח",
+      "licensesSubtitle": "ספריות JavaScript ו-Android בשימוש",
+      "localOnlyNote": "100% מקומי: נתוני שימוש, מדיה או מטא-דאטה אינם מועברים לשרתים כלשהם."
+    },
+    "versionLabel": "גרסה {{version}}"
+  }
+}

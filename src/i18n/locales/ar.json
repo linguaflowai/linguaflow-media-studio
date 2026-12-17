@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "مشغل، أداة قص، ومحرر Tags يعمل دون اتصال"
+  },
+  "common": {
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "share": "مشاركة",
+    "close": "إغلاق",
+    "reset": "إعادة تعيين",
+    "apply": "تطبيق",
+    "export": "تصدير",
+    "import": "استيراد",
+    "search": "بحث",
+    "ok": "موافق",
+    "error": "خطأ",
+    "success": "تم بنجاح",
+    "loading": "جاري التحميل...",
+    "unknown": "غير معروف",
+    "untitled": "بدون عنوان"
+  },
+  "tabs": {
+    "library": "المكتبة",
+    "editor": "المحرر",
+    "settings": "الإعدادات"
+  },
+  "library": {
+    "title": "المكتبة",
+    "importFiles": "استيراد ملفات",
+    "scanDevice": "فحص الجهاز",
+    "searchPlaceholder": "العنوان، الفنان، الألبوم أو اسم الملف...",
+    "emptyTitle": "لا توجد وسائط حتى الآن",
+    "emptySubtitle": "قم باستيراد ملفات صوت أو فيديو محلية أو شارك الوسائط مباشرة من تطبيق آخر إلى هنا.",
+    "filters": {
+      "all": "الكل",
+      "audio": "صوت",
+      "video": "فيديو",
+      "favorites": "المفضلة",
+      "playlists": "قوائم التشغيل"
+    },
+    "viewMode": {
+      "list": "عرض القائمة",
+      "grid": "عرض الشبكة"
+    },
+    "actions": {
+      "playNow": "تشغيل الآن",
+      "addToQueue": "إضافة إلى قائمة الانتظار",
+      "addToPlaylist": "إضافة إلى قائمة التشغيل",
+      "editTags": "تعديل Tags والغلاف",
+      "openInEditor": "فتح في المحرر",
+      "toggleFavorite": "تبديل المفضلة",
+      "removeFromLibrary": "إزالة من المكتبة"
+    },
+    "playlists": {
+      "title": "قوائم التشغيل",
+      "create": "قائمة تشغيل جديدة",
+      "namePlaceholder": "اسم قائمة التشغيل",
+      "empty": "لا توجد قوائم تشغيل",
+      "itemsCount_one": "{{count}} مقطع",
+      "itemsCount_other": "{{count}} مقاطع"
+    },
+    "importSuccess_one": "تمت إضافة {{count}} ملف إلى المكتبة.",
+    "importSuccess_other": "تمت إضافة {{count}} ملفات إلى المكتبة.",
+    "sharedReceived": "تم استيراد ملف الوسائط المشترك."
+  },
+  "player": {
+    "nowPlaying": "قيد التشغيل الآن",
+    "queue": "قائمة الانتظار",
+    "clearQueue": "مسح قائمة الانتظار",
+    "speed": "السرعة",
+    "repeatOff": "إيقاف التكرار",
+    "repeatAll": "تكرار الكل",
+    "repeatOne": "تكرار المقطع",
+    "shuffleOn": "تشغيل الترتيب العشوائي",
+    "shuffleOff": "إيقاف الترتيب العشوائي",
+    "pipMode": "وضع PiP",
+    "fullscreen": "ملء الشاشة",
+    "noMediaSelected": "لم يتم اختيار وسائط"
+  },
+  "editor": {
+    "title": "محرر الصوت والفيديو",
+    "selectMedia": "اختر وسائط من المكتبة",
+    "noMediaHint": "اختر ملف صوت أو فيديو لقصّه أو تعديل المسار الصوتي.",
+    "trimRange": "نطاق القص",
+    "startPoint": "البداية",
+    "endPoint": "النهاية",
+    "selectionDuration": "مدة التحديد",
+    "previewSelection": "معاينة التحديد",
+    "audioTrack": {
+      "title": "خيارات المسار الصوتي",
+      "keep": "الاحتفاظ بالصوت الأصلي",
+      "mute": "إزالة المسار الصوتي (كتم)",
+      "replace": "استبدال المسار الصوتي",
+      "pickReplacement": "اختر ملفاً صوتياً",
+      "extractOnly": "استخراج الصوت فقط (M4A/AAC)"
+    },
+    "output": {
+      "title": "إعدادات التصدير",
+      "fileName": "اسم الملف الناتج",
+      "format": "التنسيق الناتج",
+      "saveToLibrary": "تصدير وحفظ في المكتبة",
+      "exportAndShare": "تصدير ومشاركة",
+      "processing": "جاري معالجة ملف الوسائط...",
+      "exportSuccess": "تم التصدير بنجاح وحفظه في المكتبة."
+    }
+  },
+  "metadata": {
+    "title": "تعديل Tags وغلاف الألبوم",
+    "fileName": "اسم الملف",
+    "mediaTitle": "العنوان",
+    "artist": "المؤدي / الفنان",
+    "album": "الألبوم",
+    "albumArtist": "فنان الألبوم",
+    "year": "السنة",
+    "trackNumber": "رقم المسار",
+    "genre": "النوع",
+    "comment": "تعليق / وصف",
+    "coverArt": {
+      "title": "صورة الغلاف (Album Art)",
+      "pickGallery": "من المعرض",
+      "takePhoto": "الكاميرا",
+      "remove": "إزالة الغلاف",
+      "videoUnsupported": "دمج الغلاف متاح فقط للملفات الصوتية."
+    },
+    "writeSuccess": "تمت كتابة البيانات الوصفية مباشرة في الملف.",
+    "writeError": "تعذر حفظ البيانات الوصفية."
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "sections": {
+      "appearance": "المظهر واستوديو السمات",
+      "language": "اللغة",
+      "proVersion": "النسخة الكاملة وحالة الترخيص",
+      "legal": "الشؤون القانونية والمصادر المفتوحة",
+      "about": "حول التطبيق"
+    },
+    "theme": {
+      "openEditor": "فتح محرر السمات المباشر",
+      "presets": "القوالب الجاهزة",
+      "presetDark": "داكن",
+      "presetLight": "فاتح",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "مخصص",
+      "colors": "الألوان (Hex / HSL)",
+      "hue": "درجة اللون (H)",
+      "saturation": "الإشباع (S)",
+      "lightness": "السطوع (L)",
+      "borderRadius": "نصف قطر الزوايا",
+      "fontScale": "مقياس الخط",
+      "exportJson": "تصدير ملف JSON للسمة",
+      "importJson": "استيراد ملف JSON للسمة",
+      "importPlaceholder": "ألصق ملف JSON للسمة هنا...",
+      "importSuccess": "تم استيراد السمة بنجاح.",
+      "importError": "ملف JSON للسمة غير صالح.",
+      "tokens": {
+        "background": "الخلفية",
+        "surface": "مساحة البطاقة",
+        "surfaceElevated": "المساحة المرتفعة",
+        "text": "النص الرئيسي",
+        "textMuted": "النص الثانوي",
+        "primary": "اللون الأساسي",
+        "accent": "لون التمييز",
+        "border": "خط الإطار"
+      }
+    },
+    "language": {
+      "system": "لغة النظام",
+      "de": "الألمانية",
+      "en": "الإنجليزية"
+    },
+    "pro": {
+      "unlockedTitle": "النسخة الكاملة مفعلة",
+      "unlockedSubtitle": "تم إلغاء قفل جميع ميزات التحرير والتصدير وTags بشكل دائم.",
+      "trialTitle": "الفترة التجريبية مفعلة",
+      "trialDaysLeft_one": "بقي {{count}} يوم واحد",
+      "trialDaysLeft_other": "بقي {{count}} أيام",
+      "trialQuota": "التعديلات: {{editsUsed}}/{{editsLimit}} · التصديرات: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "انتهت الفترة التجريبية",
+      "unlockButton": "فتح النسخة الكاملة",
+      "restoreButton": "استعادة المشتريات",
+      "devBypassEnabled": "وضع المطور مفعل (وصول كامل)",
+      "devBypassDisabled": "وضع المطور معطل"
+    },
+    "legal": {
+      "privacyPolicy": "سياسة الخصوصية",
+      "imprint": "معلومات الناشر",
+      "openSourceLicenses": "تراخيص المصدر المفتوح",
+      "licensesSubtitle": "مكتبات JavaScript و Android المستخدمة",
+      "localOnlyNote": "محلي 100%: لا يتم نقل أي بيانات استخدام أو وسائط أو بيانات وصفية إلى الخوادم."
+    },
+    "versionLabel": "الإصدار {{version}}"
+  }
+}

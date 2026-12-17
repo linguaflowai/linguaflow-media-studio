@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "ऑफ़लाइन प्लेयर, ट्रिमर और टैग-एडिटर"
+  },
+  "common": {
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "share": "साझा करें",
+    "close": "बंद करें",
+    "reset": "रीसेट करें",
+    "apply": "लागू करें",
+    "export": "निर्यात करें",
+    "import": "आयात करें",
+    "search": "खोजें",
+    "ok": "ठीक है",
+    "error": "त्रुटि",
+    "success": "सफल",
+    "loading": "लोड हो रहा है...",
+    "unknown": "अज्ञात",
+    "untitled": "शीर्षकहीन"
+  },
+  "tabs": {
+    "library": "मीडिया लाइब्रेरी",
+    "editor": "एडिटर",
+    "settings": "सेटिंग्स"
+  },
+  "library": {
+    "title": "मीडिया लाइब्रेरी",
+    "importFiles": "फ़ाइलें आयात करें",
+    "scanDevice": "डिवाइस स्कैन करें",
+    "searchPlaceholder": "शीर्षक, कलाकार, एल्बम या फ़ाइल नाम...",
+    "emptyTitle": "अभी तक कोई मीडिया नहीं है",
+    "emptySubtitle": "स्थानीय ऑडियो या वीडियो फ़ाइलें आयात करें या सीधे किसी अन्य ऐप से यहाँ मीडिया साझा करें।",
+    "filters": {
+      "all": "सभी",
+      "audio": "ऑडियो",
+      "video": "वीडियो",
+      "favorites": "पसंदीदा",
+      "playlists": "प्लेलिस्ट"
+    },
+    "viewMode": {
+      "list": "सूची दृश्य",
+      "grid": "ग्रिड दृश्य"
+    },
+    "actions": {
+      "playNow": "अभी चलाएं",
+      "addToQueue": "कतार में जोड़ें",
+      "addToPlaylist": "प्लेलिस्ट में जोड़ें",
+      "editTags": "Tags और कवर संपादित करें",
+      "openInEditor": "एडिटर में खोलें",
+      "toggleFavorite": "पसंदीदा में जोड़ें/हटाएं",
+      "removeFromLibrary": "लाइब्रेरी से हटाएं"
+    },
+    "playlists": {
+      "title": "प्लेलिस्ट",
+      "create": "नई प्लेलिस्ट",
+      "namePlaceholder": "प्लेलिस्ट का नाम",
+      "empty": "कोई प्लेलिस्ट उपलब्ध नहीं है",
+      "itemsCount_one": "{{count}} ट्रैक",
+      "itemsCount_other": "{{count}} ट्रैक"
+    },
+    "importSuccess_one": "{{count}} फ़ाइल लाइब्रेरी में जोड़ी गई।",
+    "importSuccess_other": "{{count}} फ़ाइलें लाइब्रेरी में जोड़ी गईं।",
+    "sharedReceived": "साझा की गई मीडिया फ़ाइल आयात कर ली गई है।"
+  },
+  "player": {
+    "nowPlaying": "अभी चल रहा है",
+    "queue": "कतार",
+    "clearQueue": "कतार खाली करें",
+    "speed": "गति",
+    "repeatOff": "रिपीट बंद",
+    "repeatAll": "सभी रिपीट करें",
+    "repeatOne": "ट्रैक रिपीट करें",
+    "shuffleOn": "शफल चालू",
+    "shuffleOff": "शफल बंद",
+    "pipMode": "PiP मोड",
+    "fullscreen": "फुलस्क्रीन",
+    "noMediaSelected": "कोई मीडिया नहीं चुना गया"
+  },
+  "editor": {
+    "title": "ऑडियो और वीडियो एडिटर",
+    "selectMedia": "लाइब्रेरी से मीडिया चुनें",
+    "noMediaHint": "ट्रिम करने या ऑडियो ट्रैक संपादित करने के लिए एक ऑडियो या वीडियो फ़ाइल चुनें।",
+    "trimRange": "ट्रिम रेंज",
+    "startPoint": "शुरुआत",
+    "endPoint": "अंत",
+    "selectionDuration": "चयन की अवधि",
+    "previewSelection": "चयन का पूर्वावलोकन",
+    "audioTrack": {
+      "title": "ऑडियो ट्रैक विकल्प",
+      "keep": "मूल ऑडियो रखें",
+      "mute": "ऑडियो ट्रैक हटाएं (म्यूट)",
+      "replace": "ऑडियो ट्रैक बदलें",
+      "pickReplacement": "ऑडियो फ़ाइल चुनें",
+      "extractOnly": "केवल ऑडियो निकालें (M4A/AAC)"
+    },
+    "output": {
+      "title": "एक्सपोर्ट सेटिंग्स",
+      "fileName": "फ़ाइल का नाम",
+      "format": "फ़ॉर्मेट",
+      "saveToLibrary": "निर्यात करें और लाइब्रेरी में सहेजें",
+      "exportAndShare": "निर्यात करें और साझा करें",
+      "processing": "मीडिया फ़ाइल संसाधित की जा रही है...",
+      "exportSuccess": "निर्यात पूर्ण हुआ और लाइब्रेरी में सहेज लिया गया।"
+    }
+  },
+  "metadata": {
+    "title": "Tags और कवर संपादित करें",
+    "fileName": "फ़ाइल का नाम",
+    "mediaTitle": "शीर्षक",
+    "artist": "कलाकार",
+    "album": "ऐल्बम",
+    "albumArtist": "ऐल्बम कलाकार",
+    "year": "वर्ष",
+    "trackNumber": "ट्रैक नंबर",
+    "genre": "शैली",
+    "comment": "टिप्पणी / विवरण",
+    "coverArt": {
+      "title": "कवर-आर्ट (Album Art)",
+      "pickGallery": "गैलरी से चुनें",
+      "takePhoto": "कैमरा",
+      "remove": "कवर हटाएं",
+      "videoUnsupported": "कवर एम्बेड करना केवल ऑडियो फ़ाइलों के लिए उपलब्ध है।"
+    },
+    "writeSuccess": "मेटाडेटा सीधे फ़ाइल में लिख दिया गया है।",
+    "writeError": "मेटाडेटा सहेजा नहीं जा सका।"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "sections": {
+      "appearance": "रूप-रंग और थीम-स्टूडियो",
+      "language": "भाषा",
+      "proVersion": "पूर्ण संस्करण और लाइसेंस स्थिति",
+      "legal": "कानूनी और ओपन सोर्स",
+      "about": "ऐप के बारे में"
+    },
+    "theme": {
+      "openEditor": "लाइव थीम-एडिटर खोलें",
+      "presets": "प्रीसेट",
+      "presetDark": "डार्क",
+      "presetLight": "लाइट",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "कस्टम",
+      "colors": "रंग (Hex / HSL)",
+      "hue": "ह्यू (H)",
+      "saturation": "सैचुरेशन (S)",
+      "lightness": "लाइटनेस (L)",
+      "borderRadius": "कॉर्नर रेडियस",
+      "fontScale": "टेक्स्ट स्केल",
+      "exportJson": "थीम JSON निर्यात करें",
+      "importJson": "Theme-JSON आयात करें",
+      "importPlaceholder": "Theme-JSON यहाँ पेस्ट करें...",
+      "importSuccess": "Theme सफलतापूर्वक आयात किया गया।",
+      "importError": "अमान्य Theme-JSON।",
+      "tokens": {
+        "background": "पृष्ठभूमि",
+        "surface": "कार्ड सतह",
+        "surfaceElevated": "उभरी हुई सतह",
+        "text": "मुख्य टेक्स्ट",
+        "textMuted": "गौण टेक्स्ट",
+        "primary": "प्राथमिक रंग",
+        "accent": "एक्सेंट रंग",
+        "border": "बॉर्डर लाइन"
+      }
+    },
+    "language": {
+      "system": "सिस्टम भाषा",
+      "de": "जर्मन",
+      "en": "अंग्रेज़ी"
+    },
+    "pro": {
+      "unlockedTitle": "पूर्ण संस्करण सक्रिय",
+      "unlockedSubtitle": "सभी एडिटिंग, एक्सपोर्ट और Tags फ़ंक्शन स्थायी रूप से अनलॉक हैं।",
+      "trialTitle": "ट्रायल अवधि सक्रिय",
+      "trialDaysLeft_one": "{{count}} दिन शेष",
+      "trialDaysLeft_other": "{{count}} दिन शेष",
+      "trialQuota": "संपादन: {{editsUsed}}/{{editsLimit}} · एक्सपोर्ट: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "ट्रायल अवधि समाप्त",
+      "unlockButton": "पूर्ण संस्करण अनलॉक करें",
+      "restoreButton": "खरीद पुनर्स्थापित करें",
+      "devBypassEnabled": "डेवलपर मोड सक्रिय (पूर्ण पहुँच)",
+      "devBypassDisabled": "डेवलपर मोड अक्षम"
+    },
+    "legal": {
+      "privacyPolicy": "गोपनीयता नीति",
+      "imprint": "इम्प्रिंट",
+      "openSourceLicenses": "ओपन-सोर्स लाइसेंस",
+      "licensesSubtitle": "उपयोग की गई JavaScript और Android लाइब्रेरीज़",
+      "localOnlyNote": "100% स्थानीय: कोई भी उपयोग डेटा, मीडिया या मेटाडाटा सर्वर पर स्थानांतरित नहीं किया जाता है।"
+    },
+    "versionLabel": "संस्करण {{version}}"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "ಆಫ್‌ಲೈನ್ ಪ್ಲೇಯರ್, ಟ್ರಿಮ್ಮರ್ ಮತ್ತು ಟ್ಯಾಗ್-ಎಡಿಟರ್"
+  },
+  "common": {
+    "cancel": "ರದ್ದುಗೊಳಿಸಿ",
+    "save": "ಉಳಿಸಿ",
+    "delete": "ಅಳಿಸಿ",
+    "edit": "ಸಂಪಾದಿಸಿ",
+    "share": "ಹಂಚಿಕೊಳ್ಳಿ",
+    "close": "ಮುಚ್ಚಿ",
+    "reset": "ಮರುಹೊಂದಿಸಿ",
+    "apply": "ಅನ್ವಯಿಸಿ",
+    "export": "ರಫ್ತು ಮಾಡಿ",
+    "import": "ಆಮದು ಮಾಡಿ",
+    "search": "ಹುಡುಕಿ",
+    "ok": "ಸರಿ",
+    "error": "ದೋಷ",
+    "success": "ಯಶಸ್ವಿಯಾಗಿದೆ",
+    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+    "unknown": "ಅಜ್ಞಾತ",
+    "untitled": "ಶೀರ್ಷಿಕೆ ಇಲ್ಲ"
+  },
+  "tabs": {
+    "library": "ಲೈಬ್ರರಿ",
+    "editor": "ಎಡಿಟರ್",
+    "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "library": {
+    "title": "ಲೈಬ್ರರಿ",
+    "importFiles": "ಫೈಲ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಿ",
+    "scanDevice": "ಸಾಧನವನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
+    "searchPlaceholder": "ಶೀರ್ಷಿಕೆ, ಕಲಾವಿದ, ಆಲ್ಬಮ್ ಅಥವಾ ಫೈಲ್ ಹೆಸರು...",
+    "emptyTitle": "ಯಾವುದೇ ಮಾಧ್ಯಮ ಲಭ್ಯವಿಲ್ಲ",
+    "emptySubtitle": "ಸ್ಥಳೀಯ ಆಡಿಯೋ ಅಥವಾ ವೀಡಿಯೊ ಫೈಲ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಿ ಅಥವಾ ಬೇರೆ ಆ್ಯಪ್‌ನಿಂದ ನೇರವಾಗಿ ಇಲ್ಲಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ.",
+    "filters": {
+      "all": "ಎಲ್ಲಾ",
+      "audio": "ಆಡಿಯೋ",
+      "video": "ವೀಡಿಯೊ",
+      "favorites": "ಮೆಚ್ಚಿನವುಗಳು",
+      "playlists": "ಪ್ಲೇಪಟ್ಟಿಗಳು"
+    },
+    "viewMode": {
+      "list": "ಪಟ್ಟಿ ನೋಟ",
+      "grid": "ಗ್ರಿಡ್ ನೋಟ"
+    },
+    "actions": {
+      "playNow": "ಈಗ ಪ್ಲೇ ಮಾಡಿ",
+      "addToQueue": "ಸರದಿ ಸಾಲಿಗೆ ಸೇರಿಸಿ",
+      "addToPlaylist": "ಪ್ಲೇಪಟ್ಟಿಗೆ ಸೇರಿಸಿ",
+      "editTags": "ಟ್ಯಾಗ್‌ಗಳು ಮತ್ತು ಕವರ್ ಸಂಪಾದಿಸಿ",
+      "openInEditor": "ಎಡಿಟರ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ",
+      "toggleFavorite": "ಮೆಚ್ಚಿನವುಗಳಿಗೆ ಸೇರಿಸಿ/ತೆಗೆಯಿರಿ",
+      "removeFromLibrary": "ಲೈಬ್ರರಿಯಿಂದ ತೆಗೆದುಹಾಕಿ"
+    },
+    "playlists": {
+      "title": "ಪ್ಲೇಪಟ್ಟಿಗಳು",
+      "create": "ಹೊಸ ಪ್ಲೇಪಟ್ಟಿ",
+      "namePlaceholder": "ಪ್ಲೇಪಟ್ಟಿಯ ಹೆಸರು",
+      "empty": "ಯಾವುದೇ ಪ್ಲೇಪಟ್ಟಿಗಳಿಲ್ಲ",
+      "itemsCount_one": "{{count}} ಹಾಡು",
+      "itemsCount_other": "{{count}} ಹಾಡುಗಳು"
+    },
+    "importSuccess_one": "{{count}} ಫೈಲ್ ಅನ್ನು ಲೈಬ್ರರಿಗೆ ಸೇರಿಸಲಾಗಿದೆ.",
+    "importSuccess_other": "{{count}} ಫೈಲ್‌ಗಳನ್ನು ಲೈಬ್ರರಿಗೆ ಸೇರಿಸಲಾಗಿದೆ.",
+    "sharedReceived": "ಹಂಚಿಕೊಳ್ಳಲಾದ ಮಾಧ್ಯಮ ಫೈಲ್ ಅನ್ನು ಆಮದು ಮಾಡಿಕೊಳ್ಳಲಾಗಿದೆ."
+  },
+  "player": {
+    "nowPlaying": "ಪ್ರಸ್ತುತ ನುಡಿಸಲಾಗುತ್ತಿದೆ",
+    "queue": "ಸರತಿ ಸಾಲು",
+    "clearQueue": "ಸರತಿ ಸಾಲನ್ನು ತೆರವುಗೊಳಿಸಿ",
+    "speed": "ವೇಗ",
+    "repeatOff": "ಪುನರಾವರ್ತನೆ ಆಫ್",
+    "repeatAll": "ಎಲ್ಲವನ್ನೂ ಪುನರಾವರ್ತಿಸಿ",
+    "repeatOne": "ಒಂದನ್ನು ಪುನರಾವರ್ತಿಸಿ",
+    "shuffleOn": "ಯಾದೃಚ್ಛಿಕ ನುಡಿಸುವಿಕೆ ಆನ್",
+    "shuffleOff": "ಯಾದೃಚ್ಛಿಕ ನುಡಿಸುವಿಕೆ ಆಫ್",
+    "pipMode": "PiP",
+    "fullscreen": "ಪೂರ್ಣ ಪರದೆ",
+    "noMediaSelected": "ಯಾವುದೇ ಮಾಧ್ಯಮವನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗಿಲ್ಲ"
+  },
+  "editor": {
+    "title": "ಆಡಿಯೋ ಮತ್ತು ವೀಡಿಯೋ ಸಂಪಾದಕ",
+    "selectMedia": "ಲೈಬ್ರರಿಯಿಂದ ಮಾಧ್ಯಮವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "noMediaHint": "ಕತ್ತರಿಸಲು ಅಥವಾ ಆಡಿಯೋ ಟ್ರ್ಯಾಕ್ ಸಂಪಾದಿಸಲು ಆಡಿಯೋ ಅಥವಾ ವೀಡಿಯೋ ಫೈಲ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+    "trimRange": "ಕಟ್ ಮಾಡುವ ಶ್ರೇಣಿ",
+    "startPoint": "ಪ್ರಾರಂಭ",
+    "endPoint": "ಅಂತ್ಯ",
+    "selectionDuration": "ಆಯ್ಕೆಯ ಅವಧಿ",
+    "previewSelection": "ಆಯ್ಕೆಯ ಮುನ್ನೋಟ",
+    "audioTrack": {
+      "title": "ಆಡಿಯೋ ಟ್ರ್ಯಾಕ್ ಆಯ್ಕೆಗಳು",
+      "keep": "ಮೂಲ ಆಡಿಯೋ ಉಳಿಸಿಕೊಳ್ಳಿ",
+      "mute": "ಆಡಿಯೋ ಟ್ರ್ಯಾಕ್ ತೆಗೆದುಹಾಕಿ (ಮೂಕ)",
+      "replace": "ಆಡಿಯೋ ಟ್ರ್ಯಾಕ್ ಬದಲಾಯಿಸಿ",
+      "pickReplacement": "ಆಡಿಯೋ ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ",
+      "extractOnly": "ಆಡಿಯೋ ಮಾತ್ರ ಹೊರತೆಗೆಯಿರಿ (M4A/AAC)"
+    },
+    "output": {
+      "title": "ರಫ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+      "fileName": "ಫೈಲ್ ಹೆಸರು",
+      "format": "ಫೈಲ್ ಸ್ವರೂಪ",
+      "saveToLibrary": "ರಫ್ತು ಮಾಡಿ ಮತ್ತು ಲೈಬ್ರರಿಯಲ್ಲಿ ಉಳಿಸಿ",
+      "exportAndShare": "ರಫ್ತು ಮಾಡಿ ಮತ್ತು ಹಂಚಿಕೊಳ್ಳಿ",
+      "processing": "ಮೀಡಿಯಾ ಫೈಲ್ ಪ್ರಕ್ರಿಯೆಗೊಳ್ಳುತ್ತಿದೆ...",
+      "exportSuccess": "ರಫ್ತು ಪೂರ್ಣಗೊಂಡಿದೆ ಮತ್ತು ಲೈಬ್ರರಿಯಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ."
+    }
+  },
+  "metadata": {
+    "title": "Tags ಮತ್ತು ಕವರ್ ಸಂಪಾದಿಸಿ",
+    "fileName": "ಫೈಲ್ ಹೆಸರು",
+    "mediaTitle": "ಶೀರ್ಷಿಕೆ",
+    "artist": "ಕಲಾವಿದ",
+    "album": "ಆಲ್ಬಮ್",
+    "albumArtist": "ಆಲ್ಬಮ್ ಕಲಾವಿದ",
+    "year": "ವರ್ಷ",
+    "trackNumber": "ಟ್ರ್ಯಾಕ್ ಸಂಖ್ಯೆ",
+    "genre": "ಪ್ರಕಾರ (Genre)",
+    "comment": "ಟಿಪ್ಪಣಿ / ವಿವರಣೆ",
+    "coverArt": {
+      "title": "ಕವರ್ ಚಿತ್ರ (Album Art)",
+      "pickGallery": "ಗ್ಯಾಲರಿಯಿಂದ ಆರಿಸಿ",
+      "takePhoto": "ಕ್ಯಾಮೆರಾ",
+      "remove": "ಕವರ್ ತೆಗೆದುಹಾಕಿ",
+      "videoUnsupported": "ಕವರ್ ಎಂಬೆಡ್ ಮಾಡುವುದು ಕೇವಲ ಆಡಿಯೋ ಫೈಲ್‌ಗಳಿಗೆ ಮಾತ್ರ ಲಭ್ಯವಿದೆ."
+    },
+    "writeSuccess": "ಮೆಟಾಡೇಟಾವನ್ನು ನೇರವಾಗಿ ಫೈಲ್‌ನಲ್ಲಿ ಬರೆಯಲಾಗಿದೆ.",
+    "writeError": "ಮೆಟಾಡೇಟಾವನ್ನು ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+  },
+  "settings": {
+    "title": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "sections": {
+      "appearance": "ಗೋಚರತೆ ಮತ್ತು Theme-Studio",
+      "language": "ಭಾಷೆ",
+      "proVersion": "ಪೂರ್ಣ ಆವೃತ್ತಿ ಮತ್ತು ಪರವಾನಗಿ ಸ್ಥಿತಿ",
+      "legal": "ಕಾನೂನು ಮತ್ತು Open Source",
+      "about": "ಆ್ಯಪ್ ಬಗ್ಗೆ"
+    },
+    "theme": {
+      "openEditor": "ಲೈವ್ Theme-Editor ತೆರೆಯಿರಿ",
+      "presets": "ಪ್ರೀಸೆಟ್‌ಗಳು",
+      "presetDark": "ಡಾರ್ಕ್",
+      "presetLight": "ಲೈಟ್",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "ಕಸ್ಟಮ್",
+      "colors": "ಬಣ್ಣಗಳು (Hex / HSL)",
+      "hue": "ಬಣ್ಣದ ಛಾಯೆ (H)",
+      "saturation": "ಸ್ಯಾಚುರೇಶನ್ (S)",
+      "lightness": "ಪ್ರಕಾಶಮಾನತೆ (L)",
+      "borderRadius": "ಕಾರ್ನರ್ ರೇಡಿಯಸ್",
+      "fontScale": "ಪಠ್ಯದ ಅಳತೆ",
+      "exportJson": "JSON ಥೀಮ್ ರಫ್ತು ಮಾಡಿ",
+      "importJson": "JSON ಥೀಮ್ ಅನ್ನು ಆಮದು ಮಾಡಿ",
+      "importPlaceholder": "JSON ಥೀಮ್ ಅನ್ನು ಇಲ್ಲಿ ಅಂಟಿಸಿ...",
+      "importSuccess": "ಥೀಮ್ ಅನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಆಮದು ಮಾಡಲಾಗಿದೆ.",
+      "importError": "ಅಮಾನ್ಯವಾದ JSON ಥೀಮ್.",
+      "tokens": {
+        "background": "ಹಿನ್ನೆಲೆ",
+        "surface": "ಮೇಲ್ಮೈ",
+        "surfaceElevated": "ಎತ್ತರಿಸಿದ ಮೇಲ್ಮೈ",
+        "text": "ಮುಖ್ಯ ಪಠ್ಯ",
+        "textMuted": "ದ್ವಿತೀಯ ಪಠ್ಯ",
+        "primary": "ಪ್ರಾಥಮಿಕ ಬಣ್ಣ",
+        "accent": "ಅಕ್ಸೆಂಟ್ ಬಣ್ಣ",
+        "border": "ಅಂಚಿನ ಗೆರೆ"
+      }
+    },
+    "language": {
+      "system": "ಸಿಸ್ಟಮ್ ಭಾಷೆ",
+      "de": "ಜರ್ಮನ್",
+      "en": "ಇಂಗ್ಲಿಷ್"
+    },
+    "pro": {
+      "unlockedTitle": "ಪೂರ್ಣ ಆವೃತ್ತಿ ಸಕ್ರಿಯವಾಗಿದೆ",
+      "unlockedSubtitle": "ಎಲ್ಲಾ ಎಡಿಟಿಂಗ್, ಎಕ್ಸ್‌ಪೋರ್ಟ್ ಮತ್ತು Tags ಫೀಚರ್‌ಗಳು ಶಾಶ್ವತವಾಗಿ ಅನ್‌ಲಾಕ್ ಆಗಿವೆ.",
+      "trialTitle": "ಟ್ರಯಲ್ ಅವಧಿ ಸಕ್ರಿಯವಾಗಿದೆ",
+      "trialDaysLeft_one": "{{count}} ದಿನ ಉಳಿದಿದೆ",
+      "trialDaysLeft_other": "{{count}} ದಿನಗಳು ಉಳಿದಿವೆ",
+      "trialQuota": "ಎಡಿಟ್‌ಗಳು: {{editsUsed}}/{{editsLimit}} · ಎಕ್ಸ್‌ಪೋರ್ಟ್‌ಗಳು: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "ಟ್ರಯಲ್ ಅವಧಿ ಮುಗಿದಿದೆ",
+      "unlockButton": "ಪೂರ್ಣ ಆವೃತ್ತಿಯನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡಿ",
+      "restoreButton": "ಖರೀದಿಯನ್ನು ಮರುಸ್ಥಾಪಿಸಿ",
+      "devBypassEnabled": "ಡೆವಲಪರ್ ಮೋಡ್ ಸಕ್ರಿಯವಾಗಿದೆ (ಪೂರ್ಣ ಪ್ರವೇಶ)",
+      "devBypassDisabled": "ಡೆವಲಪರ್ ಮೋಡ್ ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ"
+    },
+    "legal": {
+      "privacyPolicy": "ಗೌಪ್ಯತಾ ನೀತಿ",
+      "imprint": "ಇಂಪ್ರಿಂಟ್",
+      "openSourceLicenses": "ಓಪನ್ ಸೋರ್ಸ್ ಲೈಸೆನ್ಸ್‌ಗಳು",
+      "licensesSubtitle": "ಬಳಸಿದ JavaScript ಮತ್ತು Android ಲೈಬ್ರರಿಗಳು",
+      "localOnlyNote": "100% ಸ್ಥಳೀಯ: ಯಾವುದೇ ಬಳಕೆಯ ಡೇಟಾ, ಮೀಡಿಯಾ ಅಥವಾ ಮೆಟಾಡೇಟಾವನ್ನು ಸರ್ವರ್‌ಗಳಿಗೆ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ."
+    },
+    "versionLabel": "ಆವೃತ್ತಿ {{version}}"
+  }
+}

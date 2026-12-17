@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Luajtës offline, prerës dhe redaktues i Tags"
+  },
+  "common": {
+    "cancel": "Anulo",
+    "save": "Ruaj",
+    "delete": "Fshi",
+    "edit": "Redakto",
+    "share": "Ndaj",
+    "close": "Mbyll",
+    "reset": "Rivendos",
+    "apply": "Apliko",
+    "export": "Eksporto",
+    "import": "Importo",
+    "search": "Kërko",
+    "ok": "OK",
+    "error": "Gabim",
+    "success": "Me sukses",
+    "loading": "Po ngarkohet...",
+    "unknown": "I panjohur",
+    "untitled": "Pa titull"
+  },
+  "tabs": {
+    "library": "Mediathek",
+    "editor": "Editor",
+    "settings": "Cilësimet"
+  },
+  "library": {
+    "title": "Mediathek",
+    "importFiles": "Importo skedarë",
+    "scanDevice": "Skano pajisjen",
+    "searchPlaceholder": "Titulli, artisti, albumi ose emri i skedarit...",
+    "emptyTitle": "Ende nuk ka media",
+    "emptySubtitle": "Importo skedarë audio ose video lokalë, ose ndaj media këtu direkt nga një aplikacion tjetër.",
+    "filters": {
+      "all": "Të gjitha",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Të preferuarat",
+      "playlists": "Playlists"
+    },
+    "viewMode": {
+      "list": "Pamja listë",
+      "grid": "Pamja rrjetë"
+    },
+    "actions": {
+      "playNow": "Luaj tani",
+      "addToQueue": "Shto në radhë",
+      "addToPlaylist": "Shto në Playlist",
+      "editTags": "Redakto Tags & Cover",
+      "openInEditor": "Hap në Editor",
+      "toggleFavorite": "Shto/hiq nga të preferuarat",
+      "removeFromLibrary": "Hiq nga biblioteka"
+    },
+    "playlists": {
+      "title": "Listat e luajtjes",
+      "create": "Listë e re luajtjeje",
+      "namePlaceholder": "Emri i listës së luajtjes",
+      "empty": "Nuk ka lista luajtjeje",
+      "itemsCount_one": "{{count}} titull",
+      "itemsCount_other": "{{count}} tituj"
+    },
+    "importSuccess_one": "{{count}} skedar u shtua në bibliotekë.",
+    "importSuccess_other": "{{count}} skedarë u shtuan në bibliotekë.",
+    "sharedReceived": "Skedari i ndarë u importua."
+  },
+  "player": {
+    "nowPlaying": "Duke luajtur tani",
+    "queue": "Radha e luajtjes",
+    "clearQueue": "Pastro radhën",
+    "speed": "Shpejtësia",
+    "repeatOff": "Përsëritja e fikur",
+    "repeatAll": "Përsërit të gjitha",
+    "repeatOne": "Përsërit titullin",
+    "shuffleOn": "Luajtja e rastësishme e ndezur",
+    "shuffleOff": "Luajtja e rastësishme e fikur",
+    "pipMode": "PiP",
+    "fullscreen": "Ekrani i plotë",
+    "noMediaSelected": "Nuk është zgjedhur asnjë medium"
+  },
+  "editor": {
+    "title": "Editori i audios dhe videos",
+    "selectMedia": "Zgjidh mediumin nga biblioteka",
+    "noMediaHint": "Zgjidh një skedar audio ose video për ta prerë ose për të redaktuar kolonën zanore.",
+    "trimRange": "Gama e prerjes",
+    "startPoint": "Nisja",
+    "endPoint": "Fundi",
+    "selectionDuration": "Kohëzgjatja e zgjedhjes",
+    "previewSelection": "Dëgjo zgjedhjen",
+    "audioTrack": {
+      "title": "Opsionet e kolonës zanore",
+      "keep": "Mbaj kolonën zanore origjinale",
+      "mute": "Hiq kolonën zanore (Pa zë)",
+      "replace": "Zëvendëso kolonën zanore",
+      "pickReplacement": "Zgjidh skedarin audio",
+      "extractOnly": "Nxirr vetëm audion (M4A/AAC)"
+    },
+    "output": {
+      "title": "Cilësimet e eksportit",
+      "fileName": "Emri i skedarit",
+      "format": "Formati i skedarit",
+      "saveToLibrary": "Eksporto dhe ruaj në bibliotekë",
+      "exportAndShare": "Eksporto dhe shpërndaj",
+      "processing": "Skedari medial po përpunohet...",
+      "exportSuccess": "Eksportimi përfundoi dhe u ruajt në bibliotekë."
+    }
+  },
+  "metadata": {
+    "title": "Redakto Tags & Cover",
+    "fileName": "Emri i skedarit",
+    "mediaTitle": "Titulli",
+    "artist": "Interpretuesi / Artisti",
+    "album": "Albumi",
+    "albumArtist": "Artisti i albumit",
+    "year": "Viti",
+    "trackNumber": "Numri i këngës",
+    "genre": "Zhanri",
+    "comment": "Koment / Përshkrim",
+    "coverArt": {
+      "title": "Imazhi i kopertinës (Album Art)",
+      "pickGallery": "Nga galeria",
+      "takePhoto": "Kamera",
+      "remove": "Hiq kopertinën",
+      "videoUnsupported": "Shtimi i kopertinës është i disponueshëm vetëm për skedarët audio."
+    },
+    "writeSuccess": "Metadatat u shkruan direkt në skedar.",
+    "writeError": "Metadatat nuk mund të ruheshin."
+  },
+  "settings": {
+    "title": "Cilësimet",
+    "sections": {
+      "appearance": "Pamja & Studio e temave",
+      "language": "Gjuha",
+      "proVersion": "Versioni i plotë & Statusi i licencës",
+      "legal": "Ligjore & Open Source",
+      "about": "Rreth aplikacionit"
+    },
+    "theme": {
+      "openEditor": "Hap redaktuesin e temave live",
+      "presets": "Paracaktimet",
+      "presetDark": "E errët",
+      "presetLight": "E ndritshme",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "E personalizuar",
+      "colors": "Ngjyrat (Hex / HSL)",
+      "hue": "Nuanca (H)",
+      "saturation": "Ngopja (S)",
+      "lightness": "Ndriçimi (L)",
+      "borderRadius": "Rrezja e qosheve",
+      "fontScale": "Shkalla e tekstit",
+      "exportJson": "Eksporto JSON e temës",
+      "importJson": "Importo JSON-in e temës",
+      "importPlaceholder": "Ngjit JSON-in e temës këtu...",
+      "importSuccess": "Tema u importua me sukses.",
+      "importError": "JSON i temës është i pavlefshëm.",
+      "tokens": {
+        "background": "Sfondi",
+        "surface": "Sipërfaqja",
+        "surfaceElevated": "Sipërfaqja e ngritur",
+        "text": "Teksti kryesor",
+        "textMuted": "Teksti dytësor",
+        "primary": "Ngjyra primare",
+        "accent": "Ngjyra e theksuar",
+        "border": "Korniza"
+      }
+    },
+    "language": {
+      "system": "Gjuha e sistemit",
+      "de": "Gjermanisht",
+      "en": "Anglisht"
+    },
+    "pro": {
+      "unlockedTitle": "Versioni i plotë aktiv",
+      "unlockedSubtitle": "Të gjitha funksionet e redaktimit, eksportit dhe Tags janë të zhbllokuara përgjithmonë.",
+      "trialTitle": "Periudha provë aktive",
+      "trialDaysLeft_one": "Ka mbetur edhe {{count}} ditë",
+      "trialDaysLeft_other": "Kanë mbetur edhe {{count}} ditë",
+      "trialQuota": "Redaktime: {{editsUsed}}/{{editsLimit}} · Eksporte: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Periudha provë ka skaduar",
+      "unlockButton": "Zhblloko versionin e plotë",
+      "restoreButton": "Rikthe blerjen",
+      "devBypassEnabled": "Modaliteti i zhvilluesit aktiv (qasje e plotë)",
+      "devBypassDisabled": "Modaliteti i zhvilluesit i çaktivizuar"
+    },
+    "legal": {
+      "privacyPolicy": "Politika e privatësisë",
+      "imprint": "Impresumi",
+      "openSourceLicenses": "Licencat me burim të hapur",
+      "licensesSubtitle": "Bibliotekat e përdorura të JavaScript dhe Android",
+      "localOnlyNote": "100% lokale: Asnjë e dhënë përdorimi, media apo metadatë nuk dërgohet në serverë."
+    },
+    "versionLabel": "Versioni {{version}}"
+  }
+}

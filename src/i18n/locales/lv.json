@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Bezsaistes atskaņotājs, apgriezējs un tagu redaktors"
+  },
+  "common": {
+    "cancel": "Atcelt",
+    "save": "Saglabāt",
+    "delete": "Dzēst",
+    "edit": "Rediģēt",
+    "share": "Kopīgot",
+    "close": "Aizvērt",
+    "reset": "Atiestatīt",
+    "apply": "Lietot",
+    "export": "Eksportēt",
+    "import": "Importēt",
+    "search": "Meklēt",
+    "ok": "Labi",
+    "error": "Kļūda",
+    "success": "Veiksmīgi",
+    "loading": "Notiek ielāde...",
+    "unknown": "Nezināms",
+    "untitled": "Bez nosaukuma"
+  },
+  "tabs": {
+    "library": "Mediatēka",
+    "editor": "Redaktors",
+    "settings": "Iestatījumi"
+  },
+  "library": {
+    "title": "Mediatēka",
+    "importFiles": "Importēt failus",
+    "scanDevice": "Skenēt ierīci",
+    "searchPlaceholder": "Nosaukums, izpildītājs, albums vai faila nosaukums...",
+    "emptyTitle": "Nav multivides failu",
+    "emptySubtitle": "Importējiet vietējos audio vai video failus vai kopīgojiet multividi tieši no citas lietotnes šeit.",
+    "filters": {
+      "all": "Visi",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Izlase",
+      "playlists": "Atskaņošanas saraksti"
+    },
+    "viewMode": {
+      "list": "Saraksta skats",
+      "grid": "Režģa skats"
+    },
+    "actions": {
+      "playNow": "Atskaņot tūlīt",
+      "addToQueue": "Pievienot rindai",
+      "addToPlaylist": "Pievienot atskaņošanas sarakstam",
+      "editTags": "Rediģēt Tags & vāciņu",
+      "openInEditor": "Atvērt redaktorā",
+      "toggleFavorite": "Pievienot/noņemt no izlases",
+      "removeFromLibrary": "Noņemt no bibliotēkas"
+    },
+    "playlists": {
+      "title": "Atskaņošanas saraksti",
+      "create": "Jauns atskaņošanas saraksts",
+      "namePlaceholder": "Saraksta nosaukums",
+      "empty": "Nav izveidotu sarakstu",
+      "itemsCount_one": "{{count}} ieraksts",
+      "itemsCount_other": "{{count}} ieraksti"
+    },
+    "importSuccess_one": "{{count}} fails pievienots bibliotēkai.",
+    "importSuccess_other": "{{count}} faili pievienoti bibliotēkai.",
+    "sharedReceived": "Kopīgotais multivides fails ir importēts."
+  },
+  "player": {
+    "nowPlaying": "Tagad atskaņo",
+    "queue": "Rinda",
+    "clearQueue": "Notīrīt rindu",
+    "speed": "Ātrums",
+    "repeatOff": "Atkārtošana izslēgta",
+    "repeatAll": "Atkārtot visu",
+    "repeatOne": "Atkārtot ierakstu",
+    "shuffleOn": "Jauktā secība ieslēgta",
+    "shuffleOff": "Jauktā secība izslēgta",
+    "pipMode": "PiP",
+    "fullscreen": "Pilnekrāna režīms",
+    "noMediaSelected": "Nav izvēlēts neviens fails"
+  },
+  "editor": {
+    "title": "Audio un video redaktors",
+    "selectMedia": "Izvēlēties failu no bibliotēkas",
+    "noMediaHint": "Izvēlieties audio vai video failu, lai to apgrieztu vai rediģētu skaņu celiņu.",
+    "trimRange": "Apgriešanas diapazons",
+    "startPoint": "Sākums",
+    "endPoint": "Beigas",
+    "selectionDuration": "Atlases ilgums",
+    "previewSelection": "Priekšskatīt atlasi",
+    "audioTrack": {
+      "title": "Skaņu celiņa opcijas",
+      "keep": "Saglabāt oriģinālo skaņu",
+      "mute": "Noņemt skaņu celiņu (klusums)",
+      "replace": "Aizstāt skaņu celiņu",
+      "pickReplacement": "Izvēlēties audio failu",
+      "extractOnly": "Eksportēt tikai audio (M4A/AAC)"
+    },
+    "output": {
+      "title": "Eksportēšanas iestatījumi",
+      "fileName": "Mērķfaila nosaukums",
+      "format": "Mērķa formāts",
+      "saveToLibrary": "Eksportēt un saglabāt bibliotēkā",
+      "exportAndShare": "Eksportēt un kopīgot",
+      "processing": "Notiek multivides faila apstrāde...",
+      "exportSuccess": "Eksportēšana pabeigta un fails saglabāts bibliotēkā."
+    }
+  },
+  "metadata": {
+    "title": "Rediģēt Tags un vāka attēlu",
+    "fileName": "Faila nosaukums",
+    "mediaTitle": "Nosaukums",
+    "artist": "Izpildītājs",
+    "album": "Albums",
+    "albumArtist": "Albuma izpildītājs",
+    "year": "Gads",
+    "trackNumber": "Celiņa numurs",
+    "genre": "Žanrs",
+    "comment": "Komentārs / Apraksts",
+    "coverArt": {
+      "title": "Vāka attēls (Album Art)",
+      "pickGallery": "No galerijas",
+      "takePhoto": "Kamera",
+      "remove": "Noņemt vāka attēlu",
+      "videoUnsupported": "Vāka attēla pievienošana ir pieejama tikai audio failiem."
+    },
+    "writeSuccess": "Metadati tika ierakstīti tieši failā.",
+    "writeError": "Metadatus neizdevās saglabāt."
+  },
+  "settings": {
+    "title": "Iestatījumi",
+    "sections": {
+      "appearance": "Izskats un tēmu studija",
+      "language": "Valoda",
+      "proVersion": "Pilna versija un licences statuss",
+      "legal": "Juridiskā informācija un Open Source",
+      "about": "Par lietotni"
+    },
+    "theme": {
+      "openEditor": "Atvērt tēmu redaktoru",
+      "presets": "Veidnes",
+      "presetDark": "Tumšs",
+      "presetLight": "Gaišs",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Pielāgots",
+      "colors": "Krāsas (Hex / HSL)",
+      "hue": "Krāsas tonis (H)",
+      "saturation": "Piesātinājums (S)",
+      "lightness": "Spilgtums (L)",
+      "borderRadius": "Stūru rādiuss",
+      "fontScale": "Teksta mērogojums",
+      "exportJson": "Eksportēt tēmas JSON",
+      "importJson": "Importēt motīva JSON",
+      "importPlaceholder": "Ielīmējiet motīva JSON šeit...",
+      "importSuccess": "Motīvs sekmīgi importēts.",
+      "importError": "Nederīgs motīva JSON.",
+      "tokens": {
+        "background": "Fons",
+        "surface": "Virsma",
+        "surfaceElevated": "Paaugstināta virsma",
+        "text": "Galvenais teksts",
+        "textMuted": "Sekundārais teksts",
+        "primary": "Primārā krāsa",
+        "accent": "Akcenta krāsa",
+        "border": "Robežlīnija"
+      }
+    },
+    "language": {
+      "system": "Sistēmas valoda",
+      "de": "Vācu",
+      "en": "Angļu"
+    },
+    "pro": {
+      "unlockedTitle": "Pilna versija ir aktīva",
+      "unlockedSubtitle": "Visas rediģēšanas, eksportēšanas un Tags funkcijas ir pastāvīgi atbloķētas.",
+      "trialTitle": "Izmēģinājuma periods ir aktīvs",
+      "trialDaysLeft_one": "Atlikusi {{count}} diena",
+      "trialDaysLeft_other": "Atlikušas {{count}} dienas",
+      "trialQuota": "Rediģēšanas: {{editsUsed}}/{{editsLimit}} · Eksporti: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Izmēģinājuma periods beidzies",
+      "unlockButton": "Atbloķēt pilno versiju",
+      "restoreButton": "Atjaunot pirkumu",
+      "devBypassEnabled": "Izstrādātāja režīms ir aktīvs (pilna piekļuve)",
+      "devBypassDisabled": "Izstrādātāja režīms ir atspējots"
+    },
+    "legal": {
+      "privacyPolicy": "Privātuma politika",
+      "imprint": "Juridiskā informācija",
+      "openSourceLicenses": "Atklātā pirmkoda licences",
+      "licensesSubtitle": "Izmantotās JavaScript un Android bibliotēkas",
+      "localOnlyNote": "100% lokāli: serveriem netiek nosūtīti nekādi lietošanas dati, mediji vai metadati."
+    },
+    "versionLabel": "Versija {{version}}"
+  }
+}

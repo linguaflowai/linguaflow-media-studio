@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "অফলাইন প্লেয়ার, ট্রিমার ও ট্যাগ-এডিটর"
+  },
+  "common": {
+    "cancel": "বাতিল",
+    "save": "সংরক্ষণ করুন",
+    "delete": "মুছে ফেলুন",
+    "edit": "সম্পাদনা",
+    "share": "শেয়ার করুন",
+    "close": "বন্ধ করুন",
+    "reset": "রিসেট করুন",
+    "apply": "প্রয়োগ করুন",
+    "export": "এক্সপোর্ট",
+    "import": "ইম্পোর্ট",
+    "search": "অনুসন্ধান",
+    "ok": "ঠিক আছে",
+    "error": "ত্রুটি",
+    "success": "সফল",
+    "loading": "লোড হচ্ছে...",
+    "unknown": "অজানা",
+    "untitled": "শিরোনামহীন"
+  },
+  "tabs": {
+    "library": "মিডিয়া লাইব্রেরি",
+    "editor": "এডিটর",
+    "settings": "সেটিংস"
+  },
+  "library": {
+    "title": "মিডিয়া লাইব্রেরি",
+    "importFiles": "ফাইল ইম্পোর্ট করুন",
+    "scanDevice": "ডিভাইস স্ক্যান করুন",
+    "searchPlaceholder": "শিরোনাম, শিল্পী, অ্যালবাম বা ফাইলের নাম...",
+    "emptyTitle": "এখনো কোনো মিডিয়া নেই",
+    "emptySubtitle": "স্থানীয় অডিও বা ভিডিও ফাইল ইম্পোর্ট করুন অথবা অন্য কোনো অ্যাপ থেকে সরাসরি এখানে মিডিয়া শেয়ার করুন।",
+    "filters": {
+      "all": "সব",
+      "audio": "অডিও",
+      "video": "ভিডিও",
+      "favorites": "পছন্দসই",
+      "playlists": "প্লেলিস্ট"
+    },
+    "viewMode": {
+      "list": "তালিকা দৃশ্য",
+      "grid": "গ্রিড দৃশ্য"
+    },
+    "actions": {
+      "playNow": "এখন চালান",
+      "addToQueue": "কিউ-তে যোগ করুন",
+      "addToPlaylist": "প্লেলিস্টে যোগ করুন",
+      "editTags": "Tags ও কভার সম্পাদনা করুন",
+      "openInEditor": "এডিটরে খুলুন",
+      "toggleFavorite": "ফেভারিট টগল করুন",
+      "removeFromLibrary": "লাইব্রেরি থেকে সরান"
+    },
+    "playlists": {
+      "title": "প্লেলিস্ট",
+      "create": "নতুন প্লেলিস্ট",
+      "namePlaceholder": "প্লেলিস্টের নাম",
+      "empty": "কোনো প্লেলিস্ট নেই",
+      "itemsCount_one": "{{count}}টি ট্র্যাক",
+      "itemsCount_other": "{{count}}টি ট্র্যাক"
+    },
+    "importSuccess_one": "{{count}}টি ফাইল লাইব্রেরিতে যোগ করা হয়েছে।",
+    "importSuccess_other": "{{count}}টি ফাইল লাইব্রেরিতে যোগ করা হয়েছে।",
+    "sharedReceived": "শেয়ার করা মিডিয়া ফাইলটি ইম্পোর্ট করা হয়েছে।"
+  },
+  "player": {
+    "nowPlaying": "এখন চলছে",
+    "queue": "কিউ",
+    "clearQueue": "কিউ খালি করুন",
+    "speed": "গতি",
+    "repeatOff": "রিপিট বন্ধ",
+    "repeatAll": "সব রিপিট করুন",
+    "repeatOne": "ট্র্যাক রিপিট করুন",
+    "shuffleOn": "শাফেল চালু",
+    "shuffleOff": "শাফেল বন্ধ",
+    "pipMode": "PiP",
+    "fullscreen": "ফুলস্ক্রিন",
+    "noMediaSelected": "কোনো মিডিয়া নির্বাচিত হয়নি"
+  },
+  "editor": {
+    "title": "অডিও ও ভিডিও এডিটর",
+    "selectMedia": "লাইব্রেরি থেকে মিডিয়া নির্বাচন করুন",
+    "noMediaHint": "কাটছাঁট বা অডিও ট্র্যাক সম্পাদনা করতে একটি অডিও বা ভিডিও ফাইল নির্বাচন করুন।",
+    "trimRange": "কাটার পরিসর",
+    "startPoint": "শুরু",
+    "endPoint": "শেষ",
+    "selectionDuration": "নির্বাচিত অংশের সময়কাল",
+    "previewSelection": "নির্বাচিত অংশটি দেখুন",
+    "audioTrack": {
+      "title": "অডিও ট্র্যাকের বিকল্পসমূহ",
+      "keep": "মূল অডিও রাখুন",
+      "mute": "অডিও ট্র্যাক সরান (নিঃশব্দ)",
+      "replace": "অডিও ট্র্যাক প্রতিস্থাপন করুন",
+      "pickReplacement": "অডিও ফাইল নির্বাচন করুন",
+      "extractOnly": "শুধুমাত্র অডিও এক্সট্রাক্ট করুন (M4A/AAC)"
+    },
+    "output": {
+      "title": "এক্সপোর্ট সেটিংস",
+      "fileName": "ফাইলের নাম",
+      "format": "আউটপুট ফরম্যাট",
+      "saveToLibrary": "এক্সপোর্ট করুন ও লাইব্রেরিতে সংরক্ষণ করুন",
+      "exportAndShare": "এক্সপোর্ট করুন ও শেয়ার করুন",
+      "processing": "মিডিয়া ফাইল প্রসেস করা হচ্ছে...",
+      "exportSuccess": "এক্সপোর্ট সম্পন্ন হয়েছে এবং লাইব্রেরিতে সংরক্ষণ করা হয়েছে।"
+    }
+  },
+  "metadata": {
+    "title": "Tags ও কভার সম্পাদনা করুন",
+    "fileName": "ফাইলের নাম",
+    "mediaTitle": "শিরোনাম",
+    "artist": "শিল্পী",
+    "album": "অ্যালবাম",
+    "albumArtist": "অ্যালবাম শিল্পী",
+    "year": "বছর",
+    "trackNumber": "ট্র্যাক নম্বর",
+    "genre": "ধরণ",
+    "comment": "মন্তব্য / বিবরণ",
+    "coverArt": {
+      "title": "কভার আর্ট (অ্যালবাম আর্ট)",
+      "pickGallery": "গ্যালারি থেকে",
+      "takePhoto": "ক্যামেরা",
+      "remove": "কভার সরান",
+      "videoUnsupported": "কভার এম্বেডিং শুধুমাত্র অডিও ফাইলের জন্য উপলব্ধ।"
+    },
+    "writeSuccess": "মেটাডেটা সরাসরি ফাইলে লেখা হয়েছে।",
+    "writeError": "মেটাডেটা সংরক্ষণ করা যায়নি।"
+  },
+  "settings": {
+    "title": "সেটিংস",
+    "sections": {
+      "appearance": "অ্যাপের চেহারা ও থিম স্টুডিও",
+      "language": "ভাষা",
+      "proVersion": "প্রো সংস্করণ ও লাইসেন্স স্ট্যাটাস",
+      "legal": "আইনি ও ওপেন সোর্স",
+      "about": "অ্যাপ সম্পর্কে"
+    },
+    "theme": {
+      "openEditor": "লাইভ থিম এডিটর খুলুন",
+      "presets": "প্রিসেট",
+      "presetDark": "ডার্ক",
+      "presetLight": "লাইট",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "কাস্টম",
+      "colors": "রং (Hex / HSL)",
+      "hue": "হিউ (H)",
+      "saturation": "স্যাচুরেশন (S)",
+      "lightness": "লাইটনেস (L)",
+      "borderRadius": "বর্ডার রেডিয়াস",
+      "fontScale": "টেক্সট স্কেল",
+      "exportJson": "Theme-JSON এক্সপোর্ট করুন",
+      "importJson": "থিম JSON আমদানি করুন",
+      "importPlaceholder": "এখানে থিম JSON পেস্ট করুন...",
+      "importSuccess": "থিম সফলভাবে আমদানি করা হয়েছে।",
+      "importError": "অবৈধ থিম JSON।",
+      "tokens": {
+        "background": "পটভূমি",
+        "surface": "সারফেস",
+        "surfaceElevated": "উন্নত সারফেস",
+        "text": "মূল টেক্সট",
+        "textMuted": "গৌণ টেক্সট",
+        "primary": "প্রাইমারি রঙ",
+        "accent": "অ্যাকসেন্ট রঙ",
+        "border": "বর্ডার"
+      }
+    },
+    "language": {
+      "system": "সিস্টেম ভাষা",
+      "de": "জার্মান",
+      "en": "ইংরেজি"
+    },
+    "pro": {
+      "unlockedTitle": "ফুল ভার্সন সক্রিয়",
+      "unlockedSubtitle": "সমস্ত এডিটিং, এক্সপোর্ট এবং ট্যাগ ফিচার স্থায়ীভাবে আনলক করা হয়েছে।",
+      "trialTitle": "ট্রায়াল পিরিয়ড সক্রিয়",
+      "trialDaysLeft_one": "আর {{count}} দিন বাকি",
+      "trialDaysLeft_other": "আর {{count}} দিন বাকি",
+      "trialQuota": "এডিট: {{editsUsed}}/{{editsLimit}} · এক্সপোর্ট: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "ট্রায়াল পিরিয়ড শেষ হয়েছে",
+      "unlockButton": "ফুল ভার্সন আনলক করুন",
+      "restoreButton": "পারচেজ রিস্টোর করুন",
+      "devBypassEnabled": "ডেভেলপার মোড সক্রিয় (ফুল অ্যাক্সেস)",
+      "devBypassDisabled": "ডেভেলপার মোড নিষ্ক্রিয়"
+    },
+    "legal": {
+      "privacyPolicy": "গোপনীয়তা নীতি",
+      "imprint": "ইমপ্রিন্ট",
+      "openSourceLicenses": "ওপেন-সোর্স লাইসেন্স",
+      "licensesSubtitle": "ব্যবহৃত জাভাস্ক্রিপ্ট ও অ্যান্ড্রয়েড লাইব্রেরি",
+      "localOnlyNote": "১০০% লোকাল: কোনো ইউসেজ ডেটা, মিডিয়া বা মেটাডেটা সার্ভারে পাঠানো হয় না।"
+    },
+    "versionLabel": "সংস্করণ {{version}}"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Lineaz kanpoko erreproduzitzailea, moztailea eta etiketa-editorea"
+  },
+  "common": {
+    "cancel": "Utzi",
+    "save": "Gorde",
+    "delete": "Ezabatu",
+    "edit": "Editatu",
+    "share": "Partekatu",
+    "close": "Itxi",
+    "reset": "Berrezarri",
+    "apply": "Aplikatu",
+    "export": "Esportatu",
+    "import": "Inportatu",
+    "search": "Bilatu",
+    "ok": "Ados",
+    "error": "Errorea",
+    "success": "Arrakasta",
+    "loading": "Kargatzen...",
+    "unknown": "Ezezaguna",
+    "untitled": "Izenbururik gabe"
+  },
+  "tabs": {
+    "library": "Liburutegia",
+    "editor": "Editorea",
+    "settings": "Ezarpenak"
+  },
+  "library": {
+    "title": "Liburutegia",
+    "importFiles": "Inportatu fitxategiak",
+    "scanDevice": "Eskaneatu gailua",
+    "searchPlaceholder": "Izenburua, artista, albuma edo fitxategi-izena...",
+    "emptyTitle": "Ez dago edukirik oraindik",
+    "emptySubtitle": "Inportatu tokiko audio edo bideo fitxategiak, edo partekatu edukiak beste aplikazio batetik zuzenean hona.",
+    "filters": {
+      "all": "Denak",
+      "audio": "Audioa",
+      "video": "Bideoa",
+      "favorites": "Gogokoak",
+      "playlists": "Erreprodukzio-zerrendak"
+    },
+    "viewMode": {
+      "list": "Zerrenda-ikuspegia",
+      "grid": "Koadrikula-ikuspegia"
+    },
+    "actions": {
+      "playNow": "Erreproduzitu orain",
+      "addToQueue": "Gehitu ilarara",
+      "addToPlaylist": "Gehitu erreprodukzio-zerrendara",
+      "editTags": "Editatu Tags & Cover",
+      "openInEditor": "Ireki editorean",
+      "toggleFavorite": "Gehitu/kendu gogokoetatik",
+      "removeFromLibrary": "Kendu liburutegitik"
+    },
+    "playlists": {
+      "title": "Erreprodukzio-zerrendak",
+      "create": "Erreprodukzio-zerrenda berria",
+      "namePlaceholder": "Erreprodukzio-zerrendaren izena",
+      "empty": "Ez dago erreprodukzio-zerrendarik",
+      "itemsCount_one": "{{count}} pista",
+      "itemsCount_other": "{{count}} pista"
+    },
+    "importSuccess_one": "Fitxategi {{count}} gehitu da liburutegira.",
+    "importSuccess_other": "{{count}} fitxategi gehitu dira liburutegira.",
+    "sharedReceived": "Partekatutako multimedia-fitxategia inportatu da."
+  },
+  "player": {
+    "nowPlaying": "Orain erreproduzitzen",
+    "queue": "Ilara",
+    "clearQueue": "Hustu ilara",
+    "speed": "Abiadura",
+    "repeatOff": "Errepikapena desaktibatuta",
+    "repeatAll": "Errepikatu guztiak",
+    "repeatOne": "Errepikatu pista",
+    "shuffleOn": "Ausazko erreprodukzioa aktibatuta",
+    "shuffleOff": "Ausazko erreprodukzioa desaktibatuta",
+    "pipMode": "PiP",
+    "fullscreen": "Pantaila osoa",
+    "noMediaSelected": "Ez da mediorik hautatu"
+  },
+  "editor": {
+    "title": "Audio eta bideo editorea",
+    "selectMedia": "Hautatu media liburutegitik",
+    "noMediaHint": "Hautatu audio- edo bideo-fitxategi bat mozteko edo audio-pista editatzeko.",
+    "trimRange": "Mozketa-barrutia",
+    "startPoint": "Hasiera",
+    "endPoint": "Amaiera",
+    "selectionDuration": "Hautapenaren iraupena",
+    "previewSelection": "Aurreikusi hautapena",
+    "audioTrack": {
+      "title": "Audio-pistaren aukerak",
+      "keep": "Mantendu jatorrizko audioa",
+      "mute": "Kendu audio-pista (Mututu)",
+      "replace": "Ordeztu audio-pista",
+      "pickReplacement": "Hautatu audio-fitxategia",
+      "extractOnly": "Atera audioa soilik (M4A/AAC)"
+    },
+    "output": {
+      "title": "Esportazio-ezarpenak",
+      "fileName": "Helburuko fitxategi-izena",
+      "format": "Helburuko formatua",
+      "saveToLibrary": "Esportatu eta gorde liburutegian",
+      "exportAndShare": "Esportatu eta partekatu",
+      "processing": "Multimedia-fitxategia prozesatzen...",
+      "exportSuccess": "Esportazioa amaitu da eta liburutegian gorde da."
+    }
+  },
+  "metadata": {
+    "title": "Editatu Tags eta azala",
+    "fileName": "Fitxategi-izena",
+    "mediaTitle": "Izenburua",
+    "artist": "Artista",
+    "album": "Albuma",
+    "albumArtist": "Albumaren artista",
+    "year": "Urtea",
+    "trackNumber": "Pista-zenbakia",
+    "genre": "Generoa",
+    "comment": "Iruzkina / Deskribapena",
+    "coverArt": {
+      "title": "Azaleko irudia (Album Art)",
+      "pickGallery": "Galeriatik",
+      "takePhoto": "Kamera",
+      "remove": "Kendu azala",
+      "videoUnsupported": "Azala txertatzea audio-fitxategietarako soilik dago erabilgarri."
+    },
+    "writeSuccess": "Metadatuak zuzenean idatzi dira fitxategian.",
+    "writeError": "Ezin izan dira metadatuak gorde."
+  },
+  "settings": {
+    "title": "Ezarpenak",
+    "sections": {
+      "appearance": "Itxura eta Theme-studioa",
+      "language": "Hizkuntza",
+      "proVersion": "Bertsio osoa eta lizentzia-egoera",
+      "legal": "Legezko oharrak eta Open Source",
+      "about": "Aplikazioari buruz"
+    },
+    "theme": {
+      "openEditor": "Ireki zuzeneko gai-editorea",
+      "presets": "Txantiloiak",
+      "presetDark": "Iluna",
+      "presetLight": "Argia",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Pertsonalizatua",
+      "colors": "Koloreak (Hex / HSL)",
+      "hue": "Ñabardura (H)",
+      "saturation": "Saturazioa (S)",
+      "lightness": "Argitasuna (L)",
+      "borderRadius": "Ertz-erradioa",
+      "fontScale": "Testu-eskala",
+      "exportJson": "Esportatu Theme-JSON",
+      "importJson": "Inportatu JSON gaia",
+      "importPlaceholder": "Itsatsi JSON gaia hemen...",
+      "importSuccess": "Gaia ongi inportatu da.",
+      "importError": "JSON gai baliogabea.",
+      "tokens": {
+        "background": "Atzeko planoa",
+        "surface": "Azalera",
+        "surfaceElevated": "Azalera nabarmendua",
+        "text": "Testu nagusia",
+        "textMuted": "Bigarren mailako testua",
+        "primary": "Kolore nagusia",
+        "accent": "Azentu-kolorea",
+        "border": "Ertza"
+      }
+    },
+    "language": {
+      "system": "Sistemaren hizkuntza",
+      "de": "Alemana",
+      "en": "Ingelesa"
+    },
+    "pro": {
+      "unlockedTitle": "Bertsio osoa aktibo",
+      "unlockedSubtitle": "Editatzeko, esportatzeko eta Tags funtzio guztiak betiko desblokeatuta daude.",
+      "trialTitle": "Proba-aldia aktibo",
+      "trialDaysLeft_one": "Egun {{count}} geratzen da",
+      "trialDaysLeft_other": "{{count}} egun geratzen dira",
+      "trialQuota": "Edizioak: {{editsUsed}}/{{editsLimit}} · Esportazioak: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Proba-aldia amaitu da",
+      "unlockButton": "Desblokeatu bertsio osoa",
+      "restoreButton": "Berreskuratu erosketa",
+      "devBypassEnabled": "Garatzaile-modua aktibo (sarbide osoa)",
+      "devBypassDisabled": "Garatzaile-modua desaktibatuta"
+    },
+    "legal": {
+      "privacyPolicy": "Pribatutasun-politika",
+      "imprint": "Lege-oharra",
+      "openSourceLicenses": "Open-Source lizentziak",
+      "licensesSubtitle": "Erabilitako JavaScript eta Android liburutegiak",
+      "localOnlyNote": "%100 lokala: Ez da erabileraren daturik, mediarik edo metadaturik zerbitzarietara bidaltzen."
+    },
+    "versionLabel": "{{version}} bertsioa"
+  }
+}

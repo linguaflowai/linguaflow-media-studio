@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Leistuvas, apkarpymo įrankis ir žymų redaktorius"
+  },
+  "common": {
+    "cancel": "Atšaukti",
+    "save": "Išsaugoti",
+    "delete": "Ištrinti",
+    "edit": "Redaguoti",
+    "share": "Bendrinti",
+    "close": "Uždaryti",
+    "reset": "Atstatyti",
+    "apply": "Taikyti",
+    "export": "Eksportuoti",
+    "import": "Importuoti",
+    "search": "Ieškoti",
+    "ok": "Gerai",
+    "error": "Klaida",
+    "success": "Pavyko",
+    "loading": "Įkeliama...",
+    "unknown": "Nežinoma",
+    "untitled": "Be pavadinimo"
+  },
+  "tabs": {
+    "library": "Mediateka",
+    "editor": "Redaktorius",
+    "settings": "Nustatymai"
+  },
+  "library": {
+    "title": "Mediateka",
+    "importFiles": "Importuoti failus",
+    "scanDevice": "Ieškoti įrenginyje",
+    "searchPlaceholder": "Pavadinimas, atlikėjas, albumas arba failo vardas...",
+    "emptyTitle": "Medijos failų dar nėra",
+    "emptySubtitle": "Importuokite vietinius garso ar vaizdo failus arba bendrinkite mediją tiesiai iš kitos programėlės.",
+    "filters": {
+      "all": "Visi",
+      "audio": "Garsas",
+      "video": "Vaizdas",
+      "favorites": "Mėgstamiausi",
+      "playlists": "Grojaraščiai"
+    },
+    "viewMode": {
+      "list": "Sąrašo rodinys",
+      "grid": "Tinklelio rodinys"
+    },
+    "actions": {
+      "playNow": "Leisti dabar",
+      "addToQueue": "Į eilę",
+      "addToPlaylist": "Pridėti į grojaraštį",
+      "editTags": "Redaguoti Tags ir viršelį",
+      "openInEditor": "Atidaryti redaktoriuje",
+      "toggleFavorite": "Pridėti prie mėgstamiausių",
+      "removeFromLibrary": "Pašalinti iš mediatekos"
+    },
+    "playlists": {
+      "title": "Grojaraščiai",
+      "create": "Naujas grojaraštis",
+      "namePlaceholder": "Grojaraščio pavadinimas",
+      "empty": "Grojaraščių nėra",
+      "itemsCount_one": "{{count}} kūrinys",
+      "itemsCount_other": "{{count}} kūriniai"
+    },
+    "importSuccess_one": "{{count}} failas pridėtas į mediateką.",
+    "importSuccess_other": "{{count}} failai pridėti į mediateką.",
+    "sharedReceived": "Bendrinamas medijos failas importuotas."
+  },
+  "player": {
+    "nowPlaying": "Dabar groja",
+    "queue": "Eilė",
+    "clearQueue": "Išvalyti eilę",
+    "speed": "Greitis",
+    "repeatOff": "Pakartojimas išjungtas",
+    "repeatAll": "Kartoti visus",
+    "repeatOne": "Kartoti kūrinį",
+    "shuffleOn": "Maišymas įjungtas",
+    "shuffleOff": "Maišymas išjungtas",
+    "pipMode": "Vaizdas vaizde",
+    "fullscreen": "Visas ekranas",
+    "noMediaSelected": "Medija nepasirinkta"
+  },
+  "editor": {
+    "title": "Garso ir vaizdo redaktorius",
+    "selectMedia": "Pasirinkti mediją iš mediatekos",
+    "noMediaHint": "Pasirinkite garso arba vaizdo failą, kad galėtumėte jį apkarpyti arba redaguoti garso takelį.",
+    "trimRange": "Kirpimo sritis",
+    "startPoint": "Pradžia",
+    "endPoint": "Pabaiga",
+    "selectionDuration": "Pasirinkimo trukmė",
+    "previewSelection": "Peržiūrėti pasirinkimą",
+    "audioTrack": {
+      "title": "Garso takelio parinktys",
+      "keep": "Palikti originalų garsą",
+      "mute": "Pašalinti garso takelį (nutildyti)",
+      "replace": "Pakeisti garso takelį",
+      "pickReplacement": "Pasirinkti garso failą",
+      "extractOnly": "Ištraukti tik garsą (M4A/AAC)"
+    },
+    "output": {
+      "title": "Eksportavimo nustatymai",
+      "fileName": "Failo pavadinimas",
+      "format": "Formatas",
+      "saveToLibrary": "Eksportuoti ir išsaugoti bibliotekoje",
+      "exportAndShare": "Eksportuoti ir bendrinti",
+      "processing": "Apdorojamas medijos failas...",
+      "exportSuccess": "Eksportavimas baigtas ir failas išsaugotas bibliotekoje."
+    }
+  },
+  "metadata": {
+    "title": "Redaguoti Tags ir viršelį",
+    "fileName": "Failo pavadinimas",
+    "mediaTitle": "Pavadinimas",
+    "artist": "Atlikėjas",
+    "album": "Albumas",
+    "albumArtist": "Albumo atlikėjas",
+    "year": "Metai",
+    "trackNumber": "Takelio numeris",
+    "genre": "Žanras",
+    "comment": "Komentaras / aprašymas",
+    "coverArt": {
+      "title": "Viršelio paveikslėlis (Album Art)",
+      "pickGallery": "Iš galerijos",
+      "takePhoto": "Fotoaparatas",
+      "remove": "Pašalinti viršelį",
+      "videoUnsupported": "Viršelio įterpimas galimas tik garso failams."
+    },
+    "writeSuccess": "Metaduomenys sėkmingai įrašyti į failą.",
+    "writeError": "Nepavyko išsaugoti metaduomenų."
+  },
+  "settings": {
+    "title": "Nustatymai",
+    "sections": {
+      "appearance": "Išvaizda ir temų studija",
+      "language": "Kalba",
+      "proVersion": "Pilna versija ir licencijos būsena",
+      "legal": "Teisinė informacija ir atvirasis kodas",
+      "about": "Apie programėlę"
+    },
+    "theme": {
+      "openEditor": "Atidaryti tiesioginę temų rengyklę",
+      "presets": "Šablonai",
+      "presetDark": "Tamsus",
+      "presetLight": "Šviesus",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Pasirinktinis",
+      "colors": "Spalvos (Hex / HSL)",
+      "hue": "Atspalvis (H)",
+      "saturation": "Sodrumas (S)",
+      "lightness": "Šviesumas (L)",
+      "borderRadius": "Kampų spindulys",
+      "fontScale": "Teksto mastelis",
+      "exportJson": "Eksportuoti temos JSON",
+      "importJson": "Importuoti temos JSON",
+      "importPlaceholder": "Įklijuokite temos JSON čia...",
+      "importSuccess": "Tema sėkmingai importuota.",
+      "importError": "Netinkamas temos JSON.",
+      "tokens": {
+        "background": "Fonas",
+        "surface": "Paviršius",
+        "surfaceElevated": "Iškeltas paviršius",
+        "text": "Pagrindinis tekstas",
+        "textMuted": "Antrinis tekstas",
+        "primary": "Pirminė spalva",
+        "accent": "Akcentinė spalva",
+        "border": "Rėmelio linija"
+      }
+    },
+    "language": {
+      "system": "Sistemos kalba",
+      "de": "Vokiečių",
+      "en": "Anglų"
+    },
+    "pro": {
+      "unlockedTitle": "Pilna versija aktyvi",
+      "unlockedSubtitle": "Visos redagavimo, eksportavimo ir Tags funkcijos yra visam laikui atrakintos.",
+      "trialTitle": "Bandomasis laikotarpis aktyvus",
+      "trialDaysLeft_one": "Liko {{count}} diena",
+      "trialDaysLeft_other": "Liko {{count}} dienos",
+      "trialQuota": "Redagavimai: {{editsUsed}}/{{editsLimit}} · Eksportai: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Bandomasis laikotarpis baigėsi",
+      "unlockButton": "Atrakinti pilną versiją",
+      "restoreButton": "Atkurti pirkinį",
+      "devBypassEnabled": "Kūrėjo režimas aktyvus (visiškas priėjimas)",
+      "devBypassDisabled": "Kūrėjo režimas išjungtas"
+    },
+    "legal": {
+      "privacyPolicy": "Privatumo politika",
+      "imprint": "Teisinė informacija",
+      "openSourceLicenses": "Atvirojo kodo licencijos",
+      "licensesSubtitle": "Naudojamos JavaScript ir Android bibliotekos",
+      "localOnlyNote": "100 % vietoje: jokie naudojimo duomenys, medija ar metaduomenys nėra siunčiami į serverius."
+    },
+    "versionLabel": "Versija {{version}}"
+  }
+}
