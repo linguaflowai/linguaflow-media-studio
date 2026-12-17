@@ -1,5 +1,5 @@
 import Constants from 'expo-constants';
-import * as FileSystem from 'expo-file-system';
+import { Directory, File, Paths } from 'expo-file-system';
 import { CoverArtPayload, MediaTags } from '@/types/media';
 
 export interface OnlineMetadataCandidate {
@@ -253,21 +253,22 @@ export async function downloadCoverAsPayload(
   imageUrl: string
 ): Promise<{ payload: CoverArtPayload; localUri: string } | null> {
   try {
-    const cacheDir = `${FileSystem.cacheDirectory}online_covers/`;
-    await FileSystem.makeDirectoryAsync(cacheDir, { intermediates: true });
+    const cacheDir = new Directory(Paths.cache, 'online_covers');
+    if (!cacheDir.exists) {
+      cacheDir.create({ intermediates: true, idempotent: true });
+    }
     const isPng = imageUrl.toLowerCase().includes('.png');
     const ext = isPng ? 'png' : 'jpg';
-    const localUri = `${cacheDir}cover_${Date.now()}.${ext}`;
+    const targetFile = new File(cacheDir, `cover_${Date.now()}.${ext}`);
 
-    const download = await FileSystem.downloadAsync(imageUrl, localUri);
-    if (download.status !== 200) {
-      return null;
-    }
+    const downloaded = await File.downloadFileAsync(imageUrl, targetFile, {
+      idempotent: true,
+    });
 
     return {
-      localUri: download.uri,
+      localUri: downloaded.uri,
       payload: {
-        base64OrUri: download.uri,
+        base64OrUri: downloaded.uri,
         mimeType: isPng ? 'image/png' : 'image/jpeg',
         removeExisting: false,
       },
