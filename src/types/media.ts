@@ -40,7 +40,7 @@ export interface MediaItem {
   playCount?: number;
   lastPlayedAt?: number | null;
   createdAt?: number;
-  addedAt: number;
+  addedAt?: number;
   updatedAt: number;
 }
 
@@ -136,18 +136,22 @@ export interface AppTheme {
 }
 
 export interface TrialAndPurchaseStatus {
-  installTimestampMs: number;
+  installTimestampMs?: number;
   trialStartedAtMs?: number;
+  trialExpiresAtMs?: number;
   daysElapsed: number;
   daysRemaining: number;
   editsUsed: number;
   editsLimit: number;
+  editsRemaining?: number;
   exportsUsed: number;
   exportsLimit: number;
+  exportsRemaining?: number;
   isTrialExpired: boolean;
   isProUnlocked: boolean;
   devBypassActive: boolean;
   isDebugBuild?: boolean;
+  hasFullAccess?: boolean;
 }
 export type TrialStatus = TrialAndPurchaseStatus;
 
