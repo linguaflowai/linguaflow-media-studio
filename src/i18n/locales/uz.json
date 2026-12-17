@@ -126,7 +126,17 @@
       "videoUnsupported": "Muqova qo'shish faqat audio fayllar uchun mavjud."
     },
     "writeSuccess": "Metama'lumotlar faylga muvaffaqiyatli yozildi.",
-    "writeError": "Metama'lumotlarni saqlab bo'lmadi."
+    "writeError": "Metama'lumotlarni saqlab bo'lmadi.",
+    "onlineSearch": {
+      "title": "Onlayn teg va muqova qidiruvi",
+      "button": "Teglar va muqovani onlayn qidirish",
+      "searching": "MusicBrainz qidirilmoqda...",
+      "missingQuery": "Iltimos, kamida bitta nom, ijrochi yoki albom nomini kiriting.",
+      "noResults": "Mos natijalar topilmadi.",
+      "searchError": "Onlayn qidiruv amalga oshmadi. Iltimos, internet aloqangizni tekshiring.",
+      "downloadingCover": "Muqova rasmi yuklab olinmoqda...",
+      "attribution": "Metama'lumotlar MusicBrainz (CC0) va Cover Art Archive orqali"
+    }
   },
   "settings": {
     "title": "Sozlamalar",

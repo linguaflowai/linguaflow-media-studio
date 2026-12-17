@@ -126,7 +126,17 @@
       "videoUnsupported": "Penyertaan cover hanya tersedia untuk fail audio."
     },
     "writeSuccess": "Metadata telah berjaya ditulis ke dalam fail.",
-    "writeError": "Metadata gagal disimpan."
+    "writeError": "Metadata gagal disimpan.",
+    "onlineSearch": {
+      "title": "Carian Tag & Kulit Dalam Talian",
+      "button": "Cari Tag & Kulit dalam talian",
+      "searching": "Mencari dalam MusicBrainz...",
+      "missingQuery": "Sila masukkan sekurang-kurangnya tajuk, artis atau album.",
+      "noResults": "Tiada hasil yang sepadan ditemui.",
+      "searchError": "Carian dalam talian gagal. Sila semak sambungan internet anda.",
+      "downloadingCover": "Sedang memuat turun imej kulit...",
+      "attribution": "Metadata melalui MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Tetapan",

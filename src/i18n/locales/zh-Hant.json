@@ -126,7 +126,17 @@
       "videoUnsupported": "封面嵌入僅適用於音訊檔案。"
     },
     "writeSuccess": "中繼資料已直接寫入檔案。",
-    "writeError": "無法儲存中繼資料。"
+    "writeError": "無法儲存中繼資料。",
+    "onlineSearch": {
+      "title": "線上 Tags 與封面搜尋",
+      "button": "線上搜尋 Tags 與封面",
+      "searching": "正在 MusicBrainz 中搜尋...",
+      "missingQuery": "請至少輸入曲名、演出者或專輯名稱。",
+      "noResults": "找不到符合的項目。",
+      "searchError": "線上搜尋失敗。請檢查您的網路連線。",
+      "downloadingCover": "正在下載封面圖片...",
+      "attribution": "中繼資料由 MusicBrainz (CC0) 與 Cover Art Archive 提供"
+    }
   },
   "settings": {
     "title": "設定",

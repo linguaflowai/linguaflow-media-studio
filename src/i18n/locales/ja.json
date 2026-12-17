@@ -126,7 +126,17 @@
       "videoUnsupported": "カバーの埋め込みは音声ファイルでのみ利用可能です。"
     },
     "writeSuccess": "メタデータがファイルに直接書き込まれました。",
-    "writeError": "メタデータを保存できませんでした。"
+    "writeError": "メタデータを保存できませんでした。",
+    "onlineSearch": {
+      "title": "オンラインタグ・カバー検索",
+      "button": "オンラインでタグとカバーを検索",
+      "searching": "MusicBrainzを検索中...",
+      "missingQuery": "タイトル、アーティスト、またはアルバムのいずれかを入力してください。",
+      "noResults": "一致する項目が見つかりませんでした。",
+      "searchError": "オンライン検索に失敗しました。インターネット接続を確認してください。",
+      "downloadingCover": "カバー画像をダウンロード中...",
+      "attribution": "メタデータ提供: MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "設定",

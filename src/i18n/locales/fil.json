@@ -126,7 +126,17 @@
       "videoUnsupported": "Ang pag-embed ng cover ay para sa mga audio file lamang."
     },
     "writeSuccess": "Direktang naisulat ang metadata sa file.",
-    "writeError": "Hindi na-save ang metadata."
+    "writeError": "Hindi na-save ang metadata.",
+    "onlineSearch": {
+      "title": "Online na Paghahanap ng Tag at Cover",
+      "button": "Maghanap ng mga Tag at Cover online",
+      "searching": "Naghahanap sa MusicBrainz...",
+      "missingQuery": "Mangyaring maglagay ng kahit man lang isang pamagat, artist, o album.",
+      "noResults": "Walang nakitang tumutugmang resulta.",
+      "searchError": "Nabigo ang online search. Pakisuri ang iyong koneksyon sa internet.",
+      "downloadingCover": "Dina-download ang cover image...",
+      "attribution": "Metadata sa pamamagitan ng MusicBrainz (CC0) at Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Mga setting",

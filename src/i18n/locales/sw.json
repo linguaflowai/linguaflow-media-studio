@@ -126,7 +126,17 @@
       "videoUnsupported": "Uwekaji wa jalada unapatikana kwa faili za sauti pekee."
     },
     "writeSuccess": "Metadata imeandikwa moja kwa moja kwenye faili.",
-    "writeError": "Metadata haikuweza kuhifadhiwa."
+    "writeError": "Metadata haikuweza kuhifadhiwa.",
+    "onlineSearch": {
+      "title": "Utafutaji wa Tags & Cover Mtandaoni",
+      "button": "Tafuta Tags & Cover mtandaoni",
+      "searching": "Inatafuta kwenye MusicBrainz...",
+      "missingQuery": "Tafadhali ingiza angalau jina la wimbo, msanii, au albamu.",
+      "noResults": "Hakuna matokeo yaliyopatikana.",
+      "searchError": "Utafutaji mtandaoni umeshindwa. Tafadhali angalia muunganisho wako wa intaneti.",
+      "downloadingCover": "Inapakua picha ya jalada...",
+      "attribution": "Metadeta kupitia MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Mipangilio",

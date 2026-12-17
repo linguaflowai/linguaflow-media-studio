@@ -126,7 +126,17 @@
       "videoUnsupported": "הטמעת תמונה זמינה עבור קובצי שמע בלבד."
     },
     "writeSuccess": "המטא-דאטה נכתבה ישירות לקובץ.",
-    "writeError": "שמירת המטא-דאטה נכשלה."
+    "writeError": "שמירת המטא-דאטה נכשלה.",
+    "onlineSearch": {
+      "title": "חיפוש תגיות ועטיפות מקוון",
+      "button": "חיפוש תגיות ועטיפות באינטרנט",
+      "searching": "מחפש ב-MusicBrainz...",
+      "missingQuery": "נא להזין לפחות שם שיר, אמן או אלבום.",
+      "noResults": "לא נמצאו תוצאות מתאימות.",
+      "searchError": "החיפוש המקוון נכשל. נא לבדוק את חיבור האינטרנט שלך.",
+      "downloadingCover": "מוריד תמונת עטיפה...",
+      "attribution": "מטא-דאטה באמצעות MusicBrainz (CC0) ו-Cover Art Archive"
+    }
   },
   "settings": {
     "title": "הגדרות",

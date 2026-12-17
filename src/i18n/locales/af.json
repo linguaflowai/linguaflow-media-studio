@@ -126,7 +126,17 @@
       "videoUnsupported": "Omslaginbedding is slegs vir oudiolêers beskikbaar."
     },
     "writeSuccess": "Metadata is direk na die lêer geskryf.",
-    "writeError": "Kon nie metadata stoor nie."
+    "writeError": "Kon nie metadata stoor nie.",
+    "onlineSearch": {
+      "title": "Aanlyn-soektog vir Tags & Omslae",
+      "button": "Soek aanlyn vir Tags & Omslae",
+      "searching": "Besig om in MusicBrainz te soek...",
+      "missingQuery": "Voer asseblief ten minste 'n titel, kunstenaar of album in.",
+      "noResults": "Geen ooreenstemmende resultate gevind nie.",
+      "searchError": "Aanlyn-soektog het misluk. Kontroleer asseblief jou internetverbinding.",
+      "downloadingCover": "Besig om omslagbeeld af te laai...",
+      "attribution": "Metadata via MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Instellings",

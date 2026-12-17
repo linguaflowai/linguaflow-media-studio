@@ -126,7 +126,17 @@
       "videoUnsupported": "Üz qabığının əlavə edilməsi yalnız audio fayllar üçün mümkündür."
     },
     "writeSuccess": "Metadatalar birbaşa fayla yazıldı.",
-    "writeError": "Metadataları yadda saxlamaq mümkün olmadı."
+    "writeError": "Metadataları yadda saxlamaq mümkün olmadı.",
+    "onlineSearch": {
+      "title": "Onlayn Teq və Üz qabığı axtarışı",
+      "button": "Onlayn teq və üz qabığı axtar",
+      "searching": "MusicBrainz-də axtarılır...",
+      "missingQuery": "Zəhmət olmasa ən azı bir mahnı adı, ifaçı və ya albom daxil edin.",
+      "noResults": "Uyğun nəticə tapılmadı.",
+      "searchError": "Onlayn axtarış uğursuz oldu. Zəhmət olmasa internet bağlantınızı yoxlayın.",
+      "downloadingCover": "Üz qabığı şəkli endirilir...",
+      "attribution": "Metadatalar MusicBrainz (CC0) və Cover Art Archive vasitəsilə"
+    }
   },
   "settings": {
     "title": "Parametrlər",

@@ -126,7 +126,17 @@
       "videoUnsupported": "የሽፋን ምስል ማስገባት የሚቻለው ለድምጽ ፋይሎች ብቻ ነው።"
     },
     "writeSuccess": "ሜታዳታው በቀጥታ ወደ ፋይሉ ተጽፏል።",
-    "writeError": "ሜታዳታውን ማስቀመጥ አልተቻለም።"
+    "writeError": "ሜታዳታውን ማስቀመጥ አልተቻለም።",
+    "onlineSearch": {
+      "title": "የመስመር ላይ የTags እና የሽፋን ምስል ፍለጋ",
+      "button": "Tags እና የሽፋን ምስል በመስመር ላይ ይፈልጉ",
+      "searching": "በMusicBrainz እየፈለገ ነው...",
+      "missingQuery": "እባክዎ ቢያንስ አንድ ርዕስ፣ አርቲስት ወይም አልበም ያስገቡ።",
+      "noResults": "ምንም ተዛማጅ ውጤት አልተገኘም።",
+      "searchError": "የመስመር ላይ ፍለጋ አልተሳካም። እባክዎ የበይነመረብ ግንኙነትዎን ያረጋግጡ።",
+      "downloadingCover": "የሽፋን ምስል እየወረደ ነው...",
+      "attribution": "ሜታዳታ በMusicBrainz (CC0) እና በCover Art Archive የቀረበ"
+    }
   },
   "settings": {
     "title": "ቅንብሮች",

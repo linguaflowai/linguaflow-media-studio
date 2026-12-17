@@ -126,7 +126,17 @@
       "videoUnsupported": "Penyematan cover hanya tersedia untuk file audio."
     },
     "writeSuccess": "Metadata berhasil ditulis langsung ke file.",
-    "writeError": "Metadata gagal disimpan."
+    "writeError": "Metadata gagal disimpan.",
+    "onlineSearch": {
+      "title": "Pencarian Tag & Sampul Online",
+      "button": "Cari Tag & Sampul secara Online",
+      "searching": "Mencari di MusicBrainz...",
+      "missingQuery": "Harap masukkan setidaknya judul, artis, atau album.",
+      "noResults": "Tidak ada entri yang cocok ditemukan.",
+      "searchError": "Pencarian online gagal. Harap periksa koneksi internet Anda.",
+      "downloadingCover": "Mengunduh gambar sampul...",
+      "attribution": "Metadata melalui MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Pengaturan",

@@ -126,7 +126,17 @@
       "videoUnsupported": "Tính năng chèn ảnh bìa chỉ khả dụng cho tệp âm thanh."
     },
     "writeSuccess": "Đã ghi siêu dữ liệu trực tiếp vào tệp.",
-    "writeError": "Không thể lưu siêu dữ liệu."
+    "writeError": "Không thể lưu siêu dữ liệu.",
+    "onlineSearch": {
+      "title": "Tìm kiếm Tags & Ảnh bìa trực tuyến",
+      "button": "Tìm kiếm Tags & Ảnh bìa trực tuyến",
+      "searching": "Đang tìm kiếm trên MusicBrainz...",
+      "missingQuery": "Vui lòng nhập ít nhất tên bài hát, nghệ sĩ hoặc album.",
+      "noResults": "Không tìm thấy kết quả phù hợp.",
+      "searchError": "Tìm kiếm trực tuyến thất bại. Vui lòng kiểm tra kết nối internet của bạn.",
+      "downloadingCover": "Đang tải xuống ảnh bìa...",
+      "attribution": "Siêu dữ liệu qua MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Cài đặt",

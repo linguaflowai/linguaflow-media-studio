@@ -126,7 +126,17 @@
       "videoUnsupported": "封面嵌入仅适用于音频文件。"
     },
     "writeSuccess": "元数据已成功写入文件。",
-    "writeError": "无法保存元数据。"
+    "writeError": "无法保存元数据。",
+    "onlineSearch": {
+      "title": "在线标签与封面搜索",
+      "button": "在线搜索标签与封面",
+      "searching": "正在 MusicBrainz 中搜索...",
+      "missingQuery": "请输入至少一个标题、艺术家或专辑名称。",
+      "noResults": "未找到匹配的条目。",
+      "searchError": "在线搜索失败，请检查您的网络连接。",
+      "downloadingCover": "正在下载封面图片...",
+      "attribution": "元数据由 MusicBrainz (CC0) & Cover Art Archive 提供"
+    }
   },
   "settings": {
     "title": "设置",
