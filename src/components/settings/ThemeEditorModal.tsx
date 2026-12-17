@@ -467,3 +467,106 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
     </Modal>
   );
 };
+const styles = StyleSheet.create({
+  safeArea: {
+    flex: 1,
+  },
+  header: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+  },
+  scrollContent: {
+    padding: 16,
+    paddingBottom: 36,
+  },
+  sectionLabel: {
+    fontWeight: '700',
+    marginBottom: 10,
+  },
+  presetRow: {
+    flexDirection: 'row',
+    gap: 8,
+    marginBottom: 14,
+  },
+  presetBtn: {
+    flex: 1,
+    paddingVertical: 10,
+    borderWidth: 1,
+    alignItems: 'center',
+  },
+  card: {
+    borderWidth: 1,
+    padding: 14,
+    marginBottom: 14,
+  },
+  tokenGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 8,
+    marginBottom: 12,
+  },
+  tokenChip: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    borderWidth: 1,
+    paddingHorizontal: 10,
+    paddingVertical: 7,
+  },
+  colorDot: {
+    width: 14,
+    height: 14,
+    borderRadius: 7,
+    borderWidth: 1,
+  },
+  hexRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    marginBottom: 6,
+  },
+  hexPreview: {
+    width: 38,
+    height: 38,
+    borderRadius: 8,
+    borderWidth: 1,
+  },
+  hexInput: {
+    flex: 1,
+    borderWidth: 1,
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    fontWeight: '600',
+  },
+  jsonBtnRow: {
+    flexDirection: 'row',
+    gap: 8,
+    marginBottom: 12,
+  },
+  jsonBtn: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 6,
+    borderWidth: 1,
+    paddingVertical: 11,
+    paddingHorizontal: 10,
+  },
+  jsonTextArea: {
+    borderWidth: 1,
+    borderRadius: 8,
+    minHeight: 110,
+    padding: 10,
+    textAlignVertical: 'top',
+    marginBottom: 10,
+  },
+  applyJsonBtn: {
+    alignItems: 'center',
+    paddingVertical: 10,
+  },
+});
