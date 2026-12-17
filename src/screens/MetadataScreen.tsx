@@ -1,0 +1,318 @@
+import React, { useEffect, useState } from 'react';
+import {
+  ActivityIndicator,
+  Alert,
+  KeyboardAvoidingView,
+  Modal,
+  Platform,
+  SafeAreaView,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View,
+} from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
+import { useTranslation } from 'react-i18next';
+import { writeMediaMetadata } from 'native-media-engine';
+import { CoverArtPicker } from '@/components/metadata/CoverArtPicker';
+import { usePlayer } from '@/context/PlayerContext';
+import { usePurchase } from '@/context/PurchaseContext';
+import { useTheme } from '@/context/ThemeContext';
+import { updateMediaMetadataInDb } from '@/database/mediaRepository';
+import { CoverArtPayload, MediaTags } from '@/types/media';
+import { sanitizeFileName, stripExtension } from '@/utils/formatters';
+
+interface MetadataScreenProps {
+  onLibraryChanged?: () => void;
+  onRequestPaywall?: () => void;
+}
+
+export const MetadataScreen: React.FC<MetadataScreenProps> = ({
+  onLibraryChanged,
+  onRequestPaywall,
+}) => {
+  const { t } = useTranslation();
+  const { theme, scaledFont } = useTheme();
+  const {
+    metadataTargetItem,
+    openInMetadataEditor,
+    syncUpdatedMediaItem,
+  } = usePlayer();
+  const { hasFullAccess, consumeActionQuota } = usePurchase();
+
+  const [fileNameBase, setFileNameBase] = useState('');
+  const [tags, setTags] = useState<MediaTags>({
+    title: '',
+    artist: '',
+    album: '',
+    albumArtist: '',
+    year: '',
+    trackNumber: '',
+    genre: '',
+    comment: '',
+  });
+  const [coverPayload, setCoverPayload] = useState<CoverArtPayload | null>(null);
+  const [previewCoverUri, setPreviewCoverUri] = useState<string | null>(null);
+  const [saving, setSaving] = useState(false);
+
+  useEffect(() => {
+    if (!metadataTargetItem) return;
+    setFileNameBase(stripExtension(metadataTargetItem.fileName));
+    setTags({ ...metadataTargetItem.tags });
+    setCoverPayload(null);
+    setPreviewCoverUri(metadataTargetItem.coverUri ?? null);
+  }, [metadataTargetItem]);
+
+  if (!metadataTargetItem) {
+    return null;
+  }
+
+  const updateField = (key: keyof MediaTags, value: string) => {
+    setTags((prev) => ({ ...prev, [key]: value }));
+  };
+
+  const handleClose = () => {
+    if (!saving) {
+      openInMetadataEditor(null);
+    }
+  };
+
+  const handleSave = async () => {
+    if (!hasFullAccess) {
+      onRequestPaywall?.();
+      return;
+    }
+
+    setSaving(true);
+    try {
+      const allowed = await consumeActionQuota('edit');
+      if (!allowed) {
+        setSaving(false);
+        onRequestPaywall?.();
+        return;
+      }
+
+      const cleanedBase = sanitizeFileName(fileNameBase);
+      const result = await writeMediaMetadata({
+        uri: metadataTargetItem.uri,
+        newFileName: cleanedBase,
+        tags: {
+          title: tags.title.trim() || cleanedBase,
+          artist: tags.artist.trim(),
+          album: tags.album.trim(),
+          albumArtist: tags.albumArtist.trim(),
+          year: tags.year.trim(),
+          trackNumber: tags.trackNumber.trim(),
+          genre: tags.genre.trim(),
+          comment: tags.comment.trim(),
+        },
+        cover: coverPayload ?? undefined,
+      });
+
+      const updatedItem = await updateMediaMetadataInDb(metadataTargetItem.id, {
+        uri: result.uri,
+        fileName: result.fileName,
+        tags: result.tags,
+        coverUri: result.coverUri ?? null,
+      });
+
+      if (updatedItem) {
+        syncUpdatedMediaItem(updatedItem);
+      }
+      onLibraryChanged?.();
+      Alert.alert(t('common.success'), t('metadata.writeSuccess'));
+      openInMetadataEditor(null);
+    } catch (err) {
+      const detail = err instanceof Error ? err.message : t('metadata.writeError');
+      Alert.alert(t('common.error'), detail);
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const renderInput = (
+    labelKey: string,
+    value: string,
+    onChangeText: (v: string) => void,
+    options?: { multiline?: boolean; keyboardType?: 'default' | 'numeric' }
+  ) => (
+    <View style={styles.fieldGroup}>
+      <Text
+        style={{
+          color: theme.colors.textMuted,
+          fontSize: scaledFont(12),
+          fontWeight: '600',
+          marginBottom: 5,
+        }}
+      >
+        {t(labelKey)}
+      </Text>
+      <TextInput
+        value={value}
+        onChangeText={onChangeText}
+        multiline={options?.multiline}
+        keyboardType={options?.keyboardType ?? 'default'}
+        placeholderTextColor={theme.colors.textMuted}
+        style={[
+          styles.input,
+          options?.multiline && styles.multilineInput,
+          {
+            backgroundColor: theme.colors.surface,
+            borderColor: theme.colors.border,
+            borderRadius: Math.max(8, theme.borderRadius - 2),
+            color: theme.colors.text,
+            fontSize: scaledFont(14),
+          },
+        ]}
+      />
+    </View>
+  );
+
+  return (
+    <Modal
+      visible={Boolean(metadataTargetItem)}
+      animationType="slide"
+      presentationStyle="pageSheet"
+      onRequestClose={handleClose}
+    >
+      <SafeAreaView
+        style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
+      >
+        <View
+          style={[
+            styles.header,
+            { borderBottomColor: theme.colors.border },
+          ]}
+        >
+          <TouchableOpacity onPress={handleClose} disabled={saving}>
+            <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(15) }}>
+              {t('common.cancel')}
+            </Text>
+          </TouchableOpacity>
+
+          <Text
+            style={{
+              color: theme.colors.text,
+              fontSize: scaledFont(16),
+              fontWeight: '700',
+            }}
+          >
+            {t('metadata.title')}
+          </Text>
+
+          <TouchableOpacity
+            onPress={handleSave}
+            disabled={saving}
+            style={[
+              styles.savePill,
+              {
+                backgroundColor: theme.colors.primary,
+                borderRadius: theme.borderRadius,
+              },
+            ]}
+          >
+            {saving ? (
+              <ActivityIndicator size="small" color={theme.colors.primaryContrast} />
+            ) : (
+              <Text
+                style={{
+                  color: theme.colors.primaryContrast,
+                  fontSize: scaledFont(14),
+                  fontWeight: '700',
+                }}
+              >
+                {t('common.save')}
+              </Text>
+            )}
+          </TouchableOpacity>
+        </View>
+
+        <KeyboardAvoidingView
+          style={{ flex: 1 }}
+          behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+        >
+          <ScrollView contentContainerStyle={styles.scrollContent}>
+            <CoverArtPicker
+              kind={metadataTargetItem.kind}
+              currentCoverUri={previewCoverUri}
+              onChangeCover={(payload, nextUri) => {
+                setCoverPayload(payload);
+                setPreviewCoverUri(nextUri);
+              }}
+            />
+
+            {renderInput('metadata.fileName', fileNameBase, setFileNameBase)}
+            {renderInput('metadata.mediaTitle', tags.title, (v) => updateField('title', v))}
+            {renderInput('metadata.artist', tags.artist, (v) => updateField('artist', v))}
+            {renderInput('metadata.album', tags.album, (v) => updateField('album', v))}
+            {renderInput('metadata.albumArtist', tags.albumArtist, (v) =>
+              updateField('albumArtist', v)
+            )}
+
+            <View style={styles.twoColRow}>
+              <View style={{ flex: 1 }}>
+                {renderInput('metadata.year', tags.year, (v) => updateField('year', v), {
+                  keyboardType: 'numeric',
+                })}
+              </View>
+              <View style={{ flex: 1 }}>
+                {renderInput(
+                  'metadata.trackNumber',
+                  tags.trackNumber,
+                  (v) => updateField('trackNumber', v),
+                  { keyboardType: 'numeric' }
+                )}
+              </View>
+            </View>
+
+            {renderInput('metadata.genre', tags.genre, (v) => updateField('genre', v))}
+            {renderInput('metadata.comment', tags.comment, (v) => updateField('comment', v), {
+              multiline: true,
+            })}
+          </ScrollView>
+        </KeyboardAvoidingView>
+      </SafeAreaView>
+    </Modal>
+  );
+};
+const styles = StyleSheet.create({
+  safeArea: {
+    flex: 1,
+  },
+  header: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+  },
+  savePill: {
+    paddingHorizontal: 16,
+    paddingVertical: 7,
+    minWidth: 84,
+    alignItems: 'center',
+  },
+  scrollContent: {
+    padding: 16,
+    paddingBottom: 36,
+  },
+  fieldGroup: {
+    marginBottom: 12,
+  },
+  input: {
+    borderWidth: 1,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+  },
+  multilineInput: {
+    minHeight: 76,
+    textAlignVertical: 'top',
+  },
+  twoColRow: {
+    flexDirection: 'row',
+    gap: 12,
+  },
+});
