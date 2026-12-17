@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline Player, Trimmer & Tag Editor"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "share": "Share",
+    "close": "Close",
+    "reset": "Reset",
+    "apply": "Apply",
+    "export": "Export",
+    "import": "Import",
+    "search": "Search",
+    "ok": "OK",
+    "error": "Error",
+    "success": "Success",
+    "loading": "Loading...",
+    "unknown": "Unknown",
+    "untitled": "Untitled"
+  },
+  "tabs": {
+    "library": "Library",
+    "editor": "Editor",
+    "settings": "Settings"
+  },
+  "library": {
+    "title": "Media Library",
+    "importFiles": "Import Files",
+    "scanDevice": "Scan Device",
+    "searchPlaceholder": "Title, artist, album or file name...",
+    "emptyTitle": "No media yet",
+    "emptySubtitle": "Import local audio or video files or share media directly from another app into LinguaFlow Media Studio.",
+    "filters": {
+      "all": "All",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Favorites",
+      "playlists": "Playlists"
+    },
+    "viewMode": {
+      "list": "List view",
+      "grid": "Grid view"
+    },
+    "actions": {
+      "playNow": "Play now",
+      "addToQueue": "Add to queue",
+      "addToPlaylist": "Add to playlist",
+      "editTags": "Edit tags & cover",
+      "openInEditor": "Open in editor",
+      "toggleFavorite": "Toggle favorite",
+      "removeFromLibrary": "Remove from library"
+    },
+    "playlists": {
+      "title": "Playlists",
+      "create": "New Playlist",
+      "namePlaceholder": "Playlist name",
+      "empty": "No playlists created yet",
+      "itemsCount_one": "{{count}} item",
+      "itemsCount_other": "{{count}} items"
+    },
+    "importSuccess_one": "Added {{count}} file to library.",
+    "importSuccess_other": "Added {{count}} files to library.",
+    "sharedReceived": "Shared media file imported."
+  },
+  "player": {
+    "nowPlaying": "Now Playing",
+    "queue": "Queue",
+    "clearQueue": "Clear queue",
+    "speed": "Playback speed",
+    "repeatOff": "Repeat off",
+    "repeatAll": "Repeat all",
+    "repeatOne": "Repeat one",
+    "shuffleOn": "Shuffle on",
+    "shuffleOff": "Shuffle off",
+    "pipMode": "Picture-in-Picture",
+    "fullscreen": "Fullscreen",
+    "noMediaSelected": "No media selected"
+  },
+  "editor": {
+    "title": "Audio & Video Editor",
+    "selectMedia": "Select media from library",
+    "noMediaHint": "Choose an audio or video file to trim it or modify its audio track.",
+    "trimRange": "Trim Range",
+    "startPoint": "Start",
+    "endPoint": "End",
+    "selectionDuration": "Selection duration",
+    "previewSelection": "Preview selection",
+    "audioTrack": {
+      "title": "Audio Track Options",
+      "keep": "Keep original audio",
+      "mute": "Remove audio track (Mute)",
+      "replace": "Replace audio track",
+      "pickReplacement": "Choose audio file",
+      "extractOnly": "Extract audio only (M4A/AAC)"
+    },
+    "output": {
+      "title": "Export Settings",
+      "fileName": "Output file name",
+      "format": "Output format",
+      "saveToLibrary": "Export & save to library",
+      "exportAndShare": "Export & share",
+      "processing": "Processing media file...",
+      "exportSuccess": "Export finished and saved to library."
+    }
+  },
+  "metadata": {
+    "title": "Edit Tags & Cover",
+    "fileName": "File name",
+    "mediaTitle": "Title",
+    "artist": "Artist",
+    "album": "Album",
+    "albumArtist": "Album artist",
+    "year": "Year",
+    "trackNumber": "Track number",
+    "genre": "Genre",
+    "comment": "Comment / Description",
+    "coverArt": {
+      "title": "Cover Art",
+      "pickGallery": "From Gallery",
+      "takePhoto": "Camera",
+      "remove": "Remove cover",
+      "videoUnsupported": "Cover embedding is only available for audio files."
+    },
+    "writeSuccess": "Metadata written directly into the media file.",
+    "writeError": "Failed to save metadata."
+  },
+  "settings": {
+    "title": "Settings",
+    "sections": {
+      "appearance": "Appearance & Theme Studio",
+      "language": "Language",
+      "proVersion": "Full Version & License Status",
+      "legal": "Legal & Open Source",
+      "about": "About"
+    },
+    "theme": {
+      "openEditor": "Open Live Theme Editor",
+      "presets": "Presets",
+      "presetDark": "Dark",
+      "presetLight": "Light",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Custom",
+      "colors": "Colors (Hex / HSL)",
+      "hue": "Hue (H)",
+      "saturation": "Saturation (S)",
+      "lightness": "Lightness (L)",
+      "borderRadius": "Corner radius",
+      "fontScale": "Text scaling",
+      "exportJson": "Export Theme JSON",
+      "importJson": "Import Theme JSON",
+      "importPlaceholder": "Paste Theme JSON here...",
+      "importSuccess": "Theme imported successfully.",
+      "importError": "Invalid Theme JSON.",
+      "tokens": {
+        "background": "Background",
+        "surface": "Card surface",
+        "surfaceElevated": "Elevated surface",
+        "text": "Primary text",
+        "textMuted": "Muted text",
+        "primary": "Primary color",
+        "accent": "Accent color",
+        "border": "Border"
+      }
+    },
+    "language": {
+      "system": "System language",
+      "de": "German",
+      "en": "English"
+    },
+    "pro": {
+      "unlockedTitle": "Full Version Active",
+      "unlockedSubtitle": "All trimming, export, and tag editing features are permanently unlocked.",
+      "trialTitle": "Trial Period Active",
+      "trialDaysLeft_one": "{{count}} day remaining",
+      "trialDaysLeft_other": "{{count}} days remaining",
+      "trialQuota": "Edits: {{editsUsed}}/{{editsLimit}} · Exports: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Trial period expired",
+      "unlockButton": "Unlock Full Version",
+      "restoreButton": "Restore Purchase",
+      "devBypassEnabled": "Developer mode active (full access)",
+      "devBypassDisabled": "Developer mode disabled"
+    },
+    "legal": {
+      "privacyPolicy": "Privacy Policy",
+      "imprint": "Imprint",
+      "openSourceLicenses": "Open-Source Licenses",
+      "licensesSubtitle": "Used JavaScript & Android libraries",
+      "localOnlyNote": "100% local: No usage data, media files, or metadata are ever sent to any server."
+    },
+    "versionLabel": "Version {{version}}"
+  }
+}
