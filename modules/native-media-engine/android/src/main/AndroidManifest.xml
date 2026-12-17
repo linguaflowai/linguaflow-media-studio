@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://android.com">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:tools="http://schemas.android.com/tools">
 
   <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
   <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
@@ -9,7 +10,8 @@
     <service
       android:name=".MediaPlaybackService"
       android:exported="true"
-      android:foregroundServiceType="mediaPlayback">
+      android:foregroundServiceType="mediaPlayback"
+      tools:node="merge">
       <intent-filter>
         <action android:name="androidx.media3.session.MediaSessionService" />
         <action android:name="android.media.browse.MediaBrowserService" />
