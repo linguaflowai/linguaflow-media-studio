@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://android.com">
+  <application>
+    <service
+      android:name=".MediaPlaybackService"
+      android:exported="true"
+      android:foregroundServiceType="mediaPlayback">
+      <intent-filter>
+        <action android:name="androidx.media3.session.MediaSessionService" />
+      </intent-filter>
+    </service>
+
+    <provider
+      android:name="androidx.core.content.FileProvider"
+      android:authorities="${applicationId}.mediastudio.fileprovider"
+      android:exported="false"
+      android:grantUriPermissions="true">
+      <meta-data
+        android:name="android.support.FILE_PROVIDER_PATHS"
+        android:resource="@xml/media_studio_file_paths" />
+    </provider>
+  </application>
+</manifest>
