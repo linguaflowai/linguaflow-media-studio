@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline Player, Trimmer & Tag-Editor"
+  },
+  "common": {
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "share": "Teilen",
+    "close": "Schließen",
+    "reset": "Zurücksetzen",
+    "apply": "Übernehmen",
+    "export": "Exportieren",
+    "import": "Importieren",
+    "search": "Suchen",
+    "ok": "OK",
+    "error": "Fehler",
+    "success": "Erfolgreich",
+    "loading": "Wird geladen...",
+    "unknown": "Unbekannt",
+    "untitled": "Ohne Titel"
+  },
+  "tabs": {
+    "library": "Mediathek",
+    "editor": "Editor",
+    "settings": "Einstellungen"
+  },
+  "library": {
+    "title": "Mediathek",
+    "importFiles": "Dateien importieren",
+    "scanDevice": "Gerät durchsuchen",
+    "searchPlaceholder": "Titel, Interpret, Album oder Dateiname...",
+    "emptyTitle": "Noch keine Medien vorhanden",
+    "emptySubtitle": "Importiere lokale Audio- oder Videodateien oder teile Medien direkt aus einer anderen App hierher.",
+    "filters": {
+      "all": "Alle",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Favoriten",
+      "playlists": "Playlists"
+    },
+    "viewMode": {
+      "list": "Listenansicht",
+      "grid": "Kachelansicht"
+    },
+    "actions": {
+      "playNow": "Jetzt abspielen",
+      "addToQueue": "Zur Warteschlange",
+      "addToPlaylist": "Zur Playlist hinzufügen",
+      "editTags": "Tags & Cover bearbeiten",
+      "openInEditor": "Im Editor öffnen",
+      "toggleFavorite": "Favorit umschalten",
+      "removeFromLibrary": "Aus Mediathek entfernen"
+    },
+    "playlists": {
+      "title": "Playlists",
+      "create": "Neue Playlist",
+      "namePlaceholder": "Playlist-Name",
+      "empty": "Keine Playlists vorhanden",
+      "itemsCount_one": "{{count}} Titel",
+      "itemsCount_other": "{{count}} Titel"
+    },
+    "importSuccess_one": "{{count}} Datei zur Mediathek hinzugefügt.",
+    "importSuccess_other": "{{count}} Dateien zur Mediathek hinzugefügt.",
+    "sharedReceived": "Geteilte Mediendatei wurde importiert."
+  },
+  "player": {
+    "nowPlaying": "Aktuelle Wiedergabe",
+    "queue": "Warteschlange",
+    "clearQueue": "Warteschlange leeren",
+    "speed": "Geschwindigkeit",
+    "repeatOff": "Wiederholen aus",
+    "repeatAll": "Alle wiederholen",
+    "repeatOne": "Titel wiederholen",
+    "shuffleOn": "Zufallswiedergabe an",
+    "shuffleOff": "Zufallswiedergabe aus",
+    "pipMode": "Bild-im-Bild",
+    "fullscreen": "Vollbild",
+    "noMediaSelected": "Kein Medium ausgewählt"
+  },
+  "editor": {
+    "title": "Audio- & Video-Editor",
+    "selectMedia": "Medium aus Mediathek wählen",
+    "noMediaHint": "Wähle eine Audio- oder Videodatei aus, um sie zu schneiden oder die Tonspur zu bearbeiten.",
+    "trimRange": "Schnittbereich",
+    "startPoint": "Start",
+    "endPoint": "Ende",
+    "selectionDuration": "Auswahldauer",
+    "previewSelection": "Auswahl vorhören",
+    "audioTrack": {
+      "title": "Tonspur-Optionen",
+      "keep": "Originalton behalten",
+      "mute": "Tonspur entfernen (Stumm)",
+      "replace": "Tonspur ersetzen",
+      "pickReplacement": "Audiodatei wählen",
+      "extractOnly": "Nur Audio extrahieren (M4A/AAC)"
+    },
+    "output": {
+      "title": "Export-Einstellungen",
+      "fileName": "Zieldateiname",
+      "format": "Zielformat",
+      "saveToLibrary": "Exportieren & in Mediathek speichern",
+      "exportAndShare": "Exportieren & teilen",
+      "processing": "Mediendatei wird verarbeitet...",
+      "exportSuccess": "Export abgeschlossen und in der Mediathek gespeichert."
+    }
+  },
+  "metadata": {
+    "title": "Tags & Cover bearbeiten",
+    "fileName": "Dateiname",
+    "mediaTitle": "Titel",
+    "artist": "Interpret / Künstler",
+    "album": "Album",
+    "albumArtist": "Album-Interpret",
+    "year": "Jahr",
+    "trackNumber": "Track-Nummer",
+    "genre": "Genre",
+    "comment": "Kommentar / Beschreibung",
+    "coverArt": {
+      "title": "Cover-Bild (Album Art)",
+      "pickGallery": "Aus Galerie",
+      "takePhoto": "Kamera",
+      "remove": "Cover entfernen",
+      "videoUnsupported": "Cover-Einbettung ist nur für Audiodateien verfügbar."
+    },
+    "writeSuccess": "Metadaten wurden direkt in die Datei geschrieben.",
+    "writeError": "Metadaten konnten nicht gespeichert werden."
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "sections": {
+      "appearance": "Erscheinungsbild & Theme-Studio",
+      "language": "Sprache",
+      "proVersion": "Vollversion & Lizenzstatus",
+      "legal": "Rechtliches & Open Source",
+      "about": "Über die App"
+    },
+    "theme": {
+      "openEditor": "Live-Themeneditor öffnen",
+      "presets": "Vorlagen",
+      "presetDark": "Dunkel",
+      "presetLight": "Hell",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Benutzerdefiniert",
+      "colors": "Farben (Hex / HSL)",
+      "hue": "Farbton (H)",
+      "saturation": "Sättigung (S)",
+      "lightness": "Helligkeit (L)",
+      "borderRadius": "Eckenradius",
+      "fontScale": "Textskalierung",
+      "exportJson": "Theme-JSON exportieren",
+      "importJson": "Theme-JSON importieren",
+      "importPlaceholder": "Theme-JSON hier einfügen...",
+      "importSuccess": "Theme erfolgreich importiert.",
+      "importError": "Ungültiges Theme-JSON.",
+      "tokens": {
+        "background": "Hintergrund",
+        "surface": "Kartenfläche",
+        "surfaceElevated": "Hervorgehobene Fläche",
+        "text": "Haupttext",
+        "textMuted": "Sekundärtext",
+        "primary": "Primärfarbe",
+        "accent": "Akzentfarbe",
+        "border": "Rahmenlinie"
+      }
+    },
+    "language": {
+      "system": "Systemsprache",
+      "de": "Deutsch",
+      "en": "Englisch"
+    },
+    "pro": {
+      "unlockedTitle": "Vollversion aktiv",
+      "unlockedSubtitle": "Alle Schnitt-, Export- und Tag-Funktionen sind dauerhaft freigeschaltet.",
+      "trialTitle": "Testphase aktiv",
+      "trialDaysLeft_one": "Noch {{count}} Tag verbleibend",
+      "trialDaysLeft_other": "Noch {{count}} Tage verbleibend",
+      "trialQuota": "Bearbeitungen: {{editsUsed}}/{{editsLimit}} · Exporte: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Testphase abgelaufen",
+      "unlockButton": "Vollversion freischalten",
+      "restoreButton": "Kauf wiederherstellen",
+      "devBypassEnabled": "Entwickler-Modus aktiv (Vollzugriff)",
+      "devBypassDisabled": "Entwickler-Modus deaktiviert"
+    },
+    "legal": {
+      "privacyPolicy": "Datenschutzerklärung",
+      "imprint": "Impressum",
+      "openSourceLicenses": "Open-Source-Lizenzen",
+      "licensesSubtitle": "Verwendete JavaScript- & Android-Bibliotheken",
+      "localOnlyNote": "100 % lokal: Es werden keine Nutzungsdaten, Medien oder Metadaten an Server übertragen."
+    },
+    "versionLabel": "Version {{version}}"
+  }
+}
