@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import {
   ActivityIndicator,
   Alert,
+  Image,
   KeyboardAvoidingView,
   Modal,
   Platform,
@@ -21,6 +22,11 @@ import { usePlayer } from '@/context/PlayerContext';
 import { usePurchase } from '@/context/PurchaseContext';
 import { useTheme } from '@/context/ThemeContext';
 import { updateMediaMetadataInDb } from '@/database/mediaRepository';
+import {
+  downloadCoverAsPayload,
+  OnlineMetadataCandidate,
+  searchOnlineMetadata,
+} from '@/services/musicMetadataSearch';
 import { CoverArtPayload, MediaTags } from '@/types/media';
 import { sanitizeFileName, stripExtension } from '@/utils/formatters';
 
@@ -57,12 +63,19 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
   const [previewCoverUri, setPreviewCoverUri] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
 
+  const [searchingOnline, setSearchingOnline] = useState(false);
+  const [applyingCandidate, setApplyingCandidate] = useState(false);
+  const [onlineResults, setOnlineResults] = useState<OnlineMetadataCandidate[]>([]);
+  const [onlineModalVisible, setOnlineModalVisible] = useState(false);
+
   useEffect(() => {
     if (!metadataTargetItem) return;
     setFileNameBase(stripExtension(metadataTargetItem.fileName));
     setTags({ ...metadataTargetItem.tags });
     setCoverPayload(null);
     setPreviewCoverUri(metadataTargetItem.coverUri ?? null);
+    setOnlineResults([]);
+    setOnlineModalVisible(false);
   }, [metadataTargetItem]);
 
   if (!metadataTargetItem) {
@@ -79,6 +92,63 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
     }
   };
 
+  const handleOnlineSearch = async () => {
+    const queryTitle = tags.title.trim() || fileNameBase.trim();
+    if (!queryTitle && !tags.artist.trim() && !tags.album.trim()) {
+      Alert.alert(t('common.error'), t('metadata.onlineSearch.missingQuery'));
+      return;
+    }
+
+    setSearchingOnline(true);
+    try {
+      const candidates = await searchOnlineMetadata({
+        title: queryTitle,
+        artist: tags.artist.trim(),
+        album: tags.album.trim(),
+      });
+      if (candidates.length === 0) {
+        Alert.alert(
+          t('metadata.onlineSearch.title'),
+          t('metadata.onlineSearch.noResults')
+        );
+      } else {
+        setOnlineResults(candidates);
+        setOnlineModalVisible(true);
+      }
+    } catch {
+      Alert.alert(t('common.error'), t('metadata.onlineSearch.searchError'));
+    } finally {
+      setSearchingOnline(false);
+    }
+  };
+
+  const handleApplyCandidate = async (candidate: OnlineMetadataCandidate) => {
+    setApplyingCandidate(true);
+    try {
+      setTags((prev) => ({
+        title: candidate.tags.title || prev.title,
+        artist: candidate.tags.artist || prev.artist,
+        album: candidate.tags.album || prev.album,
+        albumArtist: candidate.tags.albumArtist || prev.albumArtist,
+        year: candidate.tags.year || prev.year,
+        trackNumber: candidate.tags.trackNumber || prev.trackNumber,
+        genre: candidate.tags.genre || prev.genre,
+        comment: prev.comment,
+      }));
+
+      if (candidate.coverPreviewUrl && metadataTargetItem.kind === 'audio') {
+        const downloaded = await downloadCoverAsPayload(candidate.coverPreviewUrl);
+        if (downloaded) {
+          setCoverPayload(downloaded.payload);
+          setPreviewCoverUri(downloaded.localUri);
+        }
+      }
+
+      setOnlineModalVisible(false);
+    } finally {
+      setApplyingCandidate(false);
+    }
+  };
   const handleSave = async () => {
     if (!hasFullAccess) {
       onRequestPaywall?.();
@@ -243,6 +313,41 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
               }}
             />
 
+            {metadataTargetItem.kind === 'audio' && (
+              <TouchableOpacity
+                onPress={handleOnlineSearch}
+                disabled={searchingOnline}
+                style={[
+                  styles.onlineSearchBtn,
+                  {
+                    backgroundColor: theme.colors.surfaceElevated,
+                    borderColor: theme.colors.primary,
+                    borderRadius: theme.borderRadius,
+                  },
+                ]}
+              >
+                {searchingOnline ? (
+                  <ActivityIndicator size="small" color={theme.colors.primary} />
+                ) : (
+                  <Ionicons
+                    name="cloud-download-outline"
+                    size={19}
+                    color={theme.colors.primary}
+                  />
+                )}
+                <Text
+                  style={{
+                    color: theme.colors.primary,
+                    fontSize: scaledFont(14),
+                    fontWeight: '700',
+                  }}
+                >
+                  {searchingOnline
+                    ? t('metadata.onlineSearch.searching')
+                    : t('metadata.onlineSearch.button')}
+                </Text>
+              </TouchableOpacity>
+            )}
             {renderInput('metadata.fileName', fileNameBase, setFileNameBase)}
             {renderInput('metadata.mediaTitle', tags.title, (v) => updateField('title', v))}
             {renderInput('metadata.artist', tags.artist, (v) => updateField('artist', v))}
@@ -273,10 +378,157 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
             })}
           </ScrollView>
         </KeyboardAvoidingView>
+
+        <Modal
+          visible={onlineModalVisible}
+          animationType="slide"
+          presentationStyle="pageSheet"
+          onRequestClose={() => !applyingCandidate && setOnlineModalVisible(false)}
+        >
+          <SafeAreaView
+            style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
+          >
+            <View
+              style={[
+                styles.header,
+                { borderBottomColor: theme.colors.border },
+              ]}
+            >
+              <Text
+                style={{
+                  color: theme.colors.text,
+                  fontSize: scaledFont(16),
+                  fontWeight: '700',
+                }}
+              >
+                {t('metadata.onlineSearch.title')}
+              </Text>
+              <TouchableOpacity
+                disabled={applyingCandidate}
+                onPress={() => setOnlineModalVisible(false)}
+              >
+                <Ionicons name="close" size={24} color={theme.colors.text} />
+              </TouchableOpacity>
+            </View>
+
+            {applyingCandidate ? (
+              <View style={styles.centeredLoader}>
+                <ActivityIndicator size="large" color={theme.colors.primary} />
+                <Text
+                  style={{
+                    color: theme.colors.textMuted,
+                    fontSize: scaledFont(13),
+                    marginTop: 10,
+                  }}
+                >
+                  {t('metadata.onlineSearch.downloadingCover')}
+                </Text>
+              </View>
+            ) : (
+              <ScrollView contentContainerStyle={styles.scrollContent}>
+                <Text
+                  style={{
+                    color: theme.colors.textMuted,
+                    fontSize: scaledFont(12),
+                    marginBottom: 12,
+                  }}
+                >
+                  {t('metadata.onlineSearch.attribution')}
+                </Text>
+
+                {onlineResults.map((cand) => (
+                  <TouchableOpacity
+                    key={cand.id}
+                    onPress={() => handleApplyCandidate(cand)}
+                    style={[
+                      styles.candidateCard,
+                      {
+                        backgroundColor: theme.colors.surface,
+                        borderColor: theme.colors.border,
+                        borderRadius: theme.borderRadius,
+                      },
+                    ]}
+                  >
+                    {cand.coverPreviewUrl ? (
+                      <Image
+                        source={{ uri: cand.coverPreviewUrl }}
+                        style={styles.candidateCover}
+                        resizeMode="cover"
+                      />
+                    ) : (
+                      <View
+                        style={[
+                          styles.candidateCover,
+                          styles.candidateFallback,
+                          { backgroundColor: theme.colors.surfaceElevated },
+                        ]}
+                      >
+                        <Ionicons
+                          name="disc-outline"
+                          size={26}
+                          color={theme.colors.textMuted}
+                        />
+                      </View>
+                    )}
+
+                    <View style={{ flex: 1 }}>
+                      <Text
+                        numberOfLines={1}
+                        style={{
+                          color: theme.colors.text,
+                          fontSize: scaledFont(14),
+                          fontWeight: '700',
+                        }}
+                      >
+                        {cand.tags.title}
+                      </Text>
+                      <Text
+                        numberOfLines={1}
+                        style={{
+                          color: theme.colors.textMuted,
+                          fontSize: scaledFont(12),
+                          marginTop: 2,
+                        }}
+                      >
+                        {[cand.tags.artist, cand.tags.album]
+                          .filter(Boolean)
+                          .join(' · ')}
+                      </Text>
+                      <Text
+                        numberOfLines={1}
+                        style={{
+                          color: theme.colors.primary,
+                          fontSize: scaledFont(11),
+                          marginTop: 3,
+                        }}
+                      >
+                        {[
+                          cand.tags.year,
+                          cand.tags.trackNumber ? `#${cand.tags.trackNumber}` : '',
+                          cand.tags.genre,
+                          cand.source === 'musicbrainz' ? 'MusicBrainz' : 'Cover Fallback',
+                        ]
+                          .filter(Boolean)
+                          .join(' · ')}
+                      </Text>
+                    </View>
+
+                    <Ionicons
+                      name="checkmark-circle-outline"
+                      size={22}
+                      color={theme.colors.primary}
+                    />
+                  </TouchableOpacity>
+                ))}
+              </ScrollView>
+            )}
+          </SafeAreaView>
+        </Modal>
       </SafeAreaView>
     </Modal>
   );
 };
+
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
@@ -299,6 +551,16 @@ const styles = StyleSheet.create({
     padding: 16,
     paddingBottom: 36,
   },
+  onlineSearchBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    borderWidth: 1,
+    paddingVertical: 11,
+    paddingHorizontal: 14,
+    marginBottom: 14,
+  },
   fieldGroup: {
     marginBottom: 12,
   },
@@ -314,5 +576,27 @@ const styles = StyleSheet.create({
   twoColRow: {
     flexDirection: 'row',
     gap: 12,
+  },
+  centeredLoader: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  candidateCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    borderWidth: 1,
+    padding: 10,
+    marginBottom: 10,
+  },
+  candidateCover: {
+    width: 56,
+    height: 56,
+    borderRadius: 8,
+  },
+  candidateFallback: {
+    alignItems: 'center',
+    justifyContent: 'center',
   },
 });
