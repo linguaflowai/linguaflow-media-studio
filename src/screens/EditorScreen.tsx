@@ -16,17 +16,15 @@ import * as DocumentPicker from 'expo-document-picker';
 import * as Sharing from 'expo-sharing';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
-import { trimAndExportMedia } from 'native-media-engine';
-import { AppSlider } from '@/components/common/AppSlider';
+import { probeMediaFile, trimAndExportMedia } from 'native-media-engine';
+import { WaveformTrimmer } from '@/components/editor/WaveformTrimmer';
 import { usePlayer } from '@/context/PlayerContext';
 import { usePurchase } from '@/context/PurchaseContext';
 import { useTheme } from '@/context/ThemeContext';
-import { listMediaItems, upsertMediaItem } from '@/database/mediaRepository';
-import { importSingleLocalFile } from '@/services/mediaScanner';
+import { queryMediaItems, upsertMediaItem } from '@/database/mediaRepository';
 import { AudioTrackMode, MediaItem } from '@/types/media';
 import {
-  formatDurationMs,
-  getDisplayTitle,
+  formatDuration,
   sanitizeFileName,
   stripExtension,
 } from '@/utils/formatters';
@@ -46,7 +44,7 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
     editorTargetItem,
     openInEditor,
     playItem,
-    seekTo,
+    requestSeek,
     currentItem,
     isPlaying,
     togglePlayPause,
@@ -70,12 +68,6 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
   const [pickerVisible, setPickerVisible] = useState(false);
   const [libraryChoices, setLibraryChoices] = useState<MediaItem[]>([]);
 
-  useEffect(() => {
-    if (editorTargetItem) {
-      applyTargetMedia(editorTargetItem);
-    }
-  }, [editorTargetItem]);
-
   const applyTargetMedia = (item: MediaItem) => {
     setSelectedMedia(item);
     setStartMs(0);
@@ -87,8 +79,14 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
     setOutputFileName(`${stripExtension(item.fileName)}_edit`);
   };
 
+  useEffect(() => {
+    if (editorTargetItem) {
+      applyTargetMedia(editorTargetItem);
+    }
+  }, [editorTargetItem]);
+
   const openLibraryPicker = async () => {
-    const items = await listMediaItems({ filter: 'all' });
+    const items = await queryMediaItems({ filterKind: 'all' });
     setLibraryChoices(items);
     setPickerVisible(true);
   };
@@ -105,21 +103,20 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
       setExtractAudioOnly(false);
     }
   };
+
   const totalDuration = useMemo(
     () => (selectedMedia ? Math.max(1000, selectedMedia.durationMs) : 1000),
     [selectedMedia]
   );
 
-  const selectionDuration = Math.max(0, endMs - startMs);
-
-  const handlePreviewSelection = async () => {
+  const handlePreviewSelection = () => {
     if (!selectedMedia) return;
     if (currentItem?.id !== selectedMedia.id) {
-      await playItem(selectedMedia, [selectedMedia], false);
+      playItem(selectedMedia, [selectedMedia]);
     }
-    await seekTo(startMs);
+    requestSeek(startMs);
     if (!isPlaying) {
-      await togglePlayPause();
+      togglePlayPause();
     }
   };
 
@@ -164,11 +161,22 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
         extractAudioOnly,
       });
 
-      const probed = await importSingleLocalFile(result.outputUri, result.fileName);
-      if (probed) {
-        await upsertMediaItem(probed);
-        onLibraryChanged?.();
-      }
+      const probed = await probeMediaFile(result.outputUri);
+      await upsertMediaItem({
+        uri: result.outputUri,
+        fileName: result.fileName,
+        mimeType: result.mimeType,
+        kind: result.kind,
+        durationMs: probed.durationMs || result.durationMs,
+        sizeBytes: probed.sizeBytes || result.sizeBytes,
+        width: probed.width,
+        height: probed.height,
+        bitrate: probed.bitrate,
+        sampleRate: probed.sampleRate,
+        coverUri: probed.coverUri,
+        tags: probed.tags,
+      });
+      onLibraryChanged?.();
 
       if (shareAfter && (await Sharing.isAvailableAsync())) {
         await Sharing.shareAsync(result.outputUri, {
@@ -184,7 +192,6 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
       setIsExporting(false);
     }
   };
-
   return (
     <SafeAreaView
       style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
@@ -272,7 +279,8 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
                     fontWeight: '700',
                   }}
                 >
-                  {getDisplayTitle(selectedMedia)}
+                  {selectedMedia.tags.title?.trim() ||
+                    stripExtension(selectedMedia.fileName)}
                 </Text>
                 <Text
                   style={{
@@ -280,112 +288,23 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
                     fontSize: scaledFont(12),
                   }}
                 >
-                  {formatDurationMs(totalDuration)} · {selectedMedia.fileName}
+                  {formatDuration(totalDuration)} · {selectedMedia.fileName}
                 </Text>
               </View>
             </View>
           </View>
 
-          <View
-            style={[
-              styles.card,
-              {
-                backgroundColor: theme.colors.surface,
-                borderColor: theme.colors.border,
-                borderRadius: theme.borderRadius,
-              },
-            ]}
-          >
-            <View style={styles.cardHeaderRow}>
-              <Text
-                style={{
-                  color: theme.colors.text,
-                  fontSize: scaledFont(15),
-                  fontWeight: '700',
-                }}
-              >
-                {t('editor.trimRange')}
-              </Text>
-              <Text
-                style={{
-                  color: theme.colors.primary,
-                  fontSize: scaledFont(13),
-                  fontWeight: '700',
-                }}
-              >
-                {t('editor.selectionDuration')}: {formatDurationMs(selectionDuration)}
-              </Text>
-            </View>
+          <WaveformTrimmer
+            durationMs={totalDuration}
+            startMs={startMs}
+            endMs={endMs}
+            onChangeRange={(nextStart, nextEnd) => {
+              setStartMs(nextStart);
+              setEndMs(nextEnd);
+            }}
+            onPreviewSelection={handlePreviewSelection}
+          />
 
-            <Text
-              style={{
-                color: theme.colors.textMuted,
-                fontSize: scaledFont(12),
-                marginTop: 6,
-              }}
-            >
-              {t('editor.startPoint')}: {formatDurationMs(startMs)}
-            </Text>
-            <AppSlider
-              style={{ width: '100%', height: 36 }}
-              minimumValue={0}
-              maximumValue={totalDuration}
-              value={startMs}
-              minimumTrackTintColor={theme.colors.primary}
-              maximumTrackTintColor={theme.colors.border}
-              thumbTintColor={theme.colors.primary}
-              onValueChange={(v) => {
-                const clamped = Math.min(v, Math.max(0, endMs - 250));
-                setStartMs(clamped);
-              }}
-            />
-
-            <Text
-              style={{
-                color: theme.colors.textMuted,
-                fontSize: scaledFont(12),
-                marginTop: 4,
-              }}
-            >
-              {t('editor.endPoint')}: {formatDurationMs(endMs)}
-            </Text>
-            <AppSlider
-              style={{ width: '100%', height: 36 }}
-              minimumValue={0}
-              maximumValue={totalDuration}
-              value={endMs}
-              minimumTrackTintColor={theme.colors.accent}
-              maximumTrackTintColor={theme.colors.border}
-              thumbTintColor={theme.colors.accent}
-              onValueChange={(v) => {
-                const clamped = Math.max(v, Math.min(totalDuration, startMs + 250));
-                setEndMs(clamped);
-              }}
-            />
-
-            <TouchableOpacity
-              onPress={handlePreviewSelection}
-              style={[
-                styles.secondaryBtn,
-                {
-                  backgroundColor: theme.colors.surfaceElevated,
-                  borderColor: theme.colors.border,
-                  borderRadius: Math.max(8, theme.borderRadius - 2),
-                },
-              ]}
-            >
-              <Ionicons name="play-outline" size={18} color={theme.colors.primary} />
-              <Text
-                style={{
-                  color: theme.colors.text,
-                  fontSize: scaledFont(13),
-                  fontWeight: '600',
-                }}
-              >
-                {t('editor.previewSelection')}
-              </Text>
-            </TouchableOpacity>
-          </View>
           <View
             style={[
               styles.card,
@@ -570,7 +489,7 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
               ]}
             />
 
-            {isExporting ? (
+                        {isExporting ? (
               <View style={styles.exportingBox}>
                 <ActivityIndicator size="small" color={theme.colors.primary} />
                 <Text style={{ color: theme.colors.text, fontSize: scaledFont(13) }}>
@@ -658,7 +577,7 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
             </TouchableOpacity>
           </View>
 
-                    <FlatList
+          <FlatList
             data={libraryChoices}
             keyExtractor={(item) => item.id}
             contentContainerStyle={{ padding: 14 }}
@@ -692,15 +611,16 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
                       fontWeight: '600',
                     }}
                   >
-                    {getDisplayTitle(item)}
+                    {item.tags.title?.trim() || stripExtension(item.fileName)}
                   </Text>
                   <Text
+                    numberOfLines={1}
                     style={{
                       color: theme.colors.textMuted,
                       fontSize: scaledFont(12),
                     }}
                   >
-                    {formatDurationMs(item.durationMs)} · {item.fileName}
+                    {formatDuration(item.durationMs)} · {item.fileName}
                   </Text>
                 </View>
               </TouchableOpacity>
@@ -749,11 +669,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 10,
-  },
-  cardHeaderRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
   },
   radioRow: {
     flexDirection: 'row',
