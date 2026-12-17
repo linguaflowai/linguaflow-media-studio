@@ -1,6 +1,35 @@
 import * as Application from 'expo-application';
-import { getKeystoreTrialData, saveKeystoreTrialData } from 'native-media-engine';
+import { requireNativeModule } from 'expo-modules-core';
 import { TrialAndPurchaseStatus } from '@/types/media';
+
+interface NativeKeystoreTrialBridge {
+  getKeystoreTrialData?: () => Promise<Record<string, string>>;
+  saveKeystoreTrialData?: (entries: Record<string, string>) => Promise<void>;
+  readTrialData?: () => Promise<Record<string, string>>;
+  writeTrialData?: (entries: Record<string, string>) => Promise<void>;
+}
+
+const nativeBridge = requireNativeModule<NativeKeystoreTrialBridge>('NativeMediaEngine');
+
+async function readStoredMap(): Promise<Record<string, string>> {
+  if (nativeBridge.getKeystoreTrialData) {
+    return nativeBridge.getKeystoreTrialData();
+  }
+  if (nativeBridge.readTrialData) {
+    return nativeBridge.readTrialData();
+  }
+  return {};
+}
+
+async function writeStoredMap(entries: Record<string, string>): Promise<void> {
+  if (nativeBridge.saveKeystoreTrialData) {
+    await nativeBridge.saveKeystoreTrialData(entries);
+    return;
+  }
+  if (nativeBridge.writeTrialData) {
+    await nativeBridge.writeTrialData(entries);
+  }
+}
 
 const TRIAL_DAYS = 7;
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
@@ -18,7 +47,7 @@ function parseNonNegativeInt(raw: string | undefined): number {
 }
 
 export async function getOrInitTrialState(): Promise<TrialAndPurchaseStatus> {
-  const existing = await getKeystoreTrialData();
+  const existing = await readStoredMap();
   let installMs = parseInstallTimeMs(existing.installTimestampMs);
 
   if (installMs <= 0) {
@@ -28,7 +57,7 @@ export async function getOrInitTrialState(): Promise<TrialAndPurchaseStatus> {
     } catch {
       installMs = Date.now();
     }
-    await saveKeystoreTrialData({
+    await writeStoredMap({
       installTimestampMs: String(installMs),
       editsUsed: '0',
       exportsUsed: '0',
@@ -90,7 +119,7 @@ export async function consumeTrialQuota(
   const nextExports =
     kind === 'export' ? current.exportsUsed + 1 : current.exportsUsed;
 
-  await saveKeystoreTrialData({
+  await writeStoredMap({
     editsUsed: String(nextEdits),
     exportsUsed: String(nextExports),
   });
@@ -100,13 +129,13 @@ export async function consumeTrialQuota(
 }
 
 export async function markProUnlockedInKeystore(): Promise<TrialAndPurchaseStatus> {
-  await saveKeystoreTrialData({ proUnlocked: 'true' });
+  await writeStoredMap({ proUnlocked: 'true' });
   return getOrInitTrialState();
 }
 
 export async function setDeveloperBypassInKeystore(
   enabled: boolean
 ): Promise<TrialAndPurchaseStatus> {
-  await saveKeystoreTrialData({ devBypass: enabled ? 'true' : 'false' });
+  await writeStoredMap({ devBypass: enabled ? 'true' : 'false' });
   return getOrInitTrialState();
 }
