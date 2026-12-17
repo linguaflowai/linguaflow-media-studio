@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Player offline, trimmer ed editor di tag"
+  },
+  "common": {
+    "cancel": "Annulla",
+    "save": "Salva",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "share": "Condividi",
+    "close": "Chiudi",
+    "reset": "Ripristina",
+    "apply": "Applica",
+    "export": "Esporta",
+    "import": "Importa",
+    "search": "Cerca",
+    "ok": "OK",
+    "error": "Errore",
+    "success": "Operazione riuscita",
+    "loading": "Caricamento in corso...",
+    "unknown": "Sconosciuto",
+    "untitled": "Senza titolo"
+  },
+  "tabs": {
+    "library": "Libreria",
+    "editor": "Editor",
+    "settings": "Impostazioni"
+  },
+  "library": {
+    "title": "Libreria",
+    "importFiles": "Importa file",
+    "scanDevice": "Scansiona dispositivo",
+    "searchPlaceholder": "Titolo, artista, album o nome file...",
+    "emptyTitle": "Nessun file multimediale presente",
+    "emptySubtitle": "Importa file audio o video locali oppure condividi file multimediali direttamente da un'altra app.",
+    "filters": {
+      "all": "Tutti",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Preferiti",
+      "playlists": "Playlist"
+    },
+    "viewMode": {
+      "list": "Vista elenco",
+      "grid": "Vista griglia"
+    },
+    "actions": {
+      "playNow": "Riproduci ora",
+      "addToQueue": "Aggiungi alla coda",
+      "addToPlaylist": "Aggiungi alla playlist",
+      "editTags": "Modifica Tags e copertina",
+      "openInEditor": "Apri nell'editor",
+      "toggleFavorite": "Aggiungi/Rimuovi dai preferiti",
+      "removeFromLibrary": "Rimuovi dalla libreria"
+    },
+    "playlists": {
+      "title": "Playlist",
+      "create": "Nuova playlist",
+      "namePlaceholder": "Nome della playlist",
+      "empty": "Nessuna playlist presente",
+      "itemsCount_one": "{{count}} brano",
+      "itemsCount_other": "{{count}} brani"
+    },
+    "importSuccess_one": "{{count}} file aggiunto alla libreria.",
+    "importSuccess_other": "{{count}} file aggiunti alla libreria.",
+    "sharedReceived": "Il file multimediale condiviso è stato importato."
+  },
+  "player": {
+    "nowPlaying": "In riproduzione",
+    "queue": "Coda",
+    "clearQueue": "Svuota coda",
+    "speed": "Velocità",
+    "repeatOff": "Ripetizione disattivata",
+    "repeatAll": "Ripeti tutto",
+    "repeatOne": "Ripeti brano",
+    "shuffleOn": "Riproduzione casuale attivata",
+    "shuffleOff": "Riproduzione casuale disattivata",
+    "pipMode": "PiP",
+    "fullscreen": "Schermo intero",
+    "noMediaSelected": "Nessun elemento multimediale selezionato"
+  },
+  "editor": {
+    "title": "Editor audio e video",
+    "selectMedia": "Seleziona elemento dalla libreria",
+    "noMediaHint": "Seleziona un file audio o video per tagliarlo o modificare la traccia audio.",
+    "trimRange": "Intervallo di taglio",
+    "startPoint": "Inizio",
+    "endPoint": "Fine",
+    "selectionDuration": "Durata selezione",
+    "previewSelection": "Anteprima selezione",
+    "audioTrack": {
+      "title": "Opzioni traccia audio",
+      "keep": "Mantieni audio originale",
+      "mute": "Rimuovi traccia audio (Muto)",
+      "replace": "Sostituisci traccia audio",
+      "pickReplacement": "Seleziona file audio",
+      "extractOnly": "Estrai solo audio (M4A/AAC)"
+    },
+    "output": {
+      "title": "Impostazioni di esportazione",
+      "fileName": "Nome file di destinazione",
+      "format": "Formato di destinazione",
+      "saveToLibrary": "Esporta e salva nella libreria",
+      "exportAndShare": "Esporta e condividi",
+      "processing": "Elaborazione del file multimediale in corso...",
+      "exportSuccess": "Esportazione completata e salvata nella libreria."
+    }
+  },
+  "metadata": {
+    "title": "Modifica Tags e copertina",
+    "fileName": "Nome file",
+    "mediaTitle": "Titolo",
+    "artist": "Artista",
+    "album": "Album",
+    "albumArtist": "Artista dell'album",
+    "year": "Anno",
+    "trackNumber": "Numero traccia",
+    "genre": "Genere",
+    "comment": "Commento / Descrizione",
+    "coverArt": {
+      "title": "Immagine di copertina (Album Art)",
+      "pickGallery": "Dalla galleria",
+      "takePhoto": "Fotocamera",
+      "remove": "Rimuovi copertina",
+      "videoUnsupported": "L'incorporamento della copertina è disponibile solo per i file audio."
+    },
+    "writeSuccess": "Metadati scritti direttamente nel file.",
+    "writeError": "Impossibile salvare i metadati."
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "sections": {
+      "appearance": "Aspetto e Theme-Studio",
+      "language": "Lingua",
+      "proVersion": "Versione Pro e stato della licenza",
+      "legal": "Note legali e Open Source",
+      "about": "Informazioni sull'app"
+    },
+    "theme": {
+      "openEditor": "Apri l'editor temi live",
+      "presets": "Preimpostazioni",
+      "presetDark": "Scuro",
+      "presetLight": "Chiaro",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Personalizzato",
+      "colors": "Colori (Hex / HSL)",
+      "hue": "Tonalità (H)",
+      "saturation": "Saturazione (S)",
+      "lightness": "Luminosità (L)",
+      "borderRadius": "Raggio angoli",
+      "fontScale": "Scala testo",
+      "exportJson": "Esporta JSON del tema",
+      "importJson": "Importa JSON del tema",
+      "importPlaceholder": "Incolla qui il JSON del tema...",
+      "importSuccess": "Tema importato correttamente.",
+      "importError": "JSON del tema non valido.",
+      "tokens": {
+        "background": "Sfondo",
+        "surface": "Superficie",
+        "surfaceElevated": "Superficie in rilievo",
+        "text": "Testo principale",
+        "textMuted": "Testo secondario",
+        "primary": "Colore primario",
+        "accent": "Colore accento",
+        "border": "Bordo"
+      }
+    },
+    "language": {
+      "system": "Lingua di sistema",
+      "de": "Tedesco",
+      "en": "Inglese"
+    },
+    "pro": {
+      "unlockedTitle": "Versione completa attiva",
+      "unlockedSubtitle": "Tutte le funzioni di editing, esportazione e Tags sono sbloccate permanentemente.",
+      "trialTitle": "Periodo di prova attivo",
+      "trialDaysLeft_one": "Resta {{count}} giorno",
+      "trialDaysLeft_other": "Restano {{count}} giorni",
+      "trialQuota": "Modifiche: {{editsUsed}}/{{editsLimit}} · Esportazioni: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Periodo di prova scaduto",
+      "unlockButton": "Sblocca versione completa",
+      "restoreButton": "Ripristina acquisto",
+      "devBypassEnabled": "Modalità sviluppatore attiva (accesso completo)",
+      "devBypassDisabled": "Modalità sviluppatore disattivata"
+    },
+    "legal": {
+      "privacyPolicy": "Informativa sulla privacy",
+      "imprint": "Note legali",
+      "openSourceLicenses": "Licenze open source",
+      "licensesSubtitle": "Librerie JavaScript e Android utilizzate",
+      "localOnlyNote": "100% locale: nessun dato di utilizzo, file multimediale o metadato viene trasmesso ai server."
+    },
+    "versionLabel": "Versione {{version}}"
+  }
+}

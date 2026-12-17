@@ -1,0 +1,196 @@
+{
+  "app": {
+    "name": "LinguaFlow Media Studio",
+    "tagline": "Offline speler, trimmer & tag-editor"
+  },
+  "common": {
+    "cancel": "Annuleren",
+    "save": "Opslaan",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "share": "Delen",
+    "close": "Sluiten",
+    "reset": "Opnieuw instellen",
+    "apply": "Toepassen",
+    "export": "Exporteren",
+    "import": "Importeren",
+    "search": "Zoeken",
+    "ok": "OK",
+    "error": "Fout",
+    "success": "Gelukt",
+    "loading": "Bezig met laden...",
+    "unknown": "Onbekend",
+    "untitled": "Naamloos"
+  },
+  "tabs": {
+    "library": "Mediatheek",
+    "editor": "Editor",
+    "settings": "Instellingen"
+  },
+  "library": {
+    "title": "Mediatheek",
+    "importFiles": "Bestanden importeren",
+    "scanDevice": "Apparaat scannen",
+    "searchPlaceholder": "Titel, artiest, album of bestandsnaam...",
+    "emptyTitle": "Nog geen media gevonden",
+    "emptySubtitle": "Importeer lokale audio- of videobestanden of deel media direct vanuit een andere app naar deze app.",
+    "filters": {
+      "all": "Alles",
+      "audio": "Audio",
+      "video": "Video",
+      "favorites": "Favorieten",
+      "playlists": "Afspeellijsten"
+    },
+    "viewMode": {
+      "list": "Lijstweergave",
+      "grid": "Rasterweergave"
+    },
+    "actions": {
+      "playNow": "Nu afspelen",
+      "addToQueue": "Aan wachtrij toevoegen",
+      "addToPlaylist": "Aan afspeellijst toevoegen",
+      "editTags": "Tags & cover bewerken",
+      "openInEditor": "Openen in editor",
+      "toggleFavorite": "Favoriet in-/uitschakelen",
+      "removeFromLibrary": "Uit bibliotheek verwijderen"
+    },
+    "playlists": {
+      "title": "Afspeellijsten",
+      "create": "Nieuwe afspeellijst",
+      "namePlaceholder": "Naam van afspeellijst",
+      "empty": "Geen afspeellijsten aanwezig",
+      "itemsCount_one": "{{count}} nummer",
+      "itemsCount_other": "{{count}} nummers"
+    },
+    "importSuccess_one": "{{count}} bestand toegevoegd aan de bibliotheek.",
+    "importSuccess_other": "{{count}} bestanden toegevoegd aan de bibliotheek.",
+    "sharedReceived": "Gedeeld mediabestand is geïmporteerd."
+  },
+  "player": {
+    "nowPlaying": "Nu afgespeeld",
+    "queue": "Wachtrij",
+    "clearQueue": "Wachtrij leegmaken",
+    "speed": "Snelheid",
+    "repeatOff": "Herhalen uit",
+    "repeatAll": "Alles herhalen",
+    "repeatOne": "Nummer herhalen",
+    "shuffleOn": "Willekeurige volgorde aan",
+    "shuffleOff": "Willekeurige volgorde uit",
+    "pipMode": "PiP",
+    "fullscreen": "Volledig scherm",
+    "noMediaSelected": "Geen media geselecteerd"
+  },
+  "editor": {
+    "title": "Audio- en video-editor",
+    "selectMedia": "Media kiezen uit bibliotheek",
+    "noMediaHint": "Kies een audio- of videobestand om te knippen of de audiospoor te bewerken.",
+    "trimRange": "Knipbereik",
+    "startPoint": "Start",
+    "endPoint": "Einde",
+    "selectionDuration": "Selectieduur",
+    "previewSelection": "Selectie beluisteren",
+    "audioTrack": {
+      "title": "Audiospoor-opties",
+      "keep": "Origineel geluid behouden",
+      "mute": "Audiospoor verwijderen (Stil)",
+      "replace": "Audiospoor vervangen",
+      "pickReplacement": "Audiobestand kiezen",
+      "extractOnly": "Alleen audio extraheren (M4A/AAC)"
+    },
+    "output": {
+      "title": "Export-instellingen",
+      "fileName": "Bestandsnaam",
+      "format": "Bestandsformaat",
+      "saveToLibrary": "Exporteren & opslaan in bibliotheek",
+      "exportAndShare": "Exporteren & delen",
+      "processing": "Mediabestand wordt verwerkt...",
+      "exportSuccess": "Export voltooid en opgeslagen in de bibliotheek."
+    }
+  },
+  "metadata": {
+    "title": "Tags & cover bewerken",
+    "fileName": "Bestandsnaam",
+    "mediaTitle": "Titel",
+    "artist": "Artiest",
+    "album": "Album",
+    "albumArtist": "Albumartiest",
+    "year": "Jaar",
+    "trackNumber": "Tracknummer",
+    "genre": "Genre",
+    "comment": "Opmerking / Beschrijving",
+    "coverArt": {
+      "title": "Cover-afbeelding (Album Art)",
+      "pickGallery": "Uit galerij",
+      "takePhoto": "Camera",
+      "remove": "Cover verwijderen",
+      "videoUnsupported": "Het insluiten van covers is alleen beschikbaar voor audiobestanden."
+    },
+    "writeSuccess": "Metadata zijn rechtstreeks naar het bestand geschreven.",
+    "writeError": "Metadata konden niet worden opgeslagen."
+  },
+  "settings": {
+    "title": "Instellingen",
+    "sections": {
+      "appearance": "Weergave & themastudio",
+      "language": "Taal",
+      "proVersion": "Volledige versie & licentiestatus",
+      "legal": "Juridisch & open source",
+      "about": "Over de app"
+    },
+    "theme": {
+      "openEditor": "Live-thema-editor openen",
+      "presets": "Sjablonen",
+      "presetDark": "Donker",
+      "presetLight": "Licht",
+      "presetAmoled": "AMOLED",
+      "presetCustom": "Aangepast",
+      "colors": "Kleuren (Hex / HSL)",
+      "hue": "Tint (H)",
+      "saturation": "Verzadiging (S)",
+      "lightness": "Helderheid (L)",
+      "borderRadius": "Hoekradius",
+      "fontScale": "Tekstschaling",
+      "exportJson": "Thema-JSON exporteren",
+      "importJson": "Thema-JSON importeren",
+      "importPlaceholder": "Plak thema-JSON hier...",
+      "importSuccess": "Thema succesvol geïmporteerd.",
+      "importError": "Ongeldige thema-JSON.",
+      "tokens": {
+        "background": "Achtergrond",
+        "surface": "Kaartoppervlak",
+        "surfaceElevated": "Verhoogd oppervlak",
+        "text": "Hoofdtekst",
+        "textMuted": "Secundaire tekst",
+        "primary": "Primaire kleur",
+        "accent": "Accentkleur",
+        "border": "Rand"
+      }
+    },
+    "language": {
+      "system": "Systeemtaal",
+      "de": "Duits",
+      "en": "Engels"
+    },
+    "pro": {
+      "unlockedTitle": "Volledige versie actief",
+      "unlockedSubtitle": "Alle bewerkings-, export- en Tag-functies zijn permanent ontgrendeld.",
+      "trialTitle": "Proefperiode actief",
+      "trialDaysLeft_one": "Nog {{count}} dag resterend",
+      "trialDaysLeft_other": "Nog {{count}} dagen resterend",
+      "trialQuota": "Bewerkingen: {{editsUsed}}/{{editsLimit}} · Exports: {{exportsUsed}}/{{exportsLimit}}",
+      "trialExpired": "Proefperiode verlopen",
+      "unlockButton": "Volledige versie ontgrendelen",
+      "restoreButton": "Aankoop herstellen",
+      "devBypassEnabled": "Ontwikkelaarsmodus actief (volledige toegang)",
+      "devBypassDisabled": "Ontwikkelaarsmodus uitgeschakeld"
+    },
+    "legal": {
+      "privacyPolicy": "Privacybeleid",
+      "imprint": "Colofon",
+      "openSourceLicenses": "Open-source-licenties",
+      "licensesSubtitle": "Gebruikte JavaScript- en Android-bibliotheken",
+      "localOnlyNote": "100% lokaal: er worden geen gebruiksgegevens, media of metagegevens naar servers verzonden."
+    },
+    "versionLabel": "Versie {{version}}"
+  }
+}
