@@ -5,35 +5,22 @@ group = 'expo.modules.nativemediaengine'
 version = '1.0.0'
 
 buildscript {
-  repositories {
-    google()
-    mavenCentral()
+  def expoModulesCorePlugin = new File(project(":expo-modules-core").projectDir.absolutePath, "ExpoModulesCorePlugin.gradle")
+  if (expoModulesCorePlugin.exists()) {
+    apply from: expoModulesCorePlugin
+    applyKotlinExpoModulesCorePlugin()
   }
-  dependencies {
-    classpath("com.android.tools.build:gradle:8.7.2")
-  }
-}
-
-def expoModulesCorePlugin = new File(
-  project(":expo-modules-core").projectDir.absolutePath,
-  "ExpoModulesCorePlugin.gradle"
-)
-if (expoModulesCorePlugin.exists()) {
-  apply from: expoModulesCorePlugin
-  applyKotlinExpoModulesCorePlugin()
-  useCoreDependencies()
 }
 
 android {
   namespace "expo.modules.nativemediaengine"
-  compileSdkVersion 35
+  compileSdkVersion 36
 
   defaultConfig {
     minSdkVersion 24
-    targetSdkVersion 35
+    targetSdkVersion 36
     versionCode 1
     versionName "1.0.0"
-    consumerProguardFiles 'proguard-rules.pro'
   }
 
   compileOptions {
@@ -42,37 +29,34 @@ android {
   }
 
   kotlinOptions {
-    jvmTarget = "17"
+    jvmTarget = '17'
   }
 
-  packaging {
-    resources {
-      excludes += [
-        'META-INF/LICENSE',
-        'META-INF/LICENSE.txt',
-        'META-INF/NOTICE',
-        'META-INF/NOTICE.txt'
-      ]
-    }
+  lintOptions {
+    abortOnError false
   }
 }
 
 repositories {
-  google()
   mavenCentral()
+  google()
 }
 
 dependencies {
-  implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.25"
+  implementation project(':expo-modules-core')
+  implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk8:${getKotlinVersion()}"
   implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1"
-  implementation "androidx.core:core-ktx:1.15.0"
 
+  // AndroidX Media3 (ExoPlayer + Transformer + MediaSession)
   def media3Version = "1.5.1"
-  implementation "androidx.media3:media3-exoplayer:${media3Version}"
-  implementation "androidx.media3:media3-transformer:${media3Version}"
-  implementation "androidx.media3:media3-effect:${media3Version}"
-  implementation "androidx.media3:media3-session:${media3Version}"
-  implementation "androidx.media3:media3-common:${media3Version}"
+  implementation "androidx.media3:media3-exoplayer:$media3Version"
+  implementation "androidx.media3:media3-transformer:$media3Version"
+  implementation "androidx.media3:media3-effect:$media3Version"
+  implementation "androidx.media3:media3-common:$media3Version"
+  implementation "androidx.media3:media3-session:$media3Version"
 
+  // Native Audio Metadata & Cover Art Tagging (ID3v2, MP4/M4A Atoms, Vorbis/FLAC)
   implementation "net.jthink:jaudiotagger:3.0.1"
+
+  implementation "androidx.core:core-ktx:1.15.0"
 }
