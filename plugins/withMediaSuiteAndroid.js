@@ -1,4 +1,4 @@
-const { withAndroidManifest } = require('@expo/config-plugins');
+const { withAndroidManifest, withAppBuildGradle } = require('@expo/config-plugins');
 
 const REQUIRED_PERMISSIONS = [
   'android.permission.READ_MEDIA_AUDIO',
@@ -11,6 +11,21 @@ const REQUIRED_PERMISSIONS = [
 ];
 
 function withMediaSuiteAndroid(config) {
+  config = withAppBuildGradle(config, (modConfig) => {
+    const contents = modConfig.modResults.contents;
+    if (!contents.includes('missingDimensionStrategy')) {
+      const line =
+        modConfig.modResults.language === 'kts'
+          ? '        missingDimensionStrategy("store", "play")'
+          : "        missingDimensionStrategy 'store', 'play'";
+      modConfig.modResults.contents = contents.replace(
+        /defaultConfig\s*\{/,
+        `defaultConfig {\n${line}`
+      );
+    }
+    return modConfig;
+  });
+
   return withAndroidManifest(config, (modConfig) => {
     const manifest = modConfig.modResults.manifest;
 
