@@ -126,7 +126,17 @@
       "videoUnsupported": "Cover-Einbettung ist nur für Audiodateien verfügbar."
     },
     "writeSuccess": "Metadaten wurden direkt in die Datei geschrieben.",
-    "writeError": "Metadaten konnten nicht gespeichert werden."
+    "writeError": "Metadaten konnten nicht gespeichert werden.",
+    "onlineSearch": {
+      "title": "Online-Tag- & Cover-Suche",
+      "button": "Online nach Tags & Cover suchen",
+      "searching": "Suche in MusicBrainz...",
+      "missingQuery": "Bitte gib mindestens einen Titel, Interpreten oder ein Album ein.",
+      "noResults": "Keine passenden Einträge gefunden.",
+      "searchError": "Online-Suche fehlgeschlagen. Bitte prüfe deine Internetverbindung.",
+      "downloadingCover": "Coverbild wird heruntergeladen...",
+      "attribution": "Metadaten via MusicBrainz (CC0) & Cover Art Archive"
+    }
   },
   "settings": {
     "title": "Einstellungen",
