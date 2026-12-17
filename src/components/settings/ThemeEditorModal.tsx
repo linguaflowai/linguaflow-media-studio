@@ -11,9 +11,9 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
-import Slider from '@react-native-community/slider';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
+import { AppSlider } from '@/components/common/AppSlider';
 import { THEME_LIMITS, THEME_PRESET_LIST } from '@/constants/themes';
 import { useTheme } from '@/context/ThemeContext';
 import { AppThemeColors } from '@/types/media';
@@ -98,6 +98,7 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
       Alert.alert(t('common.error'), t('settings.theme.importError'));
     }
   };
+
   const presetLabel = (id: string) => {
     if (id === 'dark') return t('settings.theme.presetDark');
     if (id === 'light') return t('settings.theme.presetLight');
@@ -192,7 +193,6 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
               );
             })}
           </View>
-
           <View
             style={[
               styles.card,
@@ -298,7 +298,7 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
                 >
                   {ch.label}: {ch.val}
                 </Text>
-                <Slider
+                <AppSlider
                   style={{ width: '100%', height: 32 }}
                   minimumValue={0}
                   maximumValue={ch.max}
@@ -311,6 +311,7 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
               </View>
             ))}
           </View>
+
           <View
             style={[
               styles.card,
@@ -330,7 +331,7 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
             >
               {t('settings.theme.borderRadius')}: {theme.borderRadius} px
             </Text>
-            <Slider
+            <AppSlider
               style={{ width: '100%', height: 34 }}
               minimumValue={THEME_LIMITS.borderRadius.min}
               maximumValue={THEME_LIMITS.borderRadius.max}
@@ -352,7 +353,7 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
             >
               {t('settings.theme.fontScale')}: {Math.round(theme.fontScale * 100)}%
             </Text>
-            <Slider
+            <AppSlider
               style={{ width: '100%', height: 34 }}
               minimumValue={THEME_LIMITS.fontScale.min}
               maximumValue={THEME_LIMITS.fontScale.max}
@@ -467,6 +468,7 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
     </Modal>
   );
 };
+
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
@@ -492,7 +494,7 @@ const styles = StyleSheet.create({
     gap: 8,
     marginBottom: 14,
   },
-  presetBtn: {
+    presetBtn: {
     flex: 1,
     paddingVertical: 10,
     borderWidth: 1,
@@ -570,3 +572,4 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
   },
 });
+
