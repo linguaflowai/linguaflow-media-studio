@@ -17,7 +17,7 @@ const SRC = 'src/i18n/locales/de.json';
 const OUT = 'src/i18n/locales';
 const LANGUAGES_FILE = 'src/i18n/languages.json';
 const SOURCE_CODE = 'de';
-const API = 'https://googleapis.com';
+const API = 'https://generativelanguage.googleapis.com/v1beta';
 const MODEL_A = process.env.MODEL_A || 'gemini-3.5-flash-lite';
 const MODEL_B = process.env.MODEL_B || 'gemini-3.1-flash-lite';
 
