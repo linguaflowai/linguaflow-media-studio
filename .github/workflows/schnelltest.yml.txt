@@ -1,0 +1,23 @@
+name: Schnelltest
+
+on:
+  workflow_dispatch:
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - name: Abhängigkeiten installieren
+        run: npm ci
+      - name: Übersetzungsdateien prüfen
+        run: node scripts/check-i18n.mjs
+      - name: TypeScript prüfen
+        run: npx tsc --noEmit
+      - name: Programmcode zusammenpacken
+        run: npx expo export --platform android
