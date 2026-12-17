@@ -1,4 +1,5 @@
-import { Platform } from 'react-native';
+import React from 'react';
+import { Platform, View, ViewProps } from 'react-native';
 import { requireOptionalNativeModule } from 'expo-modules-core';
 import {
   ExportResult,
@@ -101,6 +102,7 @@ export async function probeMedia(uri: string): Promise<ProbedMediaInfo> {
   return NativeModule.probeMedia(uri);
 }
 
+export const probeMediaFile = probeMedia;
 export async function extractWaveformPeaks(
   uri: string,
   sampleCount = 80
@@ -121,6 +123,7 @@ export async function trimAndExportMedia(
   }
   return NativeModule.trimAndExportMedia(request);
 }
+
 export async function writeMediaMetadata(
   request: MetadataWriteRequest
 ): Promise<MetadataWriteResult> {
@@ -180,3 +183,13 @@ export async function enterPictureInPicture(): Promise<boolean> {
   return NativeModule.enterPictureInPicture();
 }
 
+export interface NativeVideoViewProps extends ViewProps {
+  resizeMode?: 'contain' | 'cover' | 'stretch';
+}
+
+export const NativeVideoView: React.FC<NativeVideoViewProps> = ({
+  style,
+  ...rest
+}) => {
+  return React.createElement(View, { style, ...rest });
+};
