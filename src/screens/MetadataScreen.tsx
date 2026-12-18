@@ -259,16 +259,25 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
             ]}
           >
             <TouchableOpacity onPress={handleClose} disabled={saving}>
-              <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(15) }}>
+              <Text
+                numberOfLines={1}
+                style={{ color: theme.colors.textMuted, fontSize: scaledFont(14) }}
+              >
                 {t('common.cancel')}
               </Text>
             </TouchableOpacity>
 
             <Text
+              numberOfLines={1}
+              adjustsFontSizeToFit
+              minimumFontScale={0.78}
               style={{
                 color: theme.colors.text,
                 fontSize: scaledFont(16),
                 fontWeight: '700',
+                flex: 1,
+                marginHorizontal: 8,
+                textAlign: 'center',
               }}
             >
               {t('metadata.title')}
@@ -289,9 +298,10 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
                 <ActivityIndicator size="small" color={theme.colors.primaryContrast} />
               ) : (
                 <Text
+                  numberOfLines={1}
                   style={{
                     color: theme.colors.primaryContrast,
-                    fontSize: scaledFont(14),
+                    fontSize: scaledFont(13),
                     fontWeight: '700',
                   }}
                 >
@@ -543,14 +553,14 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingHorizontal: 16,
+    paddingHorizontal: 14,
     paddingVertical: 12,
     borderBottomWidth: StyleSheet.hairlineWidth,
   },
   savePill: {
-    paddingHorizontal: 16,
+    flexShrink: 0,
+    paddingHorizontal: 14,
     paddingVertical: 7,
-    minWidth: 84,
     alignItems: 'center',
   },
   scrollContent: {
