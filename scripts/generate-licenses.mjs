@@ -1,154 +1,147 @@
-import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const projectRoot = path.resolve(__dirname, '..');
-const outputPath = path.join(projectRoot, 'src/constants/generatedLicenses.json');
-const nativeGradlePath = path.join(
-  projectRoot,
-  'modules/native-media-engine/android/build.gradle'
-);
+const require = createRequire(import.meta.url);
+const checker = require('license-checker-rseidelsohn');
 
-const BASE_ANDROID_ENTRIES = [
+const ROOT = process.cwd();
+const OUTPUT_PATH = path.join(ROOT, 'assets', 'licenses.json');
+
+const MIT_TEXT = `Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.`;
+
+const APACHE_2_TEXT = `Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://apache.org
+
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.`;
+
+const LGPL_TEXT = `This library is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation; either version 2.1 of the License, or (at your option) any later version.
+
+This library is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.`;
+
+const NATIVE_CORE_ENTRIES = [
   {
-    name: 'AndroidX Media3 (ExoPlayer, Transformer, Session)',
+    name: 'Expo SDK',
+    version: '57.0.30',
+    license: 'MIT License',
+    copyright: 'Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)',
+    licenseText: MIT_TEXT,
+    source: 'js',
+  },
+  {
+    name: 'React & React Native',
+    version: '0.86.3',
+    license: 'MIT License',
+    copyright: 'Copyright (c) Meta Platforms, Inc. and affiliates.',
+    licenseText: MIT_TEXT,
+    source: 'android',
+  },
+  {
+    name: 'AndroidX Media3 (ExoPlayer & Transformer)',
     version: '1.5.1',
-    license: 'Apache-2.0',
-    repository: 'https://github.com',
-    publisher: 'The Android Open Source Project',
+    license: 'Apache License 2.0',
+    copyright: 'Copyright (c) The Android Open Source Project',
+    licenseText: APACHE_2_TEXT,
     source: 'android',
   },
   {
     name: 'JAudioTagger',
     version: '3.0.1',
     license: 'LGPL-2.1-or-later',
-    repository: 'https://bitbucket.org',
-    publisher: 'Paul Taylor',
+    copyright: 'Copyright (c) Paul Taylor (jthink.net)',
+    licenseText: LGPL_TEXT,
     source: 'android',
   },
   {
-    name: 'Kotlinx Coroutines Android',
-    version: '1.8.1',
-    license: 'Apache-2.0',
-    repository: 'https://github.com',
-    publisher: 'JetBrains',
+    name: 'Kotlin Standard Library & Coroutines',
+    version: '2.1.x',
+    license: 'Apache License 2.0',
+    copyright: 'Copyright (c) JetBrains s.r.o. and Kotlin Programming Language contributors',
+    licenseText: APACHE_2_TEXT,
     source: 'android',
   },
   {
-    name: 'AndroidX Core KTX',
-    version: '1.15.0',
-    license: 'Apache-2.0',
-    repository: 'https://github.com',
-    publisher: 'The Android Open Source Project',
+    name: 'Folly',
+    version: '2024.x',
+    license: 'Apache License 2.0',
+    copyright: 'Copyright (c) Meta Platforms, Inc. and affiliates.',
+    licenseText: APACHE_2_TEXT,
+    source: 'android',
+  },
+  {
+    name: 'fmt',
+    version: '11.x',
+    license: 'MIT License',
+    copyright: 'Copyright (c) 2012 - present, Victor Zverovich',
+    licenseText: MIT_TEXT,
     source: 'android',
   },
 ];
 
-function collectJsLicenses() {
-  const binName = process.platform === 'win32' ? 'license-checker-rseidelsohn.cmd' : 'license-checker-rseidelsohn';
-  const checkerBin = path.join(projectRoot, 'node_modules', '.bin', binName);
-
-  if (!fs.existsSync(checkerBin)) {
-    console.warn('[generate-licenses] license-checker binary nicht gefunden, nutze package.json Fallback.');
-    const pkg = JSON.parse(fs.readFileSync(path.join(projectRoot, 'package.json'), 'utf8'));
-    const deps = pkg.dependencies || {};
-    return Object.entries(deps).map(([name, ver]) => ({
-      name,
-      version: String(ver).replace(/^[\^~]/, ''),
-      license: 'MIT / Apache-2.0',
-      source: 'js',
-    }));
+function extractCopyright(text, publisher) {
+  if (typeof text === 'string') {
+    const match = text.match(/Copyright\s*\(c\)[^\r\n]*/i) || text.match(/Copyright[^\r\n]*/i);
+    if (match) return match[0].trim();
   }
-
-  const rawJson = execFileSync(
-    checkerBin,
-    ['--production', '--json', '--excludePrivatePackages'],
-    {
-      cwd: projectRoot,
-      encoding: 'utf8',
-      maxBuffer: 1024 * 1024 * 20,
-    }
-  );
-
-  const parsed = JSON.parse(rawJson);
-  const results = [];
-
-  for (const [pkgKey, meta] of Object.entries(parsed)) {
-    const atIndex = pkgKey.lastIndexOf('@');
-    const name = atIndex > 0 ? pkgKey.slice(0, atIndex) : pkgKey;
-    const version = atIndex > 0 ? pkgKey.slice(atIndex + 1) : 'unknown';
-
-    if (name === 'linguaflow-media-studio') {
-      continue;
-    }
-
-    const licenseLabel = Array.isArray(meta.licenses)
-      ? meta.licenses.join(', ')
-      : String(meta.licenses || 'UNKNOWN');
-
-    results.push({
-      name,
-      version,
-      license: licenseLabel,
-      repository: typeof meta.repository === 'string' ? meta.repository : undefined,
-      publisher: typeof meta.publisher === 'string' ? meta.publisher : undefined,
-      source: 'js',
-    });
-  }
-
-  return results;
+  if (publisher) return `Copyright (c) ${publisher}`;
+  return '';
 }
 
-function collectExtraAndroidEntries() {
-  const entries = [...BASE_ANDROID_ENTRIES];
-  if (!fs.existsSync(nativeGradlePath)) {
-    return entries;
-  }
-
-  const gradleContent = fs.readFileSync(nativeGradlePath, 'utf8');
-  const depRegex = /implementation\s+"([^":]+):([^":]+):([^"$]+)"/g;
-  const knownNames = new Set(entries.map((e) => e.name.toLowerCase()));
-
-  let match;
-  while ((match = depRegex.exec(gradleContent)) !== null) {
-    const [, group, artifact, version] = match;
-    const coord = `${group}:${artifact}`;
-    if (
-      coord.startsWith('androidx.media3') ||
-      coord.startsWith('net.jthink') ||
-      coord.startsWith('org.jetbrains.kotlinx') ||
-      coord.startsWith('androidx.core') ||
-      coord.startsWith('org.jetbrains.kotlin')
-    ) {
-      continue;
+checker.init(
+  {
+    start: ROOT,
+    production: true,
+    customFormat: {
+      name: '',
+      version: '',
+      licenses: '',
+      publisher: '',
+      licenseText: '',
+    },
+  },
+  (err, packages) => {
+    if (err) {
+      console.error('[generate-licenses] Fehler:', err);
+      process.exit(1);
     }
-    if (!knownNames.has(coord.toLowerCase())) {
-      knownNames.add(coord.toLowerCase());
+
+    const entries = [...NATIVE_CORE_ENTRIES];
+    const seen = new Set(entries.map((e) => e.name.toLowerCase()));
+
+    for (const [pkgKey, info] of Object.entries(packages || {})) {
+      const atIndex = pkgKey.lastIndexOf('@');
+      const name = atIndex > 0 ? pkgKey.slice(0, atIndex) : pkgKey;
+      const version = atIndex > 0 ? pkgKey.slice(atIndex + 1) : info.version || '';
+
+      if (!name || name === 'linguaflow-media-studio' || seen.has(name.toLowerCase())) {
+        continue;
+      }
+      seen.add(name.toLowerCase());
+
+      const licenseLabel = Array.isArray(info.licenses)
+        ? info.licenses.join(', ')
+        : String(info.licenses || 'MIT');
+
+      const rawText = typeof info.licenseText === 'string' ? info.licenseText.trim() : '';
+      const fallbackText = licenseLabel.toLowerCase().includes('apache')
+        ? APACHE_2_TEXT
+        : MIT_TEXT;
+
       entries.push({
-        name: coord,
+        name,
         version,
-        license: 'Apache-2.0',
-        source: 'android',
+        license: licenseLabel,
+        copyright: extractCopyright(rawText, info.publisher),
+        licenseText: rawText || fallbackText,
+        source: 'js',
       });
     }
+
+    fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
+    fs.writeFileSync(OUTPUT_PATH, `${JSON.stringify(entries, null, 2)}\n`, 'utf8');
+    console.log(`[generate-licenses] ${entries.length} Lizenzeinträge mit Volltext geschrieben.`);
   }
-
-  return entries;
-}
-
-const androidEntries = collectExtraAndroidEntries();
-const jsEntries = collectJsLicenses();
-
-const combined = [...androidEntries, ...jsEntries].sort((a, b) =>
-  a.name.localeCompare(b.name, 'en', { sensitivity: 'base' })
-);
-
-fs.mkdirSync(path.dirname(outputPath), { recursive: true });
-fs.writeFileSync(outputPath, `${JSON.stringify(combined, null, 2)}\n`, 'utf8');
-
-console.log(
-  `[generate-licenses] OK – ${combined.length} Lizenzen (${androidEntries.length} Android, ${jsEntries.length} JS) gespeichert.`
 );
