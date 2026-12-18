@@ -17,12 +17,22 @@ import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { LicensesModal } from '@/components/settings/LicensesModal';
 import { ThemeEditorModal } from '@/components/settings/ThemeEditorModal';
+import { GENERATED_LICENSES } from '@/constants/licensesData';
 import { usePurchase } from '@/context/PurchaseContext';
 import { useTheme } from '@/context/ThemeContext';
 import { getLanguageMeta, SUPPORTED_LANGUAGES } from '@/i18n/languages';
-import { LicenseEntry } from '@/types/media';
 
-import generatedLicenses from '../../assets/licenses.json';
+function readLangPrimaryLabel(lang: unknown): string {
+  if (!lang || typeof lang !== 'object') return '';
+  const rec = lang as Record<string, unknown>;
+  return String(rec.nativeLabel ?? rec.nativeName ?? rec.label ?? rec.code ?? '');
+}
+
+function readLangSecondaryLabel(lang: unknown): string {
+  if (!lang || typeof lang !== 'object') return '';
+  const rec = lang as Record<string, unknown>;
+  return String(rec.englishLabel ?? rec.englishName ?? rec.name ?? '');
+}
 
 export const SettingsScreen: React.FC = () => {
   const { t, i18n } = useTranslation();
@@ -63,18 +73,13 @@ export const SettingsScreen: React.FC = () => {
   const filteredLanguages = useMemo(() => {
     const q = langSearch.trim().toLowerCase();
     if (!q) return SUPPORTED_LANGUAGES;
-    return SUPPORTED_LANGUAGES.filter(
-      (lang) =>
-        lang.nativeName.toLowerCase().includes(q) ||
-        lang.englishName.toLowerCase().includes(q) ||
-        lang.code.toLowerCase().includes(q)
-    );
+    return SUPPORTED_LANGUAGES.filter((lang) => {
+      const primary = readLangPrimaryLabel(lang).toLowerCase();
+      const secondary = readLangSecondaryLabel(lang).toLowerCase();
+      const code = lang.code.toLowerCase();
+      return primary.includes(q) || secondary.includes(q) || code.includes(q);
+    });
   }, [langSearch]);
-
-  const licensesCount = useMemo(
-    () => (Array.isArray(generatedLicenses) ? (generatedLicenses as LicenseEntry[]).length : 0),
-    []
-  );
 
   const handleSelectLanguage = async (code: string) => {
     await i18n.changeLanguage(code);
@@ -349,7 +354,7 @@ export const SettingsScreen: React.FC = () => {
                 }}
               >
                 {currentLangMeta
-                  ? `${currentLangMeta.nativeName} (${currentLangMeta.englishName})`
+                  ? `${readLangPrimaryLabel(currentLangMeta)} (${readLangSecondaryLabel(currentLangMeta)})`
                   : i18n.language}
               </Text>
               <Text
@@ -471,7 +476,7 @@ export const SettingsScreen: React.FC = () => {
                   fontSize: scaledFont(11),
                 }}
               >
-                {t('settings.legal.licensesSubtitle')} ({licensesCount})
+                {t('settings.legal.licensesSubtitle')} ({GENERATED_LICENSES.length})
               </Text>
             </View>
             <Ionicons
@@ -596,7 +601,7 @@ export const SettingsScreen: React.FC = () => {
                           fontWeight: '700',
                         }}
                       >
-                        {item.nativeName}
+                        {readLangPrimaryLabel(item)}
                       </Text>
                       <Text
                         style={{
@@ -604,7 +609,7 @@ export const SettingsScreen: React.FC = () => {
                           fontSize: scaledFont(12),
                         }}
                       >
-                        {item.englishName} ({item.code})
+                        {readLangSecondaryLabel(item)} ({item.code})
                       </Text>
                     </View>
                     {selected && (
