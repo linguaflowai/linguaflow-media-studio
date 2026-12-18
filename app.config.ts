@@ -77,6 +77,13 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     'expo-document-picker',
     ['expo-audio', { microphonePermission: false }],
     [
+      'expo-video',
+      {
+        supportsBackgroundPlayback: true,
+        supportsPictureInPicture: true,
+      },
+    ],
+    [
       'expo-image-picker',
       {
         photosPermission:
