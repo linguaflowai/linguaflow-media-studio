@@ -18,7 +18,6 @@ import * as ScreenOrientation from 'expo-screen-orientation';
 import { useVideoPlayer, VideoView } from 'expo-video';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
-import { enterPictureInPicture } from 'native-media-engine';
 import { AppSlider } from '@/components/common/AppSlider';
 import { PLAYBACK_SPEEDS, usePlayer } from '@/context/PlayerContext';
 import { useTheme } from '@/context/ThemeContext';
@@ -68,6 +67,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   const [scrubPositionMs, setScrubPositionMs] = useState(0);
   const [showQueueDrawer, setShowQueueDrawer] = useState(false);
   const [isLandscape, setIsLandscape] = useState(false);
+  const [isPipActive, setIsPipActive] = useState(false);
   const videoViewRef = useRef<VideoView | null>(null);
 
   const isVideoTrack = currentItem?.kind === 'video';
@@ -80,9 +80,6 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
     player.timeUpdateEventInterval = 0.25;
     player.staysActiveInBackground = true;
     player.showNowPlayingNotification = true;
-    if (positionMs > 0) {
-      player.currentTime = positionMs / 1000;
-    }
     if (isPlaying) {
       player.play();
     }
@@ -174,6 +171,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
 
   const handleCloseTopLeft = () => {
     setIsLandscape(false);
+    setIsPipActive(false);
     if (isVideoTrack) {
       try {
         videoPlayer.pause();
@@ -189,36 +187,33 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   const handleEnterPip = async () => {
     setIsLandscape(false);
     try {
-      videoPlayer.pause();
-    } catch {
-      // Ignore
-    }
-    closePlayerModal();
-
-    setTimeout(async () => {
-      try {
-        const entered = await enterPictureInPicture();
-        if (!entered) {
-          Alert.alert(
-            t('player.pipMode'),
-            'Bitte aktiviere „Bild-in-Bild“ in den Android-App-Einstellungen, damit Videos im kleinen Fenster weiterlaufen können.',
-            [
-              { text: t('common.cancel'), style: 'cancel' },
-              {
-                text: t('tabs.settings'),
-                onPress: () => Linking.openSettings().catch(() => {}),
-              },
-            ]
-          );
-        }
-      } catch {
-        Linking.openSettings().catch(() => {});
+      if (videoViewRef.current?.startPictureInPicture) {
+        await videoViewRef.current.startPictureInPicture();
+        return;
       }
-    }, 180);
+      Alert.alert(
+        t('player.pipMode'),
+        'Bild-in-Bild wird auf diesem Gerät nicht unterstützt.'
+      );
+    } catch {
+      Alert.alert(
+        t('player.pipMode'),
+        'Bitte aktiviere „Bild-in-Bild“ in den Android-App-Einstellungen.',
+        [
+          { text: t('common.cancel'), style: 'cancel' },
+          {
+            text: t('tabs.settings'),
+            onPress: () => Linking.openSettings().catch(() => {}),
+          },
+        ]
+      );
+    }
   };
 
   const repeatIconName =
     repeatMode === 'one' ? 'repeat' : repeatMode === 'all' ? 'repeat' : 'repeat-outline';
+
+  const isImmersive = isLandscape || isPipActive;
 
   return (
     <Modal
@@ -236,15 +231,15 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
     >
       <SafeAreaProvider>
         <SafeAreaView
-          edges={isLandscape ? [] : ['top', 'bottom']}
+          edges={isImmersive ? [] : ['top', 'bottom']}
           style={[
             styles.safeArea,
-            { backgroundColor: isLandscape ? '#000000' : theme.colors.background },
+            { backgroundColor: isImmersive ? '#000000' : theme.colors.background },
           ]}
         >
           {isLandscape ? <StatusBar hidden /> : null}
 
-          {!isLandscape && (
+          {!isImmersive && (
             <View style={styles.topHeader}>
               <TouchableOpacity onPress={handleCloseTopLeft} style={styles.headerBtn}>
                 <Ionicons
@@ -277,7 +272,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
             </View>
           )}
 
-          {showQueueDrawer && !isLandscape ? (
+          {showQueueDrawer && !isImmersive ? (
             <View style={styles.queueContainer}>
               <View style={styles.queueHeader}>
                 <Text
@@ -356,12 +351,12 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
           ) : (
             <View
               style={
-                isLandscape ? styles.pipFullContainer : styles.stageContainer
+                isImmersive ? styles.pipFullContainer : styles.stageContainer
               }
             >
               <View
                 style={
-                  isLandscape
+                  isImmersive
                     ? styles.pipMediaStage
                     : [
                         styles.mediaStage,
@@ -381,6 +376,8 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                     contentFit="contain"
                     nativeControls={isLandscape}
                     allowsPictureInPicture
+                    onPictureInPictureStart={() => setIsPipActive(true)}
+                    onPictureInPictureStop={() => setIsPipActive(false)}
                   />
                 ) : currentItem.coverUri ? (
                   <Image
@@ -396,7 +393,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                   />
                 )}
 
-                {isLandscape ? (
+                {isLandscape && !isPipActive ? (
                   <TouchableOpacity
                     onPress={() => setIsLandscape(false)}
                     style={styles.exitLandscapeBtn}
@@ -406,7 +403,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                   </TouchableOpacity>
                 ) : null}
               </View>
-              {!isLandscape && (
+              {!isImmersive && (
                 <>
                   <View style={styles.metaBlock}>
                     <Text
@@ -519,7 +516,6 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                       </View>
                     </TouchableOpacity>
                   </View>
-
                   <View style={styles.quickActionBar}>
                     <TouchableOpacity
                       onPress={cycleSpeed}
@@ -627,7 +623,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                       </Text>
                     </TouchableOpacity>
 
-                                        <TouchableOpacity
+                    <TouchableOpacity
                       onPress={() => {
                         openInMetadataEditor(currentItem);
                         onNavigateToMetadata();
