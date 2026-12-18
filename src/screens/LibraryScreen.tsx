@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   ActivityIndicator,
   Alert,
@@ -15,6 +15,7 @@ import {
 } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import * as DocumentPicker from 'expo-document-picker';
+import * as VideoThumbnails from 'expo-video-thumbnails';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import {
@@ -39,7 +40,7 @@ import {
   MediaItem,
   Playlist,
 } from '@/types/media';
-import { formatDuration, formatFileSize } from '@/utils/formatters';
+import { formatDuration, formatFileSize, stripExtension } from '@/utils/formatters';
 
 interface LibraryScreenProps {
   refreshSignal: number;
@@ -47,6 +48,26 @@ interface LibraryScreenProps {
 }
 
 type ActiveTabFilter = MediaFilterKind | 'playlists';
+
+async function generateVideoPreviewUri(uri: string): Promise<string | null> {
+  try {
+    const thumb = await VideoThumbnails.getThumbnailAsync(uri, {
+      time: 1000,
+      quality: 0.75,
+    });
+    return thumb.uri || null;
+  } catch {
+    try {
+      const fallback = await VideoThumbnails.getThumbnailAsync(uri, {
+        time: 0,
+        quality: 0.75,
+      });
+      return fallback.uri || null;
+    } catch {
+      return null;
+    }
+  }
+}
 
 export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   refreshSignal,
@@ -74,6 +95,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   const [actionItem, setActionItem] = useState<MediaItem | null>(null);
   const [playlistPickerItem, setPlaylistPickerItem] = useState<MediaItem | null>(null);
   const [newPlaylistName, setNewPlaylistName] = useState('');
+  const backfilledIdsRef = useRef<Set<string>>(new Set());
 
   const loadLibrary = useCallback(async () => {
     setLoading(true);
@@ -87,23 +109,65 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       ]);
       setItems(fetchedItems);
       setPlaylists(fetchedPlaylists);
+
+      const videosMissingCover = fetchedItems.filter(
+        (m) =>
+          m.kind === 'video' &&
+          !m.coverUri &&
+          !backfilledIdsRef.current.has(m.id)
+      );
+
+      if (videosMissingCover.length > 0) {
+        for (const vid of videosMissingCover) {
+          backfilledIdsRef.current.add(vid.id);
+          const generatedCover = await generateVideoPreviewUri(vid.uri);
+          if (generatedCover) {
+            await upsertMediaItem({
+              id: vid.id,
+              uri: vid.uri,
+              fileName: vid.fileName,
+              mimeType: vid.mimeType,
+              kind: vid.kind,
+              durationMs: vid.durationMs,
+              sizeBytes: vid.sizeBytes,
+              width: vid.width,
+              height: vid.height,
+              bitrate: vid.bitrate,
+              sampleRate: vid.sampleRate,
+              coverUri: generatedCover,
+              tags: vid.tags,
+            });
+          }
+        }
+        const refreshed = await queryMediaItems({
+          filterKind: activeFilter === 'playlists' ? 'all' : activeFilter,
+          searchQuery,
+        });
+        setItems(refreshed);
+      }
     } finally {
       setLoading(false);
     }
   }, [activeFilter, searchQuery]);
-
-  const ingestUris = useCallback(
-    async (uris: string[], showSharedBanner = false) => {
-      if (uris.length === 0) return;
+  const ingestEntries = useCallback(
+    async (entries: Array<{ uri: string; name?: string }>, showSharedBanner = false) => {
+      if (entries.length === 0) return;
       setImporting(true);
       try {
         let importedCount = 0;
-        for (const uri of uris) {
+        for (const entry of entries) {
           try {
-            const probed = await probeMedia(uri);
+            const probed = await probeMedia(entry.uri);
+            const cleanName = entry.name?.trim() || probed.fileName;
+            const resolvedCover =
+              probed.coverUri ||
+              (probed.kind === 'video'
+                ? await generateVideoPreviewUri(probed.uri)
+                : null);
+
             await upsertMediaItem({
               uri: probed.uri,
-              fileName: probed.fileName,
+              fileName: cleanName,
               mimeType: probed.mimeType,
               kind: probed.kind,
               durationMs: probed.durationMs,
@@ -112,8 +176,15 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
               height: probed.height,
               bitrate: probed.bitrate,
               sampleRate: probed.sampleRate,
-              coverUri: probed.coverUri,
-              tags: probed.tags,
+              coverUri: resolvedCover,
+              tags: {
+                ...probed.tags,
+                title:
+                  probed.tags.title &&
+                  probed.tags.title !== stripExtension(probed.fileName)
+                    ? probed.tags.title
+                    : stripExtension(cleanName),
+              },
             });
             importedCount += 1;
           } catch {
@@ -142,15 +213,15 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
     try {
       const shared = await consumePendingSharedFiles();
       if (shared.length > 0) {
-        await ingestUris(
-          shared.map((s) => s.uri),
+        await ingestEntries(
+          shared.map((s) => ({ uri: s.uri, name: s.fileName })),
           true
         );
       }
     } catch {
       // Ignore intent polling failure
     }
-  }, [ingestUris]);
+  }, [ingestEntries]);
 
   useEffect(() => {
     loadLibrary();
@@ -174,8 +245,8 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
     });
 
     if (!res.canceled && res.assets.length > 0) {
-      await ingestUris(
-        res.assets.map((asset) => asset.uri),
+      await ingestEntries(
+        res.assets.map((asset) => ({ uri: asset.uri, name: asset.name })),
         false
       );
     }
@@ -231,6 +302,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       .map((id) => byId.get(id))
       .filter((m): m is MediaItem => Boolean(m));
   }, [activeFilter, selectedPlaylistId, playlists, items]);
+
   const renderMediaCard = ({ item }: { item: MediaItem }) => {
     const isGrid = viewMode === 'grid';
     return (
@@ -335,7 +407,6 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       </TouchableOpacity>
     );
   };
-
   return (
     <SafeAreaView
       edges={['top']}
@@ -504,6 +575,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           })}
         </ScrollView>
       </View>
+
       {activeFilter === 'playlists' && (
         <View style={styles.playlistStrip}>
           <ScrollView horizontal showsHorizontalScrollIndicator={false}>
@@ -593,349 +665,3 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           columnWrapperStyle={viewMode === 'grid' ? { gap: 10 } : undefined}
         />
       )}
-
-      <Modal
-        visible={Boolean(actionItem)}
-        transparent
-        animationType="fade"
-        onRequestClose={() => setActionItem(null)}
-      >
-        <TouchableOpacity
-          activeOpacity={1}
-          onPress={() => setActionItem(null)}
-          style={[
-            styles.modalBackdrop,
-            { paddingBottom: Math.max(20, insets.bottom + 14) },
-          ]}
-        >
-          {actionItem && (
-            <View
-              style={[
-                styles.sheetCard,
-                {
-                  backgroundColor: theme.colors.surfaceElevated,
-                  borderColor: theme.colors.border,
-                  borderRadius: theme.borderRadius + 4,
-                },
-              ]}
-            >
-              <Text
-                numberOfLines={1}
-                style={{
-                  color: theme.colors.text,
-                  fontSize: scaledFont(16),
-                  fontWeight: '700',
-                  marginBottom: 12,
-                }}
-              >
-                {actionItem.tags.title || actionItem.fileName}
-              </Text>
-
-              {(
-                [
-                  {
-                    icon: 'play',
-                    label: t('library.actions.playNow'),
-                    onPress: () => {
-                      const target = actionItem;
-                      setActionItem(null);
-                      playItem(target, displayedItems);
-                    },
-                  },
-                  {
-                    icon: 'list',
-                    label: t('library.actions.addToQueue'),
-                    onPress: () => {
-                      enqueueItem(actionItem);
-                      setActionItem(null);
-                    },
-                  },
-                  {
-                    icon: 'albums-outline',
-                    label: t('library.actions.addToPlaylist'),
-                    onPress: () => {
-                      const target = actionItem;
-                      setActionItem(null);
-                      setPlaylistPickerItem(target);
-                    },
-                  },
-                  {
-                    icon: 'pricetag-outline',
-                    label: t('library.actions.editTags'),
-                    onPress: () => {
-                      const target = actionItem;
-                      setActionItem(null);
-                      openInMetadataEditor(target);
-                    },
-                  },
-                  {
-                    icon: 'cut-outline',
-                    label: t('library.actions.openInEditor'),
-                    onPress: () => {
-                      const target = actionItem;
-                      setActionItem(null);
-                      openInEditor(target);
-                      onNavigateToEditor();
-                    },
-                  },
-                  {
-                    icon: actionItem.isFavorite ? 'heart-dislike-outline' : 'heart-outline',
-                    label: t('library.actions.toggleFavorite'),
-                    onPress: () => handleToggleFavorite(actionItem),
-                  },
-                  {
-                    icon: 'trash-outline',
-                    label: t('library.actions.removeFromLibrary'),
-                    danger: true,
-                    onPress: () => handleRemoveFromLibrary(actionItem),
-                  },
-                ] as const
-              ).map((entry, idx) => (
-                <TouchableOpacity
-                  key={`act_${idx}`}
-                  onPress={entry.onPress}
-                  style={styles.sheetRow}
-                >
-                  <Ionicons
-                    name={entry.icon}
-                    size={20}
-                    color={'danger' in entry && entry.danger ? theme.colors.danger : theme.colors.text}
-                  />
-                  <Text
-                    style={{
-                      color:
-                        'danger' in entry && entry.danger
-                          ? theme.colors.danger
-                          : theme.colors.text,
-                      fontSize: scaledFont(14),
-                      fontWeight: '600',
-                    }}
-                  >
-                    {entry.label}
-                  </Text>
-                </TouchableOpacity>
-              ))}
-            </View>
-          )}
-        </TouchableOpacity>
-      </Modal>
-
-      <Modal
-        visible={Boolean(playlistPickerItem)}
-        transparent
-        animationType="fade"
-        onRequestClose={() => setPlaylistPickerItem(null)}
-      >
-        <TouchableOpacity
-          activeOpacity={1}
-          onPress={() => setPlaylistPickerItem(null)}
-          style={[
-            styles.modalBackdrop,
-            { paddingBottom: Math.max(20, insets.bottom + 14) },
-          ]}
-        >
-          <View
-            style={[
-              styles.sheetCard,
-              {
-                backgroundColor: theme.colors.surfaceElevated,
-                borderColor: theme.colors.border,
-                borderRadius: theme.borderRadius + 4,
-              },
-            ]}
-          >
-            <Text
-              style={{
-                color: theme.colors.text,
-                fontSize: scaledFont(16),
-                fontWeight: '700',
-                marginBottom: 10,
-              }}
-            >
-              {t('library.playlists.title')}
-            </Text>
-
-            <View style={styles.newPlaylistRow}>
-              <TextInput
-                value={newPlaylistName}
-                onChangeText={setNewPlaylistName}
-                placeholder={t('library.playlists.namePlaceholder')}
-                placeholderTextColor={theme.colors.textMuted}
-                style={[
-                  styles.playlistInput,
-                  {
-                    backgroundColor: theme.colors.surface,
-                    borderColor: theme.colors.border,
-                    borderRadius: Math.max(8, theme.borderRadius - 4),
-                    color: theme.colors.text,
-                    fontSize: scaledFont(14),
-                  },
-                ]}
-              />
-              <TouchableOpacity
-                onPress={handleCreatePlaylist}
-                style={[
-                  styles.createPlBtn,
-                  {
-                    backgroundColor: theme.colors.primary,
-                    borderRadius: Math.max(8, theme.borderRadius - 4),
-                  },
-                ]}
-              >
-                <Ionicons name="add" size={20} color={theme.colors.primaryContrast} />
-              </TouchableOpacity>
-            </View>
-
-                        {playlists.map((pl) => (
-              <TouchableOpacity
-                key={pl.id}
-                onPress={() => handleAssignToPlaylist(pl.id)}
-                style={styles.sheetRow}
-              >
-                <Ionicons name="albums" size={19} color={theme.colors.primary} />
-                <Text
-                  style={{
-                    color: theme.colors.text,
-                    fontSize: scaledFont(14),
-                    fontWeight: '600',
-                  }}
-                >
-                  {pl.name} ({pl.itemIds.length})
-                </Text>
-              </TouchableOpacity>
-            ))}
-          </View>
-        </TouchableOpacity>
-      </Modal>
-    </SafeAreaView>
-  );
-};
-
-const styles = StyleSheet.create({
-  safeArea: { flex: 1 },
-  header: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingHorizontal: 16,
-    paddingTop: 12,
-    paddingBottom: 8,
-  },
-  headerActions: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-  },
-  iconHeaderBtn: {
-    width: 38,
-    height: 38,
-    borderWidth: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  importBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 5,
-    paddingHorizontal: 12,
-    height: 38,
-  },
-  searchBar: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-    marginHorizontal: 16,
-    paddingHorizontal: 12,
-    borderWidth: 1,
-    marginBottom: 10,
-  },
-  filterStripWrap: { marginBottom: 8 },
-  filterStrip: { paddingHorizontal: 16, gap: 8 },
-  filterChip: {
-    paddingHorizontal: 14,
-    paddingVertical: 7,
-    borderWidth: 1,
-  },
-  playlistStrip: { paddingHorizontal: 16, marginBottom: 8 },
-  playlistPill: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-    paddingHorizontal: 12,
-    paddingVertical: 6,
-    borderWidth: 1,
-    marginRight: 8,
-  },
-  centeredBox: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  listContent: {
-    paddingHorizontal: 16,
-    paddingBottom: 90,
-  },
-  listCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 12,
-    borderWidth: 1,
-    padding: 10,
-    marginBottom: 10,
-  },
-  listCover: { width: 52, height: 52 },
-  listMeta: { flex: 1 },
-  gridCard: {
-    flex: 1,
-    borderWidth: 1,
-    padding: 10,
-    marginBottom: 10,
-  },
-  gridCover: {
-    width: '100%',
-    aspectRatio: 1,
-    marginBottom: 8,
-  },
-  gridMeta: { flex: 1 },
-  coverFallback: {
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  cardButtons: {
-    flexDirection: 'row',
-    alignItems: 'center',
-  },
-  modalBackdrop: {
-    flex: 1,
-    backgroundColor: 'rgba(0,0,0,0.55)',
-    justifyContent: 'flex-end',
-    paddingHorizontal: 14,
-    paddingTop: 14,
-  },
-  sheetCard: {
-    borderWidth: 1,
-    padding: 16,
-  },
-  sheetRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 12,
-    paddingVertical: 11,
-  },
-  newPlaylistRow: {
-    flexDirection: 'row',
-    gap: 8,
-    marginBottom: 10,
-  },
-  playlistInput: {
-    flex: 1,
-    borderWidth: 1,
-    paddingHorizontal: 12,
-    paddingVertical: 8,
-  },
-  createPlBtn: {
-    width: 42,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
