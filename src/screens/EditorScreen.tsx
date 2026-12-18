@@ -161,7 +161,7 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
         extractAudioOnly,
       });
 
-      const probed = await probeMediaFile(result.outputUri);
+      const probed = await probeMedia(result.outputUri);
       await upsertMediaItem({
         uri: result.outputUri,
         fileName: result.fileName,
