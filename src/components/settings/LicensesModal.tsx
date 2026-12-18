@@ -1,22 +1,27 @@
 import React, { useMemo, useState } from 'react';
 import {
   FlatList,
-  Linking,
   Modal,
-  SafeAreaView,
   StyleSheet,
   Text,
   TextInput,
   TouchableOpacity,
   View,
 } from 'react-native';
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
-import generatedLicenses from '@/constants/generatedLicenses.json';
 import { useTheme } from '@/context/ThemeContext';
 import { LicenseEntry } from '@/types/media';
 
-interface LicensesModalProps {
+import generatedLicenses from '../../../assets/licenses.json';
+
+interface ExtendedLicenseEntry extends LicenseEntry {
+  copyright?: string;
+  licenseText?: string;
+}
+
+export interface LicensesModalProps {
   visible: boolean;
   onClose: () => void;
 }
@@ -27,150 +32,204 @@ export const LicensesModal: React.FC<LicensesModalProps> = ({
 }) => {
   const { t } = useTranslation();
   const { theme, scaledFont } = useTheme();
-  const [query, setQuery] = useState('');
+  const [search, setSearch] = useState('');
+  const [expandedMap, setExpandedMap] = useState<Record<string, boolean>>({});
 
-  const entries = generatedLicenses as LicenseEntry[];
+  const allLicenses = useMemo(
+    () =>
+      Array.isArray(generatedLicenses)
+        ? (generatedLicenses as ExtendedLicenseEntry[])
+        : [],
+    []
+  );
 
-  const filteredEntries = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return entries;
-    return entries.filter(
+  const filteredLicenses = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    if (!q) return allLicenses;
+    return allLicenses.filter(
       (item) =>
         item.name.toLowerCase().includes(q) ||
         item.license.toLowerCase().includes(q) ||
-        (item.publisher ?? '').toLowerCase().includes(q)
+        (item.copyright && item.copyright.toLowerCase().includes(q))
     );
-  }, [entries, query]);
+  }, [allLicenses, search]);
 
-  const openRepo = (url?: string) => {
-    if (!url) return;
-    if (url.startsWith('http://') || url.startsWith('https://')) {
-      Linking.openURL(url).catch(() => {});
-    }
+  const toggleExpand = (key: string) => {
+    setExpandedMap((prev) => ({
+      ...prev,
+      [key]: !prev[key],
+    }));
   };
 
   return (
     <Modal
       visible={visible}
       animationType="slide"
-      presentationStyle="pageSheet"
+      presentationStyle="fullScreen"
       onRequestClose={onClose}
     >
-      <SafeAreaView
-        style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
-      >
-        <View
-          style={[styles.header, { borderBottomColor: theme.colors.border }]}
+      <SafeAreaProvider>
+        <SafeAreaView
+          edges={['top', 'bottom']}
+          style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
         >
-          <Text
-            style={{
-              color: theme.colors.text,
-              fontSize: scaledFont(17),
-              fontWeight: '700',
-            }}
+          <View
+            style={[
+              styles.header,
+              { borderBottomColor: theme.colors.border },
+            ]}
           >
-            {t('settings.legal.openSourceLicenses')} ({filteredEntries.length})
-          </Text>
-          <TouchableOpacity onPress={onClose}>
-            <Ionicons name="close" size={24} color={theme.colors.text} />
-          </TouchableOpacity>
-        </View>
-
-        <View
-          style={[
-            styles.searchBox,
-            {
-              backgroundColor: theme.colors.surface,
-              borderColor: theme.colors.border,
-              borderRadius: theme.borderRadius,
-            },
-          ]}
-        >
-          <Ionicons name="search" size={17} color={theme.colors.textMuted} />
-          <TextInput
-            value={query}
-            onChangeText={setQuery}
-            placeholder={t('common.search')}
-            placeholderTextColor={theme.colors.textMuted}
-            style={{
-              flex: 1,
-              color: theme.colors.text,
-              fontSize: scaledFont(14),
-              paddingVertical: 7,
-            }}
-          />
-        </View>
-
-        <FlatList
-          data={filteredEntries}
-          keyExtractor={(item, idx) => `${item.source}_${item.name}_${idx}`}
-          contentContainerStyle={styles.listContent}
-          renderItem={({ item }) => (
-            <TouchableOpacity
-              disabled={!item.repository}
-              onPress={() => openRepo(item.repository)}
-              style={[
-                styles.card,
-                {
-                  backgroundColor: theme.colors.surface,
-                  borderColor: theme.colors.border,
-                  borderRadius: theme.borderRadius,
-                },
-              ]}
+            <Text
+              numberOfLines={1}
+              style={{
+                color: theme.colors.text,
+                fontSize: scaledFont(18),
+                fontWeight: '800',
+                flex: 1,
+                marginRight: 12,
+              }}
             >
-              <View style={styles.topRow}>
-                <Text
-                  style={{
-                    color: theme.colors.text,
-                    fontSize: scaledFont(14),
-                    fontWeight: '700',
-                    flex: 1,
-                  }}
-                >
-                  {item.name}
-                </Text>
-                <View
+              {t('settings.legal.openSourceLicenses')}
+            </Text>
+            <TouchableOpacity onPress={onClose} hitSlop={8}>
+              <Text
+                style={{
+                  color: theme.colors.primary,
+                  fontSize: scaledFont(15),
+                  fontWeight: '700',
+                }}
+              >
+                {t('common.close')}
+              </Text>
+            </TouchableOpacity>
+          </View>
+
+          <View
+            style={[
+              styles.searchBar,
+              {
+                backgroundColor: theme.colors.surface,
+                borderColor: theme.colors.border,
+                borderRadius: theme.borderRadius,
+              },
+            ]}
+          >
+            <Ionicons name="search" size={17} color={theme.colors.textMuted} />
+            <TextInput
+              value={search}
+              onChangeText={setSearch}
+              placeholder={t('common.search')}
+              placeholderTextColor={theme.colors.textMuted}
+              style={{
+                flex: 1,
+                color: theme.colors.text,
+                fontSize: scaledFont(14),
+                paddingVertical: 8,
+              }}
+            />
+            {search.length > 0 && (
+              <TouchableOpacity onPress={() => setSearch('')}>
+                <Ionicons
+                  name="close-circle"
+                  size={17}
+                  color={theme.colors.textMuted}
+                />
+              </TouchableOpacity>
+            )}
+          </View>
+
+          <FlatList
+            data={filteredLicenses}
+            keyExtractor={(item, idx) => `${item.name}_${item.version}_${idx}`}
+            contentContainerStyle={styles.listContent}
+            renderItem={({ item, index }) => {
+              const itemKey = `${item.name}_${index}`;
+              const isExpanded = Boolean(expandedMap[itemKey] || index === 0);
+              return (
+                <TouchableOpacity
+                  activeOpacity={0.85}
+                  onPress={() => toggleExpand(itemKey)}
                   style={[
-                    styles.badge,
+                    styles.card,
                     {
-                      backgroundColor:
-                        item.source === 'android'
-                          ? theme.colors.accent
-                          : theme.colors.primary,
+                      backgroundColor: theme.colors.surface,
+                      borderColor: theme.colors.primary,
+                      borderRadius: theme.borderRadius + 2,
                     },
                   ]}
                 >
-                  <Text
-                    style={{
-                      color:
-                        item.source === 'android'
-                          ? '#0B0F17'
-                          : theme.colors.primaryContrast,
-                      fontSize: 10,
-                      fontWeight: '800',
-                    }}
-                  >
-                    {item.source.toUpperCase()}
-                  </Text>
-                </View>
-              </View>
+                  <View style={styles.cardTopRow}>
+                    <View style={{ flex: 1, paddingRight: 8 }}>
+                      <Text
+                        style={{
+                          color: theme.colors.text,
+                          fontSize: scaledFont(16),
+                          fontWeight: '800',
+                        }}
+                      >
+                        {item.name}
+                      </Text>
+                      <Text
+                        style={{
+                          color: theme.colors.primary,
+                          fontSize: scaledFont(13),
+                          fontWeight: '700',
+                          marginTop: 3,
+                        }}
+                      >
+                        {item.license}
+                      </Text>
+                    </View>
+                    <Ionicons
+                      name={isExpanded ? 'chevron-up' : 'chevron-down'}
+                      size={18}
+                      color={theme.colors.primary}
+                    />
+                  </View>
 
-              <Text
-                style={{
-                  color: theme.colors.textMuted,
-                  fontSize: scaledFont(12),
-                  marginTop: 4,
-                }}
-              >
-                v{item.version} · {item.license}
-              </Text>
-            </TouchableOpacity>
-          )}
-        />
-      </SafeAreaView>
+                  {Boolean(item.copyright) && (
+                    <Text
+                      style={{
+                        color: theme.colors.textMuted,
+                        fontSize: scaledFont(12),
+                        marginTop: 6,
+                      }}
+                    >
+                      {item.copyright}
+                    </Text>
+                  )}
+
+                  {isExpanded && Boolean(item.licenseText) && (
+                    <View
+                      style={[
+                        styles.licenseBody,
+                        { borderTopColor: theme.colors.border },
+                      ]}
+                    >
+                      <Text
+                        style={{
+                          color: theme.colors.textMuted,
+                          fontSize: scaledFont(12),
+                          lineHeight: Math.round(scaledFont(12) * 1.45),
+                        }}
+                      >
+                        {item.licenseText}
+                      </Text>
+                    </View>
+                  )}
+                </TouchableOpacity>
+              );
+            }}
+          />
+        </SafeAreaView>
+      </SafeAreaProvider>
     </Modal>
   );
 };
+
+export const OpenSourceLicensesModal = LicensesModal;
+export default LicensesModal;
+
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
@@ -180,34 +239,36 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'space-between',
     paddingHorizontal: 16,
-    paddingVertical: 12,
+    paddingVertical: 14,
     borderBottomWidth: StyleSheet.hairlineWidth,
   },
-  searchBox: {
+  searchBar: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
-    margin: 14,
+    marginHorizontal: 16,
+    marginTop: 12,
+    marginBottom: 8,
     paddingHorizontal: 12,
     borderWidth: 1,
   },
   listContent: {
-    paddingHorizontal: 14,
-    paddingBottom: 32,
+    padding: 16,
+    paddingBottom: 28,
   },
   card: {
     borderWidth: 1,
-    padding: 12,
-    marginBottom: 8,
+    padding: 14,
+    marginBottom: 12,
   },
-  topRow: {
+  cardTopRow: {
     flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
+    alignItems: 'flex-start',
+    justifyContent: 'space-between',
   },
-  badge: {
-    paddingHorizontal: 7,
-    paddingVertical: 2,
-    borderRadius: 6,
+  licenseBody: {
+    marginTop: 10,
+    paddingTop: 10,
+    borderTopWidth: StyleSheet.hairlineWidth,
   },
 });
