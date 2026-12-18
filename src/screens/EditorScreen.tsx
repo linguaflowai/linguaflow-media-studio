@@ -4,7 +4,6 @@ import {
   Alert,
   FlatList,
   Modal,
-  SafeAreaView,
   ScrollView,
   StyleSheet,
   Text,
@@ -12,11 +11,12 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import * as DocumentPicker from 'expo-document-picker';
 import * as Sharing from 'expo-sharing';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
-import { probeMediaFile, trimAndExportMedia } from 'native-media-engine';
+import { probeMedia, trimAndExportMedia } from 'native-media-engine';
 import { WaveformTrimmer } from '@/components/editor/WaveformTrimmer';
 import { usePlayer } from '@/context/PlayerContext';
 import { usePurchase } from '@/context/PurchaseContext';
@@ -194,14 +194,18 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
   };
   return (
     <SafeAreaView
+      edges={['top']}
       style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
     >
       <View style={styles.header}>
         <Text
+          numberOfLines={2}
           style={{
             color: theme.colors.text,
-            fontSize: scaledFont(22),
+            fontSize: scaledFont(20),
             fontWeight: '800',
+            flex: 1,
+            marginRight: 10,
           }}
         >
           {t('editor.title')}
@@ -555,6 +559,7 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
         onRequestClose={() => setPickerVisible(false)}
       >
         <SafeAreaView
+          edges={['top', 'bottom']}
           style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
         >
           <View
@@ -631,100 +636,3 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
     </SafeAreaView>
   );
 };
-
-const styles = StyleSheet.create({
-  safeArea: {
-    flex: 1,
-  },
-  header: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingHorizontal: 16,
-    paddingTop: 12,
-    paddingBottom: 10,
-  },
-  selectBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-    paddingHorizontal: 12,
-    paddingVertical: 8,
-  },
-  emptyBox: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  scrollContent: {
-    padding: 16,
-    paddingBottom: 36,
-  },
-  card: {
-    borderWidth: 1,
-    padding: 14,
-    marginBottom: 14,
-  },
-  mediaSummaryRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 10,
-  },
-  radioRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 10,
-    borderWidth: 1,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
-    marginBottom: 8,
-  },
-  input: {
-    borderWidth: 1,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
-    marginBottom: 12,
-  },
-  exportingBox: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: 10,
-    paddingVertical: 14,
-  },
-  exportBtnCol: {
-    gap: 10,
-  },
-  primaryBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: 8,
-    paddingVertical: 13,
-  },
-  secondaryBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: 8,
-    borderWidth: 1,
-    paddingVertical: 11,
-    paddingHorizontal: 12,
-  },
-  modalHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingHorizontal: 16,
-    paddingVertical: 12,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-  },
-  pickerRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 10,
-    borderWidth: 1,
-    padding: 12,
-    marginBottom: 8,
-  },
-});
