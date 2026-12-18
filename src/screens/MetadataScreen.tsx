@@ -6,7 +6,6 @@ import {
   KeyboardAvoidingView,
   Modal,
   Platform,
-  SafeAreaView,
   ScrollView,
   StyleSheet,
   Text,
@@ -14,6 +13,7 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { writeMediaMetadata } from 'native-media-engine';
@@ -247,284 +247,290 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
       presentationStyle="pageSheet"
       onRequestClose={handleClose}
     >
-      <SafeAreaView
-        style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
-      >
-        <View
-          style={[
-            styles.header,
-            { borderBottomColor: theme.colors.border },
-          ]}
+      <SafeAreaProvider>
+        <SafeAreaView
+          edges={['top', 'bottom']}
+          style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
         >
-          <TouchableOpacity onPress={handleClose} disabled={saving}>
-            <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(15) }}>
-              {t('common.cancel')}
-            </Text>
-          </TouchableOpacity>
-
-          <Text
-            style={{
-              color: theme.colors.text,
-              fontSize: scaledFont(16),
-              fontWeight: '700',
-            }}
-          >
-            {t('metadata.title')}
-          </Text>
-
-          <TouchableOpacity
-            onPress={handleSave}
-            disabled={saving}
+          <View
             style={[
-              styles.savePill,
-              {
-                backgroundColor: theme.colors.primary,
-                borderRadius: theme.borderRadius,
-              },
+              styles.header,
+              { borderBottomColor: theme.colors.border },
             ]}
           >
-            {saving ? (
-              <ActivityIndicator size="small" color={theme.colors.primaryContrast} />
-            ) : (
-              <Text
-                style={{
-                  color: theme.colors.primaryContrast,
-                  fontSize: scaledFont(14),
-                  fontWeight: '700',
-                }}
-              >
-                {t('common.save')}
+            <TouchableOpacity onPress={handleClose} disabled={saving}>
+              <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(15) }}>
+                {t('common.cancel')}
               </Text>
-            )}
-          </TouchableOpacity>
-        </View>
+            </TouchableOpacity>
 
-        <KeyboardAvoidingView
-          style={{ flex: 1 }}
-          behavior={Platform.OS === 'ios' ? 'padding' : undefined}
-        >
-          <ScrollView contentContainerStyle={styles.scrollContent}>
-            <CoverArtPicker
-              kind={metadataTargetItem.kind}
-              currentCoverUri={previewCoverUri}
-              onChangeCover={(payload, nextUri) => {
-                setCoverPayload(payload);
-                setPreviewCoverUri(nextUri);
+            <Text
+              style={{
+                color: theme.colors.text,
+                fontSize: scaledFont(16),
+                fontWeight: '700',
               }}
-            />
+            >
+              {t('metadata.title')}
+            </Text>
 
-            {metadataTargetItem.kind === 'audio' && (
-              <TouchableOpacity
-                onPress={handleOnlineSearch}
-                disabled={searchingOnline}
-                style={[
-                  styles.onlineSearchBtn,
-                  {
-                    backgroundColor: theme.colors.surfaceElevated,
-                    borderColor: theme.colors.primary,
-                    borderRadius: theme.borderRadius,
-                  },
-                ]}
-              >
-                {searchingOnline ? (
-                  <ActivityIndicator size="small" color={theme.colors.primary} />
-                ) : (
-                  <Ionicons
-                    name="cloud-download-outline"
-                    size={19}
-                    color={theme.colors.primary}
-                  />
-                )}
+            <TouchableOpacity
+              onPress={handleSave}
+              disabled={saving}
+              style={[
+                styles.savePill,
+                {
+                  backgroundColor: theme.colors.primary,
+                  borderRadius: theme.borderRadius,
+                },
+              ]}
+            >
+              {saving ? (
+                <ActivityIndicator size="small" color={theme.colors.primaryContrast} />
+              ) : (
                 <Text
                   style={{
-                    color: theme.colors.primary,
+                    color: theme.colors.primaryContrast,
                     fontSize: scaledFont(14),
                     fontWeight: '700',
                   }}
                 >
-                  {searchingOnline
-                    ? t('metadata.onlineSearch.searching')
-                    : t('metadata.onlineSearch.button')}
+                  {t('common.save')}
                 </Text>
-              </TouchableOpacity>
-            )}
-            {renderInput('metadata.fileName', fileNameBase, setFileNameBase)}
-            {renderInput('metadata.mediaTitle', tags.title, (v) => updateField('title', v))}
-            {renderInput('metadata.artist', tags.artist, (v) => updateField('artist', v))}
-            {renderInput('metadata.album', tags.album, (v) => updateField('album', v))}
-            {renderInput('metadata.albumArtist', tags.albumArtist, (v) =>
-              updateField('albumArtist', v)
-            )}
+              )}
+            </TouchableOpacity>
+          </View>
 
-            <View style={styles.twoColRow}>
-              <View style={{ flex: 1 }}>
-                {renderInput('metadata.year', tags.year, (v) => updateField('year', v), {
-                  keyboardType: 'numeric',
-                })}
-              </View>
-              <View style={{ flex: 1 }}>
-                {renderInput(
-                  'metadata.trackNumber',
-                  tags.trackNumber,
-                  (v) => updateField('trackNumber', v),
-                  { keyboardType: 'numeric' }
-                )}
-              </View>
-            </View>
-
-            {renderInput('metadata.genre', tags.genre, (v) => updateField('genre', v))}
-            {renderInput('metadata.comment', tags.comment, (v) => updateField('comment', v), {
-              multiline: true,
-            })}
-          </ScrollView>
-        </KeyboardAvoidingView>
-
-        <Modal
-          visible={onlineModalVisible}
-          animationType="slide"
-          presentationStyle="pageSheet"
-          onRequestClose={() => !applyingCandidate && setOnlineModalVisible(false)}
-        >
-          <SafeAreaView
-            style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
+          <KeyboardAvoidingView
+            style={{ flex: 1 }}
+            behavior={Platform.OS === 'ios' ? 'padding' : undefined}
           >
-            <View
-              style={[
-                styles.header,
-                { borderBottomColor: theme.colors.border },
-              ]}
-            >
-              <Text
-                style={{
-                  color: theme.colors.text,
-                  fontSize: scaledFont(16),
-                  fontWeight: '700',
+            <ScrollView contentContainerStyle={styles.scrollContent}>
+              <CoverArtPicker
+                kind={metadataTargetItem.kind}
+                currentCoverUri={previewCoverUri}
+                onChangeCover={(payload, nextUri) => {
+                  setCoverPayload(payload);
+                  setPreviewCoverUri(nextUri);
                 }}
-              >
-                {t('metadata.onlineSearch.title')}
-              </Text>
-              <TouchableOpacity
-                disabled={applyingCandidate}
-                onPress={() => setOnlineModalVisible(false)}
-              >
-                <Ionicons name="close" size={24} color={theme.colors.text} />
-              </TouchableOpacity>
-            </View>
+              />
 
-            {applyingCandidate ? (
-              <View style={styles.centeredLoader}>
-                <ActivityIndicator size="large" color={theme.colors.primary} />
-                <Text
-                  style={{
-                    color: theme.colors.textMuted,
-                    fontSize: scaledFont(13),
-                    marginTop: 10,
-                  }}
+              {metadataTargetItem.kind === 'audio' && (
+                <TouchableOpacity
+                  onPress={handleOnlineSearch}
+                  disabled={searchingOnline}
+                  style={[
+                    styles.onlineSearchBtn,
+                    {
+                      backgroundColor: theme.colors.surfaceElevated,
+                      borderColor: theme.colors.primary,
+                      borderRadius: theme.borderRadius,
+                    },
+                  ]}
                 >
-                  {t('metadata.onlineSearch.downloadingCover')}
-                </Text>
-              </View>
-            ) : (
-              <ScrollView contentContainerStyle={styles.scrollContent}>
-                <Text
-                  style={{
-                    color: theme.colors.textMuted,
-                    fontSize: scaledFont(12),
-                    marginBottom: 12,
-                  }}
-                >
-                  {t('metadata.onlineSearch.attribution')}
-                </Text>
-
-                {onlineResults.map((cand) => (
-                  <TouchableOpacity
-                    key={cand.id}
-                    onPress={() => handleApplyCandidate(cand)}
-                    style={[
-                      styles.candidateCard,
-                      {
-                        backgroundColor: theme.colors.surface,
-                        borderColor: theme.colors.border,
-                        borderRadius: theme.borderRadius,
-                      },
-                    ]}
-                  >
-                    {cand.coverPreviewUrl ? (
-                      <Image
-                        source={{ uri: cand.coverPreviewUrl }}
-                        style={styles.candidateCover}
-                        resizeMode="cover"
-                      />
-                    ) : (
-                      <View
-                        style={[
-                          styles.candidateCover,
-                          styles.candidateFallback,
-                          { backgroundColor: theme.colors.surfaceElevated },
-                        ]}
-                      >
-                        <Ionicons
-                          name="disc-outline"
-                          size={26}
-                          color={theme.colors.textMuted}
-                        />
-                      </View>
-                    )}
-
-                    <View style={{ flex: 1 }}>
-                      <Text
-                        numberOfLines={1}
-                        style={{
-                          color: theme.colors.text,
-                          fontSize: scaledFont(14),
-                          fontWeight: '700',
-                        }}
-                      >
-                        {cand.tags.title}
-                      </Text>
-                      <Text
-                        numberOfLines={1}
-                        style={{
-                          color: theme.colors.textMuted,
-                          fontSize: scaledFont(12),
-                          marginTop: 2,
-                        }}
-                      >
-                        {[cand.tags.artist, cand.tags.album]
-                          .filter(Boolean)
-                          .join(' · ')}
-                      </Text>
-                      <Text
-                        numberOfLines={1}
-                        style={{
-                          color: theme.colors.primary,
-                          fontSize: scaledFont(11),
-                          marginTop: 3,
-                        }}
-                      >
-                        {[
-                          cand.tags.year,
-                          cand.tags.trackNumber ? `#${cand.tags.trackNumber}` : '',
-                          cand.tags.genre,
-                          cand.source === 'musicbrainz' ? 'MusicBrainz' : 'Cover Fallback',
-                        ]
-                          .filter(Boolean)
-                          .join(' · ')}
-                      </Text>
-                    </View>
-
+                  {searchingOnline ? (
+                    <ActivityIndicator size="small" color={theme.colors.primary} />
+                  ) : (
                     <Ionicons
-                      name="checkmark-circle-outline"
-                      size={22}
+                      name="cloud-download-outline"
+                      size={19}
                       color={theme.colors.primary}
                     />
+                  )}
+                  <Text
+                    style={{
+                      color: theme.colors.primary,
+                      fontSize: scaledFont(14),
+                      fontWeight: '700',
+                    }}
+                  >
+                    {searchingOnline
+                      ? t('metadata.onlineSearch.searching')
+                      : t('metadata.onlineSearch.button')}
+                  </Text>
+                </TouchableOpacity>
+              )}
+
+              {renderInput('metadata.fileName', fileNameBase, setFileNameBase)}
+              {renderInput('metadata.mediaTitle', tags.title, (v) => updateField('title', v))}
+              {renderInput('metadata.artist', tags.artist, (v) => updateField('artist', v))}
+              {renderInput('metadata.album', tags.album, (v) => updateField('album', v))}
+              {renderInput('metadata.albumArtist', tags.albumArtist, (v) =>
+                updateField('albumArtist', v)
+              )}
+
+              <View style={styles.twoColRow}>
+                <View style={{ flex: 1 }}>
+                  {renderInput('metadata.year', tags.year, (v) => updateField('year', v), {
+                    keyboardType: 'numeric',
+                  })}
+                </View>
+                <View style={{ flex: 1 }}>
+                  {renderInput(
+                    'metadata.trackNumber',
+                    tags.trackNumber,
+                    (v) => updateField('trackNumber', v),
+                    { keyboardType: 'numeric' }
+                  )}
+                </View>
+              </View>
+
+              {renderInput('metadata.genre', tags.genre, (v) => updateField('genre', v))}
+              {renderInput('metadata.comment', tags.comment, (v) => updateField('comment', v), {
+                multiline: true,
+              })}
+            </ScrollView>
+          </KeyboardAvoidingView>
+          <Modal
+            visible={onlineModalVisible}
+            animationType="slide"
+            presentationStyle="pageSheet"
+            onRequestClose={() => !applyingCandidate && setOnlineModalVisible(false)}
+          >
+            <SafeAreaProvider>
+              <SafeAreaView
+                edges={['top', 'bottom']}
+                style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
+              >
+                <View
+                  style={[
+                    styles.header,
+                    { borderBottomColor: theme.colors.border },
+                  ]}
+                >
+                  <Text
+                    style={{
+                      color: theme.colors.text,
+                      fontSize: scaledFont(16),
+                      fontWeight: '700',
+                    }}
+                  >
+                    {t('metadata.onlineSearch.title')}
+                  </Text>
+                  <TouchableOpacity
+                    disabled={applyingCandidate}
+                    onPress={() => setOnlineModalVisible(false)}
+                  >
+                    <Ionicons name="close" size={24} color={theme.colors.text} />
                   </TouchableOpacity>
-                ))}
-              </ScrollView>
-            )}
-          </SafeAreaView>
-        </Modal>
-      </SafeAreaView>
+                </View>
+
+                {applyingCandidate ? (
+                  <View style={styles.centeredLoader}>
+                    <ActivityIndicator size="large" color={theme.colors.primary} />
+                    <Text
+                      style={{
+                        color: theme.colors.textMuted,
+                        fontSize: scaledFont(13),
+                        marginTop: 10,
+                      }}
+                    >
+                      {t('metadata.onlineSearch.downloadingCover')}
+                    </Text>
+                  </View>
+                ) : (
+                  <ScrollView contentContainerStyle={styles.scrollContent}>
+                    <Text
+                      style={{
+                        color: theme.colors.textMuted,
+                        fontSize: scaledFont(12),
+                        marginBottom: 12,
+                      }}
+                    >
+                      {t('metadata.onlineSearch.attribution')}
+                    </Text>
+
+                    {onlineResults.map((cand) => (
+                      <TouchableOpacity
+                        key={cand.id}
+                        onPress={() => handleApplyCandidate(cand)}
+                        style={[
+                          styles.candidateCard,
+                          {
+                            backgroundColor: theme.colors.surface,
+                            borderColor: theme.colors.border,
+                            borderRadius: theme.borderRadius,
+                          },
+                        ]}
+                      >
+                        {cand.coverPreviewUrl ? (
+                          <Image
+                            source={{ uri: cand.coverPreviewUrl }}
+                            style={styles.candidateCover}
+                            resizeMode="cover"
+                          />
+                        ) : (
+                          <View
+                            style={[
+                              styles.candidateCover,
+                              styles.candidateFallback,
+                              { backgroundColor: theme.colors.surfaceElevated },
+                            ]}
+                          >
+                            <Ionicons
+                              name="disc-outline"
+                              size={26}
+                              color={theme.colors.textMuted}
+                            />
+                          </View>
+                        )}
+
+                        <View style={{ flex: 1 }}>
+                          <Text
+                            numberOfLines={1}
+                            style={{
+                              color: theme.colors.text,
+                              fontSize: scaledFont(14),
+                              fontWeight: '700',
+                            }}
+                          >
+                            {cand.tags.title}
+                          </Text>
+                          <Text
+                            numberOfLines={1}
+                            style={{
+                              color: theme.colors.textMuted,
+                              fontSize: scaledFont(12),
+                              marginTop: 2,
+                            }}
+                          >
+                            {[cand.tags.artist, cand.tags.album]
+                              .filter(Boolean)
+                              .join(' · ')}
+                          </Text>
+                          <Text
+                            numberOfLines={1}
+                            style={{
+                              color: theme.colors.primary,
+                              fontSize: scaledFont(11),
+                              marginTop: 3,
+                            }}
+                          >
+                            {[
+                              cand.tags.year,
+                              cand.tags.trackNumber ? `#${cand.tags.trackNumber}` : '',
+                              cand.tags.genre,
+                              cand.source === 'musicbrainz' ? 'MusicBrainz' : 'Cover Fallback',
+                            ]
+                              .filter(Boolean)
+                              .join(' · ')}
+                          </Text>
+                        </View>
+
+                        <Ionicons
+                          name="checkmark-circle-outline"
+                          size={22}
+                          color={theme.colors.primary}
+                        />
+                      </TouchableOpacity>
+                    ))}
+                  </ScrollView>
+                )}
+              </SafeAreaView>
+            </SafeAreaProvider>
+          </Modal>
+        </SafeAreaView>
+      </SafeAreaProvider>
     </Modal>
   );
 };
