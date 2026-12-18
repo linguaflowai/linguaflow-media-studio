@@ -1,8 +1,10 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
+  BackHandler,
   FlatList,
   Image,
   Modal,
+  StatusBar,
   StyleSheet,
   Text,
   TouchableOpacity,
@@ -10,6 +12,7 @@ import {
 } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { useEventListener } from 'expo';
+import * as ScreenOrientation from 'expo-screen-orientation';
 import { useVideoPlayer, VideoView } from 'expo-video';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
@@ -62,6 +65,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   const [isSeeking, setIsSeeking] = useState(false);
   const [scrubPositionMs, setScrubPositionMs] = useState(0);
   const [showQueueDrawer, setShowQueueDrawer] = useState(false);
+  const [isLandscape, setIsLandscape] = useState(false);
   const [isPipActive, setIsPipActive] = useState(false);
   const videoViewRef = useRef<VideoView | null>(null);
 
@@ -70,6 +74,8 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
 
   const videoPlayer = useVideoPlayer(videoSource, (player) => {
     player.timeUpdateEventInterval = 0.25;
+    player.staysActiveInBackground = true;
+    player.showNowPlayingNotification = true;
     if (isPlaying) {
       player.play();
     }
@@ -131,6 +137,19 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
     setPlaybackProgress,
     clearSeekRequest,
   ]);
+
+  useEffect(() => {
+    if (!isLandscape) return;
+    ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.LANDSCAPE).catch(() => {});
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => {
+      setIsLandscape(false);
+      return true;
+    });
+    return () => {
+      sub.remove();
+      ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.PORTRAIT_UP).catch(() => {});
+    };
+  }, [isLandscape]);
   if (!currentItem) {
     return null;
   }
@@ -147,6 +166,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   };
 
   const handleCloseTopLeft = () => {
+    setIsLandscape(false);
     if (isVideoTrack) {
       try {
         videoPlayer.pause();
@@ -159,15 +179,8 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
     }
   };
 
-  const handleEnterFullscreen = async () => {
-    try {
-      await videoViewRef.current?.enterFullscreen();
-    } catch {
-      // Fullscreen not supported
-    }
-  };
-
   const handleEnterPip = async () => {
+    setIsLandscape(false);
     try {
       if (videoViewRef.current?.startPictureInPicture) {
         await videoViewRef.current.startPictureInPicture();
@@ -182,22 +195,33 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   const repeatIconName =
     repeatMode === 'one' ? 'repeat' : repeatMode === 'all' ? 'repeat' : 'repeat-outline';
 
+  const isImmersive = isLandscape || isPipActive;
+
   return (
     <Modal
       visible={isPlayerModalVisible}
       animationType="slide"
       presentationStyle="fullScreen"
-      onRequestClose={handleCloseTopLeft}
+      supportedOrientations={['portrait', 'landscape']}
+      onRequestClose={() => {
+        if (isLandscape) {
+          setIsLandscape(false);
+        } else {
+          handleCloseTopLeft();
+        }
+      }}
     >
       <SafeAreaProvider>
         <SafeAreaView
-          edges={isPipActive ? [] : ['top', 'bottom']}
+          edges={isImmersive ? [] : ['top', 'bottom']}
           style={[
             styles.safeArea,
-            { backgroundColor: isPipActive ? '#000000' : theme.colors.background },
+            { backgroundColor: isImmersive ? '#000000' : theme.colors.background },
           ]}
         >
-          {!isPipActive && (
+          {isLandscape ? <StatusBar hidden /> : null}
+
+          {!isImmersive && (
             <View style={styles.topHeader}>
               <TouchableOpacity onPress={handleCloseTopLeft} style={styles.headerBtn}>
                 <Ionicons
@@ -230,7 +254,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
             </View>
           )}
 
-          {showQueueDrawer && !isPipActive ? (
+          {showQueueDrawer && !isImmersive ? (
             <View style={styles.queueContainer}>
               <View style={styles.queueHeader}>
                 <Text
@@ -309,12 +333,12 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
           ) : (
             <View
               style={
-                isPipActive ? styles.pipFullContainer : styles.stageContainer
+                isImmersive ? styles.pipFullContainer : styles.stageContainer
               }
             >
               <View
                 style={
-                  isPipActive
+                  isImmersive
                     ? styles.pipMediaStage
                     : [
                         styles.mediaStage,
@@ -326,14 +350,13 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                       ]
                 }
               >
-                 {currentItem.kind === 'video' ? (
+                {currentItem.kind === 'video' ? (
                   <VideoView
                     ref={videoViewRef}
                     player={videoPlayer}
                     style={styles.videoSurface}
                     contentFit="contain"
-                    nativeControls={false}
-                    fullscreenOptions={{ enable: true }}
+                    nativeControls={isLandscape}
                     allowsPictureInPicture
                     onPictureInPictureStart={() => setIsPipActive(true)}
                     onPictureInPictureStop={() => setIsPipActive(false)}
@@ -351,8 +374,18 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                     color={theme.colors.primary}
                   />
                 )}
+
+                {isLandscape && !isPipActive ? (
+                  <TouchableOpacity
+                    onPress={() => setIsLandscape(false)}
+                    style={styles.exitLandscapeBtn}
+                    hitSlop={8}
+                  >
+                    <Text style={styles.exitLandscapeText}>×</Text>
+                  </TouchableOpacity>
+                ) : null}
               </View>
-              {!isPipActive && (
+              {!isImmersive && (
                 <>
                   <View style={styles.metaBlock}>
                     <Text
@@ -491,7 +524,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
 
                     {currentItem.kind === 'video' && (
                       <TouchableOpacity
-                        onPress={handleEnterFullscreen}
+                        onPress={() => setIsLandscape(true)}
                         style={[
                           styles.actionChip,
                           {
@@ -656,6 +689,23 @@ const styles = StyleSheet.create({
   videoSurface: {
     width: '100%',
     height: '100%',
+  },
+  exitLandscapeBtn: {
+    position: 'absolute',
+    top: 12,
+    left: 12,
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    backgroundColor: 'rgba(0, 0, 0, 0.6)',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  exitLandscapeText: {
+    color: '#FFFFFF',
+    fontSize: 22,
+    fontWeight: '800',
+    lineHeight: 24,
   },
   coverImage: {
     width: '100%',
