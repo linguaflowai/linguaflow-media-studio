@@ -1,10 +1,9 @@
-import React, { useMemo, useRef, useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import {
   Alert,
   FlatList,
   Linking,
   Modal,
-  SafeAreaView,
   ScrollView,
   StyleSheet,
   Text,
@@ -12,25 +11,19 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import Constants from 'expo-constants';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
-import { LicensesModal } from '@/components/settings/LicensesModal';
 import { ThemeEditorModal } from '@/components/settings/ThemeEditorModal';
 import { usePurchase } from '@/context/PurchaseContext';
 import { useTheme } from '@/context/ThemeContext';
-import {
-  LanguagePreference,
-  loadSavedLanguagePreference,
-  setLanguagePreference,
-} from '@/i18n';
 import { getLanguageMeta, SUPPORTED_LANGUAGES } from '@/i18n/languages';
+import { LicenseEntry } from '@/types/media';
 
-interface SettingsScreenProps {
-  paywallTriggerSignal?: number;
-}
+import generatedLicenses from '../../assets/licenses.json';
 
-export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
+export const SettingsScreen: React.FC = () => {
   const { t, i18n } = useTranslation();
   const { theme, scaledFont } = useTheme();
   const {
@@ -43,83 +36,48 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
     toggleDeveloperBypass,
   } = usePurchase();
 
-  const [themeEditorVisible, setThemeEditorVisible] = useState(false);
-  const [licensesVisible, setLicensesVisible] = useState(false);
-  const [languageModalVisible, setLanguageModalVisible] = useState(false);
-  const [languagePref, setLanguagePref] = useState<LanguagePreference>('system');
+  const [themeModalVisible, setThemeModalVisible] = useState(false);
+  const [langModalVisible, setLangModalVisible] = useState(false);
   const [langSearch, setLangSearch] = useState('');
-
-  const versionTapCountRef = useRef(0);
-  const versionTapTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  React.useEffect(() => {
-    loadSavedLanguagePreference().then(setLanguagePref);
-  }, []);
+  const [licensesModalVisible, setLicensesModalVisible] = useState(false);
+  const [devTapCount, setDevTapCount] = useState(0);
 
   const appVersion = Constants.expoConfig?.version || '1.0.0';
+  const isGerman = i18n.language.startsWith('de');
 
-  const currentLanguageLabel = useMemo(() => {
-    if (languagePref === 'system') {
-      const activeMeta = getLanguageMeta(i18n.language);
-      return `${t('settings.language.system')} (${activeMeta?.native ?? i18n.language})`;
-    }
-    const meta = getLanguageMeta(languagePref);
-    return meta ? `${meta.native} (${meta.name})` : languagePref;
-  }, [languagePref, i18n.language, t]);
+  const privacyUrl = isGerman
+    ? (Constants.expoConfig?.extra?.privacyUrlDe as string | undefined) ||
+      ['https://', 'linguaflow.app', '/datenschutz'].join('')
+    : (Constants.expoConfig?.extra?.privacyUrlEn as string | undefined) ||
+      ['https://', 'linguaflow.app', '/privacy'].join('');
+
+  const imprintUrl = isGerman
+    ? (Constants.expoConfig?.extra?.imprintUrlDe as string | undefined) ||
+      ['https://', 'linguaflow.app', '/impressum'].join('')
+    : (Constants.expoConfig?.extra?.imprintUrlEn as string | undefined) ||
+      ['https://', 'linguaflow.app', '/imprint'].join('');
+
+  const currentLangMeta = getLanguageMeta(i18n.language);
 
   const filteredLanguages = useMemo(() => {
     const q = langSearch.trim().toLowerCase();
     if (!q) return SUPPORTED_LANGUAGES;
     return SUPPORTED_LANGUAGES.filter(
-      (item) =>
-        item.native.toLowerCase().includes(q) ||
-        item.name.toLowerCase().includes(q) ||
-        item.code.toLowerCase().includes(q)
+      (lang) =>
+        lang.nativeName.toLowerCase().includes(q) ||
+        lang.englishName.toLowerCase().includes(q) ||
+        lang.code.toLowerCase().includes(q)
     );
   }, [langSearch]);
 
-  const handleSelectLanguage = async (pref: LanguagePreference) => {
-    setLanguagePref(pref);
-    await setLanguagePreference(pref);
-    setLanguageModalVisible(false);
-  };
+  const licensesList = useMemo(
+    () => (Array.isArray(generatedLicenses) ? (generatedLicenses as LicenseEntry[]) : []),
+    []
+  );
 
-  const openLegalUrl = (type: 'privacy' | 'imprint') => {
-    const isGerman = i18n.language.toLowerCase().startsWith('de');
-    const extra = Constants.expoConfig?.extra ?? {};
-    const url =
-      type === 'privacy'
-        ? isGerman
-          ? (extra.privacyUrlDe as string)
-          : (extra.privacyUrlEn as string)
-        : isGerman
-          ? (extra.imprintUrlDe as string)
-          : (extra.imprintUrlEn as string);
-
-    if (url) {
-      Linking.openURL(url).catch(() => {});
-    }
-  };
-
-  const handleVersionTap = async () => {
-    versionTapCountRef.current += 1;
-    if (versionTapTimerRef.current) {
-      clearTimeout(versionTapTimerRef.current);
-    }
-    versionTapTimerRef.current = setTimeout(() => {
-      versionTapCountRef.current = 0;
-    }, 2500);
-
-    if (versionTapCountRef.current >= 7) {
-      versionTapCountRef.current = 0;
-      const nextState = await toggleDeveloperBypass();
-      Alert.alert(
-        t('app.name'),
-        nextState
-          ? t('settings.pro.devBypassEnabled')
-          : t('settings.pro.devBypassDisabled')
-      );
-    }
+  const handleSelectLanguage = async (code: string) => {
+    await i18n.changeLanguage(code);
+    setLangModalVisible(false);
   };
 
   const handlePurchase = async () => {
@@ -131,14 +89,46 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
 
   const handleRestore = async () => {
     const res = await restorePurchases();
-    if (!res.ok && res.error) {
-      Alert.alert(t('common.error'), res.error);
-    } else if (res.restored) {
+    if (!res.ok) {
+      Alert.alert(t('common.error'), res.error || t('common.error'));
+      return;
+    }
+    if (res.restored) {
       Alert.alert(t('common.success'), t('settings.pro.unlockedTitle'));
+    } else {
+      Alert.alert(t('common.ok'), t('settings.pro.trialTitle'));
+    }
+  };
+
+  const handleVersionTap = async () => {
+    const next = devTapCount + 1;
+    if (next >= 7) {
+      setDevTapCount(0);
+      const active = await toggleDeveloperBypass();
+      Alert.alert(
+        t('settings.sections.about'),
+        active
+          ? t('settings.pro.devBypassEnabled')
+          : t('settings.pro.devBypassDisabled')
+      );
+    } else {
+      setDevTapCount(next);
+    }
+  };
+
+  const openExternalUrl = async (url: string) => {
+    try {
+      const supported = await Linking.canOpenURL(url);
+      if (supported) {
+        await Linking.openURL(url);
+      }
+    } catch {
+      // Ignore invalid external URL
     }
   };
   return (
     <SafeAreaView
+      edges={['top']}
       style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
     >
       <View style={styles.header}>
@@ -156,7 +146,7 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
       <ScrollView contentContainerStyle={styles.scrollContent}>
         <Text
           style={[
-            styles.groupTitle,
+            styles.sectionHeader,
             { color: theme.colors.textMuted, fontSize: scaledFont(12) },
           ]}
         >
@@ -167,25 +157,25 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
             styles.card,
             {
               backgroundColor: theme.colors.surface,
-              borderColor: hasFullAccess ? theme.colors.border : theme.colors.warning,
+              borderColor: theme.colors.border,
               borderRadius: theme.borderRadius,
             },
           ]}
         >
           <View style={styles.rowBetween}>
-            <View style={{ flex: 1 }}>
+            <View style={{ flex: 1, paddingRight: 10 }}>
               <Text
                 style={{
                   color: theme.colors.text,
                   fontSize: scaledFont(16),
-                  fontWeight: '700',
+                  fontWeight: '800',
                 }}
               >
                 {status.isProUnlocked || status.devBypassActive
                   ? t('settings.pro.unlockedTitle')
                   : status.isTrialExpired
-                    ? t('settings.pro.trialExpired')
-                    : t('settings.pro.trialTitle')}
+                  ? t('settings.pro.trialExpired')
+                  : t('settings.pro.trialTitle')}
               </Text>
               <Text
                 style={{
@@ -196,29 +186,28 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
               >
                 {status.isProUnlocked || status.devBypassActive
                   ? t('settings.pro.unlockedSubtitle')
-                  : `${t('settings.pro.trialDaysLeft', { count: status.daysRemaining })} · ${t(
-                      'settings.pro.trialQuota',
-                      {
-                        editsUsed: status.editsUsed,
-                        editsLimit: status.editsLimit,
-                        exportsUsed: status.exportsUsed,
-                        exportsLimit: status.exportsLimit,
-                      }
-                    )}`}
+                  : `${t('settings.pro.trialDaysLeft', {
+                      count: status.daysRemaining,
+                    })} · ${t('settings.pro.trialQuota', {
+                      editsUsed: status.editsUsed,
+                      editsLimit: status.editsLimit,
+                      exportsUsed: status.exportsUsed,
+                      exportsLimit: status.exportsLimit,
+                    })}`}
               </Text>
             </View>
             <Ionicons
               name={hasFullAccess ? 'shield-checkmark' : 'lock-closed'}
-              size={26}
+              size={28}
               color={hasFullAccess ? theme.colors.success : theme.colors.warning}
             />
           </View>
 
           {!status.isProUnlocked && (
-            <View style={styles.proActionsRow}>
+            <View style={styles.proBtnRow}>
               <TouchableOpacity
-                onPress={handlePurchase}
                 disabled={isBusy}
+                onPress={handlePurchase}
                 style={[
                   styles.primaryBtn,
                   {
@@ -228,10 +217,12 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
                 ]}
               >
                 <Text
+                  numberOfLines={2}
                   style={{
                     color: theme.colors.primaryContrast,
                     fontSize: scaledFont(13),
                     fontWeight: '700',
+                    textAlign: 'center',
                   }}
                 >
                   {productPriceLabel
@@ -241,8 +232,8 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
               </TouchableOpacity>
 
               <TouchableOpacity
-                onPress={handleRestore}
                 disabled={isBusy}
+                onPress={handleRestore}
                 style={[
                   styles.secondaryBtn,
                   {
@@ -253,10 +244,12 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
                 ]}
               >
                 <Text
+                  numberOfLines={2}
                   style={{
                     color: theme.colors.text,
                     fontSize: scaledFont(13),
                     fontWeight: '600',
+                    textAlign: 'center',
                   }}
                 >
                   {t('settings.pro.restoreButton')}
@@ -268,16 +261,17 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
 
         <Text
           style={[
-            styles.groupTitle,
+            styles.sectionHeader,
             { color: theme.colors.textMuted, fontSize: scaledFont(12) },
           ]}
         >
           {t('settings.sections.appearance')}
         </Text>
         <TouchableOpacity
-          onPress={() => setThemeEditorVisible(true)}
+          onPress={() => setThemeModalVisible(true)}
           style={[
-            styles.navCard,
+            styles.card,
+            styles.rowBetween,
             {
               backgroundColor: theme.colors.surface,
               borderColor: theme.colors.border,
@@ -285,30 +279,53 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
             },
           ]}
         >
-          <Ionicons name="color-palette-outline" size={22} color={theme.colors.primary} />
-          <View style={{ flex: 1 }}>
-            <Text style={{ color: theme.colors.text, fontSize: scaledFont(15), fontWeight: '600' }}>
-              {t('settings.theme.openEditor')}
-            </Text>
-            <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(12) }}>
-              {theme.name} · {theme.borderRadius}px · {Math.round(theme.fontScale * 100)}%
-            </Text>
+          <View style={styles.rowLeft}>
+            <Ionicons
+              name="color-palette-outline"
+              size={22}
+              color={theme.colors.primary}
+            />
+            <View>
+              <Text
+                style={{
+                  color: theme.colors.text,
+                  fontSize: scaledFont(15),
+                  fontWeight: '700',
+                }}
+              >
+                {t('settings.theme.openEditor')}
+              </Text>
+              <Text
+                style={{
+                  color: theme.colors.textMuted,
+                  fontSize: scaledFont(12),
+                }}
+              >
+                {theme.name} · {theme.borderRadius}px ·{' '}
+                {Math.round(theme.fontScale * 100)}%
+              </Text>
+            </View>
           </View>
-          <Ionicons name="chevron-forward" size={20} color={theme.colors.textMuted} />
+          <Ionicons
+            name="chevron-forward"
+            size={20}
+            color={theme.colors.textMuted}
+          />
         </TouchableOpacity>
 
         <Text
           style={[
-            styles.groupTitle,
+            styles.sectionHeader,
             { color: theme.colors.textMuted, fontSize: scaledFont(12) },
           ]}
         >
           {t('settings.sections.language')}
         </Text>
         <TouchableOpacity
-          onPress={() => setLanguageModalVisible(true)}
+          onPress={() => setLangModalVisible(true)}
           style={[
-            styles.navCard,
+            styles.card,
+            styles.rowBetween,
             {
               backgroundColor: theme.colors.surface,
               borderColor: theme.colors.border,
@@ -316,21 +333,43 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
             },
           ]}
         >
-          <Ionicons name="language-outline" size={22} color={theme.colors.primary} />
-          <View style={{ flex: 1 }}>
-            <Text style={{ color: theme.colors.text, fontSize: scaledFont(15), fontWeight: '600' }}>
-              {currentLanguageLabel}
-            </Text>
-            <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(12) }}>
-              {SUPPORTED_LANGUAGES.length} Sprachen verfügbar
-            </Text>
+          <View style={styles.rowLeft}>
+            <Ionicons
+              name="language-outline"
+              size={22}
+              color={theme.colors.accent}
+            />
+            <View>
+              <Text
+                style={{
+                  color: theme.colors.text,
+                  fontSize: scaledFont(15),
+                  fontWeight: '700',
+                }}
+              >
+                {currentLangMeta
+                  ? `${currentLangMeta.nativeName} (${currentLangMeta.englishName})`
+                  : i18n.language}
+              </Text>
+              <Text
+                style={{
+                  color: theme.colors.textMuted,
+                  fontSize: scaledFont(12),
+                }}
+              >
+                {SUPPORTED_LANGUAGES.length}
+              </Text>
+            </View>
           </View>
-          <Ionicons name="chevron-forward" size={20} color={theme.colors.textMuted} />
+          <Ionicons
+            name="chevron-forward"
+            size={20}
+            color={theme.colors.textMuted}
+          />
         </TouchableOpacity>
-
         <Text
           style={[
-            styles.groupTitle,
+            styles.sectionHeader,
             { color: theme.colors.textMuted, fontSize: scaledFont(12) },
           ]}
         >
@@ -343,64 +382,144 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
               backgroundColor: theme.colors.surface,
               borderColor: theme.colors.border,
               borderRadius: theme.borderRadius,
-              paddingVertical: 4,
             },
           ]}
         >
-          <TouchableOpacity onPress={() => openLegalUrl('privacy')} style={styles.legalRow}>
-            <Ionicons name="shield-outline" size={20} color={theme.colors.primary} />
-            <Text style={{ color: theme.colors.text, fontSize: scaledFont(14), flex: 1 }}>
+          <TouchableOpacity
+            onPress={() => openExternalUrl(privacyUrl)}
+            style={styles.legalRow}
+          >
+            <Ionicons
+              name="shield-outline"
+              size={20}
+              color={theme.colors.primary}
+            />
+            <Text
+              style={{
+                color: theme.colors.text,
+                fontSize: scaledFont(14),
+                fontWeight: '600',
+                flex: 1,
+              }}
+            >
               {t('settings.legal.privacyPolicy')}
             </Text>
-            <Ionicons name="open-outline" size={18} color={theme.colors.textMuted} />
+            <Ionicons
+              name="open-outline"
+              size={18}
+              color={theme.colors.textMuted}
+            />
           </TouchableOpacity>
 
-          <TouchableOpacity onPress={() => openLegalUrl('imprint')} style={styles.legalRow}>
-            <Ionicons name="document-text-outline" size={20} color={theme.colors.primary} />
-            <Text style={{ color: theme.colors.text, fontSize: scaledFont(14), flex: 1 }}>
+          <View
+            style={[styles.divider, { backgroundColor: theme.colors.border }]}
+          />
+
+          <TouchableOpacity
+            onPress={() => openExternalUrl(imprintUrl)}
+            style={styles.legalRow}
+          >
+            <Ionicons
+              name="document-text-outline"
+              size={20}
+              color={theme.colors.primary}
+            />
+            <Text
+              style={{
+                color: theme.colors.text,
+                fontSize: scaledFont(14),
+                fontWeight: '600',
+                flex: 1,
+              }}
+            >
               {t('settings.legal.imprint')}
             </Text>
-            <Ionicons name="open-outline" size={18} color={theme.colors.textMuted} />
+            <Ionicons
+              name="open-outline"
+              size={18}
+              color={theme.colors.textMuted}
+            />
           </TouchableOpacity>
 
-          <TouchableOpacity onPress={() => setLicensesVisible(true)} style={styles.legalRow}>
-            <Ionicons name="code-slash-outline" size={20} color={theme.colors.primary} />
-            <Text style={{ color: theme.colors.text, fontSize: scaledFont(14), flex: 1 }}>
-              {t('settings.legal.openSourceLicenses')}
-            </Text>
-            <Ionicons name="chevron-forward" size={18} color={theme.colors.textMuted} />
+          <View
+            style={[styles.divider, { backgroundColor: theme.colors.border }]}
+          />
+
+          <TouchableOpacity
+            onPress={() => setLicensesModalVisible(true)}
+            style={styles.legalRow}
+          >
+            <Ionicons
+              name="code-slash-outline"
+              size={20}
+              color={theme.colors.accent}
+            />
+            <View style={{ flex: 1 }}>
+              <Text
+                style={{
+                  color: theme.colors.text,
+                  fontSize: scaledFont(14),
+                  fontWeight: '600',
+                }}
+              >
+                {t('settings.legal.openSourceLicenses')}
+              </Text>
+              <Text
+                style={{
+                  color: theme.colors.textMuted,
+                  fontSize: scaledFont(11),
+                }}
+              >
+                {t('settings.legal.licensesSubtitle')} ({licensesList.length})
+              </Text>
+            </View>
+            <Ionicons
+              name="chevron-forward"
+              size={18}
+              color={theme.colors.textMuted}
+            />
           </TouchableOpacity>
+
+          <Text
+            style={{
+              color: theme.colors.textMuted,
+              fontSize: scaledFont(11),
+              marginTop: 10,
+            }}
+          >
+            {t('settings.legal.localOnlyNote')}
+          </Text>
         </View>
-
-        <Text
-          style={{
-            color: theme.colors.textMuted,
-            fontSize: scaledFont(12),
-            textAlign: 'center',
-            marginTop: 8,
-            paddingHorizontal: 12,
-          }}
-        >
-          {t('settings.legal.localOnlyNote')}
-        </Text>
 
         <TouchableOpacity
           activeOpacity={0.7}
           onPress={handleVersionTap}
           style={styles.versionFooter}
         >
-          <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(12) }}>
+          <Text
+            style={{
+              color: theme.colors.textMuted,
+              fontSize: scaledFont(12),
+            }}
+          >
             {t('app.name')} · {t('settings.versionLabel', { version: appVersion })}
           </Text>
         </TouchableOpacity>
       </ScrollView>
+
+      <ThemeEditorModal
+        visible={themeModalVisible}
+        onClose={() => setThemeModalVisible(false)}
+      />
+
       <Modal
-        visible={languageModalVisible}
+        visible={langModalVisible}
         animationType="slide"
         presentationStyle="pageSheet"
-        onRequestClose={() => setLanguageModalVisible(false)}
+        onRequestClose={() => setLangModalVisible(false)}
       >
         <SafeAreaView
+          edges={['top', 'bottom']}
           style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
         >
           <View
@@ -412,51 +531,43 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
             <Text
               style={{
                 color: theme.colors.text,
-                fontSize: scaledFont(17),
+                fontSize: scaledFont(16),
                 fontWeight: '700',
               }}
             >
               {t('settings.sections.language')}
             </Text>
-            <TouchableOpacity onPress={() => setLanguageModalVisible(false)}>
+            <TouchableOpacity onPress={() => setLangModalVisible(false)}>
               <Ionicons name="close" size={24} color={theme.colors.text} />
             </TouchableOpacity>
           </View>
 
-          <View
+          <TextInput
+            value={langSearch}
+            onChangeText={setLangSearch}
+            placeholder={t('common.search')}
+            placeholderTextColor={theme.colors.textMuted}
             style={[
-              styles.langSearchBox,
+              styles.langSearchInput,
               {
                 backgroundColor: theme.colors.surface,
                 borderColor: theme.colors.border,
                 borderRadius: theme.borderRadius,
-              },
-            ]}
-          >
-            <Ionicons name="search" size={17} color={theme.colors.textMuted} />
-            <TextInput
-              value={langSearch}
-              onChangeText={setLangSearch}
-              placeholder={t('common.search')}
-              placeholderTextColor={theme.colors.textMuted}
-              style={{
-                flex: 1,
                 color: theme.colors.text,
                 fontSize: scaledFont(14),
-                paddingVertical: 7,
-              }}
-            />
-          </View>
+              },
+            ]}
+          />
 
           <FlatList
-            data={[{ code: 'system', name: 'System', native: t('settings.language.system'), rtl: false }, ...filteredLanguages]}
+            data={filteredLanguages}
             keyExtractor={(item) => item.code}
-            contentContainerStyle={{ paddingHorizontal: 14, paddingBottom: 32 }}
+            contentContainerStyle={{ paddingHorizontal: 14, paddingBottom: 24 }}
             renderItem={({ item }) => {
-              const selected = languagePref === item.code;
+              const selected = i18n.language === item.code;
               return (
                 <TouchableOpacity
-                  onPress={() => handleSelectLanguage(item.code as LanguagePreference)}
+                  onPress={() => handleSelectLanguage(item.code)}
                   style={[
                     styles.langRow,
                     {
@@ -466,7 +577,7 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
                       borderColor: selected
                         ? theme.colors.primary
                         : theme.colors.border,
-                      borderRadius: theme.borderRadius,
+                      borderRadius: Math.max(8, theme.borderRadius - 2),
                     },
                   ]}
                 >
@@ -475,21 +586,19 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
                       style={{
                         color: theme.colors.text,
                         fontSize: scaledFont(14),
-                        fontWeight: selected ? '700' : '600',
+                        fontWeight: '700',
                       }}
                     >
-                      {item.native}
+                      {item.nativeName}
                     </Text>
-                    {item.code !== 'system' && (
-                      <Text
-                        style={{
-                          color: theme.colors.textMuted,
-                          fontSize: scaledFont(12),
-                        }}
-                      >
-                        {item.name} ({item.code})
-                      </Text>
-                    )}
+                    <Text
+                      style={{
+                        color: theme.colors.textMuted,
+                        fontSize: scaledFont(12),
+                      }}
+                    >
+                      {item.englishName} ({item.code})
+                    </Text>
                   </View>
                   {selected && (
                     <Ionicons
@@ -505,15 +614,74 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = () => {
         </SafeAreaView>
       </Modal>
 
-      <ThemeEditorModal
-        visible={themeEditorVisible}
-        onClose={() => setThemeEditorVisible(false)}
-      />
+      <Modal
+        visible={licensesModalVisible}
+        animationType="slide"
+        presentationStyle="pageSheet"
+        onRequestClose={() => setLicensesModalVisible(false)}
+      >
+        <SafeAreaView
+          edges={['top', 'bottom']}
+          style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
+        >
+          <View
+            style={[
+              styles.modalHeader,
+              { borderBottomColor: theme.colors.border },
+            ]}
+          >
+            <Text
+              style={{
+                color: theme.colors.text,
+                fontSize: scaledFont(16),
+                fontWeight: '700',
+              }}
+            >
+              {t('settings.legal.openSourceLicenses')}
+            </Text>
+            <TouchableOpacity onPress={() => setLicensesModalVisible(false)}>
+              <Ionicons name="close" size={24} color={theme.colors.text} />
+            </TouchableOpacity>
+          </View>
 
-      <LicensesModal
-        visible={licensesVisible}
-        onClose={() => setLicensesVisible(false)}
-      />
+          <FlatList
+            data={licensesList}
+            keyExtractor={(item, idx) => `${item.name}_${item.version}_${idx}`}
+            contentContainerStyle={{ padding: 14, paddingBottom: 30 }}
+            renderItem={({ item }) => (
+              <View
+                style={[
+                  styles.licenseRow,
+                  {
+                    backgroundColor: theme.colors.surface,
+                    borderColor: theme.colors.border,
+                    borderRadius: Math.max(8, theme.borderRadius - 2),
+                  },
+                ]}
+              >
+                <Text
+                  style={{
+                    color: theme.colors.text,
+                    fontSize: scaledFont(13),
+                    fontWeight: '700',
+                  }}
+                >
+                  {item.name} ({item.version})
+                </Text>
+                <Text
+                  style={{
+                    color: theme.colors.primary,
+                    fontSize: scaledFont(12),
+                    marginTop: 2,
+                  }}
+                >
+                  {item.license} · {item.source.toUpperCase()}
+                </Text>
+              </View>
+            )}
+          />
+        </SafeAreaView>
+      </Modal>
     </SafeAreaView>
   );
 };
@@ -526,59 +694,60 @@ const styles = StyleSheet.create({
     paddingBottom: 8,
   },
   scrollContent: {
-    padding: 16,
-    paddingBottom: 36,
+    paddingHorizontal: 16,
+    paddingBottom: 90,
   },
-  groupTitle: {
+  sectionHeader: {
     fontWeight: '700',
     textTransform: 'uppercase',
     letterSpacing: 0.7,
-    marginBottom: 6,
-    marginTop: 10,
+    marginTop: 14,
+    marginBottom: 8,
   },
   card: {
     borderWidth: 1,
     padding: 14,
-    marginBottom: 8,
   },
   rowBetween: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
+    justifyContent: 'space-between',
   },
-  proActionsRow: {
+  rowLeft: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    flex: 1,
+  },
+  proBtnRow: {
     flexDirection: 'row',
     gap: 8,
     marginTop: 12,
   },
   primaryBtn: {
-    flex: 2,
-    paddingVertical: 11,
-    paddingHorizontal: 12,
+    flex: 1.2,
     alignItems: 'center',
     justifyContent: 'center',
+    paddingVertical: 11,
+    paddingHorizontal: 10,
   },
   secondaryBtn: {
     flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
     borderWidth: 1,
     paddingVertical: 11,
     paddingHorizontal: 10,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  navCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 12,
-    borderWidth: 1,
-    padding: 14,
-    marginBottom: 8,
   },
   legalRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
-    paddingVertical: 12,
+    gap: 10,
+    paddingVertical: 8,
+  },
+  divider: {
+    height: StyleSheet.hairlineWidth,
+    marginVertical: 4,
   },
   versionFooter: {
     alignItems: 'center',
@@ -592,19 +761,22 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     borderBottomWidth: StyleSheet.hairlineWidth,
   },
-  langSearchBox: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
+  langSearchInput: {
     margin: 14,
-    paddingHorizontal: 12,
     borderWidth: 1,
+    paddingHorizontal: 12,
+    paddingVertical: 9,
   },
   langRow: {
     flexDirection: 'row',
     alignItems: 'center',
     borderWidth: 1,
     padding: 12,
+    marginBottom: 8,
+  },
+  licenseRow: {
+    borderWidth: 1,
+    padding: 11,
     marginBottom: 8,
   },
 });
