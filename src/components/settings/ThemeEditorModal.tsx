@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import {
   Alert,
   Modal,
-  SafeAreaView,
   ScrollView,
   Share,
   StyleSheet,
@@ -11,6 +10,7 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { AppSlider } from '@/components/common/AppSlider';
@@ -105,7 +105,6 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
     if (id === 'amoled') return t('settings.theme.presetAmoled');
     return t('settings.theme.presetCustom');
   };
-
   return (
     <Modal
       visible={visible}
@@ -113,308 +112,91 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
       presentationStyle="pageSheet"
       onRequestClose={onClose}
     >
-      <SafeAreaView
-        style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
-      >
-        <View
-          style={[styles.header, { borderBottomColor: theme.colors.border }]}
+      <SafeAreaProvider>
+        <SafeAreaView
+          edges={['top', 'bottom']}
+          style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
         >
-          <TouchableOpacity onPress={resetTheme}>
-            <Text style={{ color: theme.colors.danger, fontSize: scaledFont(14) }}>
-              {t('common.reset')}
-            </Text>
-          </TouchableOpacity>
-
-          <Text
-            style={{
-              color: theme.colors.text,
-              fontSize: scaledFont(16),
-              fontWeight: '700',
-            }}
+          <View
+            style={[styles.header, { borderBottomColor: theme.colors.border }]}
           >
-            {t('settings.theme.openEditor')}
-          </Text>
+            <TouchableOpacity onPress={resetTheme}>
+              <Text style={{ color: theme.colors.danger, fontSize: scaledFont(14) }}>
+                {t('common.reset')}
+              </Text>
+            </TouchableOpacity>
 
-          <TouchableOpacity onPress={onClose}>
             <Text
+              numberOfLines={1}
               style={{
-                color: theme.colors.primary,
-                fontSize: scaledFont(15),
+                color: theme.colors.text,
+                fontSize: scaledFont(16),
                 fontWeight: '700',
+                marginHorizontal: 8,
               }}
             >
-              {t('common.close')}
+              {t('settings.theme.openEditor')}
             </Text>
-          </TouchableOpacity>
-        </View>
 
-        <ScrollView contentContainerStyle={styles.scrollContent}>
-          <Text
-            style={[
-              styles.sectionLabel,
-              { color: theme.colors.text, fontSize: scaledFont(15) },
-            ]}
-          >
-            {t('settings.theme.presets')}
-          </Text>
-
-          <View style={styles.presetRow}>
-            {THEME_PRESET_LIST.map((preset) => {
-              const active = theme.id === preset.id;
-              return (
-                <TouchableOpacity
-                  key={preset.id}
-                  onPress={() => selectPreset(preset.id as 'dark' | 'light' | 'amoled')}
-                  style={[
-                    styles.presetBtn,
-                    {
-                      backgroundColor: active
-                        ? theme.colors.primary
-                        : theme.colors.surface,
-                      borderColor: active
-                        ? theme.colors.primary
-                        : theme.colors.border,
-                      borderRadius: theme.borderRadius,
-                    },
-                  ]}
-                >
-                  <Text
-                    style={{
-                      color: active
-                        ? theme.colors.primaryContrast
-                        : theme.colors.text,
-                      fontSize: scaledFont(13),
-                      fontWeight: '700',
-                    }}
-                  >
-                    {presetLabel(preset.id)}
-                  </Text>
-                </TouchableOpacity>
-              );
-            })}
+            <TouchableOpacity onPress={onClose}>
+              <Text
+                style={{
+                  color: theme.colors.primary,
+                  fontSize: scaledFont(15),
+                  fontWeight: '700',
+                }}
+              >
+                {t('common.close')}
+              </Text>
+            </TouchableOpacity>
           </View>
-          <View
-            style={[
-              styles.card,
-              {
-                backgroundColor: theme.colors.surface,
-                borderColor: theme.colors.border,
-                borderRadius: theme.borderRadius,
-              },
-            ]}
-          >
+
+          <ScrollView contentContainerStyle={styles.scrollContent}>
             <Text
               style={[
                 styles.sectionLabel,
                 { color: theme.colors.text, fontSize: scaledFont(15) },
               ]}
             >
-              {t('settings.theme.colors')}
+              {t('settings.theme.presets')}
             </Text>
 
-            <View style={styles.tokenGrid}>
-              {EDITABLE_TOKENS.map((token) => {
-                const active = selectedToken === token;
+            <View style={styles.presetRow}>
+              {THEME_PRESET_LIST.map((preset) => {
+                const active = theme.id === preset.id;
                 return (
                   <TouchableOpacity
-                    key={token}
-                    onPress={() => setSelectedToken(token)}
+                    key={preset.id}
+                    onPress={() => selectPreset(preset.id as 'dark' | 'light' | 'amoled')}
                     style={[
-                      styles.tokenChip,
+                      styles.presetBtn,
                       {
-                        backgroundColor: theme.colors.surfaceElevated,
+                        backgroundColor: active
+                          ? theme.colors.primary
+                          : theme.colors.surface,
                         borderColor: active
                           ? theme.colors.primary
                           : theme.colors.border,
-                        borderRadius: Math.max(8, theme.borderRadius - 4),
+                        borderRadius: theme.borderRadius,
                       },
                     ]}
                   >
-                    <View
-                      style={[
-                        styles.colorDot,
-                        {
-                          backgroundColor: theme.colors[token],
-                          borderColor: theme.colors.border,
-                        },
-                      ]}
-                    />
                     <Text
-                      numberOfLines={1}
                       style={{
-                        color: theme.colors.text,
-                        fontSize: scaledFont(12),
-                        fontWeight: active ? '700' : '500',
+                        color: active
+                          ? theme.colors.primaryContrast
+                          : theme.colors.text,
+                        fontSize: scaledFont(13),
+                        fontWeight: '700',
                       }}
                     >
-                      {t(`settings.theme.tokens.${token}`)}
+                      {presetLabel(preset.id)}
                     </Text>
                   </TouchableOpacity>
                 );
               })}
             </View>
 
-            <View style={styles.hexRow}>
-              <View
-                style={[
-                  styles.hexPreview,
-                  {
-                    backgroundColor: theme.colors[selectedToken],
-                    borderColor: theme.colors.border,
-                  },
-                ]}
-              />
-              <TextInput
-                value={hexInput}
-                onChangeText={handleHexChange}
-                autoCapitalize="characters"
-                maxLength={7}
-                style={[
-                  styles.hexInput,
-                  {
-                    backgroundColor: theme.colors.background,
-                    borderColor: theme.colors.border,
-                    borderRadius: Math.max(8, theme.borderRadius - 4),
-                    color: theme.colors.text,
-                    fontSize: scaledFont(14),
-                  },
-                ]}
-              />
-            </View>
-
-            {(
-              [
-                { key: 'h', label: t('settings.theme.hue'), max: 360, val: hsl.h },
-                { key: 's', label: t('settings.theme.saturation'), max: 100, val: hsl.s },
-                { key: 'l', label: t('settings.theme.lightness'), max: 100, val: hsl.l },
-              ] as const
-            ).map((ch) => (
-              <View key={ch.key} style={{ marginTop: 8 }}>
-                <Text
-                  style={{
-                    color: theme.colors.textMuted,
-                    fontSize: scaledFont(12),
-                  }}
-                >
-                  {ch.label}: {ch.val}
-                </Text>
-                <AppSlider
-                  style={{ width: '100%', height: 32 }}
-                  minimumValue={0}
-                  maximumValue={ch.max}
-                  value={ch.val}
-                  minimumTrackTintColor={theme.colors.primary}
-                  maximumTrackTintColor={theme.colors.border}
-                  thumbTintColor={theme.colors.primary}
-                  onValueChange={(v) => handleHslSlide(ch.key, v)}
-                />
-              </View>
-            ))}
-          </View>
-
-          <View
-            style={[
-              styles.card,
-              {
-                backgroundColor: theme.colors.surface,
-                borderColor: theme.colors.border,
-                borderRadius: theme.borderRadius,
-              },
-            ]}
-          >
-            <Text
-              style={{
-                color: theme.colors.text,
-                fontSize: scaledFont(13),
-                fontWeight: '600',
-              }}
-            >
-              {t('settings.theme.borderRadius')}: {theme.borderRadius} px
-            </Text>
-            <AppSlider
-              style={{ width: '100%', height: 34 }}
-              minimumValue={THEME_LIMITS.borderRadius.min}
-              maximumValue={THEME_LIMITS.borderRadius.max}
-              step={THEME_LIMITS.borderRadius.step}
-              value={theme.borderRadius}
-              minimumTrackTintColor={theme.colors.primary}
-              maximumTrackTintColor={theme.colors.border}
-              thumbTintColor={theme.colors.primary}
-              onValueChange={updateBorderRadius}
-            />
-
-            <Text
-              style={{
-                color: theme.colors.text,
-                fontSize: scaledFont(13),
-                fontWeight: '600',
-                marginTop: 8,
-              }}
-            >
-              {t('settings.theme.fontScale')}: {Math.round(theme.fontScale * 100)}%
-            </Text>
-            <AppSlider
-              style={{ width: '100%', height: 34 }}
-              minimumValue={THEME_LIMITS.fontScale.min}
-              maximumValue={THEME_LIMITS.fontScale.max}
-              step={THEME_LIMITS.fontScale.step}
-              value={theme.fontScale}
-              minimumTrackTintColor={theme.colors.primary}
-              maximumTrackTintColor={theme.colors.border}
-              thumbTintColor={theme.colors.primary}
-              onValueChange={updateFontScale}
-            />
-          </View>
-
-          <View style={styles.jsonBtnRow}>
-            <TouchableOpacity
-              onPress={handleExportJson}
-              style={[
-                styles.jsonBtn,
-                {
-                  backgroundColor: theme.colors.surface,
-                  borderColor: theme.colors.border,
-                  borderRadius: theme.borderRadius,
-                },
-              ]}
-            >
-              <Ionicons name="share-outline" size={17} color={theme.colors.primary} />
-              <Text
-                style={{
-                  color: theme.colors.text,
-                  fontSize: scaledFont(13),
-                  fontWeight: '600',
-                }}
-              >
-                {t('settings.theme.exportJson')}
-              </Text>
-            </TouchableOpacity>
-
-            <TouchableOpacity
-              onPress={() => setShowImportBox((prev) => !prev)}
-              style={[
-                styles.jsonBtn,
-                {
-                  backgroundColor: theme.colors.surface,
-                  borderColor: theme.colors.border,
-                  borderRadius: theme.borderRadius,
-                },
-              ]}
-            >
-              <Ionicons name="code-download-outline" size={17} color={theme.colors.accent} />
-              <Text
-                style={{
-                  color: theme.colors.text,
-                  fontSize: scaledFont(13),
-                  fontWeight: '600',
-                }}
-              >
-                {t('settings.theme.importJson')}
-              </Text>
-            </TouchableOpacity>
-          </View>
-
-          {showImportBox && (
             <View
               style={[
                 styles.card,
@@ -425,50 +207,271 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
                 },
               ]}
             >
-              <TextInput
-                value={jsonBuffer}
-                onChangeText={setJsonBuffer}
-                multiline
-                placeholder={t('settings.theme.importPlaceholder')}
-                placeholderTextColor={theme.colors.textMuted}
+              <Text
                 style={[
-                  styles.jsonTextArea,
-                  {
-                    backgroundColor: theme.colors.background,
-                    borderColor: theme.colors.border,
-                    color: theme.colors.text,
-                    fontSize: scaledFont(12),
-                  },
+                  styles.sectionLabel,
+                  { color: theme.colors.text, fontSize: scaledFont(15) },
                 ]}
+              >
+                {t('settings.theme.colors')}
+              </Text>
+
+              <View style={styles.tokenGrid}>
+                {EDITABLE_TOKENS.map((token) => {
+                  const active = selectedToken === token;
+                  return (
+                    <TouchableOpacity
+                      key={token}
+                      onPress={() => setSelectedToken(token)}
+                      style={[
+                        styles.tokenChip,
+                        {
+                          backgroundColor: theme.colors.surfaceElevated,
+                          borderColor: active
+                            ? theme.colors.primary
+                            : theme.colors.border,
+                          borderRadius: Math.max(8, theme.borderRadius - 4),
+                        },
+                      ]}
+                    >
+                      <View
+                        style={[
+                          styles.colorDot,
+                          {
+                            backgroundColor: theme.colors[token],
+                            borderColor: theme.colors.border,
+                          },
+                        ]}
+                      />
+                      <Text
+                        numberOfLines={1}
+                        style={{
+                          color: theme.colors.text,
+                          fontSize: scaledFont(12),
+                          fontWeight: active ? '700' : '500',
+                        }}
+                      >
+                        {t(`settings.theme.tokens.${token}`)}
+                      </Text>
+                    </TouchableOpacity>
+                  );
+                })}
+              </View>
+
+              <View style={styles.hexRow}>
+                <View
+                  style={[
+                    styles.hexPreview,
+                    {
+                      backgroundColor: theme.colors[selectedToken],
+                      borderColor: theme.colors.border,
+                    },
+                  ]}
+                />
+                <TextInput
+                  value={hexInput}
+                  onChangeText={handleHexChange}
+                  autoCapitalize="characters"
+                  maxLength={7}
+                  style={[
+                    styles.hexInput,
+                    {
+                      backgroundColor: theme.colors.background,
+                      borderColor: theme.colors.border,
+                      borderRadius: Math.max(8, theme.borderRadius - 4),
+                      color: theme.colors.text,
+                      fontSize: scaledFont(14),
+                    },
+                  ]}
+                />
+              </View>
+
+              {(
+                [
+                  { key: 'h', label: t('settings.theme.hue'), max: 360, val: hsl.h },
+                  { key: 's', label: t('settings.theme.saturation'), max: 100, val: hsl.s },
+                  { key: 'l', label: t('settings.theme.lightness'), max: 100, val: hsl.l },
+                ] as const
+              ).map((ch) => (
+                <View key={ch.key} style={{ marginTop: 8 }}>
+                  <Text
+                    style={{
+                      color: theme.colors.textMuted,
+                      fontSize: scaledFont(12),
+                    }}
+                  >
+                    {ch.label}: {ch.val}
+                  </Text>
+                  <AppSlider
+                    style={{ width: '100%', height: 32 }}
+                    minimumValue={0}
+                    maximumValue={ch.max}
+                    value={ch.val}
+                    minimumTrackTintColor={theme.colors.primary}
+                    maximumTrackTintColor={theme.colors.border}
+                    thumbTintColor={theme.colors.primary}
+                    onValueChange={(v) => handleHslSlide(ch.key, v)}
+                  />
+                </View>
+              ))}
+            </View>
+            <View
+              style={[
+                styles.card,
+                {
+                  backgroundColor: theme.colors.surface,
+                  borderColor: theme.colors.border,
+                  borderRadius: theme.borderRadius,
+                },
+              ]}
+            >
+              <Text
+                style={{
+                  color: theme.colors.text,
+                  fontSize: scaledFont(13),
+                  fontWeight: '600',
+                }}
+              >
+                {t('settings.theme.borderRadius')}: {theme.borderRadius} px
+              </Text>
+              <AppSlider
+                style={{ width: '100%', height: 34 }}
+                minimumValue={THEME_LIMITS.borderRadius.min}
+                maximumValue={THEME_LIMITS.borderRadius.max}
+                step={THEME_LIMITS.borderRadius.step}
+                value={theme.borderRadius}
+                minimumTrackTintColor={theme.colors.primary}
+                maximumTrackTintColor={theme.colors.border}
+                thumbTintColor={theme.colors.primary}
+                onValueChange={updateBorderRadius}
               />
+
+              <Text
+                style={{
+                  color: theme.colors.text,
+                  fontSize: scaledFont(13),
+                  fontWeight: '600',
+                  marginTop: 8,
+                }}
+              >
+                {t('settings.theme.fontScale')}: {Math.round(theme.fontScale * 100)}%
+              </Text>
+              <AppSlider
+                style={{ width: '100%', height: 34 }}
+                minimumValue={THEME_LIMITS.fontScale.min}
+                maximumValue={THEME_LIMITS.fontScale.max}
+                step={THEME_LIMITS.fontScale.step}
+                value={theme.fontScale}
+                minimumTrackTintColor={theme.colors.primary}
+                maximumTrackTintColor={theme.colors.border}
+                thumbTintColor={theme.colors.primary}
+                onValueChange={updateFontScale}
+              />
+            </View>
+
+            <View style={styles.jsonBtnRow}>
               <TouchableOpacity
-                onPress={handleImportJson}
+                onPress={handleExportJson}
                 style={[
-                  styles.applyJsonBtn,
+                  styles.jsonBtn,
                   {
-                    backgroundColor: theme.colors.primary,
-                    borderRadius: Math.max(8, theme.borderRadius - 4),
+                    backgroundColor: theme.colors.surface,
+                    borderColor: theme.colors.border,
+                    borderRadius: theme.borderRadius,
                   },
                 ]}
               >
+                <Ionicons name="share-outline" size={17} color={theme.colors.primary} />
                 <Text
                   style={{
-                    color: theme.colors.primaryContrast,
+                    color: theme.colors.text,
                     fontSize: scaledFont(13),
-                    fontWeight: '700',
+                    fontWeight: '600',
                   }}
                 >
-                  {t('common.apply')}
+                  {t('settings.theme.exportJson')}
+                </Text>
+              </TouchableOpacity>
+
+              <TouchableOpacity
+                onPress={() => setShowImportBox((prev) => !prev)}
+                style={[
+                  styles.jsonBtn,
+                  {
+                    backgroundColor: theme.colors.surface,
+                    borderColor: theme.colors.border,
+                    borderRadius: theme.borderRadius,
+                  },
+                ]}
+              >
+                <Ionicons name="code-download-outline" size={17} color={theme.colors.accent} />
+                <Text
+                  style={{
+                    color: theme.colors.text,
+                    fontSize: scaledFont(13),
+                    fontWeight: '600',
+                  }}
+                >
+                  {t('settings.theme.importJson')}
                 </Text>
               </TouchableOpacity>
             </View>
-          )}
-        </ScrollView>
-      </SafeAreaView>
+
+            {showImportBox && (
+              <View
+                style={[
+                  styles.card,
+                  {
+                    backgroundColor: theme.colors.surface,
+                    borderColor: theme.colors.border,
+                    borderRadius: theme.borderRadius,
+                  },
+                ]}
+              >
+                <TextInput
+                  value={jsonBuffer}
+                  onChangeText={setJsonBuffer}
+                  multiline
+                  placeholder={t('settings.theme.importPlaceholder')}
+                  placeholderTextColor={theme.colors.textMuted}
+                  style={[
+                    styles.jsonTextArea,
+                    {
+                      backgroundColor: theme.colors.background,
+                      borderColor: theme.colors.border,
+                      color: theme.colors.text,
+                      fontSize: scaledFont(12),
+                    },
+                  ]}
+                />
+                <TouchableOpacity
+                  onPress={handleImportJson}
+                  style={[
+                    styles.applyJsonBtn,
+                    {
+                      backgroundColor: theme.colors.primary,
+                      borderRadius: Math.max(8, theme.borderRadius - 4),
+                    },
+                  ]}
+                >
+                  <Text
+                    style={{
+                      color: theme.colors.primaryContrast,
+                      fontSize: scaledFont(13),
+                      fontWeight: '700',
+                    }}
+                  >
+                    {t('common.apply')}
+                  </Text>
+                </TouchableOpacity>
+              </View>
+            )}
+          </ScrollView>
+        </SafeAreaView>
+      </SafeAreaProvider>
     </Modal>
   );
 };
-
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
@@ -494,7 +497,7 @@ const styles = StyleSheet.create({
     gap: 8,
     marginBottom: 14,
   },
-    presetBtn: {
+  presetBtn: {
     flex: 1,
     paddingVertical: 10,
     borderWidth: 1,
@@ -572,4 +575,3 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
   },
 });
-
