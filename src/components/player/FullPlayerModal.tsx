@@ -1,17 +1,19 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import {
   FlatList,
   Image,
   Modal,
-  SafeAreaView,
   StyleSheet,
   Text,
   TouchableOpacity,
   View,
 } from 'react-native';
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import { useEventListener } from 'expo';
+import { useVideoPlayer, VideoView } from 'expo-video';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
-import { enterPictureInPicture, NativeVideoView } from 'native-media-engine';
+import { enterPictureInPicture } from 'native-media-engine';
 import { AppSlider } from '@/components/common/AppSlider';
 import { PLAYBACK_SPEEDS, usePlayer } from '@/context/PlayerContext';
 import { useTheme } from '@/context/ThemeContext';
@@ -38,6 +40,10 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
     repeatMode,
     shuffleEnabled,
     isPlayerModalVisible,
+    seekRequestMs,
+    clearSeekRequest,
+    setPlaybackProgress,
+    handleTrackEnded,
     closePlayerModal,
     togglePlayPause,
     requestSeek,
@@ -56,7 +62,74 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   const [isSeeking, setIsSeeking] = useState(false);
   const [scrubPositionMs, setScrubPositionMs] = useState(0);
   const [showQueueDrawer, setShowQueueDrawer] = useState(false);
+  const videoViewRef = useRef<VideoView | null>(null);
 
+  const isVideoTrack = currentItem?.kind === 'video';
+  const videoSource = isVideoTrack && currentItem?.uri ? currentItem.uri : null;
+
+  const videoPlayer = useVideoPlayer(videoSource, (player) => {
+    player.timeUpdateEventInterval = 0.25;
+    if (isPlaying) {
+      player.play();
+    }
+  });
+
+  useEventListener(videoPlayer, 'timeUpdate', (payload) => {
+    if (!isVideoTrack || !videoSource) return;
+    const currentMs = Math.round((payload.currentTime || 0) * 1000);
+    const totalMs =
+      videoPlayer.duration && videoPlayer.duration > 0
+        ? Math.round(videoPlayer.duration * 1000)
+        : currentItem?.durationMs || 0;
+    setPlaybackProgress(currentMs, totalMs);
+  });
+
+  useEventListener(videoPlayer, 'playToEnd', () => {
+    if (!isVideoTrack || !videoSource) return;
+    handleTrackEnded();
+  });
+
+  useEffect(() => {
+    if (!isVideoTrack || !videoSource) return;
+    try {
+      videoPlayer.playbackRate = playbackSpeed;
+    } catch {
+      // Ignore before video is ready
+    }
+  }, [isVideoTrack, videoSource, playbackSpeed, videoPlayer]);
+
+  useEffect(() => {
+    if (!isVideoTrack || !videoSource) return;
+    try {
+      if (isPlaying) {
+        videoPlayer.play();
+      } else {
+        videoPlayer.pause();
+      }
+    } catch {
+      // Ignore before video is ready
+    }
+  }, [isVideoTrack, videoSource, isPlaying, videoPlayer]);
+
+  useEffect(() => {
+    if (seekRequestMs === null) return;
+    if (isVideoTrack && videoSource) {
+      try {
+        videoPlayer.currentTime = seekRequestMs / 1000;
+      } catch {
+        // Ignore seek error
+      }
+      setPlaybackProgress(seekRequestMs);
+      clearSeekRequest();
+    }
+  }, [
+    seekRequestMs,
+    isVideoTrack,
+    videoSource,
+    videoPlayer,
+    setPlaybackProgress,
+    clearSeekRequest,
+  ]);
   if (!currentItem) {
     return null;
   }
@@ -74,6 +147,10 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
 
   const handleEnterPip = async () => {
     try {
+      if (videoViewRef.current?.startPictureInPicture) {
+        await videoViewRef.current.startPictureInPicture();
+        return;
+      }
       await enterPictureInPicture();
     } catch {
       // PiP not supported on current device/window state
@@ -90,260 +167,119 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
       presentationStyle="fullScreen"
       onRequestClose={closePlayerModal}
     >
-      <SafeAreaView
-        style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
-      >
-        <View style={styles.topHeader}>
-          <TouchableOpacity onPress={closePlayerModal} style={styles.headerBtn}>
-            <Ionicons name="chevron-down" size={26} color={theme.colors.text} />
-          </TouchableOpacity>
+      <SafeAreaProvider>
+        <SafeAreaView
+          edges={['top', 'bottom']}
+          style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
+        >
+          <View style={styles.topHeader}>
+            <TouchableOpacity onPress={closePlayerModal} style={styles.headerBtn}>
+              <Ionicons name="chevron-down" size={26} color={theme.colors.text} />
+            </TouchableOpacity>
 
-          <Text
-            numberOfLines={1}
-            style={[
-              styles.headerTitle,
-              { color: theme.colors.textMuted, fontSize: scaledFont(13) },
-            ]}
-          >
-            {t('player.nowPlaying')}
-          </Text>
-
-          <TouchableOpacity
-            onPress={() => setShowQueueDrawer((prev) => !prev)}
-            style={styles.headerBtn}
-          >
-            <Ionicons
-              name="list"
-              size={24}
-              color={showQueueDrawer ? theme.colors.primary : theme.colors.text}
-            />
-          </TouchableOpacity>
-        </View>
-
-        {showQueueDrawer ? (
-          <View style={styles.queueContainer}>
-            <View style={styles.queueHeader}>
-              <Text
-                style={{
-                  color: theme.colors.text,
-                  fontSize: scaledFont(17),
-                  fontWeight: '700',
-                }}
-              >
-                {t('player.queue')} ({queue.length})
-              </Text>
-              <TouchableOpacity onPress={clearQueue}>
-                <Text style={{ color: theme.colors.danger, fontSize: scaledFont(13) }}>
-                  {t('player.clearQueue')}
-                </Text>
-              </TouchableOpacity>
-            </View>
-
-            <FlatList
-              data={queue}
-              keyExtractor={(item, idx) => `${item.id}_${idx}`}
-              renderItem={({ item }) => {
-                const active = item.id === currentItem.id;
-                const rowTitle =
-                  item.tags.title?.trim() || stripExtension(item.fileName);
-                return (
-                  <TouchableOpacity
-                    onPress={() => playItem(item)}
-                    style={[
-                      styles.queueRow,
-                      {
-                        backgroundColor: active
-                          ? theme.colors.surfaceElevated
-                          : theme.colors.surface,
-                        borderColor: theme.colors.border,
-                        borderRadius: theme.borderRadius,
-                      },
-                    ]}
-                  >
-                    <View style={{ flex: 1 }}>
-                      <Text
-                        numberOfLines={1}
-                        style={{
-                          color: active ? theme.colors.primary : theme.colors.text,
-                          fontSize: scaledFont(14),
-                          fontWeight: active ? '700' : '500',
-                        }}
-                      >
-                        {rowTitle}
-                      </Text>
-                      <Text
-                        numberOfLines={1}
-                        style={{
-                          color: theme.colors.textMuted,
-                          fontSize: scaledFont(12),
-                        }}
-                      >
-                        {item.tags.artist || t('common.unknown')}
-                      </Text>
-                    </View>
-                    <TouchableOpacity
-                      onPress={() => removeFromQueue(item.id)}
-                      hitSlop={10}
-                    >
-                      <Ionicons
-                        name="close-circle-outline"
-                        size={20}
-                        color={theme.colors.textMuted}
-                      />
-                    </TouchableOpacity>
-                  </TouchableOpacity>
-                );
-              }}
-            />
-          </View>
-        ) : (
-          <View style={styles.stageContainer}>
-            <View
+            <Text
+              numberOfLines={1}
               style={[
-                styles.mediaStage,
-                {
-                  backgroundColor: theme.colors.surface,
-                  borderColor: theme.colors.border,
-                  borderRadius: theme.borderRadius,
-                },
+                styles.headerTitle,
+                { color: theme.colors.textMuted, fontSize: scaledFont(13) },
               ]}
             >
-              {currentItem.kind === 'video' ? (
-                <NativeVideoView
-                  style={styles.videoSurface}
-                  resizeMode="contain"
-                />
-              ) : currentItem.coverUri ? (
-                <Image
-                  source={{ uri: currentItem.coverUri }}
-                  style={styles.coverImage}
-                  resizeMode="cover"
-                />
-              ) : (
-                <Ionicons
-                  name="musical-notes"
-                  size={84}
-                  color={theme.colors.primary}
-                />
-              )}
-            </View>
-            <View style={styles.metaBlock}>
-              <Text
-                numberOfLines={1}
-                style={[
-                  styles.mainTitle,
-                  { color: theme.colors.text, fontSize: scaledFont(20) },
-                ]}
-              >
-                {displayTitle}
-              </Text>
-              <Text
-                numberOfLines={1}
-                style={[
-                  styles.subArtist,
-                  { color: theme.colors.textMuted, fontSize: scaledFont(14) },
-                ]}
-              >
-                {[currentItem.tags.artist, currentItem.tags.album]
-                  .filter(Boolean)
-                  .join(' · ') || t('common.unknown')}
-              </Text>
-            </View>
+              {t('player.nowPlaying')}
+            </Text>
 
-            <View style={styles.sliderSection}>
-              <AppSlider
-                style={styles.slider}
-                minimumValue={0}
-                maximumValue={effectiveDuration}
-                value={Math.min(activePosition, effectiveDuration)}
-                minimumTrackTintColor={theme.colors.primary}
-                maximumTrackTintColor={theme.colors.border}
-                thumbTintColor={theme.colors.primary}
-                onSlidingStart={(val) => {
-                  setIsSeeking(true);
-                  setScrubPositionMs(val);
-                }}
-                onValueChange={(val) => setScrubPositionMs(val)}
-                onSlidingComplete={(val) => {
-                  requestSeek(val);
-                  setIsSeeking(false);
+            <TouchableOpacity
+              onPress={() => setShowQueueDrawer((prev) => !prev)}
+              style={styles.headerBtn}
+            >
+              <Ionicons
+                name="list"
+                size={24}
+                color={showQueueDrawer ? theme.colors.primary : theme.colors.text}
+              />
+            </TouchableOpacity>
+          </View>
+
+          {showQueueDrawer ? (
+            <View style={styles.queueContainer}>
+              <View style={styles.queueHeader}>
+                <Text
+                  style={{
+                    color: theme.colors.text,
+                    fontSize: scaledFont(17),
+                    fontWeight: '700',
+                  }}
+                >
+                  {t('player.queue')} ({queue.length})
+                </Text>
+                <TouchableOpacity onPress={clearQueue}>
+                  <Text style={{ color: theme.colors.danger, fontSize: scaledFont(13) }}>
+                    {t('player.clearQueue')}
+                  </Text>
+                </TouchableOpacity>
+              </View>
+
+              <FlatList
+                data={queue}
+                keyExtractor={(item, idx) => `${item.id}_${idx}`}
+                renderItem={({ item }) => {
+                  const active = item.id === currentItem.id;
+                  const rowTitle =
+                    item.tags.title?.trim() || stripExtension(item.fileName);
+                  return (
+                    <TouchableOpacity
+                      onPress={() => playItem(item)}
+                      style={[
+                        styles.queueRow,
+                        {
+                          backgroundColor: active
+                            ? theme.colors.surfaceElevated
+                            : theme.colors.surface,
+                          borderColor: theme.colors.border,
+                          borderRadius: theme.borderRadius,
+                        },
+                      ]}
+                    >
+                      <View style={{ flex: 1 }}>
+                        <Text
+                          numberOfLines={1}
+                          style={{
+                            color: active ? theme.colors.primary : theme.colors.text,
+                            fontSize: scaledFont(14),
+                            fontWeight: active ? '700' : '500',
+                          }}
+                        >
+                          {rowTitle}
+                        </Text>
+                        <Text
+                          numberOfLines={1}
+                          style={{
+                            color: theme.colors.textMuted,
+                            fontSize: scaledFont(12),
+                          }}
+                        >
+                          {item.tags.artist || t('common.unknown')}
+                        </Text>
+                      </View>
+                      <TouchableOpacity
+                        onPress={() => removeFromQueue(item.id)}
+                        hitSlop={10}
+                      >
+                        <Ionicons
+                          name="close-circle-outline"
+                          size={20}
+                          color={theme.colors.textMuted}
+                        />
+                      </TouchableOpacity>
+                    </TouchableOpacity>
+                  );
                 }}
               />
-              <View style={styles.timeRow}>
-                <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(12) }}>
-                  {formatDuration(activePosition)}
-                </Text>
-                <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(12) }}>
-                  {formatDuration(effectiveDuration)}
-                </Text>
-              </View>
             </View>
-
-            <View style={styles.transportRow}>
-              <TouchableOpacity onPress={toggleShuffle} style={styles.smallTransportBtn}>
-                <Ionicons
-                  name="shuffle"
-                  size={22}
-                  color={shuffleEnabled ? theme.colors.primary : theme.colors.textMuted}
-                />
-              </TouchableOpacity>
-
-              <TouchableOpacity onPress={playPrevious} style={styles.mediumTransportBtn}>
-                <Ionicons name="play-skip-back" size={30} color={theme.colors.text} />
-              </TouchableOpacity>
-
-              <TouchableOpacity
-                onPress={togglePlayPause}
+          ) : (
+            <View style={styles.stageContainer}>
+              <View
                 style={[
-                  styles.playCircleBtn,
-                  { backgroundColor: theme.colors.primary },
-                ]}
-              >
-                <Ionicons
-                  name={isPlaying ? 'pause' : 'play'}
-                  size={34}
-                  color={theme.colors.primaryContrast}
-                />
-              </TouchableOpacity>
-
-              <TouchableOpacity onPress={playNext} style={styles.mediumTransportBtn}>
-                <Ionicons name="play-skip-forward" size={30} color={theme.colors.text} />
-              </TouchableOpacity>
-
-              <TouchableOpacity onPress={cycleRepeatMode} style={styles.smallTransportBtn}>
-                <View>
-                  <Ionicons
-                    name={repeatIconName}
-                    size={22}
-                    color={
-                      repeatMode !== 'off'
-                        ? theme.colors.primary
-                        : theme.colors.textMuted
-                    }
-                  />
-                  {repeatMode === 'one' && (
-                    <Text
-                      style={{
-                        position: 'absolute',
-                        right: -4,
-                        top: -4,
-                        fontSize: 9,
-                        fontWeight: '800',
-                        color: theme.colors.primary,
-                      }}
-                    >
-                      1
-                    </Text>
-                  )}
-                </View>
-              </TouchableOpacity>
-            </View>
-
-            <View style={styles.quickActionBar}>
-              <TouchableOpacity
-                onPress={cycleSpeed}
-                style={[
-                  styles.actionChip,
+                  styles.mediaStage,
                   {
                     backgroundColor: theme.colors.surface,
                     borderColor: theme.colors.border,
@@ -351,20 +287,224 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                   },
                 ]}
               >
+                {currentItem.kind === 'video' ? (
+                  <VideoView
+                    ref={videoViewRef}
+                    player={videoPlayer}
+                    style={styles.videoSurface}
+                    contentFit="contain"
+                    nativeControls={false}
+                    allowsPictureInPicture
+                  />
+                ) : currentItem.coverUri ? (
+                  <Image
+                    source={{ uri: currentItem.coverUri }}
+                    style={styles.coverImage}
+                    resizeMode="cover"
+                  />
+                ) : (
+                  <Ionicons
+                    name="musical-notes"
+                    size={84}
+                    color={theme.colors.primary}
+                  />
+                )}
+              </View>
+              <View style={styles.metaBlock}>
                 <Text
-                  style={{
-                    color: theme.colors.text,
-                    fontSize: scaledFont(12),
-                    fontWeight: '700',
-                  }}
+                  numberOfLines={1}
+                  style={[
+                    styles.mainTitle,
+                    { color: theme.colors.text, fontSize: scaledFont(20) },
+                  ]}
                 >
-                  {playbackSpeed.toFixed(2).replace(/\.00$/, '.0')}x
+                  {displayTitle}
                 </Text>
-              </TouchableOpacity>
+                <Text
+                  numberOfLines={1}
+                  style={[
+                    styles.subArtist,
+                    { color: theme.colors.textMuted, fontSize: scaledFont(14) },
+                  ]}
+                >
+                  {[currentItem.tags.artist, currentItem.tags.album]
+                    .filter(Boolean)
+                    .join(' · ') || t('common.unknown')}
+                </Text>
+              </View>
 
-              {currentItem.kind === 'video' && (
+              <View style={styles.sliderSection}>
+                <AppSlider
+                  style={styles.slider}
+                  minimumValue={0}
+                  maximumValue={effectiveDuration}
+                  value={Math.min(activePosition, effectiveDuration)}
+                  minimumTrackTintColor={theme.colors.primary}
+                  maximumTrackTintColor={theme.colors.border}
+                  thumbTintColor={theme.colors.primary}
+                  onSlidingStart={(val) => {
+                    setIsSeeking(true);
+                    setScrubPositionMs(val);
+                  }}
+                  onValueChange={(val) => setScrubPositionMs(val)}
+                  onSlidingComplete={(val) => {
+                    requestSeek(val);
+                    setIsSeeking(false);
+                  }}
+                />
+                <View style={styles.timeRow}>
+                  <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(12) }}>
+                    {formatDuration(activePosition)}
+                  </Text>
+                  <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(12) }}>
+                    {formatDuration(effectiveDuration)}
+                  </Text>
+                </View>
+              </View>
+
+              <View style={styles.transportRow}>
+                <TouchableOpacity onPress={toggleShuffle} style={styles.smallTransportBtn}>
+                  <Ionicons
+                    name="shuffle"
+                    size={22}
+                    color={shuffleEnabled ? theme.colors.primary : theme.colors.textMuted}
+                  />
+                </TouchableOpacity>
+
+                <TouchableOpacity onPress={playPrevious} style={styles.mediumTransportBtn}>
+                  <Ionicons name="play-skip-back" size={30} color={theme.colors.text} />
+                </TouchableOpacity>
+
                 <TouchableOpacity
-                  onPress={handleEnterPip}
+                  onPress={togglePlayPause}
+                  style={[
+                    styles.playCircleBtn,
+                    { backgroundColor: theme.colors.primary },
+                  ]}
+                >
+                  <Ionicons
+                    name={isPlaying ? 'pause' : 'play'}
+                    size={34}
+                    color={theme.colors.primaryContrast}
+                  />
+                </TouchableOpacity>
+
+                <TouchableOpacity onPress={playNext} style={styles.mediumTransportBtn}>
+                  <Ionicons name="play-skip-forward" size={30} color={theme.colors.text} />
+                </TouchableOpacity>
+
+                <TouchableOpacity onPress={cycleRepeatMode} style={styles.smallTransportBtn}>
+                  <View>
+                    <Ionicons
+                      name={repeatIconName}
+                      size={22}
+                      color={
+                        repeatMode !== 'off'
+                          ? theme.colors.primary
+                          : theme.colors.textMuted
+                      }
+                    />
+                    {repeatMode === 'one' && (
+                      <Text
+                        style={{
+                          position: 'absolute',
+                          right: -4,
+                          top: -4,
+                          fontSize: 9,
+                          fontWeight: '800',
+                          color: theme.colors.primary,
+                        }}
+                      >
+                        1
+                      </Text>
+                    )}
+                  </View>
+                </TouchableOpacity>
+              </View>
+
+              <View style={styles.quickActionBar}>
+                <TouchableOpacity
+                  onPress={cycleSpeed}
+                  style={[
+                    styles.actionChip,
+                    {
+                      backgroundColor: theme.colors.surface,
+                      borderColor: theme.colors.border,
+                      borderRadius: theme.borderRadius,
+                    },
+                  ]}
+                >
+                  <Text
+                    style={{
+                      color: theme.colors.text,
+                      fontSize: scaledFont(12),
+                      fontWeight: '700',
+                    }}
+                  >
+                    {playbackSpeed.toFixed(2).replace(/\.00$/, '.0')}x
+                  </Text>
+                </TouchableOpacity>
+
+                {currentItem.kind === 'video' && (
+                  <TouchableOpacity
+                    onPress={handleEnterPip}
+                    style={[
+                      styles.actionChip,
+                      {
+                        backgroundColor: theme.colors.surface,
+                        borderColor: theme.colors.border,
+                        borderRadius: theme.borderRadius,
+                      },
+                    ]}
+                  >
+                    <Ionicons
+                      name="albums-outline"
+                      size={16}
+                      color={theme.colors.primary}
+                    />
+                    <Text
+                      style={{
+                        color: theme.colors.text,
+                        fontSize: scaledFont(12),
+                        fontWeight: '600',
+                      }}
+                    >
+                      {t('player.pipMode')}
+                    </Text>
+                  </TouchableOpacity>
+                )}
+
+                <TouchableOpacity
+                  onPress={() => {
+                    openInEditor(currentItem);
+                    onNavigateToEditor();
+                  }}
+                  style={[
+                    styles.actionChip,
+                    {
+                      backgroundColor: theme.colors.surface,
+                      borderColor: theme.colors.border,
+                      borderRadius: theme.borderRadius,
+                    },
+                  ]}
+                >
+                  <Ionicons name="cut-outline" size={16} color={theme.colors.primary} />
+                  <Text
+                    style={{
+                      color: theme.colors.text,
+                      fontSize: scaledFont(12),
+                      fontWeight: '600',
+                    }}
+                  >
+                    {t('tabs.editor')}
+                  </Text>
+                </TouchableOpacity>
+
+                <TouchableOpacity
+                  onPress={() => {
+                    openInMetadataEditor(currentItem);
+                    onNavigateToMetadata();
+                  }}
                   style={[
                     styles.actionChip,
                     {
@@ -375,9 +515,9 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                   ]}
                 >
                   <Ionicons
-                    name="albums-outline"
+                    name="pricetag-outline"
                     size={16}
-                    color={theme.colors.primary}
+                    color={theme.colors.accent}
                   />
                   <Text
                     style={{
@@ -386,70 +526,14 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                       fontWeight: '600',
                     }}
                   >
-                    {t('player.pipMode')}
+                    Tags
                   </Text>
                 </TouchableOpacity>
-              )}
-
-              <TouchableOpacity
-                onPress={() => {
-                  openInEditor(currentItem);
-                  onNavigateToEditor();
-                }}
-                style={[
-                  styles.actionChip,
-                  {
-                    backgroundColor: theme.colors.surface,
-                    borderColor: theme.colors.border,
-                    borderRadius: theme.borderRadius,
-                  },
-                ]}
-              >
-                <Ionicons name="cut-outline" size={16} color={theme.colors.primary} />
-                <Text
-                  style={{
-                    color: theme.colors.text,
-                    fontSize: scaledFont(12),
-                    fontWeight: '600',
-                  }}
-                >
-                  {t('tabs.editor')}
-                </Text>
-              </TouchableOpacity>
-
-              <TouchableOpacity
-                onPress={() => {
-                  openInMetadataEditor(currentItem);
-                  onNavigateToMetadata();
-                }}
-                style={[
-                  styles.actionChip,
-                  {
-                    backgroundColor: theme.colors.surface,
-                    borderColor: theme.colors.border,
-                    borderRadius: theme.borderRadius,
-                  },
-                ]}
-              >
-                <Ionicons
-                  name="pricetag-outline"
-                  size={16}
-                  color={theme.colors.accent}
-                />
-                <Text
-                  style={{
-                    color: theme.colors.text,
-                    fontSize: scaledFont(12),
-                    fontWeight: '600',
-                  }}
-                >
-                  Tags
-                </Text>
-              </TouchableOpacity>
+              </View>
             </View>
-          </View>
-        )}
-      </SafeAreaView>
+          )}
+        </SafeAreaView>
+      </SafeAreaProvider>
     </Modal>
   );
 };
@@ -568,3 +652,35 @@ const styles = StyleSheet.create({
     gap: 10,
   },
 });
+
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+  },
+  transportRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 8,
+    marginVertical: 10,
+  },
+  smallTransportBtn: {
+    padding: 10,
+  },
+  mediumTransportBtn: {
+    padding: 10,
+  },
+  playCircleBtn: {
+    width: 68,
+    height: 68,
+    borderRadius: 34,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  quickActionBar: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 8,
+    justifyContent: 'center',
+  },
+  actionChip: {
+    flexDirection: 'row',
