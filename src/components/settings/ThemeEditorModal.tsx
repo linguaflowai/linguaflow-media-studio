@@ -120,29 +120,37 @@ export const ThemeEditorModal: React.FC<ThemeEditorModalProps> = ({
           <View
             style={[styles.header, { borderBottomColor: theme.colors.border }]}
           >
-            <TouchableOpacity onPress={resetTheme}>
-              <Text style={{ color: theme.colors.danger, fontSize: scaledFont(14) }}>
+            <TouchableOpacity onPress={resetTheme} style={styles.headerSideBtn}>
+              <Text
+                numberOfLines={1}
+                style={{ color: theme.colors.danger, fontSize: scaledFont(13) }}
+              >
                 {t('common.reset')}
               </Text>
             </TouchableOpacity>
 
             <Text
               numberOfLines={1}
+              adjustsFontSizeToFit
+              minimumFontScale={0.75}
               style={{
                 color: theme.colors.text,
-                fontSize: scaledFont(16),
+                fontSize: scaledFont(15),
                 fontWeight: '700',
-                marginHorizontal: 8,
+                flex: 1,
+                marginHorizontal: 6,
+                textAlign: 'center',
               }}
             >
               {t('settings.theme.openEditor')}
             </Text>
 
-            <TouchableOpacity onPress={onClose}>
+            <TouchableOpacity onPress={onClose} style={styles.headerSideBtn}>
               <Text
+                numberOfLines={1}
                 style={{
                   color: theme.colors.primary,
-                  fontSize: scaledFont(15),
+                  fontSize: scaledFont(14),
                   fontWeight: '700',
                 }}
               >
@@ -480,9 +488,12 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingHorizontal: 16,
+    paddingHorizontal: 14,
     paddingVertical: 12,
     borderBottomWidth: StyleSheet.hairlineWidth,
+  },
+  headerSideBtn: {
+    flexShrink: 0,
   },
   scrollContent: {
     padding: 16,
@@ -575,3 +586,4 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
   },
 });
+
