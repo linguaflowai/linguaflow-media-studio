@@ -11,15 +11,8 @@ import {
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
+import { GENERATED_LICENSES } from '@/constants/licensesData';
 import { useTheme } from '@/context/ThemeContext';
-import { LicenseEntry } from '@/types/media';
-
-import generatedLicenses from '../../../assets/licenses.json';
-
-interface ExtendedLicenseEntry extends LicenseEntry {
-  copyright?: string;
-  licenseText?: string;
-}
 
 export interface LicensesModalProps {
   visible: boolean;
@@ -35,24 +28,16 @@ export const LicensesModal: React.FC<LicensesModalProps> = ({
   const [search, setSearch] = useState('');
   const [expandedMap, setExpandedMap] = useState<Record<string, boolean>>({});
 
-  const allLicenses = useMemo(
-    () =>
-      Array.isArray(generatedLicenses)
-        ? (generatedLicenses as ExtendedLicenseEntry[])
-        : [],
-    []
-  );
-
   const filteredLicenses = useMemo(() => {
     const q = search.trim().toLowerCase();
-    if (!q) return allLicenses;
-    return allLicenses.filter(
+    if (!q) return GENERATED_LICENSES;
+    return GENERATED_LICENSES.filter(
       (item) =>
         item.name.toLowerCase().includes(q) ||
         item.license.toLowerCase().includes(q) ||
         (item.copyright && item.copyright.toLowerCase().includes(q))
     );
-  }, [allLicenses, search]);
+  }, [search]);
 
   const toggleExpand = (key: string) => {
     setExpandedMap((prev) => ({
