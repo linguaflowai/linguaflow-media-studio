@@ -1,11 +1,16 @@
-import React, { useCallback, useState } from 'react';
+import React, { useCallback, useMemo, useState } from 'react';
 import { View } from 'react-native';
 import {
   BottomTabBar,
   BottomTabBarProps,
   createBottomTabNavigator,
 } from '@react-navigation/bottom-tabs';
-import { NavigationContainer, DarkTheme, DefaultTheme } from '@react-navigation/native';
+import {
+  createNavigationContainerRef,
+  DarkTheme,
+  DefaultTheme,
+  NavigationContainer,
+} from '@react-navigation/native';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { FullPlayerModal } from '@/components/player/FullPlayerModal';
@@ -23,71 +28,71 @@ export type RootTabParamList = {
 };
 
 const Tab = createBottomTabNavigator<RootTabParamList>();
+const rootNavRef = createNavigationContainerRef<RootTabParamList>();
 
 export const RootNavigator: React.FC = () => {
   const { t } = useTranslation();
   const { theme, scaledFont } = useTheme();
   const [libraryRefreshSignal, setLibraryRefreshSignal] = useState(0);
-  const [navigationRef, setNavigationRef] = useState<{
-    navigate: (route: keyof RootTabParamList) => void;
-  } | null>(null);
 
   const bumpLibraryRefresh = useCallback(() => {
     setLibraryRefreshSignal((prev) => prev + 1);
   }, []);
 
   const navigateToEditor = useCallback(() => {
-    navigationRef?.navigate('EditorTab');
-  }, [navigationRef]);
+    if (rootNavRef.isReady()) {
+      rootNavRef.navigate('EditorTab');
+    }
+  }, []);
 
   const navigateToSettings = useCallback(() => {
-    navigationRef?.navigate('SettingsTab');
-  }, [navigationRef]);
+    if (rootNavRef.isReady()) {
+      rootNavRef.navigate('SettingsTab');
+    }
+  }, []);
 
-  const navTheme = theme.isDark
-    ? {
-        ...DarkTheme,
-        colors: {
-          ...DarkTheme.colors,
-          primary: theme.colors.primary,
-          background: theme.colors.background,
-          card: theme.colors.surface,
-          text: theme.colors.text,
-          border: theme.colors.border,
-          notification: theme.colors.accent,
-        },
-      }
-    : {
-        ...DefaultTheme,
-        colors: {
-          ...DefaultTheme.colors,
-          primary: theme.colors.primary,
-          background: theme.colors.background,
-          card: theme.colors.surface,
-          text: theme.colors.text,
-          border: theme.colors.border,
-          notification: theme.colors.accent,
-        },
-      };
+  const navTheme = useMemo(
+    () =>
+      theme.isDark
+        ? {
+            ...DarkTheme,
+            colors: {
+              ...DarkTheme.colors,
+              primary: theme.colors.primary,
+              background: theme.colors.background,
+              card: theme.colors.surface,
+              text: theme.colors.text,
+              border: theme.colors.border,
+              notification: theme.colors.accent,
+            },
+          }
+        : {
+            ...DefaultTheme,
+            colors: {
+              ...DefaultTheme.colors,
+              primary: theme.colors.primary,
+              background: theme.colors.background,
+              card: theme.colors.surface,
+              text: theme.colors.text,
+              border: theme.colors.border,
+              notification: theme.colors.accent,
+            },
+          },
+    [theme]
+  );
 
-  const renderTabBar = (props: BottomTabBarProps) => (
-    <View style={{ backgroundColor: theme.colors.background }}>
-      <MediaEngineHost />
-      <BottomTabBar {...props} />
-    </View>
+  const renderTabBar = useCallback(
+    (props: BottomTabBarProps) => (
+      <View style={{ backgroundColor: theme.colors.background }}>
+        <MediaEngineHost />
+        <BottomTabBar {...props} />
+      </View>
+    ),
+    [theme.colors.background]
   );
 
   return (
-    <NavigationContainer
-      theme={navTheme}
-      ref={(ref) => {
-        if (ref) {
-          setNavigationRef({
-            navigate: (route) => ref.navigate(route as never),
-          });
-        }
-      }}
-    >
+    <NavigationContainer theme={navTheme} ref={rootNavRef}>
       <Tab.Navigator
         tabBar={renderTabBar}
         screenOptions={({ route }) => ({
