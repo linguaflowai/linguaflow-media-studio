@@ -5,14 +5,13 @@ import {
   FlatList,
   Image,
   Linking,
-  Modal,
   StatusBar,
   StyleSheet,
   Text,
   TouchableOpacity,
   View,
 } from 'react-native';
-import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useEventListener } from 'expo';
 import * as ScreenOrientation from 'expo-screen-orientation';
 import { useVideoPlayer, VideoView } from 'expo-video';
@@ -154,7 +153,34 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
       ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.PORTRAIT_UP).catch(() => {});
     };
   }, [isLandscape]);
-  if (!currentItem) {
+
+  useEffect(() => {
+    if (!isPlayerModalVisible || isLandscape) return;
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => {
+      setIsPipActive(false);
+      if (isVideoTrack) {
+        try {
+          videoPlayer.pause();
+        } catch {
+          // Ignore
+        }
+        clearQueue();
+      } else {
+        closePlayerModal();
+      }
+      return true;
+    });
+    return () => sub.remove();
+  }, [
+    isPlayerModalVisible,
+    isLandscape,
+    isVideoTrack,
+    videoPlayer,
+    clearQueue,
+    closePlayerModal,
+  ]);
+
+  if (!currentItem || !isPlayerModalVisible) {
     return null;
   }
 
@@ -185,7 +211,6 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   };
 
   const handleEnterPip = async () => {
-    setIsLandscape(false);
     try {
       if (videoViewRef.current?.startPictureInPicture) {
         await videoViewRef.current.startPictureInPicture();
@@ -216,20 +241,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   const isImmersive = isLandscape || isPipActive;
 
   return (
-    <Modal
-      visible={isPlayerModalVisible}
-      animationType="slide"
-      presentationStyle="fullScreen"
-      supportedOrientations={['portrait', 'landscape']}
-      onRequestClose={() => {
-        if (isLandscape) {
-          setIsLandscape(false);
-        } else {
-          handleCloseTopLeft();
-        }
-      }}
-    >
-      <SafeAreaProvider>
+    <View style={styles.overlay}>
         <SafeAreaView
           edges={isImmersive ? [] : ['top', 'bottom']}
           style={[
@@ -394,13 +406,22 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                 )}
 
                 {isLandscape && !isPipActive ? (
-                  <TouchableOpacity
-                    onPress={() => setIsLandscape(false)}
-                    style={styles.exitLandscapeBtn}
-                    hitSlop={8}
-                  >
-                    <Text style={styles.exitLandscapeText}>×</Text>
-                  </TouchableOpacity>
+                  <>
+                    <TouchableOpacity
+                      onPress={() => setIsLandscape(false)}
+                      style={styles.exitLandscapeBtn}
+                      hitSlop={8}
+                    >
+                      <Text style={styles.exitLandscapeText}>×</Text>
+                    </TouchableOpacity>
+                    <TouchableOpacity
+                      onPress={handleEnterPip}
+                      style={styles.pipLandscapeBtn}
+                      hitSlop={8}
+                    >
+                      <Ionicons name="albums-outline" size={20} color="#FFFFFF" />
+                    </TouchableOpacity>
+                  </>
                 ) : null}
               </View>
               {!isImmersive && (
@@ -658,11 +679,15 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
             </View>
           )}
         </SafeAreaView>
-      </SafeAreaProvider>
-    </Modal>
+    </View>
   );
 };
 const styles = StyleSheet.create({
+  overlay: {
+    ...StyleSheet.absoluteFillObject,
+    zIndex: 100,
+    elevation: 100,
+  },
   safeArea: {
     flex: 1,
   },
@@ -711,6 +736,17 @@ const styles = StyleSheet.create({
     position: 'absolute',
     top: 12,
     left: 12,
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    backgroundColor: 'rgba(0, 0, 0, 0.6)',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  pipLandscapeBtn: {
+    position: 'absolute',
+    top: 12,
+    right: 12,
     width: 38,
     height: 38,
     borderRadius: 19,
