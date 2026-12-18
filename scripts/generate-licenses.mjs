@@ -6,7 +6,8 @@ const require = createRequire(import.meta.url);
 const checker = require('license-checker-rseidelsohn');
 
 const ROOT = process.cwd();
-const OUTPUT_PATH = path.join(ROOT, 'assets', 'licenses.json');
+const TS_OUTPUT_PATH = path.join(ROOT, 'src', 'constants', 'licensesData.ts');
+const JSON_OUTPUT_PATH = path.join(ROOT, 'assets', 'licenses.json');
 
 const MIT_TEXT = `Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -83,7 +84,8 @@ const NATIVE_CORE_ENTRIES = [
 
 function extractCopyright(text, publisher) {
   if (typeof text === 'string') {
-    const match = text.match(/Copyright\s*\(c\)[^\r\n]*/i) || text.match(/Copyright[^\r\n]*/i);
+    const match =
+      text.match(/Copyright\s*\(c\)[^\r\n]*/i) || text.match(/Copyright[^\r\n]*/i);
     if (match) return match[0].trim();
   }
   if (publisher) return `Copyright (c) ${publisher}`;
@@ -140,8 +142,24 @@ checker.init(
       });
     }
 
-    fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
-    fs.writeFileSync(OUTPUT_PATH, `${JSON.stringify(entries, null, 2)}\n`, 'utf8');
-    console.log(`[generate-licenses] ${entries.length} Lizenzeinträge mit Volltext geschrieben.`);
+    fs.mkdirSync(path.dirname(JSON_OUTPUT_PATH), { recursive: true });
+    fs.writeFileSync(JSON_OUTPUT_PATH, `${JSON.stringify(entries, null, 2)}\n`, 'utf8');
+
+    const tsContent = `import { LicenseEntry } from '@/types/media';
+
+export interface ExtendedLicenseEntry extends LicenseEntry {
+  copyright?: string;
+  licenseText?: string;
+}
+
+export const GENERATED_LICENSES: ExtendedLicenseEntry[] = ${JSON.stringify(entries, null, 2)};
+`;
+
+    fs.mkdirSync(path.dirname(TS_OUTPUT_PATH), { recursive: true });
+    fs.writeFileSync(TS_OUTPUT_PATH, tsContent, 'utf8');
+
+    console.log(
+      `[generate-licenses] ${entries.length} Lizenzeinträge inklusive Volltext in licensesData.ts & licenses.json geschrieben.`
+    );
   }
 );
