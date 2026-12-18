@@ -7,6 +7,7 @@ const REQUIRED_PERMISSIONS = [
   'android.permission.FOREGROUND_SERVICE',
   'android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK',
   'android.permission.WAKE_LOCK',
+  'android.permission.POST_NOTIFICATIONS',
   'com.android.vending.BILLING',
 ];
 
