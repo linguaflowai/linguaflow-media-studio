@@ -13,7 +13,7 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import * as DocumentPicker from 'expo-document-picker';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
@@ -54,6 +54,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
 }) => {
   const { t } = useTranslation();
   const { theme, scaledFont } = useTheme();
+  const insets = useSafeAreaInsets();
   const {
     playItem,
     enqueueItem,
@@ -343,6 +344,8 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       <View style={styles.header}>
         <Text
           numberOfLines={1}
+          adjustsFontSizeToFit
+          minimumFontScale={0.78}
           style={{
             color: theme.colors.text,
             fontSize: scaledFont(21),
@@ -396,6 +399,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
                   color={theme.colors.primaryContrast}
                 />
                 <Text
+                  numberOfLines={1}
                   style={{
                     color: theme.colors.primaryContrast,
                     fontSize: scaledFont(13),
@@ -424,13 +428,15 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
         <TextInput
           value={searchQuery}
           onChangeText={setSearchQuery}
+          numberOfLines={1}
+          multiline={false}
           placeholder={t('library.searchPlaceholder')}
           placeholderTextColor={theme.colors.textMuted}
           style={{
             flex: 1,
             color: theme.colors.text,
             fontSize: scaledFont(14),
-            paddingVertical: 8,
+            paddingVertical: 10,
           }}
         />
         {searchQuery.length > 0 && (
@@ -443,6 +449,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           </TouchableOpacity>
         )}
       </View>
+
       <View style={styles.filterStripWrap}>
         <ScrollView
           horizontal
@@ -497,7 +504,6 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           })}
         </ScrollView>
       </View>
-
       {activeFilter === 'playlists' && (
         <View style={styles.playlistStrip}>
           <ScrollView horizontal showsHorizontalScrollIndicator={false}>
@@ -597,7 +603,10 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
         <TouchableOpacity
           activeOpacity={1}
           onPress={() => setActionItem(null)}
-          style={styles.modalBackdrop}
+          style={[
+            styles.modalBackdrop,
+            { paddingBottom: Math.max(20, insets.bottom + 14) },
+          ]}
         >
           {actionItem && (
             <View
@@ -710,6 +719,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           )}
         </TouchableOpacity>
       </Modal>
+
       <Modal
         visible={Boolean(playlistPickerItem)}
         transparent
@@ -719,7 +729,10 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
         <TouchableOpacity
           activeOpacity={1}
           onPress={() => setPlaylistPickerItem(null)}
-          style={styles.modalBackdrop}
+          style={[
+            styles.modalBackdrop,
+            { paddingBottom: Math.max(20, insets.bottom + 14) },
+          ]}
         >
           <View
             style={[
@@ -773,7 +786,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
               </TouchableOpacity>
             </View>
 
-            {playlists.map((pl) => (
+                        {playlists.map((pl) => (
               <TouchableOpacity
                 key={pl.id}
                 onPress={() => handleAssignToPlaylist(pl.id)}
@@ -896,7 +909,8 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: 'rgba(0,0,0,0.55)',
     justifyContent: 'flex-end',
-    padding: 14,
+    paddingHorizontal: 14,
+    paddingTop: 14,
   },
   sheetCard: {
     borderWidth: 1,
