@@ -6,6 +6,11 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
+import {
+  setAudioModeAsync,
+  useAudioPlayer,
+  useAudioPlayerStatus,
+} from 'expo-audio';
 import { Ionicons } from '@expo/vector-icons';
 import { usePlayer } from '@/context/PlayerContext';
 import { useTheme } from '@/context/ThemeContext';
@@ -28,46 +33,86 @@ export const MediaEngineHost: React.FC = () => {
   } = usePlayer();
 
   const { theme, scaledFont } = useTheme();
-  const lastTickRef = useRef<number>(Date.now());
+  const isAudioTrack = currentItem?.kind === 'audio';
+  const audioSource = isAudioTrack && currentItem?.uri ? currentItem.uri : null;
+
+  const audioPlayer = useAudioPlayer(audioSource, { updateInterval: 200 });
+  const audioStatus = useAudioPlayerStatus(audioPlayer);
+  const endedTriggeredRef = useRef(false);
 
   useEffect(() => {
-    if (seekRequestMs !== null) {
+    setAudioModeAsync({
+      playsInSilentMode: true,
+      shouldPlayInBackground: true,
+    }).catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    endedTriggeredRef.current = false;
+  }, [currentItem?.id]);
+
+  useEffect(() => {
+    if (!isAudioTrack || !audioSource) return;
+    try {
+      audioPlayer.setPlaybackRate(playbackSpeed);
+    } catch {
+      // Ignore rate change before source is ready
+    }
+  }, [isAudioTrack, audioSource, playbackSpeed, audioPlayer]);
+
+  useEffect(() => {
+    if (!isAudioTrack || !audioSource) return;
+    try {
+      if (isPlaying) {
+        audioPlayer.play();
+      } else {
+        audioPlayer.pause();
+      }
+    } catch {
+      // Ignore playback state toggle before source is ready
+    }
+  }, [isAudioTrack, audioSource, isPlaying, audioPlayer]);
+
+  useEffect(() => {
+    if (seekRequestMs === null) return;
+    if (isAudioTrack && audioSource) {
+      audioPlayer.seekTo(seekRequestMs / 1000).catch(() => {});
       setPlaybackProgress(seekRequestMs);
-      lastTickRef.current = Date.now();
       clearSeekRequest();
     }
-  }, [seekRequestMs, clearSeekRequest, setPlaybackProgress]);
+  }, [
+    seekRequestMs,
+    isAudioTrack,
+    audioSource,
+    audioPlayer,
+    setPlaybackProgress,
+    clearSeekRequest,
+  ]);
 
   useEffect(() => {
-    if (!currentItem || !isPlaying) {
-      return;
+    if (!isAudioTrack || !audioSource) return;
+
+    const currentMs = Math.round((audioStatus.currentTime || 0) * 1000);
+    const totalMs =
+      audioStatus.duration && audioStatus.duration > 0
+        ? Math.round(audioStatus.duration * 1000)
+        : currentItem?.durationMs || 0;
+
+    setPlaybackProgress(currentMs, totalMs);
+
+    if (audioStatus.didJustFinish && !endedTriggeredRef.current) {
+      endedTriggeredRef.current = true;
+      handleTrackEnded();
+    } else if (!audioStatus.didJustFinish) {
+      endedTriggeredRef.current = false;
     }
-
-    lastTickRef.current = Date.now();
-    const effectiveDuration =
-      durationMs > 0 ? durationMs : currentItem.durationMs || 0;
-
-    const timer = setInterval(() => {
-      const now = Date.now();
-      const delta = (now - lastTickRef.current) * playbackSpeed;
-      lastTickRef.current = now;
-
-      const nextPos = positionMs + delta;
-      if (effectiveDuration > 0 && nextPos >= effectiveDuration) {
-        setPlaybackProgress(effectiveDuration, effectiveDuration);
-        handleTrackEnded();
-      } else {
-        setPlaybackProgress(nextPos, effectiveDuration);
-      }
-    }, 200);
-
-    return () => clearInterval(timer);
   }, [
-    currentItem,
-    isPlaying,
-    positionMs,
-    durationMs,
-    playbackSpeed,
+    isAudioTrack,
+    audioSource,
+    audioStatus.currentTime,
+    audioStatus.duration,
+    audioStatus.didJustFinish,
+    currentItem?.durationMs,
     setPlaybackProgress,
     handleTrackEnded,
   ]);
@@ -78,7 +123,6 @@ export const MediaEngineHost: React.FC = () => {
 
   const total = durationMs > 0 ? durationMs : currentItem.durationMs || 0;
   const progressRatio = total > 0 ? Math.min(1, Math.max(0, positionMs / total)) : 0;
-
   return (
     <View
       style={[
@@ -197,6 +241,7 @@ export const MediaEngineHost: React.FC = () => {
     </View>
   );
 };
+
 const styles = StyleSheet.create({
   container: {
     marginHorizontal: 10,
