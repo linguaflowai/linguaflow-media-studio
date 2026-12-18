@@ -6,7 +6,6 @@ import {
   FlatList,
   Image,
   Modal,
-  SafeAreaView,
   ScrollView,
   StyleSheet,
   Text,
@@ -14,6 +13,7 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import * as DocumentPicker from 'expo-document-picker';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
@@ -164,6 +164,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
     });
     return () => sub.remove();
   }, [checkIncomingSharedFiles]);
+
   const handleImportFiles = async () => {
     const res = await DocumentPicker.getDocumentAsync({
       type: ['audio/*', 'video/*'],
@@ -229,7 +230,6 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       .map((id) => byId.get(id))
       .filter((m): m is MediaItem => Boolean(m));
   }, [activeFilter, selectedPlaylistId, playlists, items]);
-
   const renderMediaCard = ({ item }: { item: MediaItem }) => {
     const isGrid = viewMode === 'grid';
     return (
@@ -334,16 +334,21 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       </TouchableOpacity>
     );
   };
+
   return (
     <SafeAreaView
+      edges={['top']}
       style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
     >
       <View style={styles.header}>
         <Text
+          numberOfLines={1}
           style={{
             color: theme.colors.text,
-            fontSize: scaledFont(22),
+            fontSize: scaledFont(21),
             fontWeight: '800',
+            flex: 1,
+            marginRight: 8,
           }}
         >
           {t('library.title')}
@@ -438,7 +443,6 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           </TouchableOpacity>
         )}
       </View>
-
       <View style={styles.filterStripWrap}>
         <ScrollView
           horizontal
@@ -583,6 +587,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           columnWrapperStyle={viewMode === 'grid' ? { gap: 10 } : undefined}
         />
       )}
+
       <Modal
         visible={Boolean(actionItem)}
         transparent
@@ -705,7 +710,6 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           )}
         </TouchableOpacity>
       </Modal>
-
       <Modal
         visible={Boolean(playlistPickerItem)}
         transparent
