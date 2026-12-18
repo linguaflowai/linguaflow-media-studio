@@ -537,7 +537,6 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
     </Modal>
   );
 };
-
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
@@ -653,34 +652,3 @@ const styles = StyleSheet.create({
   },
 });
 
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-  },
-  transportRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    paddingHorizontal: 8,
-    marginVertical: 10,
-  },
-  smallTransportBtn: {
-    padding: 10,
-  },
-  mediumTransportBtn: {
-    padding: 10,
-  },
-  playCircleBtn: {
-    width: 68,
-    height: 68,
-    borderRadius: 34,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  quickActionBar: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 8,
-    justifyContent: 'center',
-  },
-  actionChip: {
-    flexDirection: 'row',
