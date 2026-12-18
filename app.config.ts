@@ -39,6 +39,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       'android.permission.FOREGROUND_SERVICE',
       'android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK',
       'android.permission.WAKE_LOCK',
+      'android.permission.POST_NOTIFICATIONS',
       'com.android.vending.BILLING',
     ],
     intentFilters: [
@@ -74,6 +75,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     'expo-sqlite',
     'expo-localization',
     'expo-document-picker',
+    ['expo-audio', { microphonePermission: false }],
     [
       'expo-image-picker',
       {
