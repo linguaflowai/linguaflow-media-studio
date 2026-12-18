@@ -21,6 +21,7 @@
     "expo": "~57.0.30",
     "expo-application": "~57.0.0",
     "expo-asset": "~57.0.0",
+    "expo-audio": "~57.0.5",
     "expo-constants": "~57.0.25",
     "expo-document-picker": "~57.0.3",
     "expo-file-system": "~57.0.7",
@@ -33,6 +34,7 @@
     "expo-sharing": "~57.0.27",
     "expo-sqlite": "~57.0.7",
     "expo-status-bar": "~57.0.1",
+    "expo-video": "~57.0.5",
     "i18next": "^24.2.2",
     "react": "19.2.3",
     "react-i18next": "^15.4.1",
@@ -50,4 +52,3 @@
     "typescript": "~5.8.3"
   }
 }
-
