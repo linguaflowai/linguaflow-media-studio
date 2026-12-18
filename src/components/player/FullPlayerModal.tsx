@@ -1,8 +1,10 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
+  Alert,
   BackHandler,
   FlatList,
   Image,
+  Linking,
   Modal,
   StatusBar,
   StyleSheet,
@@ -66,16 +68,21 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   const [scrubPositionMs, setScrubPositionMs] = useState(0);
   const [showQueueDrawer, setShowQueueDrawer] = useState(false);
   const [isLandscape, setIsLandscape] = useState(false);
-  const [isPipActive, setIsPipActive] = useState(false);
   const videoViewRef = useRef<VideoView | null>(null);
 
   const isVideoTrack = currentItem?.kind === 'video';
-  const videoSource = isVideoTrack && currentItem?.uri ? currentItem.uri : null;
+  const videoSource =
+    isVideoTrack && isPlayerModalVisible && currentItem?.uri
+      ? currentItem.uri
+      : null;
 
   const videoPlayer = useVideoPlayer(videoSource, (player) => {
     player.timeUpdateEventInterval = 0.25;
     player.staysActiveInBackground = true;
     player.showNowPlayingNotification = true;
+    if (positionMs > 0) {
+      player.currentTime = positionMs / 1000;
+    }
     if (isPlaying) {
       player.play();
     }
@@ -182,20 +189,36 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   const handleEnterPip = async () => {
     setIsLandscape(false);
     try {
-      if (videoViewRef.current?.startPictureInPicture) {
-        await videoViewRef.current.startPictureInPicture();
-        return;
-      }
-      await enterPictureInPicture();
+      videoPlayer.pause();
     } catch {
-      // PiP not supported on current device/window state
+      // Ignore
     }
+    closePlayerModal();
+
+    setTimeout(async () => {
+      try {
+        const entered = await enterPictureInPicture();
+        if (!entered) {
+          Alert.alert(
+            t('player.pipMode'),
+            'Bitte aktiviere „Bild-in-Bild“ in den Android-App-Einstellungen, damit Videos im kleinen Fenster weiterlaufen können.',
+            [
+              { text: t('common.cancel'), style: 'cancel' },
+              {
+                text: t('tabs.settings'),
+                onPress: () => Linking.openSettings().catch(() => {}),
+              },
+            ]
+          );
+        }
+      } catch {
+        Linking.openSettings().catch(() => {});
+      }
+    }, 180);
   };
 
   const repeatIconName =
     repeatMode === 'one' ? 'repeat' : repeatMode === 'all' ? 'repeat' : 'repeat-outline';
-
-  const isImmersive = isLandscape || isPipActive;
 
   return (
     <Modal
@@ -213,15 +236,15 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
     >
       <SafeAreaProvider>
         <SafeAreaView
-          edges={isImmersive ? [] : ['top', 'bottom']}
+          edges={isLandscape ? [] : ['top', 'bottom']}
           style={[
             styles.safeArea,
-            { backgroundColor: isImmersive ? '#000000' : theme.colors.background },
+            { backgroundColor: isLandscape ? '#000000' : theme.colors.background },
           ]}
         >
           {isLandscape ? <StatusBar hidden /> : null}
 
-          {!isImmersive && (
+          {!isLandscape && (
             <View style={styles.topHeader}>
               <TouchableOpacity onPress={handleCloseTopLeft} style={styles.headerBtn}>
                 <Ionicons
@@ -254,7 +277,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
             </View>
           )}
 
-          {showQueueDrawer && !isImmersive ? (
+          {showQueueDrawer && !isLandscape ? (
             <View style={styles.queueContainer}>
               <View style={styles.queueHeader}>
                 <Text
@@ -333,12 +356,12 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
           ) : (
             <View
               style={
-                isImmersive ? styles.pipFullContainer : styles.stageContainer
+                isLandscape ? styles.pipFullContainer : styles.stageContainer
               }
             >
               <View
                 style={
-                  isImmersive
+                  isLandscape
                     ? styles.pipMediaStage
                     : [
                         styles.mediaStage,
@@ -358,8 +381,6 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                     contentFit="contain"
                     nativeControls={isLandscape}
                     allowsPictureInPicture
-                    onPictureInPictureStart={() => setIsPipActive(true)}
-                    onPictureInPictureStop={() => setIsPipActive(false)}
                   />
                 ) : currentItem.coverUri ? (
                   <Image
@@ -375,7 +396,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                   />
                 )}
 
-                {isLandscape && !isPipActive ? (
+                {isLandscape ? (
                   <TouchableOpacity
                     onPress={() => setIsLandscape(false)}
                     style={styles.exitLandscapeBtn}
@@ -385,7 +406,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                   </TouchableOpacity>
                 ) : null}
               </View>
-              {!isImmersive && (
+              {!isLandscape && (
                 <>
                   <View style={styles.metaBlock}>
                     <Text
