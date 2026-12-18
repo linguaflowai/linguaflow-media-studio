@@ -1,34 +1,20 @@
-import React, { Component, ErrorInfo, ReactNode, useCallback, useEffect, useState } from 'react';
+import React, { Component, ErrorInfo, ReactNode, useEffect } from 'react';
 import {
   SafeAreaView,
   ScrollView,
-  StatusBar,
   StyleSheet,
   Text,
   TouchableOpacity,
-  View,
 } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
-import { NavigationContainer } from '@react-navigation/native';
-import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import { Ionicons } from '@expo/vector-icons';
-import { useTranslation } from 'react-i18next';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { StatusBar } from 'expo-status-bar';
 import '@/i18n';
-import { loadSavedLanguagePreference } from '@/i18n';
-import { ThemeProvider, useTheme } from '@/context/ThemeContext';
+import { PlayerProvider } from '@/context/PlayerContext';
 import { PurchaseProvider } from '@/context/PurchaseContext';
-import { PlayerProvider, usePlayer } from '@/context/PlayerContext';
-import { LibraryScreen } from '@/screens/LibraryScreen';
-import { EditorScreen } from '@/screens/EditorScreen';
-import { SettingsScreen } from '@/screens/SettingsScreen';
-import { MetadataScreen } from '@/screens/MetadataScreen';
-import { MiniPlayerBar } from '@/components/player/MiniPlayerBar';
-import { FullPlayerModal } from '@/components/player/FullPlayerModal';
-import { PaywallModal } from '@/components/billing/PaywallModal';
-import { runDatabaseMigrations } from '@/database/schema';
-import { consumePendingSharedFiles } from 'native-media-engine';
-import { importSingleLocalFile } from '@/services/mediaScanner';
-import { upsertMediaItem } from '@/database/mediaRepository';
+import { ThemeProvider, useTheme } from '@/context/ThemeContext';
+import { loadSavedLanguagePreference } from '@/i18n';
+import { RootNavigator } from '@/navigation/RootNavigator';
 
 interface ErrorBoundaryState {
   hasError: boolean;
@@ -83,178 +69,35 @@ class AppErrorBoundary extends Component<{ children: ReactNode }, ErrorBoundaryS
   }
 }
 
-const Tab = createBottomTabNavigator();
-
-const MainTabsShell: React.FC = () => {
-  const { t } = useTranslation();
+const AppShell: React.FC = () => {
   const { theme } = useTheme();
-  const { playItem } = usePlayer();
-  const [libraryVersion, setLibraryVersion] = useState(0);
-  const [paywallVisible, setPaywallVisible] = useState(false);
-  const [activeTab, setActiveTab] = useState<'Library' | 'Editor' | 'Settings'>('Library');
-
-  const bumpLibrary = useCallback(() => {
-    setLibraryVersion((v) => v + 1);
-  }, []);
 
   useEffect(() => {
-    let active = true;
-    const checkShared = async () => {
-      try {
-        const shared = await consumePendingSharedFiles();
-        if (!active || shared.length === 0) return;
-        let lastImported = null;
-        for (const f of shared) {
-          const item = await importSingleLocalFile(f.uri, f.fileName);
-          if (item) {
-            await upsertMediaItem(item);
-            lastImported = item;
-          }
-        }
-        if (active && lastImported) {
-          bumpLibrary();
-          playItem(lastImported);
-        }
-      } catch {
-        // Ignore share-intent error on cold start
-      }
-    };
-    checkShared();
-    return () => {
-      active = false;
-    };
-  }, [bumpLibrary, playItem]);
+    loadSavedLanguagePreference().catch(() => {});
+  }, []);
+
   return (
-    <View style={{ flex: 1, backgroundColor: theme.colors.background }}>
-      <StatusBar
-        barStyle={theme.isDark ? 'light-content' : 'dark-content'}
-        backgroundColor={theme.colors.background}
-      />
-
-      <NavigationContainer>
-        <Tab.Navigator
-          screenOptions={({ route }) => ({
-            headerShown: false,
-            tabBarStyle: {
-              backgroundColor: theme.colors.surface,
-              borderTopColor: theme.colors.border,
-            },
-            tabBarActiveTintColor: theme.colors.primary,
-            tabBarInactiveTintColor: theme.colors.textMuted,
-            tabBarIcon: ({ color, size }) => {
-              const iconName =
-                route.name === 'Library'
-                  ? 'musical-notes-outline'
-                  : route.name === 'Editor'
-                  ? 'cut-outline'
-                  : 'settings-outline';
-              return <Ionicons name={iconName} size={size} color={color} />;
-            },
-          })}
-        >
-          <Tab.Screen
-            name="Library"
-            options={{ title: t('tabs.library') }}
-            listeners={{ tabPress: () => setActiveTab('Library') }}
-          >
-            {() => (
-              <LibraryScreen
-                refreshTrigger={libraryVersion}
-                onRequestPaywall={() => setPaywallVisible(true)}
-              />
-            )}
-          </Tab.Screen>
-
-          <Tab.Screen
-            name="Editor"
-            options={{ title: t('tabs.editor') }}
-            listeners={{ tabPress: () => setActiveTab('Editor') }}
-          >
-            {() => (
-              <EditorScreen
-                onLibraryChanged={bumpLibrary}
-                onRequestPaywall={() => setPaywallVisible(true)}
-              />
-            )}
-          </Tab.Screen>
-
-          <Tab.Screen
-            name="Settings"
-            options={{ title: t('tabs.settings') }}
-            listeners={{ tabPress: () => setActiveTab('Settings') }}
-          >
-            {() => (
-              <SettingsScreen
-                onRequestPaywall={() => setPaywallVisible(true)}
-              />
-            )}
-          </Tab.Screen>
-        </Tab.Navigator>
-      </NavigationContainer>
-
-      <MiniPlayerBar />
-
-      <FullPlayerModal
-        onNavigateToEditor={() => setActiveTab('Editor')}
-        onNavigateToMetadata={() => {}}
-      />
-
-      <MetadataScreen
-        onLibraryChanged={bumpLibrary}
-        onRequestPaywall={() => setPaywallVisible(true)}
-      />
-
-      <PaywallModal
-        visible={paywallVisible}
-        onClose={() => setPaywallVisible(false)}
-      />
-    </View>
+    <>
+      <StatusBar style={theme.isDark ? 'light' : 'dark'} />
+      <RootNavigator />
+    </>
   );
 };
 
 export default function App() {
-  const [bootError, setBootError] = useState<string | null>(null);
-
-  useEffect(() => {
-    let active = true;
-    const boot = async () => {
-      try {
-        await loadSavedLanguagePreference();
-        await runDatabaseMigrations();
-      } catch (err) {
-        if (active) {
-          setBootError(err instanceof Error ? `${err.name}: ${err.message}` : String(err));
-        }
-      }
-    };
-    boot();
-    return () => {
-      active = false;
-    };
-  }, []);
-
-  if (bootError) {
-    return (
-      <SafeAreaView style={errorStyles.container}>
-        <ScrollView contentContainerStyle={errorStyles.scroll}>
-          <Text style={errorStyles.title}>Initialisierungsfehler</Text>
-          <Text style={errorStyles.message}>{bootError}</Text>
-        </ScrollView>
-      </SafeAreaView>
-    );
-  }
-
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
-      <AppErrorBoundary>
-        <ThemeProvider>
-          <PurchaseProvider>
-            <PlayerProvider>
-              <MainTabsShell />
-            </PlayerProvider>
-          </PurchaseProvider>
-        </ThemeProvider>
-      </AppErrorBoundary>
+      <SafeAreaProvider>
+        <AppErrorBoundary>
+          <ThemeProvider>
+            <PurchaseProvider>
+              <PlayerProvider>
+                <AppShell />
+              </PlayerProvider>
+            </PurchaseProvider>
+          </ThemeProvider>
+        </AppErrorBoundary>
+      </SafeAreaProvider>
     </GestureHandlerRootView>
   );
 }
