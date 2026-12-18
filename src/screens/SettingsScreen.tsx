@@ -11,10 +11,11 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import Constants from 'expo-constants';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
+import { LicensesModal } from '@/components/settings/LicensesModal';
 import { ThemeEditorModal } from '@/components/settings/ThemeEditorModal';
 import { usePurchase } from '@/context/PurchaseContext';
 import { useTheme } from '@/context/ThemeContext';
@@ -70,8 +71,8 @@ export const SettingsScreen: React.FC = () => {
     );
   }, [langSearch]);
 
-  const licensesList = useMemo(
-    () => (Array.isArray(generatedLicenses) ? (generatedLicenses as LicenseEntry[]) : []),
+  const licensesCount = useMemo(
+    () => (Array.isArray(generatedLicenses) ? (generatedLicenses as LicenseEntry[]).length : 0),
     []
   );
 
@@ -470,7 +471,7 @@ export const SettingsScreen: React.FC = () => {
                   fontSize: scaledFont(11),
                 }}
               >
-                {t('settings.legal.licensesSubtitle')} ({licensesList.length})
+                {t('settings.legal.licensesSubtitle')} ({licensesCount})
               </Text>
             </View>
             <Ionicons
@@ -512,175 +513,113 @@ export const SettingsScreen: React.FC = () => {
         onClose={() => setThemeModalVisible(false)}
       />
 
+      <LicensesModal
+        visible={licensesModalVisible}
+        onClose={() => setLicensesModalVisible(false)}
+      />
+
       <Modal
         visible={langModalVisible}
         animationType="slide"
         presentationStyle="pageSheet"
         onRequestClose={() => setLangModalVisible(false)}
       >
-        <SafeAreaView
-          edges={['top', 'bottom']}
-          style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
-        >
-          <View
-            style={[
-              styles.modalHeader,
-              { borderBottomColor: theme.colors.border },
-            ]}
+        <SafeAreaProvider>
+          <SafeAreaView
+            edges={['top', 'bottom']}
+            style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
           >
-            <Text
-              style={{
-                color: theme.colors.text,
-                fontSize: scaledFont(16),
-                fontWeight: '700',
-              }}
+            <View
+              style={[
+                styles.modalHeader,
+                { borderBottomColor: theme.colors.border },
+              ]}
             >
-              {t('settings.sections.language')}
-            </Text>
-            <TouchableOpacity onPress={() => setLangModalVisible(false)}>
-              <Ionicons name="close" size={24} color={theme.colors.text} />
-            </TouchableOpacity>
-          </View>
-
-          <TextInput
-            value={langSearch}
-            onChangeText={setLangSearch}
-            placeholder={t('common.search')}
-            placeholderTextColor={theme.colors.textMuted}
-            style={[
-              styles.langSearchInput,
-              {
-                backgroundColor: theme.colors.surface,
-                borderColor: theme.colors.border,
-                borderRadius: theme.borderRadius,
-                color: theme.colors.text,
-                fontSize: scaledFont(14),
-              },
-            ]}
-          />
-
-          <FlatList
-            data={filteredLanguages}
-            keyExtractor={(item) => item.code}
-            contentContainerStyle={{ paddingHorizontal: 14, paddingBottom: 24 }}
-            renderItem={({ item }) => {
-              const selected = i18n.language === item.code;
-              return (
-                <TouchableOpacity
-                  onPress={() => handleSelectLanguage(item.code)}
-                  style={[
-                    styles.langRow,
-                    {
-                      backgroundColor: selected
-                        ? theme.colors.surfaceElevated
-                        : theme.colors.surface,
-                      borderColor: selected
-                        ? theme.colors.primary
-                        : theme.colors.border,
-                      borderRadius: Math.max(8, theme.borderRadius - 2),
-                    },
-                  ]}
-                >
-                  <View style={{ flex: 1 }}>
-                    <Text
-                      style={{
-                        color: theme.colors.text,
-                        fontSize: scaledFont(14),
-                        fontWeight: '700',
-                      }}
-                    >
-                      {item.nativeName}
-                    </Text>
-                    <Text
-                      style={{
-                        color: theme.colors.textMuted,
-                        fontSize: scaledFont(12),
-                      }}
-                    >
-                      {item.englishName} ({item.code})
-                    </Text>
-                  </View>
-                  {selected && (
-                    <Ionicons
-                      name="checkmark-circle"
-                      size={20}
-                      color={theme.colors.primary}
-                    />
-                  )}
-                </TouchableOpacity>
-              );
-            }}
-          />
-        </SafeAreaView>
-      </Modal>
-
-      <Modal
-        visible={licensesModalVisible}
-        animationType="slide"
-        presentationStyle="pageSheet"
-        onRequestClose={() => setLicensesModalVisible(false)}
-      >
-        <SafeAreaView
-          edges={['top', 'bottom']}
-          style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
-        >
-          <View
-            style={[
-              styles.modalHeader,
-              { borderBottomColor: theme.colors.border },
-            ]}
-          >
-            <Text
-              style={{
-                color: theme.colors.text,
-                fontSize: scaledFont(16),
-                fontWeight: '700',
-              }}
-            >
-              {t('settings.legal.openSourceLicenses')}
-            </Text>
-            <TouchableOpacity onPress={() => setLicensesModalVisible(false)}>
-              <Ionicons name="close" size={24} color={theme.colors.text} />
-            </TouchableOpacity>
-          </View>
-
-          <FlatList
-            data={licensesList}
-            keyExtractor={(item, idx) => `${item.name}_${item.version}_${idx}`}
-            contentContainerStyle={{ padding: 14, paddingBottom: 30 }}
-            renderItem={({ item }) => (
-              <View
-                style={[
-                  styles.licenseRow,
-                  {
-                    backgroundColor: theme.colors.surface,
-                    borderColor: theme.colors.border,
-                    borderRadius: Math.max(8, theme.borderRadius - 2),
-                  },
-                ]}
+              <Text
+                style={{
+                  color: theme.colors.text,
+                  fontSize: scaledFont(16),
+                  fontWeight: '700',
+                }}
               >
-                <Text
-                  style={{
-                    color: theme.colors.text,
-                    fontSize: scaledFont(13),
-                    fontWeight: '700',
-                  }}
-                >
-                  {item.name} ({item.version})
-                </Text>
-                <Text
-                  style={{
-                    color: theme.colors.primary,
-                    fontSize: scaledFont(12),
-                    marginTop: 2,
-                  }}
-                >
-                  {item.license} · {item.source.toUpperCase()}
-                </Text>
-              </View>
-            )}
-          />
-        </SafeAreaView>
+                {t('settings.sections.language')}
+              </Text>
+              <TouchableOpacity onPress={() => setLangModalVisible(false)}>
+                <Ionicons name="close" size={24} color={theme.colors.text} />
+              </TouchableOpacity>
+            </View>
+
+            <TextInput
+              value={langSearch}
+              onChangeText={setLangSearch}
+              placeholder={t('common.search')}
+              placeholderTextColor={theme.colors.textMuted}
+              style={[
+                styles.langSearchInput,
+                {
+                  backgroundColor: theme.colors.surface,
+                  borderColor: theme.colors.border,
+                  borderRadius: theme.borderRadius,
+                  color: theme.colors.text,
+                  fontSize: scaledFont(14),
+                },
+              ]}
+            />
+
+            <FlatList
+              data={filteredLanguages}
+              keyExtractor={(item) => item.code}
+              contentContainerStyle={{ paddingHorizontal: 14, paddingBottom: 24 }}
+              renderItem={({ item }) => {
+                const selected = i18n.language === item.code;
+                return (
+                  <TouchableOpacity
+                    onPress={() => handleSelectLanguage(item.code)}
+                    style={[
+                      styles.langRow,
+                      {
+                        backgroundColor: selected
+                          ? theme.colors.surfaceElevated
+                          : theme.colors.surface,
+                        borderColor: selected
+                          ? theme.colors.primary
+                          : theme.colors.border,
+                        borderRadius: Math.max(8, theme.borderRadius - 2),
+                      },
+                    ]}
+                  >
+                    <View style={{ flex: 1 }}>
+                      <Text
+                        style={{
+                          color: theme.colors.text,
+                          fontSize: scaledFont(14),
+                          fontWeight: '700',
+                        }}
+                      >
+                        {item.nativeName}
+                      </Text>
+                      <Text
+                        style={{
+                          color: theme.colors.textMuted,
+                          fontSize: scaledFont(12),
+                        }}
+                      >
+                        {item.englishName} ({item.code})
+                      </Text>
+                    </View>
+                    {selected && (
+                      <Ionicons
+                        name="checkmark-circle"
+                        size={20}
+                        color={theme.colors.primary}
+                      />
+                    )}
+                  </TouchableOpacity>
+                );
+              }}
+            />
+          </SafeAreaView>
+        </SafeAreaProvider>
       </Modal>
     </SafeAreaView>
   );
@@ -772,11 +711,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     borderWidth: 1,
     padding: 12,
-    marginBottom: 8,
-  },
-  licenseRow: {
-    borderWidth: 1,
-    padding: 11,
     marginBottom: 8,
   },
 });
