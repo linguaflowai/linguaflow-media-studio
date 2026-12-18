@@ -1,6 +1,8 @@
 import React, { useEffect, useRef } from 'react';
 import {
   Image,
+  PermissionsAndroid,
+  Platform,
   StyleSheet,
   Text,
   TouchableOpacity,
@@ -14,7 +16,7 @@ import {
 import { Ionicons } from '@expo/vector-icons';
 import { usePlayer } from '@/context/PlayerContext';
 import { useTheme } from '@/context/ThemeContext';
-import { formatDuration } from '@/utils/formatters';
+import { formatDuration, stripExtension } from '@/utils/formatters';
 
 export const MediaEngineHost: React.FC = () => {
   const {
@@ -40,6 +42,7 @@ export const MediaEngineHost: React.FC = () => {
   const audioPlayer = useAudioPlayer(audioSource, { updateInterval: 200 });
   const audioStatus = useAudioPlayerStatus(audioPlayer);
   const endedTriggeredRef = useRef(false);
+  const notificationPermissionAskedRef = useRef(false);
 
   useEffect(() => {
     setAudioModeAsync({
@@ -51,6 +54,49 @@ export const MediaEngineHost: React.FC = () => {
   useEffect(() => {
     endedTriggeredRef.current = false;
   }, [currentItem?.id]);
+
+  useEffect(() => {
+    if (!isAudioTrack || !audioSource) return;
+    if (Platform.OS !== 'android' || Number(Platform.Version) < 33) return;
+    if (notificationPermissionAskedRef.current) return;
+    notificationPermissionAskedRef.current = true;
+    PermissionsAndroid.request(
+      PermissionsAndroid.PERMISSIONS.POST_NOTIFICATIONS
+    ).catch(() => {});
+  }, [isAudioTrack, audioSource]);
+
+  const lockScreenTitle =
+    currentItem?.tags.title?.trim() ||
+    (currentItem ? stripExtension(currentItem.fileName) : '');
+  const lockScreenArtist = currentItem?.tags.artist || '';
+  const lockScreenAlbum = currentItem?.tags.album || '';
+  const lockScreenArtwork = currentItem?.coverUri || '';
+
+  useEffect(() => {
+    if (!isAudioTrack || !audioSource) return;
+    try {
+      audioPlayer.setActiveForLockScreen(
+        true,
+        {
+          title: lockScreenTitle,
+          artist: lockScreenArtist || undefined,
+          albumTitle: lockScreenAlbum || undefined,
+          artworkUrl: lockScreenArtwork || undefined,
+        },
+        { showSeekBackward: true, showSeekForward: true }
+      );
+    } catch {
+      // Lock-Screen-Steuerung ist optional, Wiedergabe bleibt unberuehrt
+    }
+  }, [
+    isAudioTrack,
+    audioSource,
+    audioPlayer,
+    lockScreenTitle,
+    lockScreenArtist,
+    lockScreenAlbum,
+    lockScreenArtwork,
+  ]);
 
   useEffect(() => {
     if (!isAudioTrack || !audioSource) return;
@@ -121,6 +167,7 @@ export const MediaEngineHost: React.FC = () => {
   const handleClosePlayer = () => {
     try {
       audioPlayer.pause();
+      audioPlayer.clearLockScreenControls();
     } catch {
       // Ignore
     }
