@@ -326,14 +326,14 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                       ]
                 }
               >
-                {currentItem.kind === 'video' ? (
+                 {currentItem.kind === 'video' ? (
                   <VideoView
                     ref={videoViewRef}
                     player={videoPlayer}
                     style={styles.videoSurface}
                     contentFit="contain"
                     nativeControls={false}
-                    allowsFullscreen
+                    fullscreenOptions={{ enable: true }}
                     allowsPictureInPicture
                     onPictureInPictureStart={() => setIsPipActive(true)}
                     onPictureInPictureStop={() => setIsPipActive(false)}
