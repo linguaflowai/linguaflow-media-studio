@@ -750,7 +750,7 @@ const styles = StyleSheet.create({
   pipLandscapeBtn: {
     position: 'absolute',
     top: 12,
-    right: 12,
+    left: 60,
     width: 38,
     height: 38,
     borderRadius: 19,
