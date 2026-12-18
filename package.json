@@ -31,6 +31,7 @@
     "expo-image-picker": "~57.0.22",
     "expo-localization": "~57.0.2",
     "expo-media-library": "~57.0.0",
+    "expo-screen-orientation": "~57.0.0",
     "expo-sharing": "~57.0.27",
     "expo-sqlite": "~57.0.7",
     "expo-status-bar": "~57.0.1",
