@@ -28,6 +28,7 @@ export const MediaEngineHost: React.FC = () => {
     setPlaybackProgress,
     togglePlayPause,
     playNext,
+    clearQueue,
     handleTrackEnded,
     openPlayerModal,
   } = usePlayer();
@@ -116,6 +117,15 @@ export const MediaEngineHost: React.FC = () => {
     setPlaybackProgress,
     handleTrackEnded,
   ]);
+
+  const handleCloseMiniPlayer = () => {
+    try {
+      audioPlayer.pause();
+    } catch {
+      // Ignore
+    }
+    clearQueue();
+  };
 
   if (!currentItem) {
     return null;
@@ -236,6 +246,21 @@ export const MediaEngineHost: React.FC = () => {
               color={theme.colors.text}
             />
           </TouchableOpacity>
+
+          <TouchableOpacity
+            onPress={handleCloseMiniPlayer}
+            style={[
+              styles.iconBtn,
+              { backgroundColor: theme.colors.surface },
+            ]}
+            hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
+          >
+            <Ionicons
+              name="close"
+              size={18}
+              color={theme.colors.textMuted}
+            />
+          </TouchableOpacity>
         </View>
       </TouchableOpacity>
     </View>
@@ -285,12 +310,12 @@ const styles = StyleSheet.create({
   controlsRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    gap: 6,
   },
   iconBtn: {
-    width: 34,
-    height: 34,
-    borderRadius: 17,
+    width: 32,
+    height: 32,
+    borderRadius: 16,
     alignItems: 'center',
     justifyContent: 'center',
   },
