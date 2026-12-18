@@ -11,7 +11,7 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import * as DocumentPicker from 'expo-document-picker';
 import * as Sharing from 'expo-sharing';
 import { Ionicons } from '@expo/vector-icons';
@@ -197,23 +197,24 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
       edges={['top']}
       style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
     >
-      <View style={styles.header}>
+      <View style={styles.headerBlock}>
         <Text
-          numberOfLines={2}
+          numberOfLines={1}
+          adjustsFontSizeToFit
+          minimumFontScale={0.8}
           style={{
             color: theme.colors.text,
-            fontSize: scaledFont(20),
+            fontSize: scaledFont(22),
             fontWeight: '800',
-            flex: 1,
-            marginRight: 10,
           }}
         >
           {t('editor.title')}
         </Text>
+
         <TouchableOpacity
           onPress={openLibraryPicker}
           style={[
-            styles.selectBtn,
+            styles.selectBtnFullRow,
             {
               backgroundColor: theme.colors.primary,
               borderRadius: theme.borderRadius,
@@ -222,13 +223,14 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
         >
           <Ionicons
             name="folder-open-outline"
-            size={17}
+            size={18}
             color={theme.colors.primaryContrast}
           />
           <Text
+            numberOfLines={1}
             style={{
               color: theme.colors.primaryContrast,
-              fontSize: scaledFont(13),
+              fontSize: scaledFont(14),
               fontWeight: '700',
             }}
           >
@@ -446,7 +448,6 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
               </TouchableOpacity>
             )}
           </View>
-
           <View
             style={[
               styles.card,
@@ -493,7 +494,7 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
               ]}
             />
 
-                        {isExporting ? (
+            {isExporting ? (
               <View style={styles.exportingBox}>
                 <ActivityIndicator size="small" color={theme.colors.primary} />
                 <Text style={{ color: theme.colors.text, fontSize: scaledFont(13) }}>
@@ -551,109 +552,111 @@ export const EditorScreen: React.FC<EditorScreenProps> = ({
           </View>
         </ScrollView>
       )}
-
       <Modal
         visible={pickerVisible}
         animationType="slide"
         presentationStyle="pageSheet"
         onRequestClose={() => setPickerVisible(false)}
       >
-        <SafeAreaView
-          edges={['top', 'bottom']}
-          style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
-        >
-          <View
-            style={[
-              styles.modalHeader,
-              { borderBottomColor: theme.colors.border },
-            ]}
+        <SafeAreaProvider>
+          <SafeAreaView
+            edges={['top', 'bottom']}
+            style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
           >
-            <Text
-              style={{
-                color: theme.colors.text,
-                fontSize: scaledFont(16),
-                fontWeight: '700',
-              }}
+            <View
+              style={[
+                styles.modalHeader,
+                { borderBottomColor: theme.colors.border },
+              ]}
             >
-              {t('editor.selectMedia')}
-            </Text>
-            <TouchableOpacity onPress={() => setPickerVisible(false)}>
-              <Ionicons name="close" size={24} color={theme.colors.text} />
-            </TouchableOpacity>
-          </View>
-
-          <FlatList
-            data={libraryChoices}
-            keyExtractor={(item) => item.id}
-            contentContainerStyle={{ padding: 14 }}
-            renderItem={({ item }) => (
-              <TouchableOpacity
-                onPress={() => {
-                  openInEditor(item);
-                  applyTargetMedia(item);
-                  setPickerVisible(false);
+              <Text
+                style={{
+                  color: theme.colors.text,
+                  fontSize: scaledFont(16),
+                  fontWeight: '700',
                 }}
-                style={[
-                  styles.pickerRow,
-                  {
-                    backgroundColor: theme.colors.surface,
-                    borderColor: theme.colors.border,
-                    borderRadius: theme.borderRadius,
-                  },
-                ]}
               >
-                <Ionicons
-                  name={item.kind === 'video' ? 'videocam' : 'musical-note'}
-                  size={20}
-                  color={theme.colors.primary}
-                />
-                <View style={{ flex: 1 }}>
-                  <Text
-                    numberOfLines={1}
-                    style={{
-                      color: theme.colors.text,
-                      fontSize: scaledFont(14),
-                      fontWeight: '600',
-                    }}
-                  >
-                    {item.tags.title?.trim() || stripExtension(item.fileName)}
-                  </Text>
-                  <Text
-                    numberOfLines={1}
-                    style={{
-                      color: theme.colors.textMuted,
-                      fontSize: scaledFont(12),
-                    }}
-                  >
-                    {formatDuration(item.durationMs)} · {item.fileName}
-                  </Text>
-                </View>
+                {t('editor.selectMedia')}
+              </Text>
+              <TouchableOpacity onPress={() => setPickerVisible(false)}>
+                <Ionicons name="close" size={24} color={theme.colors.text} />
               </TouchableOpacity>
-            )}
-          />
-        </SafeAreaView>
+            </View>
+
+            <FlatList
+              data={libraryChoices}
+              keyExtractor={(item) => item.id}
+              contentContainerStyle={{ padding: 14 }}
+              renderItem={({ item }) => (
+                <TouchableOpacity
+                  onPress={() => {
+                    openInEditor(item);
+                    applyTargetMedia(item);
+                    setPickerVisible(false);
+                  }}
+                  style={[
+                    styles.pickerRow,
+                    {
+                      backgroundColor: theme.colors.surface,
+                      borderColor: theme.colors.border,
+                      borderRadius: theme.borderRadius,
+                    },
+                  ]}
+                >
+                  <Ionicons
+                    name={item.kind === 'video' ? 'videocam' : 'musical-note'}
+                    size={20}
+                    color={theme.colors.primary}
+                  />
+                  <View style={{ flex: 1 }}>
+                    <Text
+                      numberOfLines={1}
+                      style={{
+                        color: theme.colors.text,
+                        fontSize: scaledFont(14),
+                        fontWeight: '600',
+                      }}
+                    >
+                      {item.tags.title?.trim() || stripExtension(item.fileName)}
+                    </Text>
+                    <Text
+                      numberOfLines={1}
+                      style={{
+                        color: theme.colors.textMuted,
+                        fontSize: scaledFont(12),
+                      }}
+                    >
+                      {formatDuration(item.durationMs)} · {item.fileName}
+                    </Text>
+                  </View>
+                </TouchableOpacity>
+              )}
+            />
+          </SafeAreaView>
+        </SafeAreaProvider>
       </Modal>
     </SafeAreaView>
   );
 };
+
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
   },
-  header: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
+  headerBlock: {
     paddingHorizontal: 16,
     paddingTop: 12,
     paddingBottom: 10,
+    gap: 10,
   },
-  selectBtn: {
+  selectBtnFullRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
-    paddingHorizontal: 12,
-    paddingVertical: 8,
+    justifyContent: 'center',
+    gap: 8,
+    paddingHorizontal: 14,
+    paddingVertical: 11,
+    width: '100%',
   },
   emptyBox: {
     flex: 1,
