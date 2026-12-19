@@ -50,6 +50,9 @@ export const SettingsScreen: React.FC = () => {
     toggleDeveloperBypass,
   } = usePurchase();
 
+  // Reiner Entwickler-Modus: Vollzugriff ohne echten Kauf.
+  const isDevModeOnly = status.devBypassActive && !status.isProUnlocked;
+
   const [themeModalVisible, setThemeModalVisible] = useState(false);
   const [langModalVisible, setLangModalVisible] = useState(false);
   const [langSearch, setLangSearch] = useState('');
@@ -230,7 +233,9 @@ export const SettingsScreen: React.FC = () => {
                   fontWeight: '800',
                 }}
               >
-                {status.isProUnlocked || status.devBypassActive
+                {isDevModeOnly
+                  ? t('settings.pro.devModeTitle')
+                  : status.isProUnlocked
                   ? t('settings.pro.unlockedTitle')
                   : status.isTrialExpired
                   ? t('settings.pro.trialExpired')
@@ -243,7 +248,9 @@ export const SettingsScreen: React.FC = () => {
                   marginTop: 4,
                 }}
               >
-                {status.isProUnlocked || status.devBypassActive
+                {isDevModeOnly
+                  ? t('settings.pro.devModeSubtitle')
+                  : status.isProUnlocked
                   ? t('settings.pro.unlockedSubtitle')
                   : `${t('settings.pro.trialDaysLeft', {
                       count: status.daysRemaining,
