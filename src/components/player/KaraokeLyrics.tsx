@@ -4,7 +4,6 @@ import { useTranslation } from 'react-i18next';
 import { useTheme } from '@/context/ThemeContext';
 import { parseLrcString } from '@/services/ai/lrcParser';
 import { LrcLine } from '@/types/media';
-import { formatDuration } from '@/utils/formatters';
 
 interface KaraokeLyricsProps {
   /** Lyrics-Text aus dem Tag-Feld "lyrics" (LRC mit Zeitstempeln oder reiner Text). */
@@ -123,53 +122,16 @@ export const KaraokeLyrics: React.FC<KaraokeLyricsProps> = ({
     );
   }
 
-  // Fall 3: Synchronisierte Lyrics -> vorherige, aktuelle, nächste Zeile
-  const previousLine = activeIndex > 0 ? lines[activeIndex - 1] : null;
+  // Fall 3: Synchronisierte Lyrics -> aktuelle und nächste Zeile
   const currentLine = activeIndex >= 0 ? lines[activeIndex] : null;
   const nextLine = activeIndex + 1 < lines.length ? lines[activeIndex + 1] : null;
 
   return (
     <View style={styles.container}>
       <View style={styles.lineBlock}>
-        {previousLine ? (
-          <TouchableOpacity
-            activeOpacity={0.7}
-            onPress={() => onSeek(previousLine.startTimeMs)}
-            style={styles.lineSlot}
-          >
-            <Text
-              style={[
-                styles.timestamp,
-                { color: theme.colors.textMuted, fontSize: scaledFont(11) },
-              ]}
-            >
-              {formatDuration(previousLine.startTimeMs)}
-            </Text>
-            <Text
-              numberOfLines={2}
-              style={[
-                styles.sideLine,
-                { color: theme.colors.textMuted, fontSize: scaledFont(15) },
-              ]}
-            >
-              {previousLine.text}
-            </Text>
-          </TouchableOpacity>
-        ) : (
-          <View style={styles.lineSlot} />
-        )}
-
         <Animated.View style={[styles.lineSlotCurrent, { opacity: fade }]}>
           {currentLine ? (
             <>
-              <Text
-                style={[
-                  styles.timestamp,
-                  { color: theme.colors.primary, fontSize: scaledFont(12) },
-                ]}
-              >
-                {formatDuration(currentLine.startTimeMs)}
-              </Text>
               <Text
                 numberOfLines={3}
                 style={[
@@ -189,14 +151,6 @@ export const KaraokeLyrics: React.FC<KaraokeLyricsProps> = ({
             onPress={() => onSeek(nextLine.startTimeMs)}
             style={styles.lineSlot}
           >
-            <Text
-              style={[
-                styles.timestamp,
-                { color: theme.colors.textMuted, fontSize: scaledFont(11) },
-              ]}
-            >
-              {formatDuration(nextLine.startTimeMs)}
-            </Text>
             <Text
               numberOfLines={2}
               style={[
@@ -218,7 +172,7 @@ export const KaraokeLyrics: React.FC<KaraokeLyricsProps> = ({
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    minHeight: 120,
+    minHeight: 96,
     justifyContent: 'center',
   },
   centerBox: {
@@ -249,23 +203,20 @@ const styles = StyleSheet.create({
   },
   lineBlock: {
     flex: 1,
-    justifyContent: 'space-evenly',
+    justifyContent: 'center',
+    gap: 6,
     paddingHorizontal: 8,
   },
   lineSlot: {
-    minHeight: 44,
+    minHeight: 32,
     alignItems: 'center',
     justifyContent: 'center',
     opacity: 0.65,
   },
   lineSlotCurrent: {
-    minHeight: 72,
+    minHeight: 60,
     alignItems: 'center',
     justifyContent: 'center',
-  },
-  timestamp: {
-    fontVariant: ['tabular-nums'],
-    marginBottom: 2,
   },
   sideLine: {
     textAlign: 'center',

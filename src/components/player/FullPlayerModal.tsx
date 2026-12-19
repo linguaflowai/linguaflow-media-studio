@@ -15,6 +15,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useEventListener } from 'expo';
 import * as ScreenOrientation from 'expo-screen-orientation';
 import { useVideoPlayer, VideoView } from 'expo-video';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { AppSlider } from '@/components/common/AppSlider';
@@ -22,6 +23,8 @@ import { KaraokeLyrics } from '@/components/player/KaraokeLyrics';
 import { PLAYBACK_SPEEDS, usePlayer } from '@/context/PlayerContext';
 import { useTheme } from '@/context/ThemeContext';
 import { formatDuration, stripExtension } from '@/utils/formatters';
+
+const SHOW_LYRICS_STORAGE_KEY = 'media-studio.player.showLyrics';
 
 interface FullPlayerModalProps {
   onNavigateToEditor: () => void;
@@ -68,6 +71,24 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   const [showQueueDrawer, setShowQueueDrawer] = useState(false);
   const [isLandscape, setIsLandscape] = useState(false);
   const [isPipActive, setIsPipActive] = useState(false);
+  const [showLyrics, setShowLyrics] = useState(true);
+
+  // Die Wahl "Lyrics anzeigen" bleibt auch nach einem App-Neustart erhalten.
+  useEffect(() => {
+    AsyncStorage.getItem(SHOW_LYRICS_STORAGE_KEY)
+      .then((value) => {
+        if (value === 'off') setShowLyrics(false);
+      })
+      .catch(() => {});
+  }, []);
+
+  const toggleLyrics = () => {
+    setShowLyrics((prev) => {
+      const next = !prev;
+      AsyncStorage.setItem(SHOW_LYRICS_STORAGE_KEY, next ? 'on' : 'off').catch(() => {});
+      return next;
+    });
+  };
   const videoViewRef = useRef<VideoView | null>(null);
 
   const isVideoTrack = currentItem?.kind === 'video';
@@ -242,6 +263,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
   const isImmersive = isLandscape || isPipActive;
   // Audio: kleineres Cover und kleinere Steuerung, damit unten Platz für die Lyrics bleibt
   const isCompactAudio = !isVideoTrack;
+  const lyricsVisible = isCompactAudio && showLyrics;
 
   return (
     <View style={styles.overlay}>
@@ -375,7 +397,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                     ? styles.pipMediaStage
                     : [
                         styles.mediaStage,
-                        isCompactAudio && styles.mediaStageCompact,
+                        isCompactAudio && (lyricsVisible ? styles.mediaStageWithLyrics : styles.mediaStageLarge),
                         {
                           backgroundColor: isVideoTrack ? '#000000' : theme.colors.surface,
                           borderColor: theme.colors.border,
@@ -404,7 +426,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                 ) : (
                   <Ionicons
                     name="musical-notes"
-                    size={isCompactAudio ? 44 : 84}
+                    size={isCompactAudio ? (lyricsVisible ? 56 : 84) : 84}
                     color={theme.colors.primary}
                   />
                 )}
@@ -455,7 +477,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                     </Text>
                   </View>
 
-                  {isCompactAudio ? (
+                  {lyricsVisible ? (
                     <View style={styles.lyricsArea}>
                       <KaraokeLyrics
                         lyrics={currentItem.tags.lyrics ?? ''}
@@ -588,6 +610,37 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                         {playbackSpeed.toFixed(2).replace(/\.00$/, '.0')}x
                       </Text>
                     </TouchableOpacity>
+
+                    {isCompactAudio && (
+                      <TouchableOpacity
+                        onPress={toggleLyrics}
+                        accessibilityRole="button"
+                        accessibilityState={{ selected: showLyrics }}
+                        style={[
+                          styles.actionChip,
+                          {
+                            backgroundColor: theme.colors.surface,
+                            borderColor: showLyrics ? theme.colors.primary : theme.colors.border,
+                            borderRadius: theme.borderRadius,
+                          },
+                        ]}
+                      >
+                        <Ionicons
+                          name={showLyrics ? 'text' : 'text-outline'}
+                          size={16}
+                          color={showLyrics ? theme.colors.primary : theme.colors.textMuted}
+                        />
+                        <Text
+                          style={{
+                            color: showLyrics ? theme.colors.primary : theme.colors.text,
+                            fontSize: scaledFont(12),
+                            fontWeight: '700',
+                          }}
+                        >
+                          {t('player.lyricsToggle')}
+                        </Text>
+                      </TouchableOpacity>
+                    )}
 
                     {currentItem.kind === 'video' && (
                       <TouchableOpacity
@@ -761,8 +814,13 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     overflow: 'hidden',
   },
-  mediaStageCompact: {
-    width: '36%',
+  mediaStageWithLyrics: {
+    width: '48%',
+    aspectRatio: 1,
+    alignSelf: 'center',
+  },
+  mediaStageLarge: {
+    width: '74%',
     aspectRatio: 1,
     alignSelf: 'center',
   },
