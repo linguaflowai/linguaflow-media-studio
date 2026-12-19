@@ -24,8 +24,13 @@ import { usePurchase } from '@/context/PurchaseContext';
 import { useTheme } from '@/context/ThemeContext';
 import { updateMediaMetadataInDb } from '@/database/mediaRepository';
 import { AiError } from '@/services/ai/aiClient';
-import { AudioTooLargeError, generateSyncedLyricsWithGemini } from '@/services/ai/geminiLyrics';
-import { serializeToLrc } from '@/services/ai/lrcParser';
+import {
+  AudioTooLargeError,
+  extractTemplateLines,
+  generateSyncedLyricsWithGemini,
+  syncLyricsTimestampsWithGemini,
+} from '@/services/ai/geminiLyrics';
+import { parseLrcString, serializeToLrc } from '@/services/ai/lrcParser';
 import { searchLyricsOnLrclib } from '@/services/lrclibLyrics';
 import { getGeminiApiKey } from '@/storage/secureKeys';
 import {
@@ -69,6 +74,7 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
   const [lyricsSendable, setLyricsSendable] = useState(false);
   const [searchingLyrics, setSearchingLyrics] = useState(false);
   const [aiPhase, setAiPhase] = useState<'idle' | 'compressing' | 'generating'>('idle');
+  const [aiMode, setAiMode] = useState<'create' | 'sync'>('create');
   const lyricsTouchedRef = useRef(false);
   const [coverPayload, setCoverPayload] = useState<CoverArtPayload | null>(null);
   const [previewCoverUri, setPreviewCoverUri] = useState<string | null>(null);
@@ -169,8 +175,25 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
     }
   };
 
+  const getAiErrorMessage = (error: unknown): string => {
+    if (error instanceof AudioTooLargeError) {
+      return t('metadata.lyrics.ai.tooLarge', {
+        size: error.sizeMb,
+        limit: error.limitMb,
+      });
+    }
+    if (error instanceof AiError) {
+      if (error.kind === 'key') return t('metadata.lyrics.ai.errorKey');
+      if (error.kind === 'limit') return t('metadata.lyrics.ai.errorLimit');
+      if (error.kind === 'network') return t('metadata.lyrics.ai.errorNetwork');
+      if (error.kind === 'region') return t('metadata.lyrics.ai.errorRegion');
+    }
+    return t('metadata.lyrics.ai.errorGeneric');
+  };
+
   const runAiLyrics = async (apiKey: string) => {
     let compressedUri: string | null = null;
+    setAiMode('create');
     setAiPhase('compressing');
     try {
       const compressed = await compressAudioForAi(metadataTargetItem.uri);
@@ -186,19 +209,7 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
       applyFoundLyrics(serializeToLrc(result.lyrics));
       Alert.alert(t('metadata.lyrics.label'), t('metadata.lyrics.ai.done'));
     } catch (error) {
-      let message = t('metadata.lyrics.ai.errorGeneric');
-      if (error instanceof AudioTooLargeError) {
-        message = t('metadata.lyrics.ai.tooLarge', {
-          size: error.sizeMb,
-          limit: error.limitMb,
-        });
-      } else if (error instanceof AiError) {
-        if (error.kind === 'key') message = t('metadata.lyrics.ai.errorKey');
-        else if (error.kind === 'limit') message = t('metadata.lyrics.ai.errorLimit');
-        else if (error.kind === 'network') message = t('metadata.lyrics.ai.errorNetwork');
-        else if (error.kind === 'region') message = t('metadata.lyrics.ai.errorRegion');
-      }
-      Alert.alert(t('common.error'), message);
+      Alert.alert(t('common.error'), getAiErrorMessage(error));
     } finally {
       if (compressedUri) {
         FileSystem.deleteAsync(compressedUri, { idempotent: true }).catch(() => {});
@@ -240,6 +251,83 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
         text: t('metadata.lyrics.ai.start'),
         onPress: () => {
           runAiLyrics(apiKey as string);
+        },
+      },
+    ]);
+  };
+
+  const runAiSync = async (apiKey: string, templateLines: string[]) => {
+    let compressedUri: string | null = null;
+    setAiMode('sync');
+    setAiPhase('compressing');
+    try {
+      const compressed = await compressAudioForAi(metadataTargetItem.uri);
+      compressedUri = compressed.outputUri;
+
+      setAiPhase('generating');
+      const result = await syncLyricsTimestampsWithGemini(
+        compressed.outputUri,
+        templateLines,
+        apiKey
+      );
+
+      applyFoundLyrics(result.lrc);
+      const doneMessage =
+        result.estimatedCount > 0
+          ? `${t('metadata.lyrics.sync.done')}\n\n${t('metadata.lyrics.sync.partial', {
+              count: result.estimatedCount,
+            })}`
+          : t('metadata.lyrics.sync.done');
+      Alert.alert(t('metadata.lyrics.label'), doneMessage);
+    } catch (error) {
+      Alert.alert(t('common.error'), getAiErrorMessage(error));
+    } finally {
+      if (compressedUri) {
+        FileSystem.deleteAsync(compressedUri, { idempotent: true }).catch(() => {});
+      }
+      setAiPhase('idle');
+    }
+  };
+
+  const handleAiSync = async () => {
+    const templateLines = extractTemplateLines(tags.lyrics ?? '');
+    if (templateLines.length === 0) {
+      Alert.alert(t('metadata.lyrics.label'), t('metadata.lyrics.sync.noText'));
+      return;
+    }
+
+    let apiKey: string | null = null;
+    try {
+      apiKey = await getGeminiApiKey();
+    } catch {
+      apiKey = null;
+    }
+
+    if (!apiKey || !apiKey.trim()) {
+      Alert.alert(t('metadata.lyrics.ai.noKeyTitle'), t('metadata.lyrics.ai.noKeyMessage'), [
+        { text: t('common.cancel'), style: 'cancel' },
+        {
+          text: t('metadata.lyrics.ai.openSettings'),
+          onPress: () => {
+            openInMetadataEditor(null);
+            onRequestPaywall?.();
+          },
+        },
+      ]);
+      return;
+    }
+
+    const alreadySynced = parseLrcString(tags.lyrics ?? '').length > 0;
+    const message = alreadySynced
+      ? `${t('metadata.lyrics.sync.confirmMessage')}\n\n${t('metadata.lyrics.sync.alreadySynced')}`
+      : t('metadata.lyrics.sync.confirmMessage');
+
+    Alert.alert(t('metadata.lyrics.sync.confirmTitle'), message, [
+      { text: t('common.cancel'), style: 'cancel' },
+      {
+        text: t('metadata.lyrics.ai.start'),
+        onPress: () => {
+          runAiSync(apiKey as string, templateLines);
         },
       },
     ]);
@@ -614,7 +702,7 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
                     },
                   ]}
                 >
-                  {aiPhase !== 'idle' ? (
+                  {aiPhase !== 'idle' && aiMode === 'create' ? (
                     <ActivityIndicator size="small" color={theme.colors.accent} />
                   ) : (
                     <Ionicons name="sparkles-outline" size={19} color={theme.colors.accent} />
@@ -626,11 +714,45 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
                       fontWeight: '700',
                     }}
                   >
-                    {aiPhase === 'compressing'
-                      ? t('metadata.lyrics.ai.compressing')
-                      : aiPhase === 'generating'
-                        ? t('metadata.lyrics.ai.generating')
-                        : t('metadata.lyrics.ai.button')}
+                    {aiPhase !== 'idle' && aiMode === 'create'
+                      ? aiPhase === 'compressing'
+                        ? t('metadata.lyrics.ai.compressing')
+                        : t('metadata.lyrics.ai.generating')
+                      : t('metadata.lyrics.ai.button')}
+                  </Text>
+                </TouchableOpacity>
+              )}
+              {metadataTargetItem.kind === 'audio' && (
+                <TouchableOpacity
+                  onPress={handleAiSync}
+                  disabled={aiPhase !== 'idle' || searchingLyrics}
+                  style={[
+                    styles.onlineSearchBtn,
+                    {
+                      backgroundColor: theme.colors.surfaceElevated,
+                      borderColor: theme.colors.accent,
+                      borderRadius: theme.borderRadius,
+                      marginBottom: 6,
+                    },
+                  ]}
+                >
+                  {aiPhase !== 'idle' && aiMode === 'sync' ? (
+                    <ActivityIndicator size="small" color={theme.colors.accent} />
+                  ) : (
+                    <Ionicons name="time-outline" size={19} color={theme.colors.accent} />
+                  )}
+                  <Text
+                    style={{
+                      color: theme.colors.accent,
+                      fontSize: scaledFont(14),
+                      fontWeight: '700',
+                    }}
+                  >
+                    {aiPhase !== 'idle' && aiMode === 'sync'
+                      ? aiPhase === 'compressing'
+                        ? t('metadata.lyrics.ai.compressing')
+                        : t('metadata.lyrics.sync.generating')
+                      : t('metadata.lyrics.sync.button')}
                   </Text>
                 </TouchableOpacity>
               )}
