@@ -4,6 +4,7 @@ import React, {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
 } from 'react';
 import { Platform } from 'react-native';
@@ -32,8 +33,33 @@ const DEFAULT_PRODUCT_ID =
   (Constants.expoConfig?.extra?.playStoreProductId as string | undefined) ||
   'linguaflow_media_studio_pro';
 
+export type PurchaseEventType =
+  | 'success'
+  | 'cancelled'
+  | 'productUnavailable'
+  | 'error';
+
+export interface PurchaseEvent {
+  id: number;
+  type: PurchaseEventType;
+  message?: string;
+  timestampMs: number;
+}
+
+const EVENT_DEDUPE_WINDOW_MS = 1500;
+
+function isCancelError(err: unknown): boolean {
+  if (!err || typeof err !== 'object') return false;
+  const rec = err as Record<string, unknown>;
+  const code = String(rec.code ?? '').toLowerCase();
+  const message = String(rec.message ?? '').toLowerCase();
+  return code.includes('cancel') || message.includes('cancel');
+}
+
 interface PurchaseContextValue {
   status: TrialAndPurchaseStatus;
+  purchaseEvent: PurchaseEvent | null;
+  clearPurchaseEvent: () => void;
   hasFullAccess: boolean;
   productPriceLabel: string | null;
   isBusy: boolean;
@@ -65,6 +91,35 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
   const [status, setStatus] = useState<TrialAndPurchaseStatus>(INITIAL_STATUS);
   const [product, setProduct] = useState<Product | null>(null);
   const [isBusy, setIsBusy] = useState(false);
+  const [purchaseEvent, setPurchaseEvent] = useState<PurchaseEvent | null>(null);
+  const eventCounterRef = useRef(0);
+  const lastEventRef = useRef<{ type: PurchaseEventType; at: number } | null>(
+    null
+  );
+
+  const emitPurchaseEvent = useCallback(
+    (type: PurchaseEventType, message?: string) => {
+      const now = Date.now();
+      const last = lastEventRef.current;
+      // Play Billing can report one failure via listener AND via a thrown error.
+      if (last && last.type === type && now - last.at < EVENT_DEDUPE_WINDOW_MS) {
+        return;
+      }
+      lastEventRef.current = { type, at: now };
+      eventCounterRef.current += 1;
+      setPurchaseEvent({
+        id: eventCounterRef.current,
+        type,
+        message,
+        timestampMs: now,
+      });
+    },
+    []
+  );
+
+  const clearPurchaseEvent = useCallback(() => {
+    setPurchaseEvent(null);
+  }, []);
 
   const refreshStatus = useCallback(async () => {
     const next = await getOrInitTrialState();
@@ -109,13 +164,22 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
             if (active) {
               setStatus(next);
               setIsBusy(false);
+              emitPurchaseEvent('success');
             }
           }
         });
 
-        errorSub = purchaseErrorListener(() => {
+        errorSub = purchaseErrorListener((error) => {
           if (active) {
             setIsBusy(false);
+            if (isCancelError(error)) {
+              emitPurchaseEvent('cancelled');
+            } else {
+              emitPurchaseEvent(
+                'error',
+                error instanceof Error ? error.message : undefined
+              );
+            }
           }
         });
       } catch {
@@ -131,7 +195,8 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
       errorSub?.remove();
       endConnection().catch(() => {});
     };
-  }, []);
+  }, [emitPurchaseEvent]);
+
   const consumeActionQuota = useCallback(
     async (kind: 'edit' | 'export'): Promise<boolean> => {
       const res = await consumeTrialQuota(kind);
@@ -150,6 +215,29 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
     }
     setIsBusy(true);
     try {
+      let currentProduct = product;
+      if (!currentProduct) {
+        // Product was not loaded at startup (offline, Play Services not ready): retry once.
+        try {
+          const items = await fetchProducts({
+            skus: [DEFAULT_PRODUCT_ID],
+            type: 'in-app',
+          });
+          const firstItem = items?.[0];
+          if (firstItem && firstItem.type === 'in-app') {
+            currentProduct = firstItem;
+            setProduct(firstItem);
+          }
+        } catch {
+          // Handled below as "product unavailable"
+        }
+      }
+      if (!currentProduct) {
+        setIsBusy(false);
+        emitPurchaseEvent('productUnavailable');
+        return { ok: false, error: 'Product not available.' };
+      }
+
       await requestPurchase({
         request: {
           google: {
@@ -158,14 +246,20 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
         },
         type: 'in-app',
       });
+      // Result (success, cancel, error) is delivered via the purchase listeners.
       return { ok: true };
     } catch (err) {
       setIsBusy(false);
+      if (isCancelError(err)) {
+        emitPurchaseEvent('cancelled');
+      } else {
+        emitPurchaseEvent('error', err instanceof Error ? err.message : undefined);
+      }
       const message =
         err instanceof Error ? err.message : 'Purchase could not be started.';
       return { ok: false, error: message };
     }
-  }, []);
+  }, [emitPurchaseEvent, product]);
 
   const restorePurchases = useCallback(async (): Promise<{
     ok: boolean;
@@ -217,6 +311,8 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
   const value = useMemo<PurchaseContextValue>(
     () => ({
       status,
+      purchaseEvent,
+      clearPurchaseEvent,
       hasFullAccess,
       productPriceLabel,
       isBusy,
@@ -228,6 +324,8 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
     }),
     [
       status,
+      purchaseEvent,
+      clearPurchaseEvent,
       hasFullAccess,
       productPriceLabel,
       isBusy,
