@@ -150,7 +150,26 @@
       "replaceTitle": "Replace existing text?",
       "replaceMessage": "The lyrics field already contains text. Do you want to replace it?",
       "replace": "Replace",
-      "attribution": "Lyrics via LRCLIB (lrclib.net)"
+      "attribution": "Lyrics via LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Create with AI",
+        "compressing": "Compressing audio...",
+        "generating": "AI is creating lyrics...",
+        "confirmTitle": "Create lyrics with AI",
+        "confirmMessage": "A compressed copy of the track will be sent to Google Gemini. The original stays unchanged. Continue?",
+        "start": "Start",
+        "noKeyTitle": "Gemini key missing",
+        "noKeyMessage": "This feature needs a Gemini API key. You can enter it in the settings.",
+        "openSettings": "Settings",
+        "done": "Lyrics with timestamps were created. Please review the text and save your changes.",
+        "empty": "The AI could not detect any sung text.",
+        "tooLarge": "The compressed file is {{size}} MB, which exceeds the limit of {{limit}} MB.",
+        "errorKey": "The Gemini key was rejected. Please check it in the settings.",
+        "errorLimit": "The quota of the Gemini key is used up. Please try again later.",
+        "errorNetwork": "No connection to Google. Please check your internet connection.",
+        "errorRegion": "Gemini is not available in your region with this key.",
+        "errorGeneric": "The lyrics could not be created. Please try again."
+      }
     }
   },
   "settings": {

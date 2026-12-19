@@ -150,7 +150,26 @@
       "replaceTitle": "Vorhandenen Text ersetzen?",
       "replaceMessage": "Das Lyrics-Feld enthält bereits Text. Soll er ersetzt werden?",
       "replace": "Ersetzen",
-      "attribution": "Lyrics via LRCLIB (lrclib.net)"
+      "attribution": "Lyrics via LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Per KI erstellen",
+        "compressing": "Audio wird komprimiert...",
+        "generating": "KI erstellt Lyrics...",
+        "confirmTitle": "Lyrics per KI erstellen",
+        "confirmMessage": "Eine komprimierte Kopie des Titels wird an Google Gemini gesendet. Das Original bleibt unverändert. Fortfahren?",
+        "start": "Starten",
+        "noKeyTitle": "Gemini-Schlüssel fehlt",
+        "noKeyMessage": "Für diese Funktion wird ein Gemini-API-Schlüssel benötigt. Du kannst ihn in den Einstellungen eintragen.",
+        "openSettings": "Einstellungen",
+        "done": "Lyrics mit Zeitstempeln wurden erstellt. Bitte prüfe den Text und speichere die Änderungen.",
+        "empty": "Die KI konnte keinen gesungenen Text erkennen.",
+        "tooLarge": "Die komprimierte Datei ist mit {{size}} MB größer als das Limit von {{limit}} MB.",
+        "errorKey": "Der Gemini-Schlüssel wurde abgelehnt. Bitte prüfe ihn in den Einstellungen.",
+        "errorLimit": "Das Kontingent des Gemini-Schlüssels ist erschöpft. Bitte versuche es später erneut.",
+        "errorNetwork": "Keine Verbindung zu Google. Bitte prüfe deine Internetverbindung.",
+        "errorRegion": "Gemini ist in deiner Region mit diesem Schlüssel nicht verfügbar.",
+        "errorGeneric": "Die Lyrics konnten nicht erstellt werden. Bitte versuche es erneut."
+      }
     }
   },
   "settings": {
