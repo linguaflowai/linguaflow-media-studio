@@ -172,6 +172,16 @@
         "errorNetwork": "No hay conexión con Google. Por favor, comprueba tu conexión a internet.",
         "errorRegion": "Gemini no está disponible en tu región con esta clave.",
         "errorGeneric": "No se ha podido generar la letra. Por favor, inténtalo de nuevo."
+      },
+      "sync": {
+        "button": "Añadir marcas de tiempo con IA",
+        "generating": "La IA está añadiendo las marcas de tiempo...",
+        "confirmTitle": "Añadir marcas de tiempo con IA",
+        "confirmMessage": "Se enviará una copia comprimida de la pista y la letra a Google Gemini. La redacción no se modificará, solo se añadirán las marcas de tiempo. El archivo original no sufrirá cambios. ¿Deseas continuar?",
+        "alreadySynced": "Las marcas de tiempo existentes serán reemplazadas.",
+        "noText": "Por favor, añade primero la letra o búscala en línea. La IA añadirá las marcas de tiempo a continuación.",
+        "done": "Se han añadido las marcas de tiempo. Por favor, revisa el texto y guarda los cambios.",
+        "partial": "La IA no pudo detectar el tiempo para {{count}} línea(s). Estos tiempos se han estimado, por favor revísalos."
       }
     }
   },

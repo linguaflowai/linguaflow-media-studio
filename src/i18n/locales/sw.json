@@ -172,6 +172,16 @@
         "errorNetwork": "Hakuna muunganisho kwa Google. Tafadhali angalia muunganisho wako wa intaneti.",
         "errorRegion": "Gemini haipatikani katika eneo lako kwa kutumia ufunguo huu.",
         "errorGeneric": "Imeshindwa kutengeneza maneno ya wimbo. Tafadhali jaribu tena."
+      },
+      "sync": {
+        "button": "Ongeza mihuri ya muda kupitia AI",
+        "generating": "AI inaongeza mihuri ya muda...",
+        "confirmTitle": "Ongeza mihuri ya muda kupitia AI",
+        "confirmMessage": "Nakala iliyobanwa ya wimbo huu na maneno ya nyimbo zako yatatumwa kwa Google Gemini. Maneno yatabaki vilevile, mihuri ya muda pekee ndiyo itaongezwa. Faili asilia haitabadilishwa. Je, ungependa kuendelea?",
+        "alreadySynced": "Mihuri ya muda iliyopo itabadilishwa.",
+        "noText": "Tafadhali weka maneno ya nyimbo kwanza au utafute mtandaoni. AI itaongeza mihuri ya muda baada ya hapo.",
+        "done": "Mihuri ya muda imeongezwa. Tafadhali kagua maneno na uhifadhi mabadiliko.",
+        "partial": "AI haikuweza kutambua muda kwa mistari {{count}}. Muda huu umekadiriwa, tafadhali uukague."
       }
     }
   },

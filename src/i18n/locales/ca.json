@@ -172,6 +172,16 @@
         "errorNetwork": "No hi ha connexió amb Google. Comproveu la vostra connexió a internet.",
         "errorRegion": "Gemini no està disponible a la vostra regió amb aquesta clau.",
         "errorGeneric": "No s'ha pogut generar la lletra. Torneu-ho a provar."
+      },
+      "sync": {
+        "button": "Afegeix marques de temps amb IA",
+        "generating": "La IA està afegint les marques de temps...",
+        "confirmTitle": "Afegeix marques de temps amb IA",
+        "confirmMessage": "S'enviarà una còpia comprimida de la pista i la lletra a Google Gemini. El text no es modificarà, només s'hi afegiran marques de temps. El fitxer original no es veurà afectat. Voleu continuar?",
+        "alreadySynced": "Les marques de temps existents se substituiran.",
+        "noText": "Primer enganxeu la lletra o cerqueu-la en línia. La IA hi afegirà les marques de temps.",
+        "done": "S'han afegit les marques de temps. Reviseu el text i deseu els canvis.",
+        "partial": "La IA no ha pogut detectar el temps per a {{count}} línia/es. Aquests temps s'han estimat; reviseu-los."
       }
     }
   },

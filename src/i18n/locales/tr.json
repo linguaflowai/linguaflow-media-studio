@@ -172,6 +172,16 @@
         "errorNetwork": "Google ile bağlantı kurulamadı. Lütfen internet bağlantını kontrol et.",
         "errorRegion": "Gemini, bu anahtarla bulunduğun bölgede kullanılamıyor.",
         "errorGeneric": "Şarkı sözleri oluşturulamadı. Lütfen tekrar dene."
+      },
+      "sync": {
+        "button": "Yapay zeka ile zaman damgası ekle",
+        "generating": "Yapay zeka zaman damgası ekliyor...",
+        "confirmTitle": "Yapay zeka ile zaman damgası ekle",
+        "confirmMessage": "Parçanın sıkıştırılmış bir kopyası ve şarkı sözü metniniz Google Gemini'ye gönderilecektir. Sözlerin içeriği değiştirilmeyecek, yalnızca zaman damgaları eklenecektir. Dosyanın orijinali değişmeyecektir. Devam edilsin mi?",
+        "alreadySynced": "Bu işlem mevcut zaman damgalarının üzerine yazacaktır.",
+        "noText": "Lütfen önce şarkı sözlerini ekleyin veya çevrim içi aratın. Yapay zeka ardından zaman damgalarını ekleyecektir.",
+        "done": "Zaman damgaları eklendi. Lütfen metni kontrol edin ve değişiklikleri kaydedin.",
+        "partial": "Yapay zeka {{count}} satır için zamanlama algılayamadı. Bu süreler tahmin edilmiştir, lütfen kontrol edin."
       }
     }
   },

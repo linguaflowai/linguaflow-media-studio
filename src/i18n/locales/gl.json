@@ -172,6 +172,16 @@
         "errorNetwork": "Sen conexión con Google. Comproba a túa conexión a internet.",
         "errorRegion": "Gemini non está dispoñible na túa rexión con esta chave.",
         "errorGeneric": "Non se puido crear a letra. Téntao de novo."
+      },
+      "sync": {
+        "button": "Engadir marcas de tempo con IA",
+        "generating": "A IA está a engadir marcas de tempo...",
+        "confirmTitle": "Engadir marcas de tempo con IA",
+        "confirmMessage": "Enviarase unha copia comprimida da canción e a letra a Google Gemini. A redacción permanecerá intacta, só se engadirán marcas de tempo. O ficheiro orixinal non sufrirá alteracións. Desexas continuar?",
+        "alreadySynced": "As marcas de tempo existentes serán substituídas.",
+        "noText": "Insire primeiro a letra ou búscaa en liña. A continuación, a IA engadirá as marcas de tempo.",
+        "done": "Engadíronse as marcas de tempo. Revisa o texto e garda os cambios.",
+        "partial": "A IA non puido detectar o tempo para {{count}} liña(s). Estes tempos foron estimados, por favor, revísaos."
       }
     }
   },

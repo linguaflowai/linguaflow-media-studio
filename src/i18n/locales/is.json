@@ -172,6 +172,16 @@
         "errorNetwork": "Engin tenging við Google. Vinsamlegast athugaðu nettenginguna þína.",
         "errorRegion": "Gemini er ekki í boði á þínu svæði með þessum lykli.",
         "errorGeneric": "Ekki tókst að búa til textann. Vinsamlegast reyndu aftur."
+      },
+      "sync": {
+        "button": "Bæta við tímamerkjum með gervigreind",
+        "generating": "Gervigreind bætir við tímamerkjum...",
+        "confirmTitle": "Bæta við tímamerkjum með gervigreind",
+        "confirmMessage": "Þjappað eintak af laginu og textinn þinn verða send til Google Gemini. Orðalagið verður óbreytt, aðeins er bætt við tímamerkjum. Upprunalega skráin breytist ekki. Halda áfram?",
+        "alreadySynced": "Núverandi tímamerki verða yfirskrifuð í ferlinu.",
+        "noText": "Vinsamlegast límdu fyrst inn texta eða leitaðu að honum á netinu. Gervigreindin bætir þá við tímamerkjum.",
+        "done": "Búið er að bæta við tímamerkjum. Vinsamlegast yfirfarðu textann og vistaðu breytingarnar.",
+        "partial": "Gervigreindin gat ekki greint tíma fyrir {{count}} línu(r). Þessir tímar voru áætlaðir, vinsamlegast yfirfarðu þá."
       }
     }
   },

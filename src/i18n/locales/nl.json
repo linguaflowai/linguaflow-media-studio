@@ -172,6 +172,16 @@
         "errorNetwork": "Geen verbinding met Google. Controleer je internetverbinding.",
         "errorRegion": "Gemini is in jouw regio niet beschikbaar met deze sleutel.",
         "errorGeneric": "De songtekst kon niet worden gegenereerd. Probeer het opnieuw."
+      },
+      "sync": {
+        "button": "Tijdstempels toevoegen met AI",
+        "generating": "AI voegt tijdstempels toe...",
+        "confirmTitle": "Tijdstempels toevoegen met AI",
+        "confirmMessage": "Een gecomprimeerde kopie van het nummer en je songtekst worden naar Google Gemini verzonden. De tekst zelf blijft ongewijzigd, er worden alleen tijdstempels toegevoegd. Het originele bestand blijft ongewijzigd. Doorgaan?",
+        "alreadySynced": "Bestaande tijdstempels worden hierbij vervangen.",
+        "noText": "Voeg eerst een songtekst toe of zoek deze online. De AI voegt daarna de tijdstempels toe.",
+        "done": "Tijdstempels zijn toegevoegd. Controleer de tekst en sla de wijzigingen op.",
+        "partial": "Voor {{count}} regel(s) kon de AI geen tijdstip herkennen. Deze tijden zijn geschat, controleer ze even."
       }
     }
   },

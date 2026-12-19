@@ -172,6 +172,16 @@
         "errorNetwork": "Nincs kapcsolat a Google-lal. Kérlek, ellenőrizd az internetkapcsolatodat.",
         "errorRegion": "A Gemini ezzel a kulccsal nem érhető el a régiódban.",
         "errorGeneric": "A dalszöveget nem sikerült létrehozni. Kérlek, próbáld újra."
+      },
+      "sync": {
+        "button": "Időbélyegek hozzáadása MI-vel",
+        "generating": "MI-alapú időbélyegzés folyamatban...",
+        "confirmTitle": "Időbélyegek hozzáadása MI-vel",
+        "confirmMessage": "A dal egy tömörített másolata és a dalszöveg elküldésre kerül a Google Gemini részére. A szöveg változatlan marad, csak időbélyegek kerülnek hozzáadásra. Az eredeti fájl nem módosul. Folytatod?",
+        "alreadySynced": "A meglévő időbélyegek felülírásra kerülnek.",
+        "noText": "Kérlek, először illessz be egy dalszöveget vagy keress egyet online. Az MI ezután hozzáadja az időbélyegeket.",
+        "done": "Az időbélyegek hozzáadása kész. Kérlek, ellenőrizd a szöveget és mentsd a módosításokat.",
+        "partial": "Az MI {{count}} sorhoz nem tudott időzítést rendelni. Ezek az időpontok becslések, kérlek, ellenőrizd őket."
       }
     }
   },

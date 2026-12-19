@@ -172,6 +172,16 @@
         "errorNetwork": "Walang koneksyon sa Google. Pakisuri ang iyong internet.",
         "errorRegion": "Hindi available ang Gemini sa iyong rehiyon gamit ang key na ito.",
         "errorGeneric": "Hindi nagawang gawin ang lyrics. Pakisubukan ulit."
+      },
+      "sync": {
+        "button": "Magdagdag ng mga timestamp gamit ang AI",
+        "generating": "Nagdaragdag ang AI ng mga timestamp...",
+        "confirmTitle": "Magdagdag ng mga timestamp gamit ang AI",
+        "confirmMessage": "Ang isang naka-compress na kopya ng track at ang iyong lyrics ay ipapadala sa Google Gemini. Hindi mababago ang mga salita, mga timestamp lamang ang idaragdag. Mananatiling hindi nagbabago ang orihinal na file. Magpatuloy?",
+        "alreadySynced": "Papalitan nito ang mga kasalukuyang timestamp.",
+        "noText": "Mangyaring maglagay muna ng lyrics o maghanap online. Idaragdag ng AI ang mga timestamp pagkatapos.",
+        "done": "Naidagdag na ang mga timestamp. Mangyaring suriin ang teksto at i-save ang mga pagbabago.",
+        "partial": "Hindi matukoy ng AI ang oras para sa {{count}} na linya. Ang mga oras na ito ay hinulaan lamang, mangyaring suriin ang mga ito."
       }
     }
   },

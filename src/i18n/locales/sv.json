@@ -172,6 +172,16 @@
         "errorNetwork": "Ingen anslutning till Google. Vänligen kontrollera din internetanslutning.",
         "errorRegion": "Gemini är inte tillgängligt i din region med den här nyckeln.",
         "errorGeneric": "Det gick inte att skapa texten. Vänligen försök igen."
+      },
+      "sync": {
+        "button": "Lägg till tidsstämplar med AI",
+        "generating": "AI lägger till tidsstämplar...",
+        "confirmTitle": "Lägg till tidsstämplar med AI",
+        "confirmMessage": "En komprimerad kopia av spåret och din text skickas till Google Gemini. Ordalydelsen förblir oförändrad, endast tidsstämplar läggs till. Originalfilen förblir oförändrad. Vill du fortsätta?",
+        "alreadySynced": "Befintliga tidsstämplar kommer att ersättas.",
+        "noText": "Klistra in en text eller sök efter den online först. AI:n lägger sedan till tidsstämplarna.",
+        "done": "Tidsstämplar har lagts till. Kontrollera texten och spara ändringarna.",
+        "partial": "För {{count}} rad(er) kunde AI:n inte identifiera någon tid. Dessa tider har uppskattats, vänligen kontrollera dem."
       }
     }
   },

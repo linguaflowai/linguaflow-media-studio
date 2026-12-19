@@ -172,6 +172,16 @@
         "errorNetwork": "Brak połączenia z Google. Sprawdź swoje połączenie internetowe.",
         "errorRegion": "Usługa Gemini jest niedostępna w Twoim regionie przy użyciu tego klucza.",
         "errorGeneric": "Nie udało się wygenerować tekstu. Spróbuj ponownie."
+      },
+      "sync": {
+        "button": "Dodaj znaczniki czasu za pomocą AI",
+        "generating": "AI dodaje znaczniki czasu...",
+        "confirmTitle": "Dodaj znaczniki czasu za pomocą AI",
+        "confirmMessage": "Skompresowana kopia utworu oraz tekst piosenki zostaną wysłane do Google Gemini. Treść tekstu pozostanie niezmieniona, dodane zostaną tylko znaczniki czasu. Oryginalny plik pozostanie nienaruszony. Kontynuować?",
+        "alreadySynced": "Istniejące znaczniki czasu zostaną zastąpione.",
+        "noText": "Najpierw wklej tekst piosenki lub wyszukaj go online. AI doda wtedy znaczniki czasu.",
+        "done": "Dodano znaczniki czasu. Sprawdź tekst i zapisz zmiany.",
+        "partial": "Dla {{count}} wiersza(-y) AI nie mogła wykryć czasu. Czasy te zostały oszacowane, prosimy o ich sprawdzenie."
       }
     }
   },

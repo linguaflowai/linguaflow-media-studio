@@ -172,6 +172,16 @@
         "errorNetwork": "Tiada sambungan ke Google. Sila semak sambungan internet anda.",
         "errorRegion": "Gemini tidak tersedia di rantau anda dengan kunci ini.",
         "errorGeneric": "Lirik tidak dapat dijana. Sila cuba lagi."
+      },
+      "sync": {
+        "button": "Tambah cap masa menggunakan AI",
+        "generating": "AI sedang menambah cap masa...",
+        "confirmTitle": "Tambah cap masa menggunakan AI",
+        "confirmMessage": "Salinan termampat bagi trek ini dan teks lirik anda akan dihantar kepada Google Gemini. Lirik asal tidak akan diubah, hanya cap masa akan ditambah. Fail asal tidak akan berubah. Teruskan?",
+        "alreadySynced": "Cap masa sedia ada akan digantikan.",
+        "noText": "Sila masukkan teks lirik terlebih dahulu atau cari dalam talian. AI kemudiannya akan menambah cap masa.",
+        "done": "Cap masa telah ditambah. Sila semak teks dan simpan perubahan.",
+        "partial": "AI tidak dapat mengesan masa untuk {{count}} baris. Masa ini telah dianggarkan, sila semak semula."
       }
     }
   },

@@ -172,6 +172,16 @@
         "errorNetwork": "無法連線至 Google，請檢查您的網路連線。",
         "errorRegion": "Gemini 在您所在的地區無法使用此金鑰。",
         "errorGeneric": "無法產生歌詞，請再試一次。"
+      },
+      "sync": {
+        "button": "使用 AI 新增時間戳",
+        "generating": "AI 正在新增時間戳...",
+        "confirmTitle": "使用 AI 新增時間戳",
+        "confirmMessage": "系統將會把該曲目的壓縮副本與您的歌詞文字傳送至 Google Gemini。歌詞內容將保持不變，僅會新增時間戳。原始檔案不會受到任何更動。是否繼續？",
+        "alreadySynced": "此操作將會取代現有的時間戳。",
+        "noText": "請先貼上歌詞文字或進行線上搜尋，AI 隨後將會為其新增時間戳。",
+        "done": "時間戳已新增。請檢查文字內容並儲存變更。",
+        "partial": "AI 無法識別 {{count}} 行的時間資訊。這些時間已進行估算，請務必檢查。"
       }
     }
   },

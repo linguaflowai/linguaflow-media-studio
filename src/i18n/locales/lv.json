@@ -172,6 +172,16 @@
         "errorNetwork": "Nav savienojuma ar Google. Lūdzu, pārbaudiet interneta savienojumu.",
         "errorRegion": "Gemini ar šo atslēgu jūsu reģionā nav pieejams.",
         "errorGeneric": "Neizdevās ģenerēt dziesmu vārdus. Lūdzu, mēģiniet vēlreiz."
+      },
+      "sync": {
+        "button": "Pievienot laika atzīmes ar AI",
+        "generating": "AI pievieno laika atzīmes...",
+        "confirmTitle": "Pievienot laika atzīmes ar AI",
+        "confirmMessage": "Dziesmas saspiesta kopija un dziesmu teksts tiks nosūtīti uz Google Gemini. Teksta saturs paliks nemainīgs, tiks pievienotas tikai laika atzīmes. Oriģinālais fails netiks mainīts. Turpināt?",
+        "alreadySynced": "Esošās laika atzīmes tiks aizstātas.",
+        "noText": "Lūdzu, vispirms ievietojiet dziesmu tekstu vai meklējiet to tiešsaistē. AI pēc tam pievienos laika atzīmes.",
+        "done": "Laika atzīmes ir pievienotas. Lūdzu, pārbaudiet tekstu un saglabājiet izmaiņas.",
+        "partial": "AI nevarēja noteikt laiku {{count}} rindiņai(-ām). Šie laiki tika aptuveni aprēķināti, lūdzu, pārbaudiet tos."
       }
     }
   },

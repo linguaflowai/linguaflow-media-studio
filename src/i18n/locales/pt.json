@@ -172,6 +172,16 @@
         "errorNetwork": "Sem ligação ao Google. Por favor, verifique a sua ligação à Internet.",
         "errorRegion": "O Gemini não está disponível na sua região com esta chave.",
         "errorGeneric": "Não foi possível gerar a letra. Por favor, tente novamente."
+      },
+      "sync": {
+        "button": "Adicionar carimbos de tempo com IA",
+        "generating": "A IA está a adicionar carimbos de tempo...",
+        "confirmTitle": "Adicionar carimbos de tempo com IA",
+        "confirmMessage": "Uma cópia comprimida da faixa e a letra da música serão enviadas para o Google Gemini. O texto permanecerá inalterado, sendo apenas adicionados os carimbos de tempo. O ficheiro original não será alterado. Deseja continuar?",
+        "alreadySynced": "Os carimbos de tempo existentes serão substituídos.",
+        "noText": "Por favor, insira primeiro a letra ou pesquise-a online. A IA irá então adicionar os carimbos de tempo.",
+        "done": "Os carimbos de tempo foram adicionados. Por favor, verifique o texto e guarde as alterações.",
+        "partial": "Para {{count}} linha(s), a IA não conseguiu detetar o tempo. Estes tempos foram estimados, por favor verifique-os."
       }
     }
   },

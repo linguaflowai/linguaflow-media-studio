@@ -172,6 +172,16 @@
         "errorNetwork": "无法连接到 Google。请检查你的网络连接。",
         "errorRegion": "Gemini 在你所在的地区不可用，或该密钥不支持当前地区。",
         "errorGeneric": "无法生成歌词。请重试。"
+      },
+      "sync": {
+        "button": "使用 AI 添加时间戳",
+        "generating": "AI 正在添加时间戳...",
+        "confirmTitle": "使用 AI 添加时间戳",
+        "confirmMessage": "曲目的压缩副本和歌词文本将发送给 Google Gemini。歌词内容保持不变，仅补充时间戳。原文件不会被修改。是否继续？",
+        "alreadySynced": "现有的时间戳将被替换。",
+        "noText": "请先粘贴歌词文本或在线搜索。AI 将为您补充时间戳。",
+        "done": "时间戳已添加。请检查文本并保存更改。",
+        "partial": "AI 无法识别 {{count}} 行的时间戳。这些时间为预估值，请手动检查。"
       }
     }
   },

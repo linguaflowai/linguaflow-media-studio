@@ -172,6 +172,16 @@
         "errorNetwork": "Nessuna connessione a Google. Controlla la tua connessione internet.",
         "errorRegion": "Gemini non è disponibile nella tua regione con questa chiave.",
         "errorGeneric": "Impossibile generare il testo. Riprova."
+      },
+      "sync": {
+        "button": "Aggiungi timestamp con l'IA",
+        "generating": "L'IA sta aggiungendo i timestamp...",
+        "confirmTitle": "Aggiungi timestamp con l'IA",
+        "confirmMessage": "Una copia compressa del brano e il testo del tuo brano verranno inviati a Google Gemini. Il testo rimarrà invariato, verranno aggiunti solo i timestamp. Il file originale rimarrà inalterato. Vuoi procedere?",
+        "alreadySynced": "I timestamp esistenti verranno sostituiti.",
+        "noText": "Inserisci prima il testo del brano o cercalo online. L'IA aggiungerà quindi i timestamp.",
+        "done": "I timestamp sono stati aggiunti. Controlla il testo e salva le modifiche.",
+        "partial": "L'IA non è riuscita a determinare il tempo per {{count}} riga/e. Questi tempi sono stati stimati, si prega di controllarli."
       }
     }
   },

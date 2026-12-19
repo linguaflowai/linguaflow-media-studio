@@ -172,6 +172,16 @@
         "errorNetwork": "Ühendus Google'iga puudub. Palun kontrolli oma internetiühendust.",
         "errorRegion": "Gemini ei ole selle võtmega sinu piirkonnas saadaval.",
         "errorGeneric": "Laulusõnu ei õnnestunud luua. Palun proovi uuesti."
+      },
+      "sync": {
+        "button": "Lisa ajatemplid tehisintellektiga",
+        "generating": "Tehisintellekt lisab ajatempleid...",
+        "confirmTitle": "Lisa ajatemplid tehisintellektiga",
+        "confirmMessage": "Loo tihendatud koopia ja sinu laulusõnad saadetakse Google Gemini teenusesse. Sõnastus jääb muutmata, lisatakse ainult ajatemplid. Algne fail jääb muutmata. Kas soovid jätkata?",
+        "alreadySynced": "Olemasolevad ajatemplid kirjutatakse üle.",
+        "noText": "Palun sisesta esmalt laulusõnad või otsi need veebist. Tehisintellekt lisab seejärel ajatemplid.",
+        "done": "Ajatemplid on lisatud. Palun kontrolli teksti ja salvesta muudatused.",
+        "partial": "Tehisintellekt ei tuvastanud aega {{count}} rea puhul. Need ajad on hinnangulised, palun kontrolli neid."
       }
     }
   },

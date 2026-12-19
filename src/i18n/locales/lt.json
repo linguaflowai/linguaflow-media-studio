@@ -172,6 +172,16 @@
         "errorNetwork": "Nėra ryšio su „Google“. Patikrinkite interneto ryšį.",
         "errorRegion": "„Gemini“ jūsų regione su šiuo raktu nepasiekiamas.",
         "errorGeneric": "Nepavyko sukurti dainų teksto. Bandykite dar kartą."
+      },
+      "sync": {
+        "button": "Pridėti laiko žymas naudojant DI",
+        "generating": "DI prideda laiko žymas...",
+        "confirmTitle": "Pridėti laiko žymas naudojant DI",
+        "confirmMessage": "Suspausta kūrinio kopija ir jūsų dainų tekstas bus išsiųsti „Google Gemini“. Tekstas liks nepakeistas, bus pridėtos tik laiko žymos. Originalus failas nebus pakeistas. Tęsti?",
+        "alreadySynced": "Esamos laiko žymos bus pakeistos.",
+        "noText": "Pirmiausia įklijuokite dainų tekstą arba ieškokite jo internete. Tuomet DI pridės laiko žymas.",
+        "done": "Laiko žymos pridėtos. Patikrinkite tekstą ir išsaugokite pakeitimus.",
+        "partial": "DI nepavyko aptikti laiko {{count}} eilutei (-ėms). Šie laikai buvo įvertinti apytiksliai, prašome juos patikrinti."
       }
     }
   },

@@ -172,6 +172,16 @@
         "errorNetwork": "Không thể kết nối với Google. Vui lòng kiểm tra lại kết nối internet của bạn.",
         "errorRegion": "Gemini không khả dụng tại khu vực của bạn với khóa này.",
         "errorGeneric": "Không thể tạo lời bài hát. Vui lòng thử lại sau."
+      },
+      "sync": {
+        "button": "Thêm dấu thời gian bằng AI",
+        "generating": "AI đang thêm dấu thời gian...",
+        "confirmTitle": "Thêm dấu thời gian bằng AI",
+        "confirmMessage": "Một bản sao nén của bài hát và lời bài hát của bạn sẽ được gửi tới Google Gemini. Nội dung lời bài hát sẽ được giữ nguyên, chỉ có dấu thời gian được bổ sung. Tệp gốc sẽ không thay đổi. Bạn có muốn tiếp tục?",
+        "alreadySynced": "Dấu thời gian hiện có sẽ bị thay thế.",
+        "noText": "Vui lòng dán lời bài hát hoặc tìm kiếm trực tuyến trước. AI sau đó sẽ thêm dấu thời gian cho bạn.",
+        "done": "Đã thêm dấu thời gian. Vui lòng kiểm tra lại lời bài hát và lưu thay đổi.",
+        "partial": "AI không thể nhận diện thời gian cho {{count}} dòng. Các mốc thời gian này đã được ước tính, vui lòng kiểm tra lại."
       }
     }
   },

@@ -172,6 +172,16 @@
         "errorNetwork": "Tidak ada koneksi ke Google. Harap periksa koneksi internet Anda.",
         "errorRegion": "Gemini tidak tersedia di wilayah Anda dengan kunci ini.",
         "errorGeneric": "Lirik gagal dibuat. Silakan coba lagi."
+      },
+      "sync": {
+        "button": "Tambahkan stempel waktu dengan AI",
+        "generating": "AI sedang menambahkan stempel waktu...",
+        "confirmTitle": "Tambahkan stempel waktu dengan AI",
+        "confirmMessage": "Salinan terkompresi dari trek dan teks lirik Anda akan dikirim ke Google Gemini. Isi teks tidak akan diubah, hanya stempel waktu yang akan ditambahkan. File asli tidak akan berubah. Lanjutkan?",
+        "alreadySynced": "Stempel waktu yang sudah ada akan diganti.",
+        "noText": "Harap masukkan teks lirik terlebih dahulu atau cari secara online. AI kemudian akan menambahkan stempel waktu.",
+        "done": "Stempel waktu telah ditambahkan. Harap periksa teks dan simpan perubahan.",
+        "partial": "AI tidak dapat mendeteksi waktu untuk {{count}} baris. Waktu ini telah diperkirakan, harap periksa kembali."
       }
     }
   },

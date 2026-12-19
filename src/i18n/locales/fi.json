@@ -172,6 +172,16 @@
         "errorNetwork": "Ei yhteyttä Googleen. Tarkista internetyhteytesi.",
         "errorRegion": "Gemini ei ole käytettävissä alueellasi tällä avaimella.",
         "errorGeneric": "Sanoitusten luominen epäonnistui. Yritä uudelleen."
+      },
+      "sync": {
+        "button": "Lisää aikaleimat tekoälyllä",
+        "generating": "Tekoäly lisää aikaleimoja...",
+        "confirmTitle": "Lisää aikaleimat tekoälyllä",
+        "confirmMessage": "Kappaleen tiivistetty kopio ja sanoituksesi lähetetään Google Gemini -palveluun. Sanamuoto säilytetään ennallaan, vain aikaleimat lisätään. Alkuperäinen tiedosto säilyy muuttumattomana. Jatketaanko?",
+        "alreadySynced": "Olemassa olevat aikaleimat korvataan.",
+        "noText": "Liitä ensin sanoitukset tai hae ne verkosta. Tekoäly lisää sen jälkeen aikaleimat.",
+        "done": "Aikaleimat on lisätty. Tarkista teksti ja tallenna muutokset.",
+        "partial": "Tekoäly ei tunnistanut aikaleimoja {{count}} riville. Nämä ajat on arvioitu, joten tarkistathan ne."
       }
     }
   },

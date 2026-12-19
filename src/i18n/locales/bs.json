@@ -172,6 +172,16 @@
         "errorNetwork": "Nema veze sa Googleom. Molimo provjerite svoju internet konekciju.",
         "errorRegion": "Gemini nije dostupan u vašoj regiji sa ovim ključem.",
         "errorGeneric": "Tekst nije bilo moguće kreirati. Molimo pokušajte ponovo."
+      },
+      "sync": {
+        "button": "Dodaj vremenske oznake pomoću AI",
+        "generating": "AI dodaje vremenske oznake...",
+        "confirmTitle": "Dodaj vremenske oznake pomoću AI",
+        "confirmMessage": "Komprimirana kopija pjesme i tekst pjesme bit će poslani na Google Gemini. Tekst ostaje nepromijenjen, dodaju se samo vremenske oznake. Originalna datoteka ostaje nepromijenjena. Želite li nastaviti?",
+        "alreadySynced": "Postojeće vremenske oznake bit će zamijenjene.",
+        "noText": "Molimo prvo unesite tekst pjesme ili ga potražite na mreži. AI će zatim dodati vremenske oznake.",
+        "done": "Vremenske oznake su dodane. Molimo provjerite tekst i spremite promjene.",
+        "partial": "Za {{count}} red(ova) AI nije mogao prepoznati vrijeme. Ta vremena su procijenjena, molimo provjerite ih."
       }
     }
   },

@@ -172,6 +172,16 @@
         "errorNetwork": "Google bilan aloqa yo'q. Iltimos, internet aloqangizni tekshiring.",
         "errorRegion": "Gemini ushbu kalit bilan mintaqangizda mavjud emas.",
         "errorGeneric": "Matnni yaratib bo'lmadi. Iltimos, qayta urinib ko'ring."
+      },
+      "sync": {
+        "button": "AI yordamida vaqt belgilarini qo'shish",
+        "generating": "AI vaqt belgilarini qo'shmoqda...",
+        "confirmTitle": "AI yordamida vaqt belgilarini qo'shish",
+        "confirmMessage": "Trekning siqilgan nusxasi va qo'shiq matningiz Google Gemini'ga yuboriladi. Matn o'zgarishsiz qoladi, faqat vaqt belgilari qo'shiladi. Faylning asl nusxasi o'zgarmaydi. Davom etasizmi?",
+        "alreadySynced": "Bunda mavjud vaqt belgilari almashtiriladi.",
+        "noText": "Iltimos, avval qo'shiq matnini kiriting yoki uni onlayn qidiring. Shundan so'ng AI vaqt belgilarini qo'shib beradi.",
+        "done": "Vaqt belgilari qo'shildi. Iltimos, matnni tekshiring va o'zgarishlarni saqlang.",
+        "partial": "AI {{count}} ta qator uchun vaqtni aniqlay olmadi. Bu vaqtlar taxminan belgilandi, iltimos ularni tekshiring."
       }
     }
   },

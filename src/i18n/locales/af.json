@@ -172,6 +172,16 @@
         "errorNetwork": "Geen verbinding met Google nie. Gaan asseblief jou internetverbinding na.",
         "errorRegion": "Gemini is nie met hierdie sleutel in jou streek beskikbaar nie.",
         "errorGeneric": "Die lirieke kon nie geskep word nie. Probeer asseblief weer."
+      },
+      "sync": {
+        "button": "Voeg tydstempels by via KI",
+        "generating": "KI voeg tydstempels by...",
+        "confirmTitle": "Voeg tydstempels by via KI",
+        "confirmMessage": "'n Gekomprimeerde kopie van die snit en jou lirieke word na Google Gemini gestuur. Die bewoording bly onveranderd, slegs tydstempels word bygevoeg. Die oorspronklike lêer bly onveranderd. Gaan voort?",
+        "alreadySynced": "Bestaande tydstempels sal daarmee vervang word.",
+        "noText": "Voeg asseblief eers lirieke in of soek dit aanlyn. Die KI sal dan die tydstempels byvoeg.",
+        "done": "Tydstempels is bygevoeg. Gaan asseblief die teks na en stoor die veranderinge.",
+        "partial": "Vir {{count}} reël(s) kon die KI geen tyd bepaal nie. Hierdie tye is beraam, kontroleer dit asseblief."
       }
     }
   },

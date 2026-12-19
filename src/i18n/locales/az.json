@@ -172,6 +172,16 @@
         "errorNetwork": "Google ilə əlaqə qurmaq mümkün deyil. Zəhmət olmasa internet bağlantınızı yoxlayın.",
         "errorRegion": "Gemini bu açarla sizin regionda əlçatan deyil.",
         "errorGeneric": "Sözləri yaratmaq mümkün olmadı. Zəhmət olmasa yenidən cəhd edin."
+      },
+      "sync": {
+        "button": "Süni intellektlə vaxt damğaları əlavə et",
+        "generating": "Süni intellekt vaxt damğalarını əlavə edir...",
+        "confirmTitle": "Süni intellektlə vaxt damğaları əlavə et",
+        "confirmMessage": "Mahnının sıxlaşdırılmış surəti və mahnı sözləriniz Google Gemini-yə göndəriləcək. Mətn dəyişməz qalacaq, yalnız vaxt damğaları əlavə olunacaq. Faylın əsli dəyişməz qalacaq. Davam edilsin?",
+        "alreadySynced": "Mövcud vaxt damğaları bununla əvəz olunacaq.",
+        "noText": "Zəhmət olmasa, əvvəlcə mahnı sözlərini daxil edin və ya onlayn axtarın. Süni intellekt bundan sonra vaxt damğalarını əlavə edəcək.",
+        "done": "Vaxt damğaları əlavə edildi. Zəhmət olmasa, mətni yoxlayın və dəyişiklikləri yadda saxlayın.",
+        "partial": "Süni intellekt {{count}} sətir üçün vaxtı müəyyən edə bilmədi. Bu vaxtlar təxmini təyin olundu, zəhmət olmasa yoxlayın."
       }
     }
   },

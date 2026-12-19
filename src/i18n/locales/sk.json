@@ -172,6 +172,16 @@
         "errorNetwork": "Žiadne pripojenie k službe Google. Skontrolujte pripojenie na internet.",
         "errorRegion": "Služba Gemini nie je s týmto kľúčom vo vašom regióne dostupná.",
         "errorGeneric": "Nepodarilo sa vytvoriť text piesne. Skúste to znova."
+      },
+      "sync": {
+        "button": "Pridať časové značky pomocou AI",
+        "generating": "AI pridáva časové značky...",
+        "confirmTitle": "Pridať časové značky pomocou AI",
+        "confirmMessage": "Komprimovaná kópia skladby a text piesne sa odošlú do Google Gemini. Text zostane nezmenený, doplnia sa iba časové značky. Pôvodný súbor zostane nezmenený. Pokračovať?",
+        "alreadySynced": "Existujúce časové značky budú nahradené.",
+        "noText": "Najskôr vložte text piesne alebo ho vyhľadajte online. AI následne doplní časové značky.",
+        "done": "Časové značky boli pridané. Skontrolujte text a uložte zmeny.",
+        "partial": "Pre {{count}} riadok(-y) AI nedokázala určiť čas. Tieto časy boli odhadnuté, skontrolujte ich, prosím."
       }
     }
   },

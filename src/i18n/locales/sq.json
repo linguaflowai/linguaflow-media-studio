@@ -172,6 +172,16 @@
         "errorNetwork": "Nuk ka lidhje me Google. Ju lutemi kontrolloni lidhjen tuaj të internetit.",
         "errorRegion": "Gemini nuk është i disponueshëm në rajonin tuaj me këtë çelës.",
         "errorGeneric": "Teksti nuk mund të gjenerohej. Ju lutemi provoni përsëri."
+      },
+      "sync": {
+        "button": "Shto vulat kohore me AI",
+        "generating": "AI po shton vulat kohore...",
+        "confirmTitle": "Shto vulat kohore me AI",
+        "confirmMessage": "Një kopje e kompresuar e këngës dhe teksti yt do t'i dërgohen Google Gemini. Teksti do të mbetet i pandryshuar, do të shtohen vetëm vulat kohore. Skedari origjinal mbetet i pandryshuar. Të vazhdohet?",
+        "alreadySynced": "Vulat kohore ekzistuese do të zëvendësohen.",
+        "noText": "Ju lutemi, ngjitni tekstin e këngës ose kërkojeni atë në internet. Më pas, AI do të shtojë vulat kohore.",
+        "done": "Vulat kohore u shtuan. Ju lutemi, kontrolloni tekstin dhe ruani ndryshimet.",
+        "partial": "AI nuk mundi të përcaktonte kohën për {{count}} rresht(a). Këto kohë janë vlerësuar, ju lutemi t'i kontrolloni."
       }
     }
   },

@@ -172,6 +172,16 @@
         "errorNetwork": "Ni povezave z Googlom. Preveri svojo internetno povezavo.",
         "errorRegion": "Storitev Gemini s tem ključem v tvoji regiji ni na voljo.",
         "errorGeneric": "Besedila ni bilo mogoče ustvariti. Poskusi znova."
+      },
+      "sync": {
+        "button": "Dodaj časovne oznake z umetno inteligenco",
+        "generating": "Umetna inteligenca dodaja časovne oznake...",
+        "confirmTitle": "Dodaj časovne oznake z umetno inteligenco",
+        "confirmMessage": "Stisnjena kopija skladbe in besedilo pesmi bosta poslana v Google Gemini. Besedilo bo ostalo nespremenjeno, dodane bodo le časovne oznake. Izvirna datoteka ostane nespremenjena. Nadaljujem?",
+        "alreadySynced": "Obstoječe časovne oznake bodo s tem zamenjane.",
+        "noText": "Najprej prilepite besedilo pesmi ali ga poiščite na spletu. Umetna inteligenca bo nato dodala časovne oznake.",
+        "done": "Časovne oznake so dodane. Preverite besedilo in shranite spremembe.",
+        "partial": "Za {{count}} vrstico(-e) umetna inteligenca ni mogla zaznati časa. Ti časi so bili ocenjeni, zato jih prosimo preverite."
       }
     }
   },

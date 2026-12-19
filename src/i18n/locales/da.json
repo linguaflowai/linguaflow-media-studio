@@ -172,6 +172,16 @@
         "errorNetwork": "Ingen forbindelse til Google. Tjek venligst din internetforbindelse.",
         "errorRegion": "Gemini er ikke tilgængelig i din region med denne nøgle.",
         "errorGeneric": "Sangteksten kunne ikke genereres. Prøv venligst igen."
+      },
+      "sync": {
+        "button": "Tilføj tidsstempler med AI",
+        "generating": "AI tilføjer tidsstempler...",
+        "confirmTitle": "Tilføj tidsstempler med AI",
+        "confirmMessage": "En komprimeret kopi af sporet og din sangtekst sendes til Google Gemini. Ordlyden forbliver uændret, der tilføjes kun tidsstempler. Den originale fil forbliver uændret. Vil du fortsætte?",
+        "alreadySynced": "Eksisterende tidsstempler vil blive erstattet.",
+        "noText": "Indsæt venligst en sangtekst først eller søg efter den online. AI'en vil derefter tilføje tidsstempler.",
+        "done": "Tidsstempler er blevet tilføjet. Tjek venligst teksten og gem ændringerne.",
+        "partial": "AI'en kunne ikke genkende tidsangivelser for {{count}} linje(r). Disse tider er blevet estimeret, tjek dem venligst."
       }
     }
   },

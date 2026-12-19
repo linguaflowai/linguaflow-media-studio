@@ -172,6 +172,16 @@
         "errorNetwork": "Impossible de se connecter à Google. Veuillez vérifier votre connexion Internet.",
         "errorRegion": "Gemini n'est pas disponible dans votre région avec cette clé.",
         "errorGeneric": "Les paroles n'ont pas pu être générées. Veuillez réessayer."
+      },
+      "sync": {
+        "button": "Ajouter des horodatages par IA",
+        "generating": "L'IA ajoute les horodatages...",
+        "confirmTitle": "Ajouter des horodatages par IA",
+        "confirmMessage": "Une copie compressée du titre et vos paroles seront envoyées à Google Gemini. Le texte restera inchangé, seuls les horodatages seront ajoutés. Le fichier original ne sera pas modifié. Continuer ?",
+        "alreadySynced": "Les horodatages existants seront remplacés.",
+        "noText": "Veuillez d'abord coller les paroles ou les rechercher en ligne. L'IA ajoutera ensuite les horodatages.",
+        "done": "Les horodatages ont été ajoutés. Veuillez vérifier le texte et enregistrer les modifications.",
+        "partial": "L'IA n'a pas pu détecter le minutage pour {{count}} ligne(s). Ces temps ont été estimés, veuillez les vérifier."
       }
     }
   },

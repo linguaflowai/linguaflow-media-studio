@@ -172,6 +172,16 @@
         "errorNetwork": "Ez dago konexiorik Googlerekin. Mesedez, egiaztatu zure interneteko konexioa.",
         "errorRegion": "Gemini ez dago erabilgarri zure eskualdean gako honekin.",
         "errorGeneric": "Ezin izan dira letrak sortu. Mesedez, saiatu berriro."
+      },
+      "sync": {
+        "button": "Gehitu denbora-markak AI bidez",
+        "generating": "AI denbora-markak gehitzen...",
+        "confirmTitle": "Gehitu denbora-markak AI bidez",
+        "confirmMessage": "Abestiaren kopia konprimitu bat eta zure letrak Google Geminira bidaliko dira. Hitzak bere horretan mantenduko dira, denbora-markak soilik gehituko dira. Jatorrizko fitxategia ez da aldatuko. Jarraitu nahi duzu?",
+        "alreadySynced": "Dauden denbora-markak ordeztu egingo dira.",
+        "noText": "Mesedez, sartu letra lehenik edo bilatu linean. Ondoren, AIk denbora-markak gehituko ditu.",
+        "done": "Denbora-markak gehitu dira. Mesedez, berrikusi testua eta gorde aldaketak.",
+        "partial": "AIk ezin izan du {{count}} lerrorako denborarik antzeman. Denbora horiek estimatu egin dira, mesedez berrikusi."
       }
     }
   },

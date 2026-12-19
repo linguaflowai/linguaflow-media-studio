@@ -172,6 +172,16 @@
         "errorNetwork": "Nu există conexiune cu Google. Te rugăm să verifici conexiunea la internet.",
         "errorRegion": "Gemini nu este disponibil în regiunea ta cu această cheie.",
         "errorGeneric": "Versurile nu au putut fi generate. Te rugăm să încerci din nou."
+      },
+      "sync": {
+        "button": "Adăugare marci temporale prin AI",
+        "generating": "AI-ul adaugă marcile temporale...",
+        "confirmTitle": "Adăugare marci temporale prin AI",
+        "confirmMessage": "O copie comprimată a piesei și versurile tale vor fi trimise către Google Gemini. Textul va rămâne neschimbat, se vor adăuga doar marcile temporale. Fișierul original va rămâne neschimbat. Vrei să continui?",
+        "alreadySynced": "Marcile temporale existente vor fi înlocuite.",
+        "noText": "Te rugăm să adaugi mai întâi versurile sau să le cauți online. AI-ul va adăuga apoi marcile temporale.",
+        "done": "Marcile temporale au fost adăugate. Te rugăm să verifici textul și să salvezi modificările.",
+        "partial": "Pentru {{count}} rând(uri), AI-ul nu a putut detecta momentul exact. Aceste momente au fost estimate, te rugăm să le verifici."
       }
     }
   },
