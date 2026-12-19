@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import {
   ActivityIndicator,
   Alert,
@@ -16,12 +16,13 @@ import {
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
-import { writeMediaMetadata } from 'native-media-engine';
+import { probeMedia, writeMediaMetadata } from 'native-media-engine';
 import { CoverArtPicker } from '@/components/metadata/CoverArtPicker';
 import { usePlayer } from '@/context/PlayerContext';
 import { usePurchase } from '@/context/PurchaseContext';
 import { useTheme } from '@/context/ThemeContext';
 import { updateMediaMetadataInDb } from '@/database/mediaRepository';
+import { searchLyricsOnLrclib } from '@/services/lrclibLyrics';
 import {
   downloadCoverAsPayload,
   OnlineMetadataCandidate,
@@ -58,7 +59,11 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
     trackNumber: '',
     genre: '',
     comment: '',
+    lyrics: '',
   });
+  const [lyricsSendable, setLyricsSendable] = useState(false);
+  const [searchingLyrics, setSearchingLyrics] = useState(false);
+  const lyricsTouchedRef = useRef(false);
   const [coverPayload, setCoverPayload] = useState<CoverArtPayload | null>(null);
   const [previewCoverUri, setPreviewCoverUri] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
@@ -76,6 +81,27 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
     setPreviewCoverUri(metadataTargetItem.coverUri ?? null);
     setOnlineResults([]);
     setOnlineModalVisible(false);
+
+    // Der Liedtext wird direkt aus der Datei gelesen, damit ein leerer Datenbankwert
+    // einen vorhandenen Text in der Datei nicht überschreibt.
+    lyricsTouchedRef.current = false;
+    setLyricsSendable(false);
+    let cancelled = false;
+    probeMedia(metadataTargetItem.uri)
+      .then((info) => {
+        if (cancelled) return;
+        if (!lyricsTouchedRef.current) {
+          const fileLyrics = info.tags.lyrics ?? '';
+          setTags((prev) => ({ ...prev, lyrics: fileLyrics }));
+        }
+        setLyricsSendable(true);
+      })
+      .catch(() => {
+        // Ohne Dateizugriff bleibt der Datenbankwert sichtbar, gespeichert wird er nur nach einer Änderung.
+      });
+    return () => {
+      cancelled = true;
+    };
   }, [metadataTargetItem]);
 
   if (!metadataTargetItem) {
@@ -83,7 +109,58 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
   }
 
   const updateField = (key: keyof MediaTags, value: string) => {
+    if (key === 'lyrics') {
+      lyricsTouchedRef.current = true;
+      setLyricsSendable(true);
+    }
     setTags((prev) => ({ ...prev, [key]: value }));
+  };
+
+  const applyFoundLyrics = (text: string) => {
+    lyricsTouchedRef.current = true;
+    setLyricsSendable(true);
+    setTags((prev) => ({ ...prev, lyrics: text }));
+  };
+
+  const handleLyricsSearch = async () => {
+    const queryTitle = tags.title.trim() || fileNameBase.trim();
+    if (!queryTitle || !tags.artist.trim()) {
+      Alert.alert(t('common.error'), t('metadata.lyrics.missingQuery'));
+      return;
+    }
+
+    setSearchingLyrics(true);
+    try {
+      const found = await searchLyricsOnLrclib({
+        title: queryTitle,
+        artist: tags.artist.trim(),
+        album: tags.album.trim(),
+        durationMs: metadataTargetItem.durationMs,
+      });
+
+      if (!found) {
+        Alert.alert(t('metadata.lyrics.label'), t('metadata.lyrics.noResults'));
+        return;
+      }
+
+      const message = found.synced
+        ? t('metadata.lyrics.foundSynced')
+        : t('metadata.lyrics.foundPlain');
+
+      if ((tags.lyrics ?? '').trim().length > 0) {
+        Alert.alert(t('metadata.lyrics.replaceTitle'), `${message}\n\n${t('metadata.lyrics.replaceMessage')}`, [
+          { text: t('common.cancel'), style: 'cancel' },
+          { text: t('metadata.lyrics.replace'), onPress: () => applyFoundLyrics(found.lyrics) },
+        ]);
+      } else {
+        applyFoundLyrics(found.lyrics);
+        Alert.alert(t('metadata.lyrics.label'), message);
+      }
+    } catch {
+      Alert.alert(t('common.error'), t('metadata.lyrics.searchError'));
+    } finally {
+      setSearchingLyrics(false);
+    }
   };
 
   const handleClose = () => {
@@ -134,6 +211,7 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
         trackNumber: candidate.tags.trackNumber || prev.trackNumber,
         genre: candidate.tags.genre || prev.genre,
         comment: prev.comment,
+        lyrics: prev.lyrics,
       }));
 
       if (candidate.coverPreviewUrl && metadataTargetItem.kind === 'audio') {
@@ -177,6 +255,7 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
           trackNumber: tags.trackNumber.trim(),
           genre: tags.genre.trim(),
           comment: tags.comment.trim(),
+          ...(lyricsSendable ? { lyrics: (tags.lyrics ?? '').trim() } : {}),
         },
         cover: coverPayload ?? undefined,
       });
@@ -206,7 +285,7 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
     labelKey: string,
     value: string,
     onChangeText: (v: string) => void,
-    options?: { multiline?: boolean; keyboardType?: 'default' | 'numeric' }
+    options?: { multiline?: boolean; tall?: boolean; keyboardType?: 'default' | 'numeric' }
   ) => (
     <View style={styles.fieldGroup}>
       <Text
@@ -228,6 +307,7 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
         style={[
           styles.input,
           options?.multiline && styles.multilineInput,
+          options?.tall && styles.tallInput,
           {
             backgroundColor: theme.colors.surface,
             borderColor: theme.colors.border,
@@ -389,6 +469,64 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
               {renderInput('metadata.comment', tags.comment, (v) => updateField('comment', v), {
                 multiline: true,
               })}
+
+              {renderInput(
+                'metadata.lyrics.label',
+                tags.lyrics ?? '',
+                (v) => updateField('lyrics', v),
+                { multiline: true, tall: true }
+              )}
+              <Text
+                style={{
+                  color: theme.colors.textMuted,
+                  fontSize: scaledFont(11),
+                  marginBottom: 10,
+                }}
+              >
+                {t('metadata.lyrics.hint')}
+              </Text>
+
+              {metadataTargetItem.kind === 'audio' && (
+                <TouchableOpacity
+                  onPress={handleLyricsSearch}
+                  disabled={searchingLyrics}
+                  style={[
+                    styles.onlineSearchBtn,
+                    {
+                      backgroundColor: theme.colors.surfaceElevated,
+                      borderColor: theme.colors.primary,
+                      borderRadius: theme.borderRadius,
+                      marginBottom: 6,
+                    },
+                  ]}
+                >
+                  {searchingLyrics ? (
+                    <ActivityIndicator size="small" color={theme.colors.primary} />
+                  ) : (
+                    <Ionicons name="musical-notes-outline" size={19} color={theme.colors.primary} />
+                  )}
+                  <Text
+                    style={{
+                      color: theme.colors.primary,
+                      fontSize: scaledFont(14),
+                      fontWeight: '700',
+                    }}
+                  >
+                    {searchingLyrics
+                      ? t('metadata.lyrics.searching')
+                      : t('metadata.lyrics.searchButton')}
+                  </Text>
+                </TouchableOpacity>
+              )}
+              <Text
+                style={{
+                  color: theme.colors.textMuted,
+                  fontSize: scaledFont(11),
+                  textAlign: 'center',
+                }}
+              >
+                {t('metadata.lyrics.attribution')}
+              </Text>
             </ScrollView>
           </KeyboardAvoidingView>
           <Modal
@@ -588,6 +726,9 @@ const styles = StyleSheet.create({
   multilineInput: {
     minHeight: 76,
     textAlignVertical: 'top',
+  },
+  tallInput: {
+    minHeight: 220,
   },
   twoColRow: {
     flexDirection: 'row',
