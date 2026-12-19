@@ -136,6 +136,21 @@
       "searchError": "Căutarea online a eșuat. Te rugăm să verifici conexiunea la internet.",
       "downloadingCover": "Se descarcă coperta...",
       "attribution": "Metadate prin MusicBrainz (CC0) și Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Versuri",
+      "hint": "Sfat: Folosind marcaje temporale în formatul [mm:ss.xx], versurile vor fi afișate în player în stil karaoke.",
+      "searchButton": "Caută versuri online (LRCLIB)",
+      "searching": "Se caută în LRCLIB...",
+      "missingQuery": "Te rugăm să introduci mai întâi titlul și artistul.",
+      "noResults": "Nu s-au găsit versuri.",
+      "searchError": "Căutarea versurilor a eșuat. Te rugăm să verifici conexiunea la internet.",
+      "foundSynced": "S-au găsit versuri sincronizate cu marcaje temporale.",
+      "foundPlain": "S-au găsit versuri fără marcaje temporale.",
+      "replaceTitle": "Înlocuiești textul existent?",
+      "replaceMessage": "Câmpul pentru versuri conține deja text. Dorești să îl înlocuiești?",
+      "replace": "Înlocuiește",
+      "attribution": "Versuri prin LRCLIB (lrclib.net)"
     }
   },
   "settings": {

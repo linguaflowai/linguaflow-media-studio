@@ -136,6 +136,21 @@
       "searchError": "Ricerca online non riuscita. Controlla la tua connessione a Internet.",
       "downloadingCover": "Download dell'immagine di copertina in corso...",
       "attribution": "Metadati via MusicBrainz (CC0) e Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Testo del brano",
+      "hint": "Suggerimento: usando i timestamp nel formato [mm:ss.xx], il testo verrà visualizzato come karaoke nel player.",
+      "searchButton": "Cerca testo online (LRCLIB)",
+      "searching": "Ricerca in corso su LRCLIB...",
+      "missingQuery": "Inserisci prima il titolo e l'artista.",
+      "noResults": "Nessun testo trovato.",
+      "searchError": "Ricerca del testo non riuscita. Controlla la tua connessione Internet.",
+      "foundSynced": "Trovato testo sincronizzato con timestamp.",
+      "foundPlain": "Trovato testo senza timestamp.",
+      "replaceTitle": "Sostituire il testo esistente?",
+      "replaceMessage": "Il campo del testo contiene già del contenuto. Vuoi sostituirlo?",
+      "replace": "Sostituisci",
+      "attribution": "Testo fornito da LRCLIB (lrclib.net)"
     }
   },
   "settings": {

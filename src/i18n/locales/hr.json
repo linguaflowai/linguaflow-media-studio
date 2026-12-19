@@ -136,6 +136,21 @@
       "searchError": "Online pretraga nije uspjela. Provjerite internetsku vezu.",
       "downloadingCover": "Preuzimanje naslovnice...",
       "attribution": "Metapodaci putem sustava MusicBrainz (CC0) i Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Tekst pjesme",
+      "hint": "Savjet: Uz vremenske oznake u formatu [mm:ss.xx], tekst će se u playeru prikazivati kao karaoke.",
+      "searchButton": "Pronađi tekst online (LRCLIB)",
+      "searching": "Pretraživanje u LRCLIB-u...",
+      "missingQuery": "Molimo prvo unesite naziv pjesme i izvođača.",
+      "noResults": "Tekst nije pronađen.",
+      "searchError": "Pretraživanje teksta nije uspjelo. Provjerite internetsku vezu.",
+      "foundSynced": "Pronađen je sinkronizirani tekst s vremenskim oznakama.",
+      "foundPlain": "Pronađen je tekst bez vremenskih oznaka.",
+      "replaceTitle": "Zamijeniti postojeći tekst?",
+      "replaceMessage": "Polje za tekst već sadrži sadržaj. Želite li ga zamijeniti?",
+      "replace": "Zamijeni",
+      "attribution": "Tekst putem LRCLIB-a (lrclib.net)"
     }
   },
   "settings": {

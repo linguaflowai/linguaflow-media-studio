@@ -136,6 +136,21 @@
       "searchError": "Online-søk mislyktes. Vennligst sjekk internettforbindelsen din.",
       "downloadingCover": "Laster ned coverbilde...",
       "attribution": "Metadata via MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Sangtekst",
+      "hint": "Tips: Ved å bruke tidsstempler i formatet [mm:ss.xx], vil teksten vises som karaoketekst i avspilleren.",
+      "searchButton": "Søk etter sangtekst på nett (LRCLIB)",
+      "searching": "Søker i LRCLIB...",
+      "missingQuery": "Vennligst oppgi tittel og artist først.",
+      "noResults": "Ingen sangtekst funnet.",
+      "searchError": "Søk etter sangtekst mislyktes. Vennligst sjekk internettforbindelsen din.",
+      "foundSynced": "Synkronisert sangtekst med tidsstempler funnet.",
+      "foundPlain": "Sangtekst uten tidsstempler funnet.",
+      "replaceTitle": "Erstatte eksisterende tekst?",
+      "replaceMessage": "Tekstfeltet inneholder allerede tekst. Vil du erstatte den?",
+      "replace": "Erstatt",
+      "attribution": "Sangtekst via LRCLIB (lrclib.net)"
     }
   },
   "settings": {

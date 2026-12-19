@@ -136,6 +136,21 @@
       "searchError": "Az online keresés sikertelen. Kérlek, ellenőrizd az internetkapcsolatot.",
       "downloadingCover": "Borítókép letöltése...",
       "attribution": "Metaadatok a MusicBrainz (CC0) és a Cover Art Archive révén"
+    },
+    "lyrics": {
+      "label": "Dalszöveg",
+      "hint": "Tipp: A [mm:ss.xx] formátumú időbélyegek használatával a szöveg később karaoke stílusban jelenik meg a lejátszóban.",
+      "searchButton": "Dalszöveg keresése online (LRCLIB)",
+      "searching": "Keresés az LRCLIB-ben...",
+      "missingQuery": "Kérjük, először add meg a címet és az előadót.",
+      "noResults": "Nem található dalszöveg.",
+      "searchError": "A dalszöveg keresése sikertelen. Kérjük, ellenőrizd az internetkapcsolatodat.",
+      "foundSynced": "Szinkronizált dalszöveg találva időbélyegekkel.",
+      "foundPlain": "Időbélyeg nélküli dalszöveg találva.",
+      "replaceTitle": "Lecseréled a meglévő szöveget?",
+      "replaceMessage": "A dalszöveg mező már tartalmaz szöveget. Szeretnéd lecserélni?",
+      "replace": "Csere",
+      "attribution": "Dalszöveg az LRCLIB (lrclib.net) által"
     }
   },
   "settings": {

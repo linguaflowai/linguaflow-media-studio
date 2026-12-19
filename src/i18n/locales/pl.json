@@ -136,6 +136,21 @@
       "searchError": "Wyszukiwanie online nie powiodło się. Sprawdź połączenie z internetem.",
       "downloadingCover": "Pobieranie okładki...",
       "attribution": "Metadane dzięki MusicBrainz (CC0) i Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Tekst utworu",
+      "hint": "Wskazówka: Dzięki znacznikom czasu w formacie [mm:ss.xx] tekst będzie wyświetlany w odtwarzaczu w trybie karaoke.",
+      "searchButton": "Szukaj tekstu online (LRCLIB)",
+      "searching": "Wyszukiwanie w LRCLIB...",
+      "missingQuery": "Najpierw wprowadź tytuł i wykonawcę.",
+      "noResults": "Nie znaleziono tekstu.",
+      "searchError": "Wyszukiwanie tekstu nie powiodło się. Sprawdź połączenie z internetem.",
+      "foundSynced": "Znaleziono zsynchronizowany tekst ze znacznikami czasu.",
+      "foundPlain": "Znaleziono tekst bez znaczników czasu.",
+      "replaceTitle": "Zastąpić istniejący tekst?",
+      "replaceMessage": "Pole tekstu zawiera już treść. Czy chcesz ją zastąpić?",
+      "replace": "Zastąp",
+      "attribution": "Tekst dzięki uprzejmości LRCLIB (lrclib.net)"
     }
   },
   "settings": {

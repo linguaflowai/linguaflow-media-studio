@@ -136,6 +136,21 @@
       "searchError": "Onlinesökningen misslyckades. Kontrollera din internetanslutning.",
       "downloadingCover": "Laddar ner omslagsbild...",
       "attribution": "Metadata via MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Sångtexter",
+      "hint": "Tips: Genom att använda tidsstämplar i formatet [mm:ss.xx] visas texten som karaoketext i spelaren.",
+      "searchButton": "Sök sångtexter online (LRCLIB)",
+      "searching": "Söker i LRCLIB...",
+      "missingQuery": "Ange titel och artist först.",
+      "noResults": "Inga sångtexter hittades.",
+      "searchError": "Sökningen misslyckades. Kontrollera din internetanslutning.",
+      "foundSynced": "Synkroniserade sångtexter med tidsstämplar hittades.",
+      "foundPlain": "Sångtexter utan tidsstämplar hittades.",
+      "replaceTitle": "Ersätta befintlig text?",
+      "replaceMessage": "Textfältet innehåller redan text. Vill du ersätta den?",
+      "replace": "Ersätt",
+      "attribution": "Sångtexter via LRCLIB (lrclib.net)"
     }
   },
   "settings": {

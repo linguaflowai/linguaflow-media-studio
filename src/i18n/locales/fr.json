@@ -136,6 +136,21 @@
       "searchError": "La recherche en ligne a échoué. Veuillez vérifier votre connexion Internet.",
       "downloadingCover": "Téléchargement de la pochette en cours...",
       "attribution": "Métadonnées via MusicBrainz (CC0) et Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Paroles",
+      "hint": "Astuce : utilisez des horodatages au format [mm:ss.xx] pour afficher les paroles en mode karaoké dans le lecteur.",
+      "searchButton": "Rechercher les paroles en ligne (LRCLIB)",
+      "searching": "Recherche dans LRCLIB...",
+      "missingQuery": "Veuillez d'abord saisir le titre et l'artiste.",
+      "noResults": "Aucune parole trouvée.",
+      "searchError": "La recherche de paroles a échoué. Veuillez vérifier votre connexion Internet.",
+      "foundSynced": "Paroles synchronisées avec horodatages trouvées.",
+      "foundPlain": "Paroles sans horodatage trouvées.",
+      "replaceTitle": "Remplacer le texte existant ?",
+      "replaceMessage": "Le champ des paroles contient déjà du texte. Voulez-vous le remplacer ?",
+      "replace": "Remplacer",
+      "attribution": "Paroles via LRCLIB (lrclib.net)"
     }
   },
   "settings": {

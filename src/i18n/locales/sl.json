@@ -136,6 +136,21 @@
       "searchError": "Spletno iskanje ni uspelo. Preverite internetno povezavo.",
       "downloadingCover": "Prenašanje slike naslovnice...",
       "attribution": "Metapodatki prek MusicBrainz (CC0) in Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Besedilo pesmi",
+      "hint": "Namig: S časovnimi žigi v formatu [mm:ss.xx] se besedilo v predvajalniku prikaže kot karaoke besedilo.",
+      "searchButton": "Išči besedilo v spletu (LRCLIB)",
+      "searching": "Iskanje v LRCLIB...",
+      "missingQuery": "Najprej vnesi naslov in izvajalca.",
+      "noResults": "Besedilo ni bilo najdeno.",
+      "searchError": "Iskanje besedila ni uspelo. Preveri svojo internetno povezavo.",
+      "foundSynced": "Najdeno sinhronizirano besedilo s časovnimi žigi.",
+      "foundPlain": "Najdeno besedilo brez časovnih žigov.",
+      "replaceTitle": "Zamenjam obstoječe besedilo?",
+      "replaceMessage": "Polje za besedilo že vsebuje vnos. Ali ga želiš zamenjati?",
+      "replace": "Zamenjaj",
+      "attribution": "Besedilo prek LRCLIB (lrclib.net)"
     }
   },
   "settings": {

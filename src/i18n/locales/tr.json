@@ -136,6 +136,21 @@
       "searchError": "Çevrimiçi arama başarısız oldu. Lütfen internet bağlantınızı kontrol edin.",
       "downloadingCover": "Kapak resmi indiriliyor...",
       "attribution": "Meta veriler MusicBrainz (CC0) ve Cover Art Archive aracılığıyla sağlanmaktadır"
+    },
+    "lyrics": {
+      "label": "Şarkı Sözleri",
+      "hint": "İpucu: [mm:ss.xx] formatındaki zaman damgalarını kullanırsanız, sözler oynatıcıda karaoke tarzında görüntülenir.",
+      "searchButton": "Çevrim içi şarkı sözü ara (LRCLIB)",
+      "searching": "LRCLIB'de aranıyor...",
+      "missingQuery": "Lütfen önce başlığı ve sanatçıyı girin.",
+      "noResults": "Şarkı sözü bulunamadı.",
+      "searchError": "Şarkı sözü araması başarısız oldu. Lütfen internet bağlantınızı kontrol edin.",
+      "foundSynced": "Zaman damgalı senkronize şarkı sözleri bulundu.",
+      "foundPlain": "Zaman damgası olmayan şarkı sözleri bulundu.",
+      "replaceTitle": "Mevcut metin değiştirilsin mi?",
+      "replaceMessage": "Şarkı sözü alanı zaten metin içeriyor. Üzerine yazılsın mı?",
+      "replace": "Değiştir",
+      "attribution": "Şarkı sözleri LRCLIB aracılığıyla sağlanmıştır (lrclib.net)"
     }
   },
   "settings": {

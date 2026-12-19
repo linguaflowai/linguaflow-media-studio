@@ -136,6 +136,21 @@
       "searchError": "Online zoeken mislukt. Controleer je internetverbinding.",
       "downloadingCover": "Coverafbeelding wordt gedownload...",
       "attribution": "Metagegevens via MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Songtekst",
+      "hint": "Tip: Met tijdstempels in het formaat [mm:ss.xx] wordt de tekst later in de speler als karaoketekst weergegeven.",
+      "searchButton": "Online naar songtekst zoeken (LRCLIB)",
+      "searching": "Zoeken in LRCLIB...",
+      "missingQuery": "Voer eerst de titel en artiest in.",
+      "noResults": "Geen songtekst gevonden.",
+      "searchError": "Zoeken naar songtekst mislukt. Controleer je internetverbinding.",
+      "foundSynced": "Gesynchroniseerde songtekst met tijdstempels gevonden.",
+      "foundPlain": "Songtekst zonder tijdstempels gevonden.",
+      "replaceTitle": "Bestaande tekst vervangen?",
+      "replaceMessage": "Het songtekstveld bevat al tekst. Wil je deze vervangen?",
+      "replace": "Vervangen",
+      "attribution": "Songtekst via LRCLIB (lrclib.net)"
     }
   },
   "settings": {

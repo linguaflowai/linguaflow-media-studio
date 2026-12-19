@@ -136,6 +136,21 @@
       "searchError": "La búsqueda online ha fallado. Por favor, comprueba tu conexión a internet.",
       "downloadingCover": "Descargando la carátula...",
       "attribution": "Metadatos vía MusicBrainz (CC0) y Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Letras",
+      "hint": "Consejo: Con marcas de tiempo en formato [mm:ss.xx], la letra se mostrará en el reproductor como karaoke.",
+      "searchButton": "Buscar letras en línea (LRCLIB)",
+      "searching": "Buscando en LRCLIB...",
+      "missingQuery": "Por favor, introduce primero el título y el artista.",
+      "noResults": "No se encontraron letras.",
+      "searchError": "Error en la búsqueda de letras. Por favor, comprueba tu conexión a internet.",
+      "foundSynced": "Se encontraron letras sincronizadas con marcas de tiempo.",
+      "foundPlain": "Se encontraron letras sin marcas de tiempo.",
+      "replaceTitle": "¿Reemplazar el texto existente?",
+      "replaceMessage": "El campo de letras ya contiene texto. ¿Deseas reemplazarlo?",
+      "replace": "Reemplazar",
+      "attribution": "Letras vía LRCLIB (lrclib.net)"
     }
   },
   "settings": {

@@ -136,6 +136,21 @@
       "searchError": "A pesquisa online falhou. Verifique a sua ligação à internet.",
       "downloadingCover": "A transferir a imagem da capa...",
       "attribution": "Metadados via MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Letras",
+      "hint": "Dica: Com carimbos de tempo no formato [mm:ss.xx], a letra será exibida no player como karaokê.",
+      "searchButton": "Pesquisar letras online (LRCLIB)",
+      "searching": "Pesquisando no LRCLIB...",
+      "missingQuery": "Por favor, insira o título e o artista primeiro.",
+      "noResults": "Nenhuma letra encontrada.",
+      "searchError": "A pesquisa de letras falhou. Verifique sua conexão com a internet.",
+      "foundSynced": "Letras sincronizadas com carimbos de tempo encontradas.",
+      "foundPlain": "Letras sem carimbos de tempo encontradas.",
+      "replaceTitle": "Substituir o texto existente?",
+      "replaceMessage": "O campo de letras já contém texto. Deseja substituí-lo?",
+      "replace": "Substituir",
+      "attribution": "Letras via LRCLIB (lrclib.net)"
     }
   },
   "settings": {

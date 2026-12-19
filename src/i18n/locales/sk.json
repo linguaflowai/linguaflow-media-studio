@@ -136,6 +136,21 @@
       "searchError": "Online vyhľadávanie zlyhalo. Skontrolujte svoje internetové pripojenie.",
       "downloadingCover": "Sťahuje sa obrázok obalu...",
       "attribution": "Metadáta cez MusicBrainz (CC0) a Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Text piesne",
+      "hint": "Tip: Vďaka časovým značkám vo formáte [mm:ss.xx] sa text v prehrávači zobrazí ako karaoke.",
+      "searchButton": "Hľadať text online (LRCLIB)",
+      "searching": "Hľadám v LRCLIB...",
+      "missingQuery": "Najprv zadajte názov skladby a interpreta.",
+      "noResults": "Nenašiel sa žiadny text.",
+      "searchError": "Hľadanie textu zlyhalo. Skontrolujte svoje internetové pripojenie.",
+      "foundSynced": "Našiel sa synchronizovaný text s časovými značkami.",
+      "foundPlain": "Našiel sa text bez časových značiek.",
+      "replaceTitle": "Nahradiť existujúci text?",
+      "replaceMessage": "Pole s textom už obsahuje obsah. Chcete ho nahradiť?",
+      "replace": "Nahradiť",
+      "attribution": "Texty cez LRCLIB (lrclib.net)"
     }
   },
   "settings": {
