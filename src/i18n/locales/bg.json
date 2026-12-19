@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Пълната версия е активна",
       "unlockedSubtitle": "Всички функции за редактиране, експортиране и Tags са постоянно отключени.",
+      "devModeTitle": "Режимът за разработчици е активен",
+      "devModeSubtitle": "Пълен достъп за тестове. Без покупка.",
       "trialTitle": "Пробният период е активен",
       "trialDaysLeft_one": "Остава {{count}} ден",
       "trialDaysLeft_other": "Остават {{count}} дни",

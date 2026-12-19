@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Version complète activée",
       "unlockedSubtitle": "Toutes les fonctions d'édition, d'exportation et de Tags sont débloquées de façon permanente.",
+      "devModeTitle": "Mode développeur actif",
+      "devModeSubtitle": "Accès complet pour les tests. Aucun achat requis.",
       "trialTitle": "Période d'essai active",
       "trialDaysLeft_one": "{{count}} jour restant",
       "trialDaysLeft_other": "{{count}} jours restants",

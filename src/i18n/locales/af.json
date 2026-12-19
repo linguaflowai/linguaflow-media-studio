@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Volledige weergawe aktief",
       "unlockedSubtitle": "Alle redigeer-, uitvoer- en Tag-funksies is permanent ontsluit.",
+      "devModeTitle": "Ontwikkelaarsmodus aktief",
+      "devModeSubtitle": "Volle toegang vir toetse. Geen aankoop nie.",
       "trialTitle": "Proeftydperk aktief",
       "trialDaysLeft_one": "{{count}} dag oor",
       "trialDaysLeft_other": "{{count}} dae oor",

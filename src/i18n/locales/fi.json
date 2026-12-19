@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Täysversio käytössä",
       "unlockedSubtitle": "Kaikki leikkaus-, vienti- ja Tags-toiminnot on avattu pysyvästi.",
+      "devModeTitle": "Kehittäjätila käytössä",
+      "devModeSubtitle": "Täydet käyttöoikeudet testausta varten. Ei vaadi ostamista.",
       "trialTitle": "Kokeiluversio aktiivinen",
       "trialDaysLeft_one": "{{count}} päivä jäljellä",
       "trialDaysLeft_other": "{{count}} päivää jäljellä",

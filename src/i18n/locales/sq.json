@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Versioni i plotë aktiv",
       "unlockedSubtitle": "Të gjitha funksionet e redaktimit, eksportit dhe Tags janë të zhbllokuara përgjithmonë.",
+      "devModeTitle": "Modaliteti i zhvilluesit aktiv",
+      "devModeSubtitle": "Qasje e plotë për testime. Pa blerje.",
       "trialTitle": "Periudha provë aktive",
       "trialDaysLeft_one": "Ka mbetur edhe {{count}} ditë",
       "trialDaysLeft_other": "Kanë mbetur edhe {{count}} ditë",

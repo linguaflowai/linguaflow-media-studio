@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Versi penuh aktif",
       "unlockedSubtitle": "Semua ciri suntingan, eksport dan Tags telah dibuka kunci secara kekal.",
+      "devModeTitle": "Mod Pembangun Aktif",
+      "devModeSubtitle": "Akses penuh untuk ujian. Tiada pembelian diperlukan.",
       "trialTitle": "Tempoh percubaan aktif",
       "trialDaysLeft_one": "{{count}} hari lagi",
       "trialDaysLeft_other": "{{count}} hari lagi",

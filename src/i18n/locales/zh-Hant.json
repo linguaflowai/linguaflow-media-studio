@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "完整版已啟用",
       "unlockedSubtitle": "所有剪輯、匯出和 Tags 功能已永久解鎖。",
+      "devModeTitle": "開發人員模式已啟用",
+      "devModeSubtitle": "完整測試存取權限。無需購買。",
       "trialTitle": "試用期進行中",
       "trialDaysLeft_one": "剩餘 {{count}} 天",
       "trialDaysLeft_other": "剩餘 {{count}} 天",

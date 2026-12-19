@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Bertsio osoa aktibo",
       "unlockedSubtitle": "Editatzeko, esportatzeko eta Tags funtzio guztiak betiko desblokeatuta daude.",
+      "devModeTitle": "Garatzaile modua aktibatuta",
+      "devModeSubtitle": "Sarbide osoa probetarako. Ez da erosketarik behar.",
       "trialTitle": "Proba-aldia aktibo",
       "trialDaysLeft_one": "Egun {{count}} geratzen da",
       "trialDaysLeft_other": "{{count}} egun geratzen dira",

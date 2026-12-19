@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "정식 버전 활성화됨",
       "unlockedSubtitle": "모든 편집, 내보내기 및 Tags 기능이 영구적으로 잠금 해제되었습니다.",
+      "devModeTitle": "개발자 모드 활성화됨",
+      "devModeSubtitle": "테스트를 위한 전체 권한. 구매하지 않음.",
       "trialTitle": "체험판 활성화됨",
       "trialDaysLeft_one": "{{count}}일 남음",
       "trialDaysLeft_other": "{{count}}일 남음",

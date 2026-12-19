@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "النسخة الكاملة مفعلة",
       "unlockedSubtitle": "تم إلغاء قفل جميع ميزات التحرير والتصدير وTags بشكل دائم.",
+      "devModeTitle": "وضع المطور مفعّل",
+      "devModeSubtitle": "وصول كامل لأغراض الاختبار. لا يتطلب شراء.",
       "trialTitle": "الفترة التجريبية مفعلة",
       "trialDaysLeft_one": "بقي {{count}} يوم واحد",
       "trialDaysLeft_other": "بقي {{count}} أيام",

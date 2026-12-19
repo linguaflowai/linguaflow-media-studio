@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Teljes verzió aktív",
       "unlockedSubtitle": "Minden vágási, exportálási és Tags-funkció véglegesen feloldva.",
+      "devModeTitle": "Fejlesztői mód aktív",
+      "devModeSubtitle": "Teljes hozzáférés teszteléshez. Nem igényel vásárlást.",
       "trialTitle": "Próbaidőszak aktív",
       "trialDaysLeft_one": "{{count}} nap maradt",
       "trialDaysLeft_other": "{{count}} nap maradt",

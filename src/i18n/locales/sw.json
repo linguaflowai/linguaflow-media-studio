@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Toleo kamili limewashwa",
       "unlockedSubtitle": "Vipengele vyote vya kuhariri, kusafirisha, na Tags vimefunguliwa kikamilifu.",
+      "devModeTitle": "Hali ya msanidi imewashwa",
+      "devModeSubtitle": "Ufikiaji kamili kwa ajili ya majaribio. Hakuna ununuzi.",
       "trialTitle": "Kipindi cha majaribio kimewashwa",
       "trialDaysLeft_one": "Imesalia siku {{count}}",
       "trialDaysLeft_other": "Zimesalia siku {{count}}",

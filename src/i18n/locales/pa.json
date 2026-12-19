@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "ਪੂਰਾ ਸੰਸਕਰਣ ਕਿਰਿਆਸ਼ੀਲ ਹੈ",
       "unlockedSubtitle": "ਸਾਰੇ ਐਡਿਟ, ਐਕਸਪੋਰਟ ਅਤੇ Tag ਫੰਕਸ਼ਨ ਸਥਾਈ ਤੌਰ 'ਤੇ ਅਨਲੌਕ ਹਨ।",
+      "devModeTitle": "ਡਿਵੈਲਪਰ ਮੋਡ ਕਿਰਿਆਸ਼ੀਲ ਹੈ",
+      "devModeSubtitle": "ਟੈਸਟਾਂ ਲਈ ਪੂਰੀ ਪਹੁੰਚ। ਕੋਈ ਖਰੀਦਦਾਰੀ ਨਹੀਂ।",
       "trialTitle": "ਅਜ਼ਮਾਇਸ਼ ਪੜਾਅ ਕਿਰਿਆਸ਼ੀਲ ਹੈ",
       "trialDaysLeft_one": "{{count}} ਦਿਨ ਬਾਕੀ ਹੈ",
       "trialDaysLeft_other": "{{count}} ਦਿਨ ਬਾਕੀ ਹਨ",

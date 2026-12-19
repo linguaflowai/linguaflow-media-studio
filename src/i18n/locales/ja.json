@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "フルバージョン有効",
       "unlockedSubtitle": "すべての編集、エクスポート、Tags機能が無期限で利用可能です。",
+      "devModeTitle": "開発者モード有効",
+      "devModeSubtitle": "テスト用のフルアクセス。購入は不要です。",
       "trialTitle": "試用期間中",
       "trialDaysLeft_one": "残り {{count}} 日",
       "trialDaysLeft_other": "残り {{count}} 日",

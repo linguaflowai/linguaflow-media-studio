@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Pilna versija ir aktīva",
       "unlockedSubtitle": "Visas rediģēšanas, eksportēšanas un Tags funkcijas ir pastāvīgi atbloķētas.",
+      "devModeTitle": "Izstrādātāja režīms ir aktīvs",
+      "devModeSubtitle": "Pilna piekļuve testēšanai. Bez pirkuma.",
       "trialTitle": "Izmēģinājuma periods ir aktīvs",
       "trialDaysLeft_one": "Atlikusi {{count}} diena",
       "trialDaysLeft_other": "Atlikušas {{count}} dienas",

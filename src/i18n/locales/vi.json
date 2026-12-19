@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Phiên bản đầy đủ đã kích hoạt",
       "unlockedSubtitle": "Tất cả tính năng chỉnh sửa, xuất và Tags đã được mở khóa vĩnh viễn.",
+      "devModeTitle": "Đã bật chế độ nhà phát triển",
+      "devModeSubtitle": "Toàn quyền truy cập để kiểm thử. Không cần mua.",
       "trialTitle": "Đang trong thời gian dùng thử",
       "trialDaysLeft_one": "Còn lại {{count}} ngày",
       "trialDaysLeft_other": "Còn lại {{count}} ngày",

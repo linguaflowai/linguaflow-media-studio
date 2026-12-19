@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Versiune completă activă",
       "unlockedSubtitle": "Toate funcțiile de editare, export și Tags sunt deblocate permanent.",
+      "devModeTitle": "Mod dezvoltator activ",
+      "devModeSubtitle": "Acces complet pentru testare. Fără achiziție.",
       "trialTitle": "Perioadă de probă activă",
       "trialDaysLeft_one": "A mai rămas {{count}} zi",
       "trialDaysLeft_other": "Au mai rămas {{count}} zile",

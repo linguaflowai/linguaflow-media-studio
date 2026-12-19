@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Tam versiya aktivdir",
       "unlockedSubtitle": "Bütün redaktə, ixrac və Tag funksiyaları daimi olaraq aktivləşdirilib.",
+      "devModeTitle": "Tərtibatçı rejimi aktivdir",
+      "devModeSubtitle": "Testlər üçün tam giriş. Satın alma tələb olunmur.",
       "trialTitle": "Sınaq müddəti aktivdir",
       "trialDaysLeft_one": "{{count}} gün qaldı",
       "trialDaysLeft_other": "{{count}} gün qaldı",

@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Puna verzija aktivna",
       "unlockedSubtitle": "Sve funkcije za uređivanje, izvoz i Tags su trajno otključane.",
+      "devModeTitle": "Razvojni režim aktivan",
+      "devModeSubtitle": "Potpun pristup za testiranje. Nije potrebna kupovina.",
       "trialTitle": "Probni period aktivan",
       "trialDaysLeft_one": "Preostao još {{count}} dan",
       "trialDaysLeft_other": "Preostalo još {{count}} dana",

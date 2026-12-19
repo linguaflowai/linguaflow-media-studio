@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Pilna versija aktyvi",
       "unlockedSubtitle": "Visos redagavimo, eksportavimo ir Tags funkcijos yra visam laikui atrakintos.",
+      "devModeTitle": "Kūrėjo režimas įjungtas",
+      "devModeSubtitle": "Visiška prieiga testavimui. Pirkti nereikia.",
       "trialTitle": "Bandomasis laikotarpis aktyvus",
       "trialDaysLeft_one": "Liko {{count}} diena",
       "trialDaysLeft_other": "Liko {{count}} dienos",

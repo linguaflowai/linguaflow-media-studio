@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "גרסה מלאה פעילה",
       "unlockedSubtitle": "כל תכונות החיתוך, היצוא ועריכת התגיות פתוחות לצמיתות.",
+      "devModeTitle": "מצב מפתח פעיל",
+      "devModeSubtitle": "גישה מלאה לבדיקות. ללא רכישה.",
       "trialTitle": "תקופת ניסיון פעילה",
       "trialDaysLeft_one": "נותר יום אחד {{count}}",
       "trialDaysLeft_other": "נותרו {{count}} ימים",

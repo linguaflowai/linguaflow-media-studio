@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Plná verze aktivní",
       "unlockedSubtitle": "Všechny funkce pro střih, export a Tags jsou trvale odemčeny.",
+      "devModeTitle": "Vývojářský režim aktivní",
+      "devModeSubtitle": "Plný přístup pro testování. Žádný nákup.",
       "trialTitle": "Zkušební verze aktivní",
       "trialDaysLeft_one": "Zbývá {{count}} den",
       "trialDaysLeft_other": "Zbývají {{count}} dny",

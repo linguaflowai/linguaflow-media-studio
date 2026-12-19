@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "ሙሉ ስሪት ገቢር ሆኗል",
       "unlockedSubtitle": "ሁሉም የመቁረጥ፣ የኤክስፖርት እና የTags ተግባራት በቋሚነት ተከፍተዋል።",
+      "devModeTitle": "የገንቢ ሁነታ ነቅቷል",
+      "devModeSubtitle": "ለሙከራ ሙሉ መዳረሻ። ምንም ግዢ አያስፈልግም።",
       "trialTitle": "የሙከራ ጊዜ ገቢር ሆኗል",
       "trialDaysLeft_one": "{{count}} ቀን ቀርቷል",
       "trialDaysLeft_other": "{{count}} ቀናት ቀርተዋል",

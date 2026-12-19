@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Толық нұсқа белсенді",
       "unlockedSubtitle": "Барлық кесу, экспорттау және Tags функциялары тұрақты түрде ашылған.",
+      "devModeTitle": "Әзірлеуші режимі қосулы",
+      "devModeSubtitle": "Тестілеуге арналған толық қолжетімділік. Сатып алу қажет емес.",
       "trialTitle": "Сынақ кезеңі белсенді",
       "trialDaysLeft_one": "{{count}} күн қалды",
       "trialDaysLeft_other": "{{count}} күн қалды",

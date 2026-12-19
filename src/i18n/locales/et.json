@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Täisversioon on aktiivne",
       "unlockedSubtitle": "Kõik redigeerimis-, eksportimis- ja Tags-funktsioonid on jäädavalt avatud.",
+      "devModeTitle": "Arendajarežiim on aktiivne",
+      "devModeSubtitle": "Täielik juurdepääs testimiseks. Ostu pole vaja.",
       "trialTitle": "Prooviperiood on aktiivne",
       "trialDaysLeft_one": "Jäänud on {{count}} päev",
       "trialDaysLeft_other": "Jäänud on {{count}} päeva",

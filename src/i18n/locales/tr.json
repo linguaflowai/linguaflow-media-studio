@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Tam sürüm etkin",
       "unlockedSubtitle": "Tüm düzenleme, dışa aktarma ve Tags özellikleri kalıcı olarak etkinleştirildi.",
+      "devModeTitle": "Geliştirici modu etkin",
+      "devModeSubtitle": "Testler için tam erişim. Satın alma işlemi yok.",
       "trialTitle": "Deneme süresi etkin",
       "trialDaysLeft_one": "{{count}} gün kaldı",
       "trialDaysLeft_other": "{{count}} gün kaldı",

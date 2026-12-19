@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "To‘liq versiya faol",
       "unlockedSubtitle": "Barcha tahrirlash, eksport va Tags funksiyalari doimiy ravishda ochilgan.",
+      "devModeTitle": "Dasturchi rejimi faol",
+      "devModeSubtitle": "Sinovlar uchun to‘liq kirish huquqi. Xarid talab qilinmaydi.",
       "trialTitle": "Sinov muddati faol",
       "trialDaysLeft_one": "{{count}} kun qoldi",
       "trialDaysLeft_other": "{{count}} kun qoldi",

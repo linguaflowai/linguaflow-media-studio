@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "ফুল ভার্সন সক্রিয়",
       "unlockedSubtitle": "সমস্ত এডিটিং, এক্সপোর্ট এবং ট্যাগ ফিচার স্থায়ীভাবে আনলক করা হয়েছে।",
+      "devModeTitle": "ডেভেলপার মোড সক্রিয়",
+      "devModeSubtitle": "পরীক্ষার জন্য সম্পূর্ণ অ্যাক্সেস। কোনো কেনাকাটা প্রয়োজন নেই।",
       "trialTitle": "ট্রায়াল পিরিয়ড সক্রিয়",
       "trialDaysLeft_one": "আর {{count}} দিন বাকি",
       "trialDaysLeft_other": "আর {{count}} দিন বাকি",

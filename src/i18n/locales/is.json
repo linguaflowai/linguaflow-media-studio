@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Full útgáfa virk",
       "unlockedSubtitle": "Allir eiginleikar fyrir klippingu, útflutning og Tags eru opnir.",
+      "devModeTitle": "Hönnuðarstilling virk",
+      "devModeSubtitle": "Fullur aðgangur fyrir prófanir. Engin kaup.",
       "trialTitle": "Prufutímabil virkt",
       "trialDaysLeft_one": "{{count}} dagur eftir",
       "trialDaysLeft_other": "{{count}} dagar eftir",

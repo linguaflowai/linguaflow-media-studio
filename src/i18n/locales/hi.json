@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "पूर्ण संस्करण सक्रिय",
       "unlockedSubtitle": "सभी एडिटिंग, एक्सपोर्ट और Tags फ़ंक्शन स्थायी रूप से अनलॉक हैं।",
+      "devModeTitle": "डेवलपर मोड सक्रिय",
+      "devModeSubtitle": "परीक्षण के लिए पूर्ण एक्सेस। कोई खरीदारी नहीं।",
       "trialTitle": "ट्रायल अवधि सक्रिय",
       "trialDaysLeft_one": "{{count}} दिन शेष",
       "trialDaysLeft_other": "{{count}} दिन शेष",

@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Fullversjon aktiv",
       "unlockedSubtitle": "Alle redigerings-, eksport- og tag-funksjoner er permanent låst opp.",
+      "devModeTitle": "Utviklermodus aktiv",
+      "devModeSubtitle": "Full tilgang for testing. Ingen kjøp.",
       "trialTitle": "Prøveperiode aktiv",
       "trialDaysLeft_one": "{{count}} dag gjenstår",
       "trialDaysLeft_other": "{{count}} dager gjenstår",

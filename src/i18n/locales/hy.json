@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Ամբողջական տարբերակն ակտիվ է",
       "unlockedSubtitle": "Խմբագրման, արտահանման և Tags-ի բոլոր գործառույթները մշտապես ապակողպված են:",
+      "devModeTitle": "Մշակողի ռեժիմն ակտիվ է",
+      "devModeSubtitle": "Լիարժեք հասանելիություն փորձարկման համար։ Առանց գնման։",
       "trialTitle": "Փորձաշրջանն ակտիվ է",
       "trialDaysLeft_one": "Մնացել է {{count}} օր",
       "trialDaysLeft_other": "Մնացել է {{count}} օր",

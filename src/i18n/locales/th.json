@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "เวอร์ชันเต็มใช้งานอยู่",
       "unlockedSubtitle": "ฟังก์ชันการตัดต่อ การส่งออก และ Tags ทั้งหมดถูกปลดล็อกถาวรแล้ว",
+      "devModeTitle": "เปิดใช้งานโหมดนักพัฒนาแล้ว",
+      "devModeSubtitle": "เข้าถึงได้เต็มรูปแบบสำหรับการทดสอบ ไม่ต้องซื้อ",
       "trialTitle": "ช่วงทดลองใช้งาน",
       "trialDaysLeft_one": "เหลือเวลาอีก {{count}} วัน",
       "trialDaysLeft_other": "เหลือเวลาอีก {{count}} วัน",

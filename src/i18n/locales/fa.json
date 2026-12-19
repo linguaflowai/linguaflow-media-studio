@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "نسخه کامل فعال است",
       "unlockedSubtitle": "تمام قابلیت‌های ویرایش، خروجی و Tags به‌صورت دائمی فعال هستند.",
+      "devModeTitle": "حالت توسعه‌دهنده فعال است",
+      "devModeSubtitle": "دسترسی کامل برای تست. بدون خرید.",
       "trialTitle": "دوره آزمایشی فعال است",
       "trialDaysLeft_one": "{{count}} روز باقی‌مانده",
       "trialDaysLeft_other": "{{count}} روز باقی‌مانده",

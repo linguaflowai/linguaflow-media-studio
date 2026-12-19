@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Повну версію активовано",
       "unlockedSubtitle": "Усі функції редагування, експорту та Tags розблоковано назавжди.",
+      "devModeTitle": "Режим розробника активовано",
+      "devModeSubtitle": "Повний доступ для тестування. Без оплати.",
       "trialTitle": "Тестовий період активний",
       "trialDaysLeft_one": "Залишився {{count}} день",
       "trialDaysLeft_other": "Залишилося {{count}} днів",

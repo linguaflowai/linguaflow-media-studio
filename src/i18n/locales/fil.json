@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Aktibo ang buong bersyon",
       "unlockedSubtitle": "Ang lahat ng feature sa pag-edit, pag-export, at Tags ay permanenteng naka-unlock.",
+      "devModeTitle": "Aktibo ang Developer Mode",
+      "devModeSubtitle": "Ganap na access para sa pagsubok. Walang binili.",
       "trialTitle": "Aktibo ang trial",
       "trialDaysLeft_one": "{{count}} araw na lang ang natitira",
       "trialDaysLeft_other": "{{count}} araw na lang ang natitira",

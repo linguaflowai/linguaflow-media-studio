@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "مکمل ورژن فعال ہے",
       "unlockedSubtitle": "تمام ایڈیٹنگ، ایکسپورٹ اور Tags کے فیچرز مستقل طور پر ان لاک ہیں۔",
+      "devModeTitle": "ڈویلپر موڈ فعال",
+      "devModeSubtitle": "ٹیسٹنگ کے لیے مکمل رسائی۔ کوئی خریداری نہیں۔",
       "trialTitle": "آزمائشی دورانیہ فعال ہے",
       "trialDaysLeft_one": "{{count}} دن باقی ہے",
       "trialDaysLeft_other": "{{count}} دن باقی ہیں",

@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "កំណែពេញលេញសកម្ម",
       "unlockedSubtitle": "មុខងារកាត់ត ការនាំចេញ និង Tags ទាំងអស់ត្រូវបានដោះសោជាអចិន្ត្រៃយ៍។",
+      "devModeTitle": "របៀបអ្នកអភិវឌ្ឍន៍ត្រូវបានបើក",
+      "devModeSubtitle": "ការចូលប្រើពេញលេញសម្រាប់ការសាកល្បង។ មិនមានការទិញទេ។",
       "trialTitle": "រយៈពេលសាកល្បងសកម្ម",
       "trialDaysLeft_one": "នៅសល់ {{count}} ថ្ងៃទៀត",
       "trialDaysLeft_other": "នៅសល់ {{count}} ថ្ងៃទៀត",
