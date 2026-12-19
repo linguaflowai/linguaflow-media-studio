@@ -16,13 +16,18 @@ import {
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
-import { probeMedia, writeMediaMetadata } from 'native-media-engine';
+import * as FileSystem from 'expo-file-system/legacy';
+import { compressAudioForAi, probeMedia, writeMediaMetadata } from 'native-media-engine';
 import { CoverArtPicker } from '@/components/metadata/CoverArtPicker';
 import { usePlayer } from '@/context/PlayerContext';
 import { usePurchase } from '@/context/PurchaseContext';
 import { useTheme } from '@/context/ThemeContext';
 import { updateMediaMetadataInDb } from '@/database/mediaRepository';
+import { AiError } from '@/services/ai/aiClient';
+import { AudioTooLargeError, generateSyncedLyricsWithGemini } from '@/services/ai/geminiLyrics';
+import { serializeToLrc } from '@/services/ai/lrcParser';
 import { searchLyricsOnLrclib } from '@/services/lrclibLyrics';
+import { getGeminiApiKey } from '@/storage/secureKeys';
 import {
   downloadCoverAsPayload,
   OnlineMetadataCandidate,
@@ -63,6 +68,7 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
   });
   const [lyricsSendable, setLyricsSendable] = useState(false);
   const [searchingLyrics, setSearchingLyrics] = useState(false);
+  const [aiPhase, setAiPhase] = useState<'idle' | 'compressing' | 'generating'>('idle');
   const lyricsTouchedRef = useRef(false);
   const [coverPayload, setCoverPayload] = useState<CoverArtPayload | null>(null);
   const [previewCoverUri, setPreviewCoverUri] = useState<string | null>(null);
@@ -161,6 +167,82 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
     } finally {
       setSearchingLyrics(false);
     }
+  };
+
+  const runAiLyrics = async (apiKey: string) => {
+    let compressedUri: string | null = null;
+    setAiPhase('compressing');
+    try {
+      const compressed = await compressAudioForAi(metadataTargetItem.uri);
+      compressedUri = compressed.outputUri;
+
+      setAiPhase('generating');
+      const result = await generateSyncedLyricsWithGemini(compressed.outputUri, apiKey);
+
+      if (result.lyrics.length === 0) {
+        Alert.alert(t('metadata.lyrics.label'), t('metadata.lyrics.ai.empty'));
+        return;
+      }
+      applyFoundLyrics(serializeToLrc(result.lyrics));
+      Alert.alert(t('metadata.lyrics.label'), t('metadata.lyrics.ai.done'));
+    } catch (error) {
+      let message = t('metadata.lyrics.ai.errorGeneric');
+      if (error instanceof AudioTooLargeError) {
+        message = t('metadata.lyrics.ai.tooLarge', {
+          size: error.sizeMb,
+          limit: error.limitMb,
+        });
+      } else if (error instanceof AiError) {
+        if (error.kind === 'key') message = t('metadata.lyrics.ai.errorKey');
+        else if (error.kind === 'limit') message = t('metadata.lyrics.ai.errorLimit');
+        else if (error.kind === 'network') message = t('metadata.lyrics.ai.errorNetwork');
+        else if (error.kind === 'region') message = t('metadata.lyrics.ai.errorRegion');
+      }
+      Alert.alert(t('common.error'), message);
+    } finally {
+      if (compressedUri) {
+        FileSystem.deleteAsync(compressedUri, { idempotent: true }).catch(() => {});
+      }
+      setAiPhase('idle');
+    }
+  };
+
+  const handleAiLyrics = async () => {
+    let apiKey: string | null = null;
+    try {
+      apiKey = await getGeminiApiKey();
+    } catch {
+      apiKey = null;
+    }
+
+    if (!apiKey || !apiKey.trim()) {
+      Alert.alert(t('metadata.lyrics.ai.noKeyTitle'), t('metadata.lyrics.ai.noKeyMessage'), [
+        { text: t('common.cancel'), style: 'cancel' },
+        {
+          text: t('metadata.lyrics.ai.openSettings'),
+          onPress: () => {
+            openInMetadataEditor(null);
+            onRequestPaywall?.();
+          },
+        },
+      ]);
+      return;
+    }
+
+    const hasText = (tags.lyrics ?? '').trim().length > 0;
+    const message = hasText
+      ? `${t('metadata.lyrics.ai.confirmMessage')}\n\n${t('metadata.lyrics.replaceMessage')}`
+      : t('metadata.lyrics.ai.confirmMessage');
+
+    Alert.alert(t('metadata.lyrics.ai.confirmTitle'), message, [
+      { text: t('common.cancel'), style: 'cancel' },
+      {
+        text: t('metadata.lyrics.ai.start'),
+        onPress: () => {
+          runAiLyrics(apiKey as string);
+        },
+      },
+    ]);
   };
 
   const handleClose = () => {
@@ -489,7 +571,7 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
               {metadataTargetItem.kind === 'audio' && (
                 <TouchableOpacity
                   onPress={handleLyricsSearch}
-                  disabled={searchingLyrics}
+                  disabled={searchingLyrics || aiPhase !== 'idle'}
                   style={[
                     styles.onlineSearchBtn,
                     {
@@ -515,6 +597,40 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
                     {searchingLyrics
                       ? t('metadata.lyrics.searching')
                       : t('metadata.lyrics.searchButton')}
+                  </Text>
+                </TouchableOpacity>
+              )}
+              {metadataTargetItem.kind === 'audio' && (
+                <TouchableOpacity
+                  onPress={handleAiLyrics}
+                  disabled={aiPhase !== 'idle' || searchingLyrics}
+                  style={[
+                    styles.onlineSearchBtn,
+                    {
+                      backgroundColor: theme.colors.surfaceElevated,
+                      borderColor: theme.colors.accent,
+                      borderRadius: theme.borderRadius,
+                      marginBottom: 6,
+                    },
+                  ]}
+                >
+                  {aiPhase !== 'idle' ? (
+                    <ActivityIndicator size="small" color={theme.colors.accent} />
+                  ) : (
+                    <Ionicons name="sparkles-outline" size={19} color={theme.colors.accent} />
+                  )}
+                  <Text
+                    style={{
+                      color: theme.colors.accent,
+                      fontSize: scaledFont(14),
+                      fontWeight: '700',
+                    }}
+                  >
+                    {aiPhase === 'compressing'
+                      ? t('metadata.lyrics.ai.compressing')
+                      : aiPhase === 'generating'
+                        ? t('metadata.lyrics.ai.generating')
+                        : t('metadata.lyrics.ai.button')}
                   </Text>
                 </TouchableOpacity>
               )}
