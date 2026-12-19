@@ -78,7 +78,10 @@
     "shuffleOff": "Véletlen sorrend kikapcsolva",
     "pipMode": "Kép a képben (PiP)",
     "fullscreen": "Teljes képernyő",
-    "noMediaSelected": "Nincs média kiválasztva"
+    "noMediaSelected": "Nincs média kiválasztva",
+    "lyricsNone": "Nincsenek dalszövegek",
+    "lyricsAdd": "Dalszöveg hozzáadása a Tag-szerkesztőben",
+    "lyricsUnsyncedHint": "Időbélyeg nélküli dalszöveg"
   },
   "editor": {
     "title": "Audio- és videószerkesztő",

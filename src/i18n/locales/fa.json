@@ -78,7 +78,10 @@
     "shuffleOff": "پخش تصادفی خاموش",
     "pipMode": "تصویر در تصویر",
     "fullscreen": "تمام‌صفحه",
-    "noMediaSelected": "هیچ رسانه‌ای انتخاب نشده است"
+    "noMediaSelected": "هیچ رسانه‌ای انتخاب نشده است",
+    "lyricsNone": "متنی موجود نیست",
+    "lyricsAdd": "افزودن متن در ویرایشگر Tags",
+    "lyricsUnsyncedHint": "متن بدون زمان‌بندی"
   },
   "editor": {
     "title": "ویرایشگر صوت و تصویر",

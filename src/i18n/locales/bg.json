@@ -78,7 +78,10 @@
     "shuffleOff": "Разбъркването е изключено",
     "pipMode": "Картина в картината (PiP)",
     "fullscreen": "Цял екран",
-    "noMediaSelected": "Няма избрана медия"
+    "noMediaSelected": "Няма избрана медия",
+    "lyricsNone": "Няма налични текстове",
+    "lyricsAdd": "Добавете текст в редактора на Tags",
+    "lyricsUnsyncedHint": "Текст без времеви отпечатъци"
   },
   "editor": {
     "title": "Аудио и видео редактор",

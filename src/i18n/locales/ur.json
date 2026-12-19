@@ -78,7 +78,10 @@
     "shuffleOff": "شفل آف",
     "pipMode": "PiP",
     "fullscreen": "فل سکرین",
-    "noMediaSelected": "کوئی میڈیا منتخب نہیں ہے"
+    "noMediaSelected": "کوئی میڈیا منتخب نہیں ہے",
+    "lyricsNone": "کوئی بول (Lyrics) موجود نہیں",
+    "lyricsAdd": "ٹیگ ایڈیٹر میں بول (Lyrics) شامل کریں",
+    "lyricsUnsyncedHint": "بغیر ٹائم اسٹیمپ کے بول (Lyrics)"
   },
   "editor": {
     "title": "آڈیو اور ویڈیو ایڈیٹر",

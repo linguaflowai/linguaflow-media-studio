@@ -78,7 +78,10 @@
     "shuffleOff": "Blanding fra",
     "pipMode": "Billede-i-billede",
     "fullscreen": "Fuld skærm",
-    "noMediaSelected": "Intet medie valgt"
+    "noMediaSelected": "Intet medie valgt",
+    "lyricsNone": "Ingen sangtekster tilgængelige",
+    "lyricsAdd": "Tilføj sangtekster i Tags-editoren",
+    "lyricsUnsyncedHint": "Sangtekster uden tidsstempel"
   },
   "editor": {
     "title": "Lyd- og videoredigering",

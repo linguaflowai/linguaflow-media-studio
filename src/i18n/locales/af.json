@@ -78,7 +78,10 @@
     "shuffleOff": "Skuifel af",
     "pipMode": "Prent-in-prent",
     "fullscreen": "Volskerm",
-    "noMediaSelected": "Geen media gekies nie"
+    "noMediaSelected": "Geen media gekies nie",
+    "lyricsNone": "Geen lirieke beskikbaar nie",
+    "lyricsAdd": "Voeg lirieke by in die Tags-redigeerder",
+    "lyricsUnsyncedHint": "Lirieke sonder tydstempel"
   },
   "editor": {
     "title": "Oudio- en videoredigeerder",

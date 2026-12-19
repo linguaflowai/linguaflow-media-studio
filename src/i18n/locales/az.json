@@ -78,7 +78,10 @@
     "shuffleOff": "Qarışıq oxutma söndürülüb",
     "pipMode": "Şəkildə-şəkil (PiP)",
     "fullscreen": "Tam ekran",
-    "noMediaSelected": "Heç bir media seçilməyib"
+    "noMediaSelected": "Heç bir media seçilməyib",
+    "lyricsNone": "Mətn tapılmadı",
+    "lyricsAdd": "Tag redaktorunda mətn əlavə edin",
+    "lyricsUnsyncedHint": "Vaxt işarəsi olmayan mətn"
   },
   "editor": {
     "title": "Audio və video redaktoru",

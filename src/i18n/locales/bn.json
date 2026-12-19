@@ -78,7 +78,10 @@
     "shuffleOff": "শাফেল বন্ধ",
     "pipMode": "PiP",
     "fullscreen": "ফুলস্ক্রিন",
-    "noMediaSelected": "কোনো মিডিয়া নির্বাচিত হয়নি"
+    "noMediaSelected": "কোনো মিডিয়া নির্বাচিত হয়নি",
+    "lyricsNone": "কোনো লিরিক্স পাওয়া যায়নি",
+    "lyricsAdd": "ট্যাগ এডিটরে লিরিক্স যোগ করুন",
+    "lyricsUnsyncedHint": "টাইমস্ট্যাম্প ছাড়া লিরিক্স"
   },
   "editor": {
     "title": "অডিও ও ভিডিও এডিটর",

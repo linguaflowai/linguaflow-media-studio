@@ -78,7 +78,10 @@
     "shuffleOff": "Juhuesitus väljas",
     "pipMode": "PiP",
     "fullscreen": "Täisekraan",
-    "noMediaSelected": "Meediat pole valitud"
+    "noMediaSelected": "Meediat pole valitud",
+    "lyricsNone": "Sõnad puuduvad",
+    "lyricsAdd": "Lisa sõnad Tags-redaktoris",
+    "lyricsUnsyncedHint": "Ajatemplita sõnad"
   },
   "editor": {
     "title": "Heli- ja videoredaktor",

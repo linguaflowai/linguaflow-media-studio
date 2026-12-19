@@ -78,7 +78,10 @@
     "shuffleOff": "Випадковий порядок вимкнено",
     "pipMode": "PiP",
     "fullscreen": "На весь екран",
-    "noMediaSelected": "Медіа не вибрано"
+    "noMediaSelected": "Медіа не вибрано",
+    "lyricsNone": "Текст пісні відсутній",
+    "lyricsAdd": "Додати текст у редакторі тегів",
+    "lyricsUnsyncedHint": "Текст без часових міток"
   },
   "editor": {
     "title": "Аудіо- та відеоредактор",

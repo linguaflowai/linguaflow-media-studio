@@ -78,7 +78,10 @@
     "shuffleOff": "Náhodné přehrávání vypnuto",
     "pipMode": "Obraz v obraze",
     "fullscreen": "Celá obrazovka",
-    "noMediaSelected": "Není vybráno žádné médium"
+    "noMediaSelected": "Není vybráno žádné médium",
+    "lyricsNone": "Žádné texty nejsou k dispozici",
+    "lyricsAdd": "Přidat texty v editoru Tags",
+    "lyricsUnsyncedHint": "Texty bez časových značek"
   },
   "editor": {
     "title": "Editor audia a videa",

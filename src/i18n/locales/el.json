@@ -78,7 +78,10 @@
     "shuffleOff": "Τυχαία σειρά ανενεργή",
     "pipMode": "PiP",
     "fullscreen": "Πλήρης οθόνη",
-    "noMediaSelected": "Δεν έχει επιλεγεί μέσο"
+    "noMediaSelected": "Δεν έχει επιλεγεί μέσο",
+    "lyricsNone": "Δεν βρέθηκαν στίχοι",
+    "lyricsAdd": "Προσθήκη στίχων στον επεξεργαστή Tags",
+    "lyricsUnsyncedHint": "Στίχοι χωρίς χρονική σήμανση"
   },
   "editor": {
     "title": "Επεξεργαστής ήχου & βίντεο",

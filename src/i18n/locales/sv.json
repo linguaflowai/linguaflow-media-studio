@@ -78,7 +78,10 @@
     "shuffleOff": "Blandning av",
     "pipMode": "Bild-i-bild",
     "fullscreen": "Helskärm",
-    "noMediaSelected": "Inget medium valt"
+    "noMediaSelected": "Inget medium valt",
+    "lyricsNone": "Inga låttexter tillgängliga",
+    "lyricsAdd": "Lägg till låttexter i taggredigeraren",
+    "lyricsUnsyncedHint": "Låttexter utan tidsstämplar"
   },
   "editor": {
     "title": "Ljud- och videoredigerare",

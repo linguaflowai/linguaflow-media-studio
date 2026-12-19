@@ -78,7 +78,10 @@
     "shuffleOff": "Maišymas išjungtas",
     "pipMode": "Vaizdas vaizde",
     "fullscreen": "Visas ekranas",
-    "noMediaSelected": "Medija nepasirinkta"
+    "noMediaSelected": "Medija nepasirinkta",
+    "lyricsNone": "Dainų tekstų nėra",
+    "lyricsAdd": "Pridėti dainų tekstą žymų redaktoriuje",
+    "lyricsUnsyncedHint": "Dainų tekstas be laiko žymų"
   },
   "editor": {
     "title": "Garso ir vaizdo redaktorius",

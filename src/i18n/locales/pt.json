@@ -78,7 +78,10 @@
     "shuffleOff": "Reprodução aleatória desativada",
     "pipMode": "PiP",
     "fullscreen": "Ecrã inteiro",
-    "noMediaSelected": "Nenhum ficheiro selecionado"
+    "noMediaSelected": "Nenhum ficheiro selecionado",
+    "lyricsNone": "Nenhuma letra disponível",
+    "lyricsAdd": "Adicionar letras no editor de Tags",
+    "lyricsUnsyncedHint": "Letras sem marcação de tempo"
   },
   "editor": {
     "title": "Editor de áudio e vídeo",

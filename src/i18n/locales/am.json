@@ -78,7 +78,10 @@
     "shuffleOff": "በውዝ ማጫወት ጠፍቷል",
     "pipMode": "PiP",
     "fullscreen": "ሙሉ ማያ ገጽ",
-    "noMediaSelected": "ምንም የሚዲያ ፋይል አልተመረጠም"
+    "noMediaSelected": "ምንም የሚዲያ ፋይል አልተመረጠም",
+    "lyricsNone": "ምንም ግጥም የለም",
+    "lyricsAdd": "በTags ማስተካከያ ውስጥ ግጥም ያክሉ",
+    "lyricsUnsyncedHint": "የሰዓት ማህተም የሌለው ግጥም"
   },
   "editor": {
     "title": "የኦዲዮ እና ቪዲዮ አርታኢ",

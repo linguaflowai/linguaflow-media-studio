@@ -78,7 +78,10 @@
     "shuffleOff": "Changanya imezimwa",
     "pipMode": "PiP",
     "fullscreen": "Skrini nzima",
-    "noMediaSelected": "Hakuna midia iliyochaguliwa"
+    "noMediaSelected": "Hakuna midia iliyochaguliwa",
+    "lyricsNone": "Hakuna maneno ya wimbo",
+    "lyricsAdd": "Ongeza maneno ya wimbo kwenye kihariri cha Tags",
+    "lyricsUnsyncedHint": "Maneno ya wimbo bila muhuri wa muda"
   },
   "editor": {
     "title": "Mhariri wa Sauti na Video",

@@ -78,7 +78,10 @@
     "shuffleOff": "Redare aleatorie dezactivată",
     "pipMode": "PiP",
     "fullscreen": "Ecran complet",
-    "noMediaSelected": "Niciun fișier media selectat"
+    "noMediaSelected": "Niciun fișier media selectat",
+    "lyricsNone": "Nu există versuri disponibile",
+    "lyricsAdd": "Adaugă versuri în editorul de Tags",
+    "lyricsUnsyncedHint": "Versuri fără marcaj temporal"
   },
   "editor": {
     "title": "Editor audio și video",

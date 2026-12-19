@@ -78,7 +78,10 @@
     "shuffleOff": "Tilfeldig rekkefølge av",
     "pipMode": "PiP",
     "fullscreen": "Fullskjerm",
-    "noMediaSelected": "Ingen medier valgt"
+    "noMediaSelected": "Ingen medier valgt",
+    "lyricsNone": "Ingen tekst tilgjengelig",
+    "lyricsAdd": "Legg til tekst i Tags-redigering",
+    "lyricsUnsyncedHint": "Tekst uten tidsstempel"
   },
   "editor": {
     "title": "Lyd- og videoredigering",

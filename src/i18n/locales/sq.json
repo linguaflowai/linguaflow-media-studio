@@ -78,7 +78,10 @@
     "shuffleOff": "Luajtja e rastësishme e fikur",
     "pipMode": "PiP",
     "fullscreen": "Ekrani i plotë",
-    "noMediaSelected": "Nuk është zgjedhur asnjë medium"
+    "noMediaSelected": "Nuk është zgjedhur asnjë medium",
+    "lyricsNone": "Nuk ka tekste të disponueshme",
+    "lyricsAdd": "Shto tekstin në redaktuesin e Tags",
+    "lyricsUnsyncedHint": "Tekst pa vulë kohore"
   },
   "editor": {
     "title": "Editori i audios dhe videos",

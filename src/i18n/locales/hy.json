@@ -78,7 +78,10 @@
     "shuffleOff": "Խառնումն անջատված է",
     "pipMode": "PiP",
     "fullscreen": "Ամբողջ էկրանով",
-    "noMediaSelected": "Մեդիա ընտրված չէ"
+    "noMediaSelected": "Մեդիա ընտրված չէ",
+    "lyricsNone": "Տեքստը բացակայում է",
+    "lyricsAdd": "Ավելացնել տեքստը Tags խմբագրիչում",
+    "lyricsUnsyncedHint": "Տեքստ առանց ժամանակնիշի"
   },
   "editor": {
     "title": "Աուդիո և վիդեո խմբագրիչ",

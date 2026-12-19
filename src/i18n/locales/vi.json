@@ -78,7 +78,10 @@
     "shuffleOff": "Tắt phát ngẫu nhiên",
     "pipMode": "PiP",
     "fullscreen": "Toàn màn hình",
-    "noMediaSelected": "Chưa chọn phương tiện nào"
+    "noMediaSelected": "Chưa chọn phương tiện nào",
+    "lyricsNone": "Không có lời bài hát",
+    "lyricsAdd": "Thêm lời bài hát trong trình chỉnh sửa Tags",
+    "lyricsUnsyncedHint": "Lời bài hát không có dấu thời gian"
   },
   "editor": {
     "title": "Trình chỉnh sửa âm thanh & video",

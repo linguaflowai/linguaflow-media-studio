@@ -78,7 +78,10 @@
     "shuffleOff": "શફલ બંધ",
     "pipMode": "પિક્ચર-ઇન-પિક્ચર",
     "fullscreen": "ફુલસ્ક્રીન",
-    "noMediaSelected": "કોઈ મીડિયા પસંદ કરેલ નથી"
+    "noMediaSelected": "કોઈ મીડિયા પસંદ કરેલ નથી",
+    "lyricsNone": "કોઈ લિરિક્સ ઉપલબ્ધ નથી",
+    "lyricsAdd": "Tags એડિટરમાં લિરિક્સ ઉમેરો",
+    "lyricsUnsyncedHint": "ટાઈમસ્ટેમ્પ વગરના લિરિક્સ"
   },
   "editor": {
     "title": "ઓડિયો અને વિડિયો એડિટર",

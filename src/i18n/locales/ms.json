@@ -78,7 +78,10 @@
     "shuffleOff": "Main rawak dimatikan",
     "pipMode": "PiP",
     "fullscreen": "Skrin penuh",
-    "noMediaSelected": "Tiada media dipilih"
+    "noMediaSelected": "Tiada media dipilih",
+    "lyricsNone": "Tiada lirik tersedia",
+    "lyricsAdd": "Tambah lirik dalam editor Tags",
+    "lyricsUnsyncedHint": "Lirik tanpa cap masa"
   },
   "editor": {
     "title": "Editor Audio & Video",

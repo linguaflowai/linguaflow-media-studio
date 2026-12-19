@@ -78,7 +78,10 @@
     "shuffleOff": "შემთხვევითი დაკვრა გამორთულია",
     "pipMode": "PiP",
     "fullscreen": "მთელ ეკრანზე",
-    "noMediaSelected": "მედია არ არის არჩეული"
+    "noMediaSelected": "მედია არ არის არჩეული",
+    "lyricsNone": "ტექსტი არ არის ხელმისაწვდომი",
+    "lyricsAdd": "ტექსტის დამატება Tags რედაქტორში",
+    "lyricsUnsyncedHint": "ტექსტი დროის ნიშნულების გარეშე"
   },
   "editor": {
     "title": "აუდიო და ვიდეო რედაქტორი",

@@ -78,7 +78,10 @@
     "shuffleOff": "ਰੈਂਡਮ ਪਲੇ ਬੰਦ",
     "pipMode": "PiP ਮੋਡ",
     "fullscreen": "ਪੂਰੀ ਸਕ੍ਰੀਨ",
-    "noMediaSelected": "ਕੋਈ ਮੀਡੀਆ ਨਹੀਂ ਚੁਣਿਆ ਗਿਆ"
+    "noMediaSelected": "ਕੋਈ ਮੀਡੀਆ ਨਹੀਂ ਚੁਣਿਆ ਗਿਆ",
+    "lyricsNone": "ਕੋਈ ਬੋਲ ਉਪਲਬਧ ਨਹੀਂ ਹਨ",
+    "lyricsAdd": "ਟੈਗ-ਏਡੀਟਰ ਵਿੱਚ ਬੋਲ ਸ਼ਾਮਲ ਕਰੋ",
+    "lyricsUnsyncedHint": "ਬਿਨਾਂ ਟਾਈਮਸਟੈਂਪ ਵਾਲੇ ਬੋਲ"
   },
   "editor": {
     "title": "ਆਡੀਓ ਅਤੇ ਵੀਡੀਓ ਐਡੀਟਰ",

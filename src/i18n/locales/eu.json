@@ -78,7 +78,10 @@
     "shuffleOff": "Ausazko erreprodukzioa desaktibatuta",
     "pipMode": "PiP",
     "fullscreen": "Pantaila osoa",
-    "noMediaSelected": "Ez da mediorik hautatu"
+    "noMediaSelected": "Ez da mediorik hautatu",
+    "lyricsNone": "Ez dago letren informaziorik",
+    "lyricsAdd": "Gehitu letrak Tags editorean",
+    "lyricsUnsyncedHint": "Denbora-markarik gabeko letrak"
   },
   "editor": {
     "title": "Audio eta bideo editorea",

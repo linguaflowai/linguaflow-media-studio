@@ -78,7 +78,10 @@
     "shuffleOff": "Karıştır kapalı",
     "pipMode": "PiP",
     "fullscreen": "Tam ekran",
-    "noMediaSelected": "Medya seçilmedi"
+    "noMediaSelected": "Medya seçilmedi",
+    "lyricsNone": "Şarkı sözü bulunamadı",
+    "lyricsAdd": "Etiket düzenleyicide şarkı sözü ekleyin",
+    "lyricsUnsyncedHint": "Zaman damgası olmayan şarkı sözleri"
   },
   "editor": {
     "title": "Ses ve Video Düzenleyici",

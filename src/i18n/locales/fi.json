@@ -78,7 +78,10 @@
     "shuffleOff": "Sekoitus pois",
     "pipMode": "PiP",
     "fullscreen": "Koko näyttö",
-    "noMediaSelected": "Mediaa ei ole valittu"
+    "noMediaSelected": "Mediaa ei ole valittu",
+    "lyricsNone": "Ei sanoituksia",
+    "lyricsAdd": "Lisää sanoitukset Tag-editorissa",
+    "lyricsUnsyncedHint": "Sanoitukset ilman aikaleimoja"
   },
   "editor": {
     "title": "Ääni- ja videoeditori",

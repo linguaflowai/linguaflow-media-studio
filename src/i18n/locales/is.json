@@ -78,7 +78,10 @@
     "shuffleOff": "Stokkun af",
     "pipMode": "Mynd-í-mynd",
     "fullscreen": "Heilskjár",
-    "noMediaSelected": "Enginn miðill valinn"
+    "noMediaSelected": "Enginn miðill valinn",
+    "lyricsNone": "Engir textar í boði",
+    "lyricsAdd": "Bæta við textum í merkjaritlinum",
+    "lyricsUnsyncedHint": "Textar án tímatags"
   },
   "editor": {
     "title": "Hljóð- og myndbandsritill",

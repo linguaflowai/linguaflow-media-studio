@@ -78,7 +78,10 @@
     "shuffleOff": "Nasumična reprodukcija isključena",
     "pipMode": "Slika u slici",
     "fullscreen": "Preko cijelog ekrana",
-    "noMediaSelected": "Nijedan medij nije odabran"
+    "noMediaSelected": "Nijedan medij nije odabran",
+    "lyricsNone": "Nema dostupnih tekstova pjesama",
+    "lyricsAdd": "Dodaj tekst pjesme u uređivaču Tags",
+    "lyricsUnsyncedHint": "Tekst pjesme bez vremenske oznake"
   },
   "editor": {
     "title": "Audio i video uređivač",

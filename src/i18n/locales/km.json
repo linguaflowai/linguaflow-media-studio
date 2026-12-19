@@ -78,7 +78,10 @@
     "shuffleOff": "បិទការចាក់ចៃដន្យ",
     "pipMode": "PiP",
     "fullscreen": "ពេញអេក្រង់",
-    "noMediaSelected": "មិនបានជ្រើសរើសមេឌៀទេ"
+    "noMediaSelected": "មិនបានជ្រើសរើសមេឌៀទេ",
+    "lyricsNone": "គ្មានទំនុកច្រៀង",
+    "lyricsAdd": "បន្ថែមទំនុកច្រៀងក្នុងកម្មវិធីកែសម្រួល Tags",
+    "lyricsUnsyncedHint": "ទំនុកច្រៀងគ្មានពេលកំណត់"
   },
   "editor": {
     "title": "កម្មវិធីកែសម្រួលអូឌីយ៉ូ និងវីដេអូ",

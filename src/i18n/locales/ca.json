@@ -78,7 +78,10 @@
     "shuffleOff": "Reproducció aleatòria desactivada",
     "pipMode": "Imatge en imatge",
     "fullscreen": "Pantalla completa",
-    "noMediaSelected": "Cap element multimèdia seleccionat"
+    "noMediaSelected": "Cap element multimèdia seleccionat",
+    "lyricsNone": "No hi ha lletres disponibles",
+    "lyricsAdd": "Afegeix lletres a l'editor de Tags",
+    "lyricsUnsyncedHint": "Lletres sense marca de temps"
   },
   "editor": {
     "title": "Editor d'àudio i vídeo",

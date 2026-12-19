@@ -78,7 +78,10 @@
     "shuffleOff": "ערבוב כבוי",
     "pipMode": "PiP",
     "fullscreen": "מסך מלא",
-    "noMediaSelected": "לא נבחר מדיה"
+    "noMediaSelected": "לא נבחר מדיה",
+    "lyricsNone": "אין מילים זמינות",
+    "lyricsAdd": "הוספת מילים בעורך ה-Tags",
+    "lyricsUnsyncedHint": "מילים ללא חותמת זמן"
   },
   "editor": {
     "title": "עורך אודיו ווידאו",

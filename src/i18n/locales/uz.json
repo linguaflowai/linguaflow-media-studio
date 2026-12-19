@@ -78,7 +78,10 @@
     "shuffleOff": "Aralashtirib ijro etish o'chirilgan",
     "pipMode": "PiP",
     "fullscreen": "To'liq ekran",
-    "noMediaSelected": "Media tanlanmagan"
+    "noMediaSelected": "Media tanlanmagan",
+    "lyricsNone": "Matn mavjud emas",
+    "lyricsAdd": "Tags muharririda matn qo'shish",
+    "lyricsUnsyncedHint": "Vaqt belgisiz matn"
   },
   "editor": {
     "title": "Audio va video muharriri",

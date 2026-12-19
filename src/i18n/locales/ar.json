@@ -78,7 +78,10 @@
     "shuffleOff": "إيقاف الترتيب العشوائي",
     "pipMode": "وضع PiP",
     "fullscreen": "ملء الشاشة",
-    "noMediaSelected": "لم يتم اختيار وسائط"
+    "noMediaSelected": "لم يتم اختيار وسائط",
+    "lyricsNone": "لا توجد كلمات متاحة",
+    "lyricsAdd": "إضافة الكلمات في محرر Tags",
+    "lyricsUnsyncedHint": "كلمات بدون طابع زمني"
   },
   "editor": {
     "title": "محرر الصوت والفيديو",

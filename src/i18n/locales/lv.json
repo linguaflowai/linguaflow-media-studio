@@ -78,7 +78,10 @@
     "shuffleOff": "Jauktā secība izslēgta",
     "pipMode": "PiP",
     "fullscreen": "Pilnekrāna režīms",
-    "noMediaSelected": "Nav izvēlēts neviens fails"
+    "noMediaSelected": "Nav izvēlēts neviens fails",
+    "lyricsNone": "Dziesmu teksti nav pieejami",
+    "lyricsAdd": "Pievienot dziesmu tekstu tagu redaktorā",
+    "lyricsUnsyncedHint": "Dziesmu teksts bez laika zīmogiem"
   },
   "editor": {
     "title": "Audio un video redaktors",

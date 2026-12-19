@@ -78,7 +78,10 @@
     "shuffleOff": "關閉隨機播放",
     "pipMode": "PiP",
     "fullscreen": "全螢幕",
-    "noMediaSelected": "未選取媒體"
+    "noMediaSelected": "未選取媒體",
+    "lyricsNone": "無歌詞",
+    "lyricsAdd": "在 Tags 編輯器中新增歌詞",
+    "lyricsUnsyncedHint": "無時間戳的歌詞"
   },
   "editor": {
     "title": "音訊與影片編輯器",

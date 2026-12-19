@@ -78,7 +78,10 @@
     "shuffleOff": "Кездейсоқ ойнату өшірулі",
     "pipMode": "PiP",
     "fullscreen": "Толық экран",
-    "noMediaSelected": "Медиа таңдалмады"
+    "noMediaSelected": "Медиа таңдалмады",
+    "lyricsNone": "Мәтін табылмады",
+    "lyricsAdd": "Тег редакторында мәтін қосу",
+    "lyricsUnsyncedHint": "Уақыт белгісі жоқ мәтін"
   },
   "editor": {
     "title": "Аудио және видео редакторы",

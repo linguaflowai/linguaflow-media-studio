@@ -78,7 +78,10 @@
     "shuffleOff": "シャッフル：オフ",
     "pipMode": "PiP",
     "fullscreen": "全画面表示",
-    "noMediaSelected": "メディアが選択されていません"
+    "noMediaSelected": "メディアが選択されていません",
+    "lyricsNone": "歌詞が登録されていません",
+    "lyricsAdd": "タグエディターで歌詞を追加してください",
+    "lyricsUnsyncedHint": "タイムスタンプなしの歌詞"
   },
   "editor": {
     "title": "オーディオ＆ビデオエディター",

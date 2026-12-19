@@ -78,7 +78,10 @@
     "shuffleOff": "Naključno predvajanje izklopljeno",
     "pipMode": "Slika v sliki",
     "fullscreen": "Celozaslonski način",
-    "noMediaSelected": "Noben medij ni izbran"
+    "noMediaSelected": "Noben medij ni izbran",
+    "lyricsNone": "Besedilo ni na voljo",
+    "lyricsAdd": "Dodaj besedilo v urejevalniku Tags",
+    "lyricsUnsyncedHint": "Besedilo brez časovnih žigov"
   },
   "editor": {
     "title": "Urejevalnik zvoka in videa",

@@ -78,7 +78,10 @@
     "shuffleOff": "ปิดการเล่นแบบสุ่ม",
     "pipMode": "PiP",
     "fullscreen": "เต็มหน้าจอ",
-    "noMediaSelected": "ไม่ได้เลือกสื่อ"
+    "noMediaSelected": "ไม่ได้เลือกสื่อ",
+    "lyricsNone": "ไม่มีเนื้อเพลง",
+    "lyricsAdd": "เพิ่มเนื้อเพลงในตัวแก้ไข Tags",
+    "lyricsUnsyncedHint": "เนื้อเพลงแบบไม่มีการประทับเวลา"
   },
   "editor": {
     "title": "เครื่องมือแก้ไขเสียงและวิดีโอ",

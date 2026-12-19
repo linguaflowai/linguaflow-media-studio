@@ -78,7 +78,10 @@
     "shuffleOff": "Мешање исклучено",
     "pipMode": "Слика во слика",
     "fullscreen": "Цел екран",
-    "noMediaSelected": "Не е избран медиум"
+    "noMediaSelected": "Не е избран медиум",
+    "lyricsNone": "Нема достапни стихови",
+    "lyricsAdd": "Додајте стихови во уредувачот на Tags",
+    "lyricsUnsyncedHint": "Стихови без временски ознаки"
   },
   "editor": {
     "title": "Аудио и видео уредувач",

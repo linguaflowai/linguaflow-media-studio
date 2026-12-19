@@ -78,7 +78,10 @@
     "shuffleOff": "关闭随机播放",
     "pipMode": "画中画",
     "fullscreen": "全屏",
-    "noMediaSelected": "未选择媒体"
+    "noMediaSelected": "未选择媒体",
+    "lyricsNone": "暂无歌词",
+    "lyricsAdd": "在标签编辑器中添加歌词",
+    "lyricsUnsyncedHint": "无时间戳歌词"
   },
   "editor": {
     "title": "音视频编辑器",

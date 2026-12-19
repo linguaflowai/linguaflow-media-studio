@@ -78,7 +78,10 @@
     "shuffleOff": "අහඹු වාදනය අක්‍රියයි",
     "pipMode": "PiP",
     "fullscreen": "පූර්ණ තිරය",
-    "noMediaSelected": "කිසිදු මාධ්‍යයක් තෝරා නැත"
+    "noMediaSelected": "කිසිදු මාධ්‍යයක් තෝරා නැත",
+    "lyricsNone": "පද රචනා නොමැත",
+    "lyricsAdd": "Tags සංස්කාරකයේ පද රචනා එක් කරන්න",
+    "lyricsUnsyncedHint": "කාල මුද්‍රා නොමැති පද රචනා"
   },
   "editor": {
     "title": "ශ්‍රව්‍ය සහ දෘශ්‍ය සංස්කාරකය",

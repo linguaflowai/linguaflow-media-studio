@@ -78,7 +78,10 @@
     "shuffleOff": "Naka-off ang shuffle",
     "pipMode": "PiP",
     "fullscreen": "Full screen",
-    "noMediaSelected": "Walang napiling media"
+    "noMediaSelected": "Walang napiling media",
+    "lyricsNone": "Walang available na lyrics",
+    "lyricsAdd": "Magdagdag ng lyrics sa Tag Editor",
+    "lyricsUnsyncedHint": "Lyrics na walang timestamp"
   },
   "editor": {
     "title": "Audio at Video Editor",
