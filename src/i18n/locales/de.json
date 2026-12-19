@@ -81,7 +81,8 @@
     "noMediaSelected": "Kein Medium ausgewählt",
     "lyricsNone": "Keine Lyrics vorhanden",
     "lyricsAdd": "Lyrics im Tag-Editor hinzufügen",
-    "lyricsUnsyncedHint": "Lyrics ohne Zeitstempel"
+    "lyricsUnsyncedHint": "Lyrics ohne Zeitstempel",
+    "lyricsToggle": "Lyrics"
   },
   "editor": {
     "title": "Audio- & Video-Editor",
