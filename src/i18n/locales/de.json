@@ -241,7 +241,11 @@
       "unlockButton": "Vollversion freischalten",
       "restoreButton": "Kauf wiederherstellen",
       "devBypassEnabled": "Entwickler-Modus aktiv (Vollzugriff)",
-      "devBypassDisabled": "Entwickler-Modus deaktiviert"
+      "devBypassDisabled": "Entwickler-Modus deaktiviert",
+      "purchaseSuccess": "Vielen Dank! Die Vollversion wurde freigeschaltet.",
+      "purchaseCancelled": "Der Kauf wurde abgebrochen.",
+      "productUnavailable": "Das Produkt konnte nicht geladen werden. Bitte Internetverbindung prüfen und später erneut versuchen.",
+      "purchaseFailed": "Der Kauf konnte nicht abgeschlossen werden."
     },
     "ai": {
       "keyLabel": "Gemini-API-Schlüssel",

@@ -241,7 +241,11 @@
       "unlockButton": "Unlock Full Version",
       "restoreButton": "Restore Purchase",
       "devBypassEnabled": "Developer mode active (full access)",
-      "devBypassDisabled": "Developer mode disabled"
+      "devBypassDisabled": "Developer mode disabled",
+      "purchaseSuccess": "Thank you! The full version has been unlocked.",
+      "purchaseCancelled": "The purchase was cancelled.",
+      "productUnavailable": "The product could not be loaded. Please check your internet connection and try again later.",
+      "purchaseFailed": "The purchase could not be completed."
     },
     "ai": {
       "keyLabel": "Gemini API key",
