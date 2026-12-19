@@ -160,7 +160,8 @@
       "language": "言語",
       "proVersion": "フルバージョン & ライセンス状況",
       "legal": "法的情報 & オープンソース",
-      "about": "アプリについて"
+      "about": "アプリについて",
+      "ai": "AI歌詞（Gemini）"
     },
     "theme": {
       "openEditor": "ライブテーマエディターを開く",
@@ -208,6 +209,24 @@
       "restoreButton": "購入を復元",
       "devBypassEnabled": "開発者モード有効（フルアクセス）",
       "devBypassDisabled": "開発者モード無効"
+    },
+    "ai": {
+      "keyLabel": "Gemini APIキー",
+      "keyPlaceholder": "ここにキーを入力",
+      "statusSet": "キーが設定済み",
+      "statusNotSet": "キー未設定",
+      "showKey": "キーを表示",
+      "hideKey": "キーを非表示",
+      "testButton": "接続テスト",
+      "getKey": "Googleで無料キーを作成",
+      "saved": "キーを保存しました。",
+      "deleted": "キーを削除しました。",
+      "saveError": "キーを保存できませんでした。",
+      "testEmpty": "先にキーを入力してください。",
+      "testOk": "接続成功。キーは有効です。",
+      "testFail": "接続失敗。キーとインターネット接続を確認してください。",
+      "keyHint": "キーはデバイス内に暗号化して保存され、Googleへの歌詞リクエストにのみ使用されます。",
+      "privacyNote": "AI歌詞の生成時、楽曲の圧縮データがGoogle Geminiに送信されます。Googleの利用規約が適用されます。"
     },
     "legal": {
       "privacyPolicy": "プライバシーポリシー",

@@ -160,7 +160,8 @@
       "language": "Språk",
       "proVersion": "Fullversjon & lisensstatus",
       "legal": "Juridisk & Open Source",
-      "about": "Om appen"
+      "about": "Om appen",
+      "ai": "KI-sangtekster (Gemini)"
     },
     "theme": {
       "openEditor": "Åpne live-temaredigerer",
@@ -208,6 +209,24 @@
       "restoreButton": "Gjenopprett kjøp",
       "devBypassEnabled": "Utviklermodus aktiv (full tilgang)",
       "devBypassDisabled": "Utviklermodus deaktivert"
+    },
+    "ai": {
+      "keyLabel": "Gemini-API-nøkkel",
+      "keyPlaceholder": "Lim inn nøkkelen her",
+      "statusSet": "Nøkkel lagret",
+      "statusNotSet": "Ingen nøkkel lagret",
+      "showKey": "Vis nøkkel",
+      "hideKey": "Skjul nøkkel",
+      "testButton": "Test tilkobling",
+      "getKey": "Opprett gratis nøkkel hos Google",
+      "saved": "Nøkkelen er lagret.",
+      "deleted": "Nøkkelen er slettet.",
+      "saveError": "Kunne ikke lagre nøkkelen.",
+      "testEmpty": "Vennligst skriv inn en nøkkel først.",
+      "testOk": "Tilkobling vellykket. Nøkkelen er gyldig.",
+      "testFail": "Tilkobling mislyktes. Vennligst sjekk nøkkelen og internettforbindelsen.",
+      "keyHint": "Nøkkelen lagres kryptert på denne enheten og brukes kun til forespørsler om sangtekster til Google.",
+      "privacyNote": "Ved generering av KI-sangtekster sendes en komprimert kopi av tittelen til Google Gemini. Googles vilkår gjelder."
     },
     "legal": {
       "privacyPolicy": "Personvernerklæring",

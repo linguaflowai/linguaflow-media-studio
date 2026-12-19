@@ -160,7 +160,8 @@
       "language": "Bahasa",
       "proVersion": "Versi Pro & Status Lisensi",
       "legal": "Legal & Open Source",
-      "about": "Tentang Aplikasi"
+      "about": "Tentang Aplikasi",
+      "ai": "Lirik AI (Gemini)"
     },
     "theme": {
       "openEditor": "Buka editor tema langsung",
@@ -208,6 +209,24 @@
       "restoreButton": "Pulihkan pembelian",
       "devBypassEnabled": "Mode pengembang aktif (Akses penuh)",
       "devBypassDisabled": "Mode pengembang dinonaktifkan"
+    },
+    "ai": {
+      "keyLabel": "Kunci API Gemini",
+      "keyPlaceholder": "Tempel kunci di sini",
+      "statusSet": "Kunci tersimpan",
+      "statusNotSet": "Tidak ada kunci tersimpan",
+      "showKey": "Tampilkan kunci",
+      "hideKey": "Sembunyikan kunci",
+      "testButton": "Uji koneksi",
+      "getKey": "Buat kunci gratis di Google",
+      "saved": "Kunci berhasil disimpan.",
+      "deleted": "Kunci berhasil dihapus.",
+      "saveError": "Kunci gagal disimpan.",
+      "testEmpty": "Harap masukkan kunci terlebih dahulu.",
+      "testOk": "Koneksi berhasil. Kunci valid.",
+      "testFail": "Koneksi gagal. Harap periksa kunci dan koneksi internet Anda.",
+      "keyHint": "Kunci disimpan secara terenkripsi di perangkat ini dan hanya digunakan untuk permintaan lirik ke Google.",
+      "privacyNote": "Saat pembuatan lirik AI, salinan terkompresi dari judul lagu akan dikirim ke Google Gemini. Ketentuan Google berlaku."
     },
     "legal": {
       "privacyPolicy": "Kebijakan Privasi",

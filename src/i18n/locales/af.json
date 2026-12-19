@@ -160,7 +160,8 @@
       "language": "Taal",
       "proVersion": "Volle weergawe & lisensiestatus",
       "legal": "Regs & Open Source",
-      "about": "Oor die toepassing"
+      "about": "Oor die toepassing",
+      "ai": "KI-lirieke (Gemini)"
     },
     "theme": {
       "openEditor": "Maak lewendige temaredigeerder oop",
@@ -208,6 +209,24 @@
       "restoreButton": "Herstel aankoop",
       "devBypassEnabled": "Ontwikkelaarmodus aktief (volle toegang)",
       "devBypassDisabled": "Ontwikkelaarmodus gedeaktiveer"
+    },
+    "ai": {
+      "keyLabel": "Gemini API-sleutel",
+      "keyPlaceholder": "Plak sleutel hier",
+      "statusSet": "Sleutel gestoor",
+      "statusNotSet": "Geen sleutel gestoor nie",
+      "showKey": "Wys sleutel",
+      "hideKey": "Versteek sleutel",
+      "testButton": "Toets verbinding",
+      "getKey": "Skep 'n gratis sleutel by Google",
+      "saved": "Sleutel gestoor.",
+      "deleted": "Sleutel uitgevee.",
+      "saveError": "Kon nie die sleutel stoor nie.",
+      "testEmpty": "Voer asseblief eers 'n sleutel in.",
+      "testOk": "Verbinding suksesvol. Die sleutel is geldig.",
+      "testFail": "Verbinding het misluk. Gaan asseblief die sleutel en internetverbinding na.",
+      "keyHint": "Die sleutel word geënkripteer op hierdie toestel gestoor en word slegs vir liriekversoeke aan Google gebruik.",
+      "privacyNote": "Tydens KI-liriekskepping word 'n gekomprimeerde kopie van die snit na Google Gemini gestuur. Google se voorwaardes is van toepassing."
     },
     "legal": {
       "privacyPolicy": "Privaatheidsbeleid",

@@ -160,7 +160,8 @@
       "language": "Jezik",
       "proVersion": "Polna različica in status licence",
       "legal": "Pravne informacije in odprta koda",
-      "about": "O aplikaciji"
+      "about": "O aplikaciji",
+      "ai": "Besedila z umetno inteligenco (Gemini)"
     },
     "theme": {
       "openEditor": "Odpri urejevalnik tem v živo",
@@ -208,6 +209,24 @@
       "restoreButton": "Obnovi nakup",
       "devBypassEnabled": "Razvijalski način aktiven (polni dostop)",
       "devBypassDisabled": "Razvijalski način izklopljen"
+    },
+    "ai": {
+      "keyLabel": "API-ključ Gemini",
+      "keyPlaceholder": "Tukaj vnesite ključ",
+      "statusSet": "Ključ je nastavljen",
+      "statusNotSet": "Ključ ni nastavljen",
+      "showKey": "Pokaži ključ",
+      "hideKey": "Skrij ključ",
+      "testButton": "Preizkusi povezavo",
+      "getKey": "Pridobite brezplačen ključ pri Googlu",
+      "saved": "Ključ je shranjen.",
+      "deleted": "Ključ je izbrisan.",
+      "saveError": "Ključa ni bilo mogoče shraniti.",
+      "testEmpty": "Najprej vnesite ključ.",
+      "testOk": "Povezava je uspešna. Ključ je veljaven.",
+      "testFail": "Povezava ni uspela. Preverite ključ in internetno povezavo.",
+      "keyHint": "Ključ je v tej napravi shranjen šifrirano in se uporablja izključno za zahteve za besedila prek Googla.",
+      "privacyNote": "Pri ustvarjanju besedila z umetno inteligenco se stisnjena kopija skladbe pošlje v Google Gemini. Veljajo Googlovi pogoji."
     },
     "legal": {
       "privacyPolicy": "Politika zasebnosti",

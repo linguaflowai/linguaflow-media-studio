@@ -160,7 +160,8 @@
       "language": "Valoda",
       "proVersion": "Pilna versija un licences statuss",
       "legal": "Juridiskā informācija un Open Source",
-      "about": "Par lietotni"
+      "about": "Par lietotni",
+      "ai": "MI dziesmu teksti (Gemini)"
     },
     "theme": {
       "openEditor": "Atvērt tēmu redaktoru",
@@ -208,6 +209,24 @@
       "restoreButton": "Atjaunot pirkumu",
       "devBypassEnabled": "Izstrādātāja režīms ir aktīvs (pilna piekļuve)",
       "devBypassDisabled": "Izstrādātāja režīms ir atspējots"
+    },
+    "ai": {
+      "keyLabel": "Gemini API atslēga",
+      "keyPlaceholder": "Ielīmējiet atslēgu šeit",
+      "statusSet": "Atslēga saglabāta",
+      "statusNotSet": "Atslēga nav saglabāta",
+      "showKey": "Rādīt atslēgu",
+      "hideKey": "Slēpt atslēgu",
+      "testButton": "Pārbaudīt savienojumu",
+      "getKey": "Izveidot bezmaksas atslēgu Google vietnē",
+      "saved": "Atslēga saglabāta.",
+      "deleted": "Atslēga izdzēsta.",
+      "saveError": "Atslēgu neizdevās saglabāt.",
+      "testEmpty": "Lūdzu, vispirms ievadiet atslēgu.",
+      "testOk": "Savienojums veiksmīgs. Atslēga ir derīga.",
+      "testFail": "Savienojums neizdevās. Lūdzu, pārbaudiet atslēgu un interneta savienojumu.",
+      "keyHint": "Atslēga šajā ierīcē tiek saglabāta šifrētā veidā un tiek izmantota tikai dziesmu tekstu pieprasījumiem pakalpojumam Google.",
+      "privacyNote": "Veidojot MI dziesmu tekstus, uz Google Gemini tiek nosūtīta dziesmas nosaukuma saspiesta kopija. Ir spēkā Google noteikumi."
     },
     "legal": {
       "privacyPolicy": "Privātuma politika",

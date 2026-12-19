@@ -160,7 +160,8 @@
       "language": "Hizkuntza",
       "proVersion": "Bertsio osoa eta lizentzia-egoera",
       "legal": "Legezko oharrak eta Open Source",
-      "about": "Aplikazioari buruz"
+      "about": "Aplikazioari buruz",
+      "ai": "AI Letrak (Gemini)"
     },
     "theme": {
       "openEditor": "Ireki zuzeneko gai-editorea",
@@ -208,6 +209,24 @@
       "restoreButton": "Berreskuratu erosketa",
       "devBypassEnabled": "Garatzaile-modua aktibo (sarbide osoa)",
       "devBypassDisabled": "Garatzaile-modua desaktibatuta"
+    },
+    "ai": {
+      "keyLabel": "Gemini API gakoa",
+      "keyPlaceholder": "Itsatsi gakoa hemen",
+      "statusSet": "Gakoa gordeta",
+      "statusNotSet": "Gakoa ez dago gordeta",
+      "showKey": "Erakutsi gakoa",
+      "hideKey": "Ezkutatu gakoa",
+      "testButton": "Probatu konexioa",
+      "getKey": "Sortu doako gako bat Google-n",
+      "saved": "Gakoa gordeta.",
+      "deleted": "Gakoa ezabatuta.",
+      "saveError": "Ezin izan da gakoa gorde.",
+      "testEmpty": "Mesedez, sartu gako bat lehenik.",
+      "testOk": "Konexioa arrakastatsua. Gakoa baliozkoa da.",
+      "testFail": "Konexioak huts egin du. Egiaztatu gakoa eta interneteko konexioa.",
+      "keyHint": "Gakoa enkriptatuta gordetzen da gailu honetan eta Google-ri letren eskaerak egiteko soilik erabiltzen da.",
+      "privacyNote": "AI letrak sortzean, abestiaren kopia konprimitua bidaltzen zaio Google Geminiri. Google-ren baldintzak aplikatzen dira."
     },
     "legal": {
       "privacyPolicy": "Pribatutasun-politika",

@@ -160,7 +160,8 @@
       "language": "Lugha",
       "proVersion": "Toleo kamili & Hali ya leseni",
       "legal": "Kisheria & Open Source",
-      "about": "Kuhusu programu"
+      "about": "Kuhusu programu",
+      "ai": "Maneno ya Nyimbo ya AI (Gemini)"
     },
     "theme": {
       "openEditor": "Fungua kihariri cha mandhari (Live-Themeneditor)",
@@ -208,6 +209,24 @@
       "restoreButton": "Rejesha ununuzi",
       "devBypassEnabled": "Hali ya msanidi programu imewashwa (Ufikiaji kamili)",
       "devBypassDisabled": "Hali ya msanidi programu imezimwa"
+    },
+    "ai": {
+      "keyLabel": "Ufunguo wa API ya Gemini",
+      "keyPlaceholder": "Bandika ufunguo hapa",
+      "statusSet": "Ufunguo umewekwa",
+      "statusNotSet": "Hakuna ufunguo uliowekwa",
+      "showKey": "Onyesha ufunguo",
+      "hideKey": "Ficha ufunguo",
+      "testButton": "Jaribu muunganisho",
+      "getKey": "Pata ufunguo wa bure kutoka Google",
+      "saved": "Ufunguo umehifadhiwa.",
+      "deleted": "Ufunguo umefutwa.",
+      "saveError": "Imeshindikana kuhifadhi ufunguo.",
+      "testEmpty": "Tafadhali ingiza ufunguo kwanza.",
+      "testOk": "Muunganisho umefanikiwa. Ufunguo ni sahihi.",
+      "testFail": "Muunganisho umeshindwa. Tafadhali angalia ufunguo na muunganisho wako wa intaneti.",
+      "keyHint": "Ufunguo umehifadhiwa kwa njia fiche kwenye kifaa hiki na unatumika tu kwa maombi ya maneno ya nyimbo kwa Google.",
+      "privacyNote": "Wakati wa kuunda maneno ya nyimbo kwa AI, nakala iliyofupishwa ya wimbo hutumwa kwa Google Gemini. Masharti ya Google yanatumika."
     },
     "legal": {
       "privacyPolicy": "Sera ya Faragha",

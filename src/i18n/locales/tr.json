@@ -160,7 +160,8 @@
       "language": "Dil",
       "proVersion": "Tam sürüm ve lisans durumu",
       "legal": "Yasal ve açık kaynak",
-      "about": "Uygulama hakkında"
+      "about": "Uygulama hakkında",
+      "ai": "Yapay Zeka Şarkı Sözleri (Gemini)"
     },
     "theme": {
       "openEditor": "Canlı tema düzenleyiciyi aç",
@@ -208,6 +209,24 @@
       "restoreButton": "Satın alımı geri yükle",
       "devBypassEnabled": "Geliştirici modu etkin (Tam erişim)",
       "devBypassDisabled": "Geliştirici modu devre dışı"
+    },
+    "ai": {
+      "keyLabel": "Gemini API Anahtarı",
+      "keyPlaceholder": "Anahtarı buraya yapıştırın",
+      "statusSet": "Anahtar tanımlı",
+      "statusNotSet": "Anahtar tanımlı değil",
+      "showKey": "Anahtarı göster",
+      "hideKey": "Anahtarı gizle",
+      "testButton": "Bağlantıyı test et",
+      "getKey": "Google'dan ücretsiz anahtar oluşturun",
+      "saved": "Anahtar kaydedildi.",
+      "deleted": "Anahtar silindi.",
+      "saveError": "Anahtar kaydedilemedi.",
+      "testEmpty": "Lütfen önce bir anahtar girin.",
+      "testOk": "Bağlantı başarılı. Anahtar geçerli.",
+      "testFail": "Bağlantı başarısız. Lütfen anahtarı ve internet bağlantınızı kontrol edin.",
+      "keyHint": "Anahtar, bu cihazda şifrelenmiş olarak saklanır ve yalnızca Google'a gönderilen şarkı sözü istekleri için kullanılır.",
+      "privacyNote": "Yapay zeka ile şarkı sözü oluşturulurken parçanın sıkıştırılmış bir kopyası Google Gemini'ye gönderilir. Google'ın şartları geçerlidir."
     },
     "legal": {
       "privacyPolicy": "Gizlilik politikası",

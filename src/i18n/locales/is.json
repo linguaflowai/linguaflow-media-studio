@@ -160,7 +160,8 @@
       "language": "Tungumál",
       "proVersion": "Full útgáfa og leyfisstaða",
       "legal": "Lagaleg mál og opinn kóði",
-      "about": "Um appið"
+      "about": "Um appið",
+      "ai": "Gervigreindartextar (Gemini)"
     },
     "theme": {
       "openEditor": "Opna þemaritil",
@@ -208,6 +209,24 @@
       "restoreButton": "Endurheimta kaup",
       "devBypassEnabled": "Þróunarstilling virk (fullur aðgangur)",
       "devBypassDisabled": "Þróunarstilling óvirk"
+    },
+    "ai": {
+      "keyLabel": "Gemini API-lykill",
+      "keyPlaceholder": "Límdu lykilinn hér",
+      "statusSet": "Lykill vistaður",
+      "statusNotSet": "Enginn lykill vistaður",
+      "showKey": "Sýna lykil",
+      "hideKey": "Fela lykil",
+      "testButton": "Prófa tengingu",
+      "getKey": "Búa til ókeypis lykil hjá Google",
+      "saved": "Lykill vistaður.",
+      "deleted": "Lykli eytt.",
+      "saveError": "Ekki tókst að vista lykilinn.",
+      "testEmpty": "Vinsamlegast sláðu inn lykil fyrst.",
+      "testOk": "Tenging tókst. Lykillinn er gildur.",
+      "testFail": "Tenging mistókst. Vinsamlegast athugaðu lykilinn og nettenginguna.",
+      "keyHint": "Lykillinn er vistaður dulkóðaður á þessu tæki og er eingöngu notaður fyrir textabeiðnir til Google.",
+      "privacyNote": "Við gerð gervigreindartexta er þjöppuð útgáfa af titlinum send til Google Gemini. Skilmálar Google gilda."
     },
     "legal": {
       "privacyPolicy": "Persónuverndarstefna",

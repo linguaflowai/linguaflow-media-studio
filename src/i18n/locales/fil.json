@@ -160,7 +160,8 @@
       "language": "Wika",
       "proVersion": "Buong bersyon at status ng lisensya",
       "legal": "Legal at Open Source",
-      "about": "Tungkol sa app"
+      "about": "Tungkol sa app",
+      "ai": "AI Lyrics (Gemini)"
     },
     "theme": {
       "openEditor": "Buksan ang live theme editor",
@@ -208,6 +209,24 @@
       "restoreButton": "I-restore ang binili",
       "devBypassEnabled": "Aktibo ang developer mode (Full access)",
       "devBypassDisabled": "Hindi aktibo ang developer mode"
+    },
+    "ai": {
+      "keyLabel": "Gemini API Key",
+      "keyPlaceholder": "Ilagay ang key dito",
+      "statusSet": "Naka-save ang key",
+      "statusNotSet": "Walang naka-save na key",
+      "showKey": "Ipakita ang key",
+      "hideKey": "Itago ang key",
+      "testButton": "Subukan ang koneksyon",
+      "getKey": "Kumuha ng libreng key mula sa Google",
+      "saved": "Na-save ang key.",
+      "deleted": "Na-delete ang key.",
+      "saveError": "Hindi na-save ang key.",
+      "testEmpty": "Maglagay muna ng key.",
+      "testOk": "Matagumpay ang koneksyon. Valid ang key.",
+      "testFail": "Nabigo ang koneksyon. Pakisuri ang key at koneksyon sa internet.",
+      "keyHint": "Ang key ay naka-encrypt na nakaimbak sa device na ito at ginagamit lamang para sa mga kahilingan ng lyrics sa Google.",
+      "privacyNote": "Sa paggawa ng AI lyrics, isang naka-compress na kopya ng pamagat ang ipapadala sa Google Gemini. Nalalapat ang mga tuntunin ng Google."
     },
     "legal": {
       "privacyPolicy": "Patakaran sa Pagkapribado",

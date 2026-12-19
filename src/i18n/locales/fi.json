@@ -160,7 +160,8 @@
       "language": "Kieli",
       "proVersion": "Täysversio ja lisenssin tila",
       "legal": "Oikeudelliset tiedot ja avoin lähdekoodi",
-      "about": "Tietoja sovelluksesta"
+      "about": "Tietoja sovelluksesta",
+      "ai": "Tekoälylyriikat (Gemini)"
     },
     "theme": {
       "openEditor": "Avaa live-teemaeditori",
@@ -208,6 +209,24 @@
       "restoreButton": "Palauta osto",
       "devBypassEnabled": "Kehittäjätila aktiivinen (täydet oikeudet)",
       "devBypassDisabled": "Kehittäjätila poistettu käytöstä"
+    },
+    "ai": {
+      "keyLabel": "Gemini-API-avain",
+      "keyPlaceholder": "Liitä avain tähän",
+      "statusSet": "Avain tallennettu",
+      "statusNotSet": "Avainta ei ole tallennettu",
+      "showKey": "Näytä avain",
+      "hideKey": "Piilota avain",
+      "testButton": "Testaa yhteys",
+      "getKey": "Luo ilmainen avain Googlen kautta",
+      "saved": "Avain tallennettu.",
+      "deleted": "Avain poistettu.",
+      "saveError": "Avaimen tallennus epäonnistui.",
+      "testEmpty": "Syötä avain ensin.",
+      "testOk": "Yhteys muodostettu. Avain on kelvollinen.",
+      "testFail": "Yhteys epäonnistui. Tarkista avain ja internetyhteys.",
+      "keyHint": "Avain tallennetaan laitteellesi salattuna, ja sitä käytetään vain Googlen lyriikkapyyntöihin.",
+      "privacyNote": "Tekoälylyriikoiden luonnin yhteydessä kappaleesta lähetetään tiivistetty kopio Google Geminille. Googlen ehdot ovat voimassa."
     },
     "legal": {
       "privacyPolicy": "Tietosuojakäytäntö",

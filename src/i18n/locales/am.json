@@ -160,7 +160,8 @@
       "language": "ቋንቋ",
       "proVersion": "ሙሉ ስሪት እና የፈቃድ ሁኔታ",
       "legal": "ህጋዊ እና ክፍት ምንጭ",
-      "about": "ስለ መተግበሪያው"
+      "about": "ስለ መተግበሪያው",
+      "ai": "የAI ግጥሞች (Gemini)"
     },
     "theme": {
       "openEditor": "የገጽታ አርታዒን ክፈት",
@@ -208,6 +209,24 @@
       "restoreButton": "ግዢን መልስ",
       "devBypassEnabled": "የገንቢ ሁነታ ገቢር ሆኗል (ሙሉ መዳረሻ)",
       "devBypassDisabled": "የገንቢ ሁነታ ተሰናክሏል"
+    },
+    "ai": {
+      "keyLabel": "የGemini API ቁልፍ",
+      "keyPlaceholder": "ቁልፉን እዚህ ያስገቡ",
+      "statusSet": "ቁልፍ ተቀምጧል",
+      "statusNotSet": "ምንም ቁልፍ አልተቀመጠም",
+      "showKey": "ቁልፍ አሳይ",
+      "hideKey": "ቁልፍ ደብቅ",
+      "testButton": "ግንኙነት ይሞክሩ",
+      "getKey": "ከGoogle ነፃ ቁልፍ ያግኙ",
+      "saved": "ቁልፉ ተቀምጧል።",
+      "deleted": "ቁልፉ ተሰርዟል።",
+      "saveError": "ቁልፉን ማስቀመጥ አልተቻለም።",
+      "testEmpty": "እባክዎ በመጀመሪያ ቁልፍ ያስገቡ።",
+      "testOk": "ግንኙነቱ ተሳክቷል። ቁልፉ ትክክለኛ ነው።",
+      "testFail": "ግንኙነቱ አልተሳካም። እባክዎ ቁልፉን እና የኢንተርኔት ግንኙነትዎን ያረጋግጡ።",
+      "keyHint": "ቁልፉ በዚህ መሣሪያ ላይ በተመሰጠረ መልኩ ይቀመጣል እና ለGoogle የግጥም ጥያቄዎች ብቻ ጥቅም ላይ ይውላል።",
+      "privacyNote": "የAI ግጥሞች በሚፈጠሩበት ጊዜ የታመቀ የዘፈኑ ቅጂ ወደ Google Gemini ይላካል። የGoogle ውሎች ተፈጻሚ ይሆናሉ።"
     },
     "legal": {
       "privacyPolicy": "የግል መረጃ ፖሊሲ",

@@ -160,7 +160,8 @@
       "language": "Til",
       "proVersion": "To'liq versiya va litsenziya holati",
       "legal": "Huquqiy ma'lumotlar va ochiq kodli dasturlar",
-      "about": "Ilova haqida"
+      "about": "Ilova haqida",
+      "ai": "AI qo'shiq matnlari (Gemini)"
     },
     "theme": {
       "openEditor": "Mavzu muharririni ochish",
@@ -208,6 +209,24 @@
       "restoreButton": "Xaridni tiklash",
       "devBypassEnabled": "Dasturchi rejimi faol (to‘liq kirish)",
       "devBypassDisabled": "Dasturchi rejimi o‘chirildi"
+    },
+    "ai": {
+      "keyLabel": "Gemini API kaliti",
+      "keyPlaceholder": "Kalitni shu yerga kiriting",
+      "statusSet": "Kalit kiritilgan",
+      "statusNotSet": "Kalit kiritilmagan",
+      "showKey": "Kalitni ko'rsatish",
+      "hideKey": "Kalitni yashirish",
+      "testButton": "Ulanishni sinash",
+      "getKey": "Google'dan bepul kalit olish",
+      "saved": "Kalit saqlandi.",
+      "deleted": "Kalit o'chirildi.",
+      "saveError": "Kalitni saqlab bo'lmadi.",
+      "testEmpty": "Iltimos, avval kalitni kiriting.",
+      "testOk": "Ulanish muvaffaqiyatli. Kalit yaroqli.",
+      "testFail": "Ulanish amalga oshmadi. Iltimos, kalitni va internet aloqasini tekshiring.",
+      "keyHint": "Kalit ushbu qurilmada shifrlangan holda saqlanadi va faqat Google'ga qo'shiq matni so'rovlari uchun ishlatiladi.",
+      "privacyNote": "AI yordamida qo'shiq matnini yaratishda trekning siqilgan nusxasi Google Gemini'ga yuboriladi. Google shartlari amal qiladi."
     },
     "legal": {
       "privacyPolicy": "Maxfiylik siyosati",

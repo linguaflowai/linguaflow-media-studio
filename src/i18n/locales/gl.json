@@ -160,7 +160,8 @@
       "language": "Idioma",
       "proVersion": "Versión completa e estado da licenza",
       "legal": "Aviso legal e código aberto",
-      "about": "Acerca da aplicación"
+      "about": "Acerca da aplicación",
+      "ai": "Letras con IA (Gemini)"
     },
     "theme": {
       "openEditor": "Abrir editor de temas en directo",
@@ -208,6 +209,24 @@
       "restoreButton": "Restaurar compra",
       "devBypassEnabled": "Modo de desenvolvedor activo (acceso total)",
       "devBypassDisabled": "Modo de desenvolvedor desactivado"
+    },
+    "ai": {
+      "keyLabel": "Chave de API de Gemini",
+      "keyPlaceholder": "Insira a chave aquí",
+      "statusSet": "Chave gardada",
+      "statusNotSet": "Non hai ningunha chave gardada",
+      "showKey": "Amosar chave",
+      "hideKey": "Agochar chave",
+      "testButton": "Probar conexión",
+      "getKey": "Crear unha chave gratuíta en Google",
+      "saved": "Chave gardada.",
+      "deleted": "Chave eliminada.",
+      "saveError": "Non foi posible gardar a chave.",
+      "testEmpty": "Introduza primeiro unha chave.",
+      "testOk": "Conexión exitosa. A chave é válida.",
+      "testFail": "Fallou a conexión. Comprobe a chave e a conexión a internet.",
+      "keyHint": "A chave gárdase cifrada neste dispositivo e só se utiliza para solicitudes de letras a Google.",
+      "privacyNote": "Durante a xeración de letras con IA, envíase unha copia comprimida do título a Google Gemini. Aplícanse os termos de Google."
     },
     "legal": {
       "privacyPolicy": "Política de privacidade",

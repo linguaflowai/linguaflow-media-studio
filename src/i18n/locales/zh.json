@@ -160,7 +160,8 @@
       "language": "语言",
       "proVersion": "完整版与许可状态",
       "legal": "法律条款与开源信息",
-      "about": "关于应用"
+      "about": "关于应用",
+      "ai": "AI 歌词 (Gemini)"
     },
     "theme": {
       "openEditor": "打开实时主题编辑器",
@@ -208,6 +209,24 @@
       "restoreButton": "恢复购买",
       "devBypassEnabled": "开发者模式已激活（完全访问权限）",
       "devBypassDisabled": "开发者模式已停用"
+    },
+    "ai": {
+      "keyLabel": "Gemini API 密钥",
+      "keyPlaceholder": "在此粘贴密钥",
+      "statusSet": "已设置密钥",
+      "statusNotSet": "未设置密钥",
+      "showKey": "显示密钥",
+      "hideKey": "隐藏密钥",
+      "testButton": "测试连接",
+      "getKey": "在 Google 获取免费密钥",
+      "saved": "密钥已保存。",
+      "deleted": "密钥已删除。",
+      "saveError": "无法保存密钥。",
+      "testEmpty": "请先输入密钥。",
+      "testOk": "连接成功。密钥有效。",
+      "testFail": "连接失败。请检查密钥和网络连接。",
+      "keyHint": "密钥将以加密方式存储在当前设备上，且仅用于向 Google 发送歌词请求。",
+      "privacyNote": "生成 AI 歌词时，会将曲目的压缩副本发送至 Google Gemini。适用 Google 的相关条款。"
     },
     "legal": {
       "privacyPolicy": "隐私政策",

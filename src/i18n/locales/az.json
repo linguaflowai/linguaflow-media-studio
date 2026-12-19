@@ -160,7 +160,8 @@
       "language": "Dil",
       "proVersion": "Tam versiya və lisenziya statusu",
       "legal": "Hüquqi məlumat və Open Source",
-      "about": "Tətbiq haqqında"
+      "about": "Tətbiq haqqında",
+      "ai": "Süni intellekt (AI) sözləri (Gemini)"
     },
     "theme": {
       "openEditor": "Canlı mövzu redaktorunu aç",
@@ -208,6 +209,24 @@
       "restoreButton": "Alışı bərpa et",
       "devBypassEnabled": "Tərtibatçı rejimi aktivdir (Tam giriş)",
       "devBypassDisabled": "Tərtibatçı rejimi deaktiv edilib"
+    },
+    "ai": {
+      "keyLabel": "Gemini API açarı",
+      "keyPlaceholder": "Açarı bura daxil edin",
+      "statusSet": "Açar daxil edilib",
+      "statusNotSet": "Açar daxil edilməyib",
+      "showKey": "Açarı göstər",
+      "hideKey": "Açarı gizlət",
+      "testButton": "Bağlantını yoxla",
+      "getKey": "Google-dan pulsuz açar əldə edin",
+      "saved": "Açar yadda saxlanıldı.",
+      "deleted": "Açar silindi.",
+      "saveError": "Açarı yadda saxlamaq mümkün olmadı.",
+      "testEmpty": "Zəhmət olmasa, əvvəlcə açarı daxil edin.",
+      "testOk": "Bağlantı uğurludur. Açar etibarlıdır.",
+      "testFail": "Bağlantı uğursuz oldu. Zəhmət olmasa, açarı və internet bağlantısını yoxlayın.",
+      "keyHint": "Açar bu cihazda şifrələnmiş şəkildə saxlanılır və yalnız mahnı sözləri sorğuları üçün Google-a göndərilir.",
+      "privacyNote": "Süni intellekt vasitəsilə mahnı sözləri yaradılarkən trekin sıxışdırılmış surəti Google Gemini-yə göndərilir. Google-un şərtləri tətbiq olunur."
     },
     "legal": {
       "privacyPolicy": "Məxfilik siyasəti",

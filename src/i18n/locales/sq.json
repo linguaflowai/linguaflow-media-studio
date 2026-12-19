@@ -160,7 +160,8 @@
       "language": "Gjuha",
       "proVersion": "Versioni i plotë & Statusi i licencës",
       "legal": "Ligjore & Open Source",
-      "about": "Rreth aplikacionit"
+      "about": "Rreth aplikacionit",
+      "ai": "Tekste këngësh me KI (Gemini)"
     },
     "theme": {
       "openEditor": "Hap redaktuesin e temave live",
@@ -208,6 +209,24 @@
       "restoreButton": "Rikthe blerjen",
       "devBypassEnabled": "Modaliteti i zhvilluesit aktiv (qasje e plotë)",
       "devBypassDisabled": "Modaliteti i zhvilluesit i çaktivizuar"
+    },
+    "ai": {
+      "keyLabel": "Çelësi API i Gemini",
+      "keyPlaceholder": "Ngjitni çelësin këtu",
+      "statusSet": "Çelësi është vendosur",
+      "statusNotSet": "Nuk ka çelës të vendosur",
+      "showKey": "Shfaq çelësin",
+      "hideKey": "Fshih çelësin",
+      "testButton": "Testo lidhjen",
+      "getKey": "Krijo një çelës falas te Google",
+      "saved": "Çelësi u ruajt.",
+      "deleted": "Çelësi u fshi.",
+      "saveError": "Çelësi nuk mund të ruhej.",
+      "testEmpty": "Ju lutemi vendosni një çelës fillimisht.",
+      "testOk": "Lidhja u realizua me sukses. Çelësi është i vlefshëm.",
+      "testFail": "Lidhja dështoi. Ju lutemi kontrolloni çelësin dhe lidhjen e internetit.",
+      "keyHint": "Çelësi ruhet i enkriptuar në këtë pajisje dhe përdoret vetëm për kërkesat e teksteve të këngëve drejtuar Google.",
+      "privacyNote": "Gjatë gjenerimit të teksteve me KI, një kopje e kompresuar e titullit i dërgohet Google Gemini. Zbatohen kushtet e Google."
     },
     "legal": {
       "privacyPolicy": "Politika e privatësisë",

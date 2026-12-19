@@ -160,7 +160,8 @@
       "language": "Ngôn ngữ",
       "proVersion": "Phiên bản đầy đủ & Trạng thái giấy phép",
       "legal": "Pháp lý & Mã nguồn mở",
-      "about": "Giới thiệu ứng dụng"
+      "about": "Giới thiệu ứng dụng",
+      "ai": "Lời bài hát AI (Gemini)"
     },
     "theme": {
       "openEditor": "Mở trình chỉnh sửa chủ đề trực tiếp",
@@ -208,6 +209,24 @@
       "restoreButton": "Khôi phục giao dịch mua",
       "devBypassEnabled": "Chế độ nhà phát triển đang bật (Toàn quyền truy cập)",
       "devBypassDisabled": "Chế độ nhà phát triển đã tắt"
+    },
+    "ai": {
+      "keyLabel": "Khóa API Gemini",
+      "keyPlaceholder": "Dán khóa vào đây",
+      "statusSet": "Đã thiết lập khóa",
+      "statusNotSet": "Chưa có khóa nào được thiết lập",
+      "showKey": "Hiển thị khóa",
+      "hideKey": "Ẩn khóa",
+      "testButton": "Kiểm tra kết nối",
+      "getKey": "Tạo khóa miễn phí tại Google",
+      "saved": "Đã lưu khóa.",
+      "deleted": "Đã xóa khóa.",
+      "saveError": "Không thể lưu khóa.",
+      "testEmpty": "Vui lòng nhập khóa trước.",
+      "testOk": "Kết nối thành công. Khóa hợp lệ.",
+      "testFail": "Kết nối thất bại. Vui lòng kiểm tra khóa và kết nối internet.",
+      "keyHint": "Khóa được mã hóa và lưu trữ trên thiết bị này, chỉ dùng cho các yêu cầu lấy lời bài hát gửi đến Google.",
+      "privacyNote": "Khi tạo lời bài hát bằng AI, một bản sao nén của tiêu đề bài hát sẽ được gửi tới Google Gemini. Các điều khoản của Google được áp dụng."
     },
     "legal": {
       "privacyPolicy": "Chính sách quyền riêng tư",

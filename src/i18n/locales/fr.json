@@ -160,7 +160,8 @@
       "language": "Langue",
       "proVersion": "Version complète et statut de la licence",
       "legal": "Mentions légales et Open Source",
-      "about": "À propos de l'application"
+      "about": "À propos de l'application",
+      "ai": "Paroles IA (Gemini)"
     },
     "theme": {
       "openEditor": "Ouvrir l'éditeur de thèmes en direct",
@@ -208,6 +209,24 @@
       "restoreButton": "Restaurer l'achat",
       "devBypassEnabled": "Mode développeur actif (accès complet)",
       "devBypassDisabled": "Mode développeur désactivé"
+    },
+    "ai": {
+      "keyLabel": "Clé API Gemini",
+      "keyPlaceholder": "Coller la clé ici",
+      "statusSet": "Clé définie",
+      "statusNotSet": "Aucune clé définie",
+      "showKey": "Afficher la clé",
+      "hideKey": "Masquer la clé",
+      "testButton": "Tester la connexion",
+      "getKey": "Créer une clé gratuite sur Google",
+      "saved": "Clé enregistrée.",
+      "deleted": "Clé supprimée.",
+      "saveError": "La clé n'a pas pu être enregistrée.",
+      "testEmpty": "Veuillez d'abord saisir une clé.",
+      "testOk": "Connexion réussie. La clé est valide.",
+      "testFail": "Échec de la connexion. Veuillez vérifier la clé et votre connexion Internet.",
+      "keyHint": "La clé est stockée de manière chiffrée sur cet appareil et est utilisée uniquement pour les requêtes de paroles auprès de Google.",
+      "privacyNote": "Lors de la génération des paroles par IA, une copie compressée du titre est envoyée à Google Gemini. Les conditions d'utilisation de Google s'appliquent."
     },
     "legal": {
       "privacyPolicy": "Politique de confidentialité",

@@ -160,7 +160,8 @@
       "language": "Keel",
       "proVersion": "Täisversioon ja litsentsi olek",
       "legal": "Õiguslik teave ja avatud lähtekood",
-      "about": "Teave rakenduse kohta"
+      "about": "Teave rakenduse kohta",
+      "ai": "AI-laulusõnad (Gemini)"
     },
     "theme": {
       "openEditor": "Ava reaalajas teemaredaktor",
@@ -208,6 +209,24 @@
       "restoreButton": "Taasta ost",
       "devBypassEnabled": "Arendajarežiim on aktiivne (täielik juurdepääs)",
       "devBypassDisabled": "Arendajarežiim on keelatud"
+    },
+    "ai": {
+      "keyLabel": "Gemini API-võti",
+      "keyPlaceholder": "Sisesta võti siia",
+      "statusSet": "Võti on sisestatud",
+      "statusNotSet": "Võtit pole sisestatud",
+      "showKey": "Näita võtit",
+      "hideKey": "Peida võti",
+      "testButton": "Testi ühendust",
+      "getKey": "Loo tasuta võti Google'i kaudu",
+      "saved": "Võti on salvestatud.",
+      "deleted": "Võti on kustutatud.",
+      "saveError": "Võtme salvestamine ebaõnnestus.",
+      "testEmpty": "Palun sisesta esmalt võti.",
+      "testOk": "Ühendus õnnestus. Võti on kehtiv.",
+      "testFail": "Ühendus ebaõnnestus. Palun kontrolli võtit ja internetiühendust.",
+      "keyHint": "Võtit hoitakse selles seadmes krüpteeritult ja seda kasutatakse ainult Google'ile saadetavate laulusõnade päringute jaoks.",
+      "privacyNote": "AI-laulusõnade loomisel saadetakse Google Gemini teenusele loo tihendatud koopia. Kehtivad Google'i tingimused."
     },
     "legal": {
       "privacyPolicy": "Privaatsuspoliitika",

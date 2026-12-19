@@ -160,7 +160,8 @@
       "language": "Jezik",
       "proVersion": "Puna verzija i status licence",
       "legal": "Pravne napomene i Open Source",
-      "about": "O aplikaciji"
+      "about": "O aplikaciji",
+      "ai": "AI stihovi (Gemini)"
     },
     "theme": {
       "openEditor": "Otvori uređivač tema uživo",
@@ -208,6 +209,24 @@
       "restoreButton": "Vrati kupovinu",
       "devBypassEnabled": "Razvojni režim aktivan (potpuni pristup)",
       "devBypassDisabled": "Razvojni režim deaktiviran"
+    },
+    "ai": {
+      "keyLabel": "Gemini API ključ",
+      "keyPlaceholder": "Unesite ključ ovdje",
+      "statusSet": "Ključ je pohranjen",
+      "statusNotSet": "Ključ nije pohranjen",
+      "showKey": "Prikaži ključ",
+      "hideKey": "Sakrij ključ",
+      "testButton": "Testiraj vezu",
+      "getKey": "Kreirajte besplatni ključ na Google-u",
+      "saved": "Ključ je spremljen.",
+      "deleted": "Ključ je izbrisan.",
+      "saveError": "Ključ nije bilo moguće spremiti.",
+      "testEmpty": "Molimo prvo unesite ključ.",
+      "testOk": "Veza je uspješna. Ključ je važeći.",
+      "testFail": "Veza nije uspjela. Molimo provjerite ključ i internetsku vezu.",
+      "keyHint": "Ključ se šifrirano sprema na ovom uređaju i koristi se samo za zahtjeve za stihove prema Google-u.",
+      "privacyNote": "Prilikom generisanja AI stihova, sažeta kopija naslova šalje se usluzi Google Gemini. Primjenjuju se Googleovi uslovi."
     },
     "legal": {
       "privacyPolicy": "Politika privatnosti",

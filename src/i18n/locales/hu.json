@@ -160,7 +160,8 @@
       "language": "Nyelv",
       "proVersion": "Vollversion és licencstátusz",
       "legal": "Jogi tudnivalók és nyílt forráskód",
-      "about": "Az alkalmazásról"
+      "about": "Az alkalmazásról",
+      "ai": "AI dalszövegek (Gemini)"
     },
     "theme": {
       "openEditor": "Élő témaszerkesztő megnyitása",
@@ -208,6 +209,24 @@
       "restoreButton": "Vásárlás visszaállítása",
       "devBypassEnabled": "Fejlesztői mód aktív (teljes hozzáférés)",
       "devBypassDisabled": "Fejlesztői mód kikapcsolva"
+    },
+    "ai": {
+      "keyLabel": "Gemini API-kulcs",
+      "keyPlaceholder": "Illessze be a kulcsot ide",
+      "statusSet": "Kulcs megadva",
+      "statusNotSet": "Nincs megadva kulcs",
+      "showKey": "Kulcs megjelenítése",
+      "hideKey": "Kulcs elrejtése",
+      "testButton": "Kapcsolat tesztelése",
+      "getKey": "Ingyenes kulcs létrehozása a Google-nál",
+      "saved": "Kulcs elmentve.",
+      "deleted": "Kulcs törölve.",
+      "saveError": "A kulcs mentése nem sikerült.",
+      "testEmpty": "Kérjük, először adja meg a kulcsot.",
+      "testOk": "Sikeres kapcsolat. A kulcs érvényes.",
+      "testFail": "A kapcsolat sikertelen. Kérjük, ellenőrizze a kulcsot és az internetkapcsolatot.",
+      "keyHint": "A kulcs titkosítva tárolódik az eszközön, és kizárólag a Google-nak küldött dalszöveg-kérésekhez használjuk fel.",
+      "privacyNote": "Az AI dalszövegek generálásakor a dal egy tömörített másolata elküldésre kerül a Google Gemini szolgáltatásnak. A Google feltételei érvényesek."
     },
     "legal": {
       "privacyPolicy": "Adatvédelmi nyilatkozat",

@@ -160,7 +160,8 @@
       "language": "Taal",
       "proVersion": "Volledige versie & licentiestatus",
       "legal": "Juridisch & open source",
-      "about": "Over de app"
+      "about": "Over de app",
+      "ai": "AI-songteksten (Gemini)"
     },
     "theme": {
       "openEditor": "Live-thema-editor openen",
@@ -208,6 +209,24 @@
       "restoreButton": "Aankoop herstellen",
       "devBypassEnabled": "Ontwikkelaarsmodus actief (volledige toegang)",
       "devBypassDisabled": "Ontwikkelaarsmodus uitgeschakeld"
+    },
+    "ai": {
+      "keyLabel": "Gemini-API-sleutel",
+      "keyPlaceholder": "Plak hier de sleutel",
+      "statusSet": "Sleutel ingesteld",
+      "statusNotSet": "Geen sleutel ingesteld",
+      "showKey": "Sleutel weergeven",
+      "hideKey": "Sleutel verbergen",
+      "testButton": "Verbinding testen",
+      "getKey": "Gratis sleutel aanmaken bij Google",
+      "saved": "Sleutel opgeslagen.",
+      "deleted": "Sleutel verwijderd.",
+      "saveError": "De sleutel kon niet worden opgeslagen.",
+      "testEmpty": "Voer eerst een sleutel in.",
+      "testOk": "Verbinding geslaagd. De sleutel is geldig.",
+      "testFail": "Verbinding mislukt. Controleer de sleutel en de internetverbinding.",
+      "keyHint": "De sleutel wordt versleuteld op dit apparaat opgeslagen en alleen gebruikt voor songtekstverzoeken aan Google.",
+      "privacyNote": "Bij het genereren van AI-songteksten wordt een gecomprimeerde kopie van de titel naar Google Gemini verzonden. De voorwaarden van Google zijn van toepassing."
     },
     "legal": {
       "privacyPolicy": "Privacybeleid",

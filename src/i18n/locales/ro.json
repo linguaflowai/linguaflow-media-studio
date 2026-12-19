@@ -160,7 +160,8 @@
       "language": "Limbă",
       "proVersion": "Versiune completă și starea licenței",
       "legal": "Informații legale și Open Source",
-      "about": "Despre aplicație"
+      "about": "Despre aplicație",
+      "ai": "Versuri AI (Gemini)"
     },
     "theme": {
       "openEditor": "Deschide editorul de teme live",
@@ -208,6 +209,24 @@
       "restoreButton": "Restaurează achiziția",
       "devBypassEnabled": "Mod dezvoltator activ (acces total)",
       "devBypassDisabled": "Mod dezvoltator dezactivat"
+    },
+    "ai": {
+      "keyLabel": "Cheie API Gemini",
+      "keyPlaceholder": "Introduceți cheia aici",
+      "statusSet": "Cheie setată",
+      "statusNotSet": "Nicio cheie setată",
+      "showKey": "Afișează cheia",
+      "hideKey": "Ascunde cheia",
+      "testButton": "Testează conexiunea",
+      "getKey": "Obțineți o cheie gratuită de la Google",
+      "saved": "Cheie salvată.",
+      "deleted": "Cheie ștearsă.",
+      "saveError": "Cheia nu a putut fi salvată.",
+      "testEmpty": "Vă rugăm să introduceți mai întâi o cheie.",
+      "testOk": "Conexiune reușită. Cheia este validă.",
+      "testFail": "Conexiunea a eșuat. Vă rugăm să verificați cheia și conexiunea la internet.",
+      "keyHint": "Cheia este stocată criptat pe acest dispozitiv și este utilizată exclusiv pentru solicitările de versuri către Google.",
+      "privacyNote": "În timpul generării versurilor prin AI, o copie comprimată a titlului este trimisă către Google Gemini. Se aplică termenii și condițiile Google."
     },
     "legal": {
       "privacyPolicy": "Politica de confidențialitate",

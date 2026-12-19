@@ -160,7 +160,8 @@
       "language": "언어",
       "proVersion": "프로 버전 및 라이선스 상태",
       "legal": "법적 고지 및 오픈 소스",
-      "about": "앱 정보"
+      "about": "앱 정보",
+      "ai": "AI 가사 (Gemini)"
     },
     "theme": {
       "openEditor": "라이브 테마 편집기 열기",
@@ -208,6 +209,24 @@
       "restoreButton": "구매 내역 복원",
       "devBypassEnabled": "개발자 모드 활성화됨 (전체 액세스)",
       "devBypassDisabled": "개발자 모드 비활성화됨"
+    },
+    "ai": {
+      "keyLabel": "Gemini API 키",
+      "keyPlaceholder": "여기에 키를 입력하세요",
+      "statusSet": "키가 설정됨",
+      "statusNotSet": "설정된 키 없음",
+      "showKey": "키 표시",
+      "hideKey": "키 숨기기",
+      "testButton": "연결 테스트",
+      "getKey": "Google에서 무료 키 생성하기",
+      "saved": "키가 저장되었습니다.",
+      "deleted": "키가 삭제되었습니다.",
+      "saveError": "키를 저장할 수 없습니다.",
+      "testEmpty": "먼저 키를 입력해 주세요.",
+      "testOk": "연결 성공. 유효한 키입니다.",
+      "testFail": "연결 실패. 키와 인터넷 연결 상태를 확인해 주세요.",
+      "keyHint": "키는 이 기기에 암호화되어 저장되며, Google 가사 요청에만 사용됩니다.",
+      "privacyNote": "AI 가사 생성 시 오디오 트랙의 압축된 복사본이 Google Gemini로 전송됩니다. Google의 약관이 적용됩니다."
     },
     "legal": {
       "privacyPolicy": "개인정보 처리방침",

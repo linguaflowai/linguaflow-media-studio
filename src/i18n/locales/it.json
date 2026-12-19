@@ -160,7 +160,8 @@
       "language": "Lingua",
       "proVersion": "Versione Pro e stato della licenza",
       "legal": "Note legali e Open Source",
-      "about": "Informazioni sull'app"
+      "about": "Informazioni sull'app",
+      "ai": "Testi IA (Gemini)"
     },
     "theme": {
       "openEditor": "Apri l'editor temi live",
@@ -208,6 +209,24 @@
       "restoreButton": "Ripristina acquisto",
       "devBypassEnabled": "Modalità sviluppatore attiva (accesso completo)",
       "devBypassDisabled": "Modalità sviluppatore disattivata"
+    },
+    "ai": {
+      "keyLabel": "Chiave API Gemini",
+      "keyPlaceholder": "Incolla qui la chiave",
+      "statusSet": "Chiave impostata",
+      "statusNotSet": "Nessuna chiave impostata",
+      "showKey": "Mostra chiave",
+      "hideKey": "Nascondi chiave",
+      "testButton": "Testa connessione",
+      "getKey": "Crea una chiave gratuita su Google",
+      "saved": "Chiave salvata.",
+      "deleted": "Chiave eliminata.",
+      "saveError": "Impossibile salvare la chiave.",
+      "testEmpty": "Inserisci prima una chiave.",
+      "testOk": "Connessione riuscita. La chiave è valida.",
+      "testFail": "Connessione non riuscita. Controlla la chiave e la connessione internet.",
+      "keyHint": "La chiave viene salvata in modo crittografato su questo dispositivo e utilizzata esclusivamente per le richieste dei testi a Google.",
+      "privacyNote": "Durante la generazione dei testi tramite IA, una copia compressa del brano viene inviata a Google Gemini. Si applicano i termini di Google."
     },
     "legal": {
       "privacyPolicy": "Informativa sulla privacy",

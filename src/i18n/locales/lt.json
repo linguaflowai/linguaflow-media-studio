@@ -160,7 +160,8 @@
       "language": "Kalba",
       "proVersion": "Pilna versija ir licencijos būsena",
       "legal": "Teisinė informacija ir atvirasis kodas",
-      "about": "Apie programėlę"
+      "about": "Apie programėlę",
+      "ai": "DI dainų tekstai (Gemini)"
     },
     "theme": {
       "openEditor": "Atidaryti tiesioginę temų rengyklę",
@@ -208,6 +209,24 @@
       "restoreButton": "Atkurti pirkinį",
       "devBypassEnabled": "Kūrėjo režimas aktyvus (visiškas priėjimas)",
       "devBypassDisabled": "Kūrėjo režimas išjungtas"
+    },
+    "ai": {
+      "keyLabel": "Gemini API raktas",
+      "keyPlaceholder": "Įklijuokite raktą čia",
+      "statusSet": "Raktas įvestas",
+      "statusNotSet": "Raktas neįvestas",
+      "showKey": "Rodyti raktą",
+      "hideKey": "Slėpti raktą",
+      "testButton": "Tikrinti ryšį",
+      "getKey": "Gauti nemokamą raktą iš „Google“",
+      "saved": "Raktas išsaugotas.",
+      "deleted": "Raktas ištrintas.",
+      "saveError": "Rakto išsaugoti nepavyko.",
+      "testEmpty": "Pirmiausia įveskite raktą.",
+      "testOk": "Ryšys sėkmingas. Raktas galioja.",
+      "testFail": "Ryšys nepavyko. Patikrinkite raktą ir interneto ryšį.",
+      "keyHint": "Raktas šiame įrenginyje saugomas užšifruotas ir naudojamas tik dainų tekstų užklausoms „Google“.",
+      "privacyNote": "Kuriant DI dainų tekstus, suspausta kūrinio kopija siunčiama „Google Gemini“. Taikomos „Google“ sąlygos."
     },
     "legal": {
       "privacyPolicy": "Privatumo politika",

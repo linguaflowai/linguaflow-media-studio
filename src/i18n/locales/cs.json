@@ -160,7 +160,8 @@
       "language": "Jazyk",
       "proVersion": "Plná verze a stav licence",
       "legal": "Právní ujednání a Open Source",
-      "about": "O aplikaci"
+      "about": "O aplikaci",
+      "ai": "AI texty písní (Gemini)"
     },
     "theme": {
       "openEditor": "Otevřít editor témat",
@@ -208,6 +209,24 @@
       "restoreButton": "Obnovit nákup",
       "devBypassEnabled": "Vývojářský režim aktivní (plný přístup)",
       "devBypassDisabled": "Vývojářský režim deaktivován"
+    },
+    "ai": {
+      "keyLabel": "API klíč Gemini",
+      "keyPlaceholder": "Sem vložte klíč",
+      "statusSet": "Klíč je uložen",
+      "statusNotSet": "Není uložen žádný klíč",
+      "showKey": "Zobrazit klíč",
+      "hideKey": "Skrýt klíč",
+      "testButton": "Otestovat připojení",
+      "getKey": "Vytvořit bezplatný klíč u Google",
+      "saved": "Klíč byl uložen.",
+      "deleted": "Klíč byl smazán.",
+      "saveError": "Klíč se nepodařilo uložit.",
+      "testEmpty": "Nejprve prosím zadejte klíč.",
+      "testOk": "Připojení bylo úspěšné. Klíč je platný.",
+      "testFail": "Připojení selhalo. Zkontrolujte prosím klíč a připojení k internetu.",
+      "keyHint": "Klíč je v tomto zařízení uložen v zašifrované podobě a používá se pouze pro požadavky na texty písní odesílané společnosti Google.",
+      "privacyNote": "Při generování AI textů písní se komprimovaná kopie skladby odešle službě Google Gemini. Platí podmínky společnosti Google."
     },
     "legal": {
       "privacyPolicy": "Zásady ochrany osobních údajů",

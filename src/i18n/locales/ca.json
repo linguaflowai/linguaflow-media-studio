@@ -160,7 +160,8 @@
       "language": "Idioma",
       "proVersion": "Versió completa i estat de la llicència",
       "legal": "Avís legal i codi obert",
-      "about": "Sobre l'aplicació"
+      "about": "Sobre l'aplicació",
+      "ai": "Lletres amb IA (Gemini)"
     },
     "theme": {
       "openEditor": "Obre l'editor de temes en directe",
@@ -208,6 +209,24 @@
       "restoreButton": "Restaura la compra",
       "devBypassEnabled": "Mode de desenvolupador actiu (accés total)",
       "devBypassDisabled": "Mode de desenvolupador desactivat"
+    },
+    "ai": {
+      "keyLabel": "Clau d'API de Gemini",
+      "keyPlaceholder": "Enganxa la clau aquí",
+      "statusSet": "Clau desada",
+      "statusNotSet": "Cap clau desada",
+      "showKey": "Mostra la clau",
+      "hideKey": "Amaga la clau",
+      "testButton": "Prova la connexió",
+      "getKey": "Crea una clau gratuïta a Google",
+      "saved": "Clau desada.",
+      "deleted": "Clau suprimida.",
+      "saveError": "No s'ha pogut desar la clau.",
+      "testEmpty": "Si us plau, introduïu una clau primer.",
+      "testOk": "Connexió correcta. La clau és vàlida.",
+      "testFail": "Connexió fallida. Comproveu la clau i la connexió a internet.",
+      "keyHint": "La clau es desa de manera xifrada en aquest dispositiu i només s'utilitza per a les sol·licituds de lletres a Google.",
+      "privacyNote": "En crear lletres amb IA, s'envia una còpia comprimida del títol a Google Gemini. S'apliquen les condicions de Google."
     },
     "legal": {
       "privacyPolicy": "Política de privadesa",

@@ -160,7 +160,8 @@
       "language": "Språk",
       "proVersion": "Fullversion och licensstatus",
       "legal": "Juridiskt och öppen källkod",
-      "about": "Om appen"
+      "about": "Om appen",
+      "ai": "AI-texter (Gemini)"
     },
     "theme": {
       "openEditor": "Öppna live-temaredigerare",
@@ -208,6 +209,24 @@
       "restoreButton": "Återställ köp",
       "devBypassEnabled": "Utvecklarläge aktivt (full åtkomst)",
       "devBypassDisabled": "Utvecklarläge inaktiverat"
+    },
+    "ai": {
+      "keyLabel": "Gemini API-nyckel",
+      "keyPlaceholder": "Klistra in nyckeln här",
+      "statusSet": "Nyckel sparad",
+      "statusNotSet": "Ingen nyckel sparad",
+      "showKey": "Visa nyckel",
+      "hideKey": "Dölj nyckel",
+      "testButton": "Testa anslutning",
+      "getKey": "Skapa en kostnadsfri nyckel hos Google",
+      "saved": "Nyckeln har sparats.",
+      "deleted": "Nyckeln har tagits bort.",
+      "saveError": "Det gick inte att spara nyckeln.",
+      "testEmpty": "Ange en nyckel först.",
+      "testOk": "Anslutningen lyckades. Nyckeln är giltig.",
+      "testFail": "Anslutningen misslyckades. Kontrollera nyckeln och internetanslutningen.",
+      "keyHint": "Nyckeln lagras krypterad på den här enheten och används endast för förfrågningar om låttexter till Google.",
+      "privacyNote": "Vid generering av AI-texter skickas en komprimerad kopia av låten till Google Gemini. Googles villkor gäller."
     },
     "legal": {
       "privacyPolicy": "Integritetspolicy",

@@ -160,7 +160,8 @@
       "language": "Język",
       "proVersion": "Pełna wersja i status licencji",
       "legal": "Informacje prawne i Open Source",
-      "about": "O aplikacji"
+      "about": "O aplikacji",
+      "ai": "Teksty AI (Gemini)"
     },
     "theme": {
       "openEditor": "Otwórz edytor motywów na żywo",
@@ -208,6 +209,24 @@
       "restoreButton": "Przywróć zakup",
       "devBypassEnabled": "Tryb deweloperski aktywny (pełny dostęp)",
       "devBypassDisabled": "Tryb deweloperski wyłączony"
+    },
+    "ai": {
+      "keyLabel": "Klucz API Gemini",
+      "keyPlaceholder": "Wklej klucz tutaj",
+      "statusSet": "Klucz zapisany",
+      "statusNotSet": "Brak zapisanego klucza",
+      "showKey": "Pokaż klucz",
+      "hideKey": "Ukryj klucz",
+      "testButton": "Testuj połączenie",
+      "getKey": "Utwórz darmowy klucz w Google",
+      "saved": "Klucz zapisany.",
+      "deleted": "Klucz usunięty.",
+      "saveError": "Nie udało się zapisać klucza.",
+      "testEmpty": "Najpierw wprowadź klucz.",
+      "testOk": "Połączenie udane. Klucz jest poprawny.",
+      "testFail": "Połączenie nie powiodło się. Sprawdź klucz oraz połączenie z internetem.",
+      "keyHint": "Klucz jest przechowywany w zaszyfrowanej formie na tym urządzeniu i używany wyłącznie do zapytań o teksty piosenek do Google.",
+      "privacyNote": "Podczas generowania tekstów przez AI skompresowana kopia tytułu jest wysyłana do Google Gemini. Obowiązują warunki korzystania z usług Google."
     },
     "legal": {
       "privacyPolicy": "Polityka prywatności",

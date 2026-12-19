@@ -160,7 +160,8 @@
       "language": "語言",
       "proVersion": "完整版與授權狀態",
       "legal": "法律與開源資訊",
-      "about": "關於本應用程式"
+      "about": "關於本應用程式",
+      "ai": "AI 歌詞 (Gemini)"
     },
     "theme": {
       "openEditor": "開啟即時主題編輯器",
@@ -208,6 +209,24 @@
       "restoreButton": "恢復購買",
       "devBypassEnabled": "開發者模式已啟用（完整存取權）",
       "devBypassDisabled": "開發者模式已停用"
+    },
+    "ai": {
+      "keyLabel": "Gemini API 金鑰",
+      "keyPlaceholder": "在此貼上金鑰",
+      "statusSet": "已設定金鑰",
+      "statusNotSet": "未設定金鑰",
+      "showKey": "顯示金鑰",
+      "hideKey": "隱藏金鑰",
+      "testButton": "測試連線",
+      "getKey": "前往 Google 建立免費金鑰",
+      "saved": "金鑰已儲存。",
+      "deleted": "金鑰已刪除。",
+      "saveError": "無法儲存金鑰。",
+      "testEmpty": "請先輸入金鑰。",
+      "testOk": "連線成功，金鑰有效。",
+      "testFail": "連線失敗，請檢查金鑰與網路連線。",
+      "keyHint": "金鑰將以加密方式儲存於此裝置，且僅用於向 Google 發送歌詞請求。",
+      "privacyNote": "建立 AI 歌詞時，系統會將曲目的壓縮副本傳送至 Google Gemini。相關服務條款以 Google 規定為準。"
     },
     "legal": {
       "privacyPolicy": "隱私權政策",
