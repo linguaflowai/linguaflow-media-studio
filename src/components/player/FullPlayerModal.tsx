@@ -18,6 +18,7 @@ import { useVideoPlayer, VideoView } from 'expo-video';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { AppSlider } from '@/components/common/AppSlider';
+import { KaraokeLyrics } from '@/components/player/KaraokeLyrics';
 import { PLAYBACK_SPEEDS, usePlayer } from '@/context/PlayerContext';
 import { useTheme } from '@/context/ThemeContext';
 import { formatDuration, stripExtension } from '@/utils/formatters';
@@ -239,6 +240,8 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
     repeatMode === 'one' ? 'repeat' : repeatMode === 'all' ? 'repeat' : 'repeat-outline';
 
   const isImmersive = isLandscape || isPipActive;
+  // Audio: kleineres Cover und kleinere Steuerung, damit unten Platz für die Lyrics bleibt
+  const isCompactAudio = !isVideoTrack;
 
   return (
     <View style={styles.overlay}>
@@ -372,6 +375,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                     ? styles.pipMediaStage
                     : [
                         styles.mediaStage,
+                        isCompactAudio && styles.mediaStageCompact,
                         {
                           backgroundColor: isVideoTrack ? '#000000' : theme.colors.surface,
                           borderColor: theme.colors.border,
@@ -400,7 +404,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                 ) : (
                   <Ionicons
                     name="musical-notes"
-                    size={84}
+                    size={isCompactAudio ? 44 : 84}
                     color={theme.colors.primary}
                   />
                 )}
@@ -431,6 +435,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                       numberOfLines={1}
                       style={[
                         styles.mainTitle,
+                        isCompactAudio && styles.centerText,
                         { color: theme.colors.text, fontSize: scaledFont(20) },
                       ]}
                     >
@@ -440,6 +445,7 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                       numberOfLines={1}
                       style={[
                         styles.subArtist,
+                        isCompactAudio && styles.centerText,
                         { color: theme.colors.textMuted, fontSize: scaledFont(14) },
                       ]}
                     >
@@ -448,6 +454,20 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                         .join(' · ') || t('common.unknown')}
                     </Text>
                   </View>
+
+                  {isCompactAudio ? (
+                    <View style={styles.lyricsArea}>
+                      <KaraokeLyrics
+                        lyrics={currentItem.tags.lyrics ?? ''}
+                        positionMs={activePosition}
+                        onSeek={requestSeek}
+                        onRequestAddLyrics={() => {
+                          openInMetadataEditor(currentItem);
+                          onNavigateToMetadata();
+                        }}
+                      />
+                    </View>
+                  ) : null}
 
                   <View style={styles.sliderSection}>
                     <AppSlider
@@ -478,42 +498,51 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                     </View>
                   </View>
 
-                  <View style={styles.transportRow}>
+                  <View style={[styles.transportRow, isCompactAudio && styles.transportRowCompact]}>
                     <TouchableOpacity onPress={toggleShuffle} style={styles.smallTransportBtn}>
                       <Ionicons
                         name="shuffle"
-                        size={22}
+                        size={isCompactAudio ? 20 : 22}
                         color={shuffleEnabled ? theme.colors.primary : theme.colors.textMuted}
                       />
                     </TouchableOpacity>
 
                     <TouchableOpacity onPress={playPrevious} style={styles.mediumTransportBtn}>
-                      <Ionicons name="play-skip-back" size={30} color={theme.colors.text} />
+                      <Ionicons
+                        name="play-skip-back"
+                        size={isCompactAudio ? 24 : 30}
+                        color={theme.colors.text}
+                      />
                     </TouchableOpacity>
 
                     <TouchableOpacity
                       onPress={togglePlayPause}
                       style={[
                         styles.playCircleBtn,
+                        isCompactAudio && styles.playCircleBtnCompact,
                         { backgroundColor: theme.colors.primary },
                       ]}
                     >
                       <Ionicons
                         name={isPlaying ? 'pause' : 'play'}
-                        size={34}
+                        size={isCompactAudio ? 26 : 34}
                         color={theme.colors.primaryContrast}
                       />
                     </TouchableOpacity>
 
                     <TouchableOpacity onPress={playNext} style={styles.mediumTransportBtn}>
-                      <Ionicons name="play-skip-forward" size={30} color={theme.colors.text} />
+                      <Ionicons
+                        name="play-skip-forward"
+                        size={isCompactAudio ? 24 : 30}
+                        color={theme.colors.text}
+                      />
                     </TouchableOpacity>
 
                     <TouchableOpacity onPress={cycleRepeatMode} style={styles.smallTransportBtn}>
                       <View>
                         <Ionicons
                           name={repeatIconName}
-                          size={22}
+                          size={isCompactAudio ? 20 : 22}
                           color={
                             repeatMode !== 'off'
                               ? theme.colors.primary
@@ -732,6 +761,11 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     overflow: 'hidden',
   },
+  mediaStageCompact: {
+    width: '36%',
+    aspectRatio: 1,
+    alignSelf: 'center',
+  },
   videoSurface: {
     width: '100%',
     height: '100%',
@@ -769,7 +803,14 @@ const styles = StyleSheet.create({
     height: '100%',
   },
   metaBlock: {
-    marginTop: 14,
+    marginTop: 12,
+  },
+  centerText: {
+    textAlign: 'center',
+  },
+  lyricsArea: {
+    flex: 1,
+    marginVertical: 8,
   },
   mainTitle: {
     fontWeight: '800',
@@ -794,6 +835,14 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingHorizontal: 8,
     marginVertical: 10,
+  },
+  transportRowCompact: {
+    marginVertical: 4,
+  },
+  playCircleBtnCompact: {
+    width: 52,
+    height: 52,
+    borderRadius: 26,
   },
   smallTransportBtn: {
     padding: 10,
