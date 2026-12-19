@@ -167,3 +167,14 @@ export interface LicenseEntry {
   publisher?: string;
   source: 'js' | 'android';
 }
+
+/** Eine Zeile eines zeitsynchronisierten Liedtexts (LRC). */
+export interface LrcLine {
+  id: string;
+  /** Startzeit in Millisekunden */
+  startTimeMs: number;
+  /** Optionale Endzeit in Millisekunden */
+  endTimeMs?: number;
+  /** Liedtext dieser Zeile */
+  text: string;
+}
