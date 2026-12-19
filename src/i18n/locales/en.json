@@ -172,6 +172,16 @@
         "errorNetwork": "No connection to Google. Please check your internet connection.",
         "errorRegion": "Gemini is not available in your region with this key.",
         "errorGeneric": "The lyrics could not be created. Please try again."
+      },
+      "sync": {
+        "button": "Add timestamps with AI",
+        "generating": "AI is adding timestamps...",
+        "confirmTitle": "Add timestamps with AI",
+        "confirmMessage": "A compressed copy of the track and your lyrics text will be sent to Google Gemini. The wording stays unchanged, only timestamps are added. The original file stays untouched. Continue?",
+        "alreadySynced": "Existing timestamps will be replaced.",
+        "noText": "Please add lyrics text first or search for it online. The AI will then add the timestamps.",
+        "done": "Timestamps were added. Please review the text and save your changes.",
+        "partial": "The AI could not detect a time for {{count}} line(s). These times were estimated, please review them."
       }
     }
   },

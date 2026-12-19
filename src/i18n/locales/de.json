@@ -172,6 +172,16 @@
         "errorNetwork": "Keine Verbindung zu Google. Bitte prüfe deine Internetverbindung.",
         "errorRegion": "Gemini ist in deiner Region mit diesem Schlüssel nicht verfügbar.",
         "errorGeneric": "Die Lyrics konnten nicht erstellt werden. Bitte versuche es erneut."
+      },
+      "sync": {
+        "button": "Zeitstempel per KI ergänzen",
+        "generating": "KI ergänzt Zeitstempel...",
+        "confirmTitle": "Zeitstempel per KI ergänzen",
+        "confirmMessage": "Eine komprimierte Kopie des Titels und dein Lyrics-Text werden an Google Gemini gesendet. Der Wortlaut bleibt unverändert, es werden nur Zeitstempel ergänzt. Das Original der Datei bleibt unverändert. Fortfahren?",
+        "alreadySynced": "Vorhandene Zeitstempel werden dabei ersetzt.",
+        "noText": "Bitte füge zuerst einen Lyrics-Text ein oder suche ihn online. Die KI ergänzt dann die Zeitstempel.",
+        "done": "Zeitstempel wurden ergänzt. Bitte prüfe den Text und speichere die Änderungen.",
+        "partial": "Für {{count}} Zeile(n) konnte die KI keine Zeit erkennen. Diese Zeiten wurden geschätzt, bitte prüfe sie."
       }
     }
   },
