@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Full Version Active",
       "unlockedSubtitle": "All trimming, export and tag editing features are permanently unlocked.",
+      "devModeTitle": "Developer Mode Active",
+      "devModeSubtitle": "Full access for testing. No purchase.",
       "trialTitle": "Trial Period Active",
       "trialDaysLeft_one": "{{count}} day remaining",
       "trialDaysLeft_other": "{{count}} days remaining",

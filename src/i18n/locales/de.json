@@ -233,6 +233,8 @@
     "pro": {
       "unlockedTitle": "Vollversion aktiv",
       "unlockedSubtitle": "Alle Schnitt-, Export- und Tag-Funktionen sind dauerhaft freigeschaltet.",
+      "devModeTitle": "Entwickler-Modus aktiv",
+      "devModeSubtitle": "Vollzugriff für Tests. Kein Kauf.",
       "trialTitle": "Testphase aktiv",
       "trialDaysLeft_one": "Noch {{count}} Tag verbleibend",
       "trialDaysLeft_other": "Noch {{count}} Tage verbleibend",
