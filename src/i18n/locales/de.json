@@ -160,7 +160,8 @@
       "language": "Sprache",
       "proVersion": "Vollversion & Lizenzstatus",
       "legal": "Rechtliches & Open Source",
-      "about": "Über die App"
+      "about": "Über die App",
+      "ai": "KI-Lyrics (Gemini)"
     },
     "theme": {
       "openEditor": "Live-Themeneditor öffnen",
@@ -208,6 +209,24 @@
       "restoreButton": "Kauf wiederherstellen",
       "devBypassEnabled": "Entwickler-Modus aktiv (Vollzugriff)",
       "devBypassDisabled": "Entwickler-Modus deaktiviert"
+    },
+    "ai": {
+      "keyLabel": "Gemini-API-Schlüssel",
+      "keyPlaceholder": "Schlüssel hier einfügen",
+      "statusSet": "Schlüssel hinterlegt",
+      "statusNotSet": "Kein Schlüssel hinterlegt",
+      "showKey": "Schlüssel anzeigen",
+      "hideKey": "Schlüssel verbergen",
+      "testButton": "Verbindung testen",
+      "getKey": "Kostenlosen Schlüssel bei Google erstellen",
+      "saved": "Schlüssel gespeichert.",
+      "deleted": "Schlüssel gelöscht.",
+      "saveError": "Der Schlüssel konnte nicht gespeichert werden.",
+      "testEmpty": "Bitte zuerst einen Schlüssel eingeben.",
+      "testOk": "Verbindung erfolgreich. Der Schlüssel ist gültig.",
+      "testFail": "Verbindung fehlgeschlagen. Bitte Schlüssel und Internetverbindung prüfen.",
+      "keyHint": "Der Schlüssel wird verschlüsselt auf diesem Gerät gespeichert und nur für Lyrics-Anfragen an Google verwendet.",
+      "privacyNote": "Bei der KI-Lyrics-Erstellung wird eine komprimierte Kopie des Titels an Google Gemini gesendet. Es gelten die Bedingungen von Google."
     },
     "legal": {
       "privacyPolicy": "Datenschutzerklärung",

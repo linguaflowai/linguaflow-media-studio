@@ -160,7 +160,8 @@
       "language": "Language",
       "proVersion": "Full Version & License",
       "legal": "Legal & Open Source",
-      "about": "About"
+      "about": "About",
+      "ai": "AI lyrics (Gemini)"
     },
     "theme": {
       "openEditor": "Open Live Theme Editor",
@@ -209,6 +210,24 @@
       "devBypassEnabled": "Developer mode active (full access)",
       "devBypassDisabled": "Developer mode disabled"
     },
+    "ai": {
+      "keyLabel": "Gemini API key",
+      "keyPlaceholder": "Paste your key here",
+      "statusSet": "Key saved",
+      "statusNotSet": "No key saved",
+      "showKey": "Show key",
+      "hideKey": "Hide key",
+      "testButton": "Test connection",
+      "getKey": "Create a free key at Google",
+      "saved": "Key saved.",
+      "deleted": "Key deleted.",
+      "saveError": "The key could not be saved.",
+      "testEmpty": "Please enter a key first.",
+      "testOk": "Connection successful. The key is valid.",
+      "testFail": "Connection failed. Please check the key and your internet connection.",
+      "keyHint": "The key is stored encrypted on this device and is only used for lyrics requests to Google.",
+      "privacyNote": "When lyrics are created with AI, a compressed copy of the track is sent to Google Gemini. Google's terms apply."
+    },
     "legal": {
       "privacyPolicy": "Privacy Policy",
       "imprint": "Imprint",
@@ -219,4 +238,3 @@
     "versionLabel": "Version {{version}}"
   }
 }
-
