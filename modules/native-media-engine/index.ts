@@ -38,7 +38,17 @@ export interface MetadataWriteResult {
   tags: MediaTags;
 }
 
+export interface CompressedAudioResult {
+  /** file://-URI der komprimierten Kopie (Mono, 16 kHz, AAC als ADTS-Datei). */
+  outputUri: string;
+  mimeType: string;
+  sizeBytes: number;
+  /** Dauer des Originals in Millisekunden. */
+  durationMs: number;
+}
+
 interface NativeMediaEngineSpec {
+  compressAudioForAi(uri: string): Promise<CompressedAudioResult>;
   probeMedia(uri: string): Promise<ProbedMediaInfo>;
   extractWaveformPeaks(uri: string, sampleCount: number): Promise<number[]>;
   trimAndExportMedia(request: TrimExportRequest): Promise<ExportResult>;
@@ -132,6 +142,13 @@ export async function writeMediaMetadata(
     throw new Error('NativeMediaEngine is only available on Android builds.');
   }
   return NativeModule.writeMediaMetadata(request);
+}
+
+export async function compressAudioForAi(uri: string): Promise<CompressedAudioResult> {
+  if (!NativeModule) {
+    throw new Error('NativeMediaEngine is only available on Android builds.');
+  }
+  return NativeModule.compressAudioForAi(uri);
 }
 
 export async function consumePendingSharedFiles(): Promise<SharedIntentFile[]> {
