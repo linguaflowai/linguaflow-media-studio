@@ -20,6 +20,8 @@ export interface MediaTags {
   trackNumber: string;
   genre: string;
   comment: string;
+  /** Liedtext, optional im LRC-Format mit Zeitstempeln. Fehlt das Feld, bleibt der vorhandene Text unverändert. */
+  lyrics?: string;
 }
 
 export interface MediaItem {
