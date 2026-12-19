@@ -96,6 +96,7 @@ export async function probeMedia(uri: string): Promise<ProbedMediaInfo> {
         trackNumber: '',
         genre: '',
         comment: '',
+        lyrics: '',
       },
     };
   }
