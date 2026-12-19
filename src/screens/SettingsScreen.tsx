@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Alert,
   FlatList,
@@ -40,6 +40,8 @@ export const SettingsScreen: React.FC = () => {
   const { theme, scaledFont } = useTheme();
   const {
     status,
+    purchaseEvent,
+    clearPurchaseEvent,
     hasFullAccess,
     productPriceLabel,
     isBusy,
@@ -52,7 +54,8 @@ export const SettingsScreen: React.FC = () => {
   const [langModalVisible, setLangModalVisible] = useState(false);
   const [langSearch, setLangSearch] = useState('');
   const [licensesModalVisible, setLicensesModalVisible] = useState(false);
-  const [devTapCount, setDevTapCount] = useState(0);
+  const devTapCountRef = useRef(0);
+  const devTapTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const appVersion = Constants.expoConfig?.version || '1.0.0';
   const isGerman = i18n.language.startsWith('de');
@@ -87,11 +90,34 @@ export const SettingsScreen: React.FC = () => {
     setLangModalVisible(false);
   };
 
-  const handlePurchase = async () => {
-    const res = await purchasePro();
-    if (!res.ok && res.error) {
-      Alert.alert(t('common.error'), res.error);
+  // Rückmeldungen zum Kauf (Erfolg, Abbruch, Produkt nicht geladen, Fehler)
+  useEffect(() => {
+    if (!purchaseEvent) return;
+    const isStale = Date.now() - purchaseEvent.timestampMs > 30000;
+    clearPurchaseEvent();
+    if (isStale) return;
+
+    switch (purchaseEvent.type) {
+      case 'success':
+        Alert.alert(t('common.success'), t('settings.pro.purchaseSuccess'));
+        break;
+      case 'cancelled':
+        Alert.alert(t('settings.title'), t('settings.pro.purchaseCancelled'));
+        break;
+      case 'productUnavailable':
+        Alert.alert(t('common.error'), t('settings.pro.productUnavailable'));
+        break;
+      default:
+        Alert.alert(
+          t('common.error'),
+          purchaseEvent.message || t('settings.pro.purchaseFailed')
+        );
+        break;
     }
+  }, [purchaseEvent, clearPurchaseEvent, t]);
+
+  const handlePurchase = async () => {
+    await purchasePro();
   };
 
   const handleRestore = async () => {
@@ -107,21 +133,40 @@ export const SettingsScreen: React.FC = () => {
     }
   };
 
-  const handleVersionTap = async () => {
-    const next = devTapCount + 1;
-    if (next >= 7) {
-      setDevTapCount(0);
+  useEffect(() => {
+    return () => {
+      if (devTapTimerRef.current) {
+        clearTimeout(devTapTimerRef.current);
+      }
+    };
+  }, []);
+
+  // 7x Tippen auf die Überschrift schaltet den Entwickler-Modus um.
+  // Der Zähler wird zurückgesetzt, wenn ca. 2 Sekunden lang nicht getippt wird.
+  const handleTitleTap = useCallback(async () => {
+    if (devTapTimerRef.current) {
+      clearTimeout(devTapTimerRef.current);
+      devTapTimerRef.current = null;
+    }
+    devTapCountRef.current += 1;
+
+    if (devTapCountRef.current >= 7) {
+      devTapCountRef.current = 0;
       const active = await toggleDeveloperBypass();
       Alert.alert(
-        t('settings.sections.about'),
+        t('settings.title'),
         active
           ? t('settings.pro.devBypassEnabled')
           : t('settings.pro.devBypassDisabled')
       );
-    } else {
-      setDevTapCount(next);
+      return;
     }
-  };
+
+    devTapTimerRef.current = setTimeout(() => {
+      devTapCountRef.current = 0;
+      devTapTimerRef.current = null;
+    }, 2000);
+  }, [t, toggleDeveloperBypass]);
 
   const openExternalUrl = async (url: string) => {
     try {
@@ -139,15 +184,22 @@ export const SettingsScreen: React.FC = () => {
       style={[styles.safeArea, { backgroundColor: theme.colors.background }]}
     >
       <View style={styles.header}>
-        <Text
-          style={{
-            color: theme.colors.text,
-            fontSize: scaledFont(22),
-            fontWeight: '800',
-          }}
+        <TouchableOpacity
+          activeOpacity={1}
+          onPress={handleTitleTap}
+          accessibilityRole="header"
+          style={styles.headerTapArea}
         >
-          {t('settings.title')}
-        </Text>
+          <Text
+            style={{
+              color: theme.colors.text,
+              fontSize: scaledFont(22),
+              fontWeight: '800',
+            }}
+          >
+            {t('settings.title')}
+          </Text>
+        </TouchableOpacity>
       </View>
 
       <ScrollView contentContainerStyle={styles.scrollContent}>
@@ -508,11 +560,7 @@ export const SettingsScreen: React.FC = () => {
           </Text>
         </View>
 
-        <TouchableOpacity
-          activeOpacity={0.7}
-          onPress={handleVersionTap}
-          style={styles.versionFooter}
-        >
+        <View style={styles.versionFooter}>
           <Text
             style={{
               color: theme.colors.textMuted,
@@ -521,7 +569,7 @@ export const SettingsScreen: React.FC = () => {
           >
             {t('app.name')} · {t('settings.versionLabel', { version: appVersion })}
           </Text>
-        </TouchableOpacity>
+        </View>
       </ScrollView>
 
       <ThemeEditorModal
@@ -647,6 +695,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
     paddingTop: 12,
     paddingBottom: 8,
+  },
+  headerTapArea: {
+    alignSelf: 'flex-start',
   },
   scrollContent: {
     paddingHorizontal: 16,
