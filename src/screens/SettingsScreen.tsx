@@ -111,10 +111,11 @@ export const SettingsScreen: React.FC = () => {
         Alert.alert(t('common.error'), t('settings.pro.productUnavailable'));
         break;
       default:
-        Alert.alert(
-          t('common.error'),
-          purchaseEvent.message || t('settings.pro.purchaseFailed')
-        );
+        // Technische Rohmeldung nur ins Log, dem Nutzer eine verständliche zeigen.
+        if (purchaseEvent.message) {
+          console.warn('[Billing]', purchaseEvent.message);
+        }
+        Alert.alert(t('common.error'), t('settings.pro.billingError'));
         break;
     }
   }, [purchaseEvent, clearPurchaseEvent, t]);
@@ -126,13 +127,17 @@ export const SettingsScreen: React.FC = () => {
   const handleRestore = async () => {
     const res = await restorePurchases();
     if (!res.ok) {
-      Alert.alert(t('common.error'), res.error || t('common.error'));
+      console.warn('[Billing]', res.error);
+      Alert.alert(t('common.error'), t('settings.pro.billingError'));
       return;
     }
     if (res.restored) {
       Alert.alert(t('common.success'), t('settings.pro.unlockedTitle'));
     } else {
-      Alert.alert(t('common.ok'), t('settings.pro.trialTitle'));
+      Alert.alert(
+        t('settings.pro.restoreNoneTitle'),
+        t('settings.pro.restoreNoneText')
+      );
     }
   };
 
