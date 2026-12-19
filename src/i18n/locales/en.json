@@ -78,7 +78,10 @@
     "shuffleOff": "Shuffle off",
     "pipMode": "Picture-in-Picture",
     "fullscreen": "Fullscreen",
-    "noMediaSelected": "No media selected"
+    "noMediaSelected": "No media selected",
+    "lyricsNone": "No lyrics available",
+    "lyricsAdd": "Add lyrics in the tag editor",
+    "lyricsUnsyncedHint": "Lyrics without timestamps"
   },
   "editor": {
     "title": "Audio & Video Editor",
