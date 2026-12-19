@@ -28,6 +28,11 @@ class NativeMediaEngineModule : Module() {
     MediaEditorEngine(ctx, tagEditor)
   }
 
+  private val audioCompressor: AudioCompressor by lazy {
+    val ctx = appContext.reactContext ?: throw IllegalStateException("ReactContext unavailable")
+    AudioCompressor(ctx, tagEditor)
+  }
+
   private val trialManager: TrialSecurityManager by lazy {
     val ctx = appContext.reactContext ?: throw IllegalStateException("ReactContext unavailable")
     TrialSecurityManager(ctx)
@@ -66,6 +71,10 @@ class NativeMediaEngineModule : Module() {
       withContext(Dispatchers.IO) {
         tagEditor.writeMetadata(request)
       }
+    }
+
+    AsyncFunction("compressAudioForAi") Coroutine { uri: String ->
+      audioCompressor.compressForAi(uri)
     }
 
     AsyncFunction("consumePendingSharedFiles") Coroutine { ->
