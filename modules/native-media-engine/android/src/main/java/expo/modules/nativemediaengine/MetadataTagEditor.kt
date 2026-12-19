@@ -116,6 +116,7 @@ class MetadataTagEditor(private val context: Context) {
     var trackNumber = ""
     var genre = ""
     var comment = ""
+    var lyrics = ""
     var coverUri: String? = null
 
     try {
@@ -130,6 +131,11 @@ class MetadataTagEditor(private val context: Context) {
         trackNumber = tag.getFirst(FieldKey.TRACK) ?: ""
         genre = tag.getFirst(FieldKey.GENRE) ?: ""
         comment = tag.getFirst(FieldKey.COMMENT) ?: ""
+        lyrics = try {
+          tag.getFirst(FieldKey.LYRICS) ?: ""
+        } catch (_: Exception) {
+          ""
+        }
 
         val artwork = tag.firstArtwork
         if (artwork != null && artwork.binaryData != null && artwork.binaryData.isNotEmpty()) {
@@ -189,7 +195,8 @@ class MetadataTagEditor(private val context: Context) {
         "year" to year,
         "trackNumber" to trackNumber,
         "genre" to genre,
-        "comment" to comment
+        "comment" to comment,
+        "lyrics" to lyrics
       )
     )
   }
@@ -223,6 +230,12 @@ class MetadataTagEditor(private val context: Context) {
     val trackNumber = (tagsMap["trackNumber"] as? String)?.trim().orEmpty()
     val genre = (tagsMap["genre"] as? String)?.trim().orEmpty()
     val comment = (tagsMap["comment"] as? String)?.trim().orEmpty()
+    // Fehlt der Schlüssel "lyrics", bleibt ein vorhandener Liedtext in der Datei unverändert.
+    val lyricsFromRequest: String? = if (tagsMap.containsKey("lyrics")) {
+      (tagsMap["lyrics"] as? String)?.trim().orEmpty()
+    } else {
+      null
+    }
 
     @Suppress("UNCHECKED_CAST")
     val coverMap = request["cover"] as? Map<String, Any?>
@@ -250,6 +263,9 @@ class MetadataTagEditor(private val context: Context) {
     applyField(FieldKey.TRACK, trackNumber)
     applyField(FieldKey.GENRE, genre)
     applyField(FieldKey.COMMENT, comment)
+    if (lyricsFromRequest != null) {
+      applyField(FieldKey.LYRICS, lyricsFromRequest)
+    }
 
     if (coverMap != null) {
       val removeExisting = coverMap["removeExisting"] as? Boolean ?: false
@@ -296,6 +312,12 @@ class MetadataTagEditor(private val context: Context) {
       }
     }
 
+    val resultingLyrics: String = lyricsFromRequest ?: try {
+      tag.getFirst(FieldKey.LYRICS) ?: ""
+    } catch (_: Exception) {
+      ""
+    }
+
     audioFile.commit()
 
     MediaScannerConnection.scanFile(
@@ -317,7 +339,8 @@ class MetadataTagEditor(private val context: Context) {
         "year" to year,
         "trackNumber" to trackNumber,
         "genre" to genre,
-        "comment" to comment
+        "comment" to comment,
+        "lyrics" to resultingLyrics
       )
     )
   }
