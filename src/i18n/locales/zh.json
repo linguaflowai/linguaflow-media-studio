@@ -150,7 +150,26 @@
       "replaceTitle": "是否替换现有歌词？",
       "replaceMessage": "歌词区域已有内容，是否要替换？",
       "replace": "替换",
-      "attribution": "歌词由 LRCLIB (lrclib.net) 提供"
+      "attribution": "歌词由 LRCLIB (lrclib.net) 提供",
+      "ai": {
+        "button": "AI 生成",
+        "compressing": "正在压缩音频...",
+        "generating": "AI 正在生成歌词...",
+        "confirmTitle": "使用 AI 生成歌词",
+        "confirmMessage": "系统将向 Google Gemini 发送一份音频压缩副本。原文件不会受到影响。是否继续？",
+        "start": "开始",
+        "noKeyTitle": "缺少 Gemini 密钥",
+        "noKeyMessage": "此功能需要 Gemini API 密钥。你可以在设置中进行配置。",
+        "openSettings": "设置",
+        "done": "已生成带时间戳的歌词。请检查文本并保存更改。",
+        "empty": "AI 未能识别出任何歌词内容。",
+        "tooLarge": "压缩后的文件大小为 {{size}} MB，超过了 {{limit}} MB 的限制。",
+        "errorKey": "Gemini 密钥无效。请在设置中检查并重新输入。",
+        "errorLimit": "Gemini 密钥额度已用尽。请稍后重试。",
+        "errorNetwork": "无法连接到 Google。请检查你的网络连接。",
+        "errorRegion": "Gemini 在你所在的地区不可用，或该密钥不支持当前地区。",
+        "errorGeneric": "无法生成歌词。请重试。"
+      }
     }
   },
   "settings": {

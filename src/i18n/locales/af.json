@@ -150,7 +150,26 @@
       "replaceTitle": "Bestaande teks vervang?",
       "replaceMessage": "Die lirieke-veld bevat reeds teks. Wil jy dit vervang?",
       "replace": "Vervang",
-      "attribution": "Lirieke via LRCLIB (lrclib.net)"
+      "attribution": "Lirieke via LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Skep met KI",
+        "compressing": "Oudio word gekomprimeer...",
+        "generating": "KI skep lirieke...",
+        "confirmTitle": "Skep lirieke met KI",
+        "confirmMessage": "'n Gekomprimeerde kopie van die snit sal na Google Gemini gestuur word. Die oorspronklike bly onveranderd. Gaan voort?",
+        "start": "Begin",
+        "noKeyTitle": "Gemini-sleutel ontbreek",
+        "noKeyMessage": "'n Gemini-API-sleutel word vir hierdie funksie benodig. Jy kan dit in die instellings invoer.",
+        "openSettings": "Instellings",
+        "done": "Lirieke met tydstempels is geskep. Gaan asseblief die teks na en stoor die veranderinge.",
+        "empty": "Die KI kon geen gesonge teks opspoor nie.",
+        "tooLarge": "Die gekomprimeerde lêer is {{size}} MB groot, wat die limiet van {{limit}} MB oorskry.",
+        "errorKey": "Die Gemini-sleutel is geweier. Gaan dit asseblief in die instellings na.",
+        "errorLimit": "Die kwota vir die Gemini-sleutel is opgebruik. Probeer asseblief later weer.",
+        "errorNetwork": "Geen verbinding met Google nie. Gaan asseblief jou internetverbinding na.",
+        "errorRegion": "Gemini is nie met hierdie sleutel in jou streek beskikbaar nie.",
+        "errorGeneric": "Die lirieke kon nie geskep word nie. Probeer asseblief weer."
+      }
     }
   },
   "settings": {

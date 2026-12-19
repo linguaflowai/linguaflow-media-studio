@@ -150,7 +150,26 @@
       "replaceTitle": "Voleu substituir el text existent?",
       "replaceMessage": "El camp de lletra ja conté text. Voleu substituir-lo?",
       "replace": "Substituir",
-      "attribution": "Lletra via LRCLIB (lrclib.net)"
+      "attribution": "Lletra via LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Genera amb IA",
+        "compressing": "S'està comprimint l'àudio...",
+        "generating": "La IA està generant la lletra...",
+        "confirmTitle": "Genera la lletra amb IA",
+        "confirmMessage": "S'enviarà una còpia comprimida de la pista a Google Gemini. L'original romandrà inalterat. Voleu continuar?",
+        "start": "Comença",
+        "noKeyTitle": "Falta la clau de Gemini",
+        "noKeyMessage": "Aquesta funció requereix una clau d'API de Gemini. Podeu introduir-la a la configuració.",
+        "openSettings": "Configuració",
+        "done": "S'ha generat la lletra amb marques de temps. Reviseu el text i deseu els canvis.",
+        "empty": "La IA no ha pogut detectar cap lletra cantada.",
+        "tooLarge": "El fitxer comprimit de {{size}} MB supera el límit de {{limit}} MB.",
+        "errorKey": "La clau de Gemini ha estat rebutjada. Comproveu-la a la configuració.",
+        "errorLimit": "S'ha esgotat la quota de la clau de Gemini. Torneu-ho a provar més tard.",
+        "errorNetwork": "No hi ha connexió amb Google. Comproveu la vostra connexió a internet.",
+        "errorRegion": "Gemini no està disponible a la vostra regió amb aquesta clau.",
+        "errorGeneric": "No s'ha pogut generar la lletra. Torneu-ho a provar."
+      }
     }
   },
   "settings": {

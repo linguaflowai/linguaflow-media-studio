@@ -150,7 +150,26 @@
       "replaceTitle": "Substituír o texto existente?",
       "replaceMessage": "O campo de letras xa contén texto. Queres substituílo?",
       "replace": "Substituír",
-      "attribution": "Letras a través de LRCLIB (lrclib.net)"
+      "attribution": "Letras a través de LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Crear con IA",
+        "compressing": "Comprimindo o audio...",
+        "generating": "A IA está a crear a letra...",
+        "confirmTitle": "Crear letra con IA",
+        "confirmMessage": "Enviarase unha copia comprimida da canción a Google Gemini. O orixinal permanecerá intacto. Desexas continuar?",
+        "start": "Iniciar",
+        "noKeyTitle": "Falta a chave de Gemini",
+        "noKeyMessage": "Esta función require unha chave de API de Gemini. Podes introducila nos axustes.",
+        "openSettings": "Axustes",
+        "done": "Creouse a letra con marcas de tempo. Revisa o texto e garda os cambios.",
+        "empty": "A IA non puido detectar ningún texto cantado.",
+        "tooLarge": "O ficheiro comprimido, con {{size}} MB, supera o límite de {{limit}} MB.",
+        "errorKey": "A chave de Gemini foi rexeitada. Por favor, revísaa nos axustes.",
+        "errorLimit": "Esgotouse a cota da chave de Gemini. Téntao de novo máis tarde.",
+        "errorNetwork": "Sen conexión con Google. Comproba a túa conexión a internet.",
+        "errorRegion": "Gemini non está dispoñible na túa rexión con esta chave.",
+        "errorGeneric": "Non se puido crear a letra. Téntao de novo."
+      }
     }
   },
   "settings": {

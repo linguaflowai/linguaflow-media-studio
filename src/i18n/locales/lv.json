@@ -150,7 +150,26 @@
       "replaceTitle": "Aizstāt esošo tekstu?",
       "replaceMessage": "Dziesmu vārdu laukā jau ir teksts. Vai vēlaties to aizstāt?",
       "replace": "Aizstāt",
-      "attribution": "Dziesmu vārdi no LRCLIB (lrclib.net)"
+      "attribution": "Dziesmu vārdi no LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Ģenerēt ar AI",
+        "compressing": "Notiek audio kompresija...",
+        "generating": "AI ģenerē dziesmu vārdus...",
+        "confirmTitle": "Ģenerēt dziesmu vārdus ar AI",
+        "confirmMessage": "Dziesmas kompresēta kopija tiks nosūtīta uz Google Gemini. Oriģināls paliks nemainīts. Vai turpināt?",
+        "start": "Sākt",
+        "noKeyTitle": "Trūkst Gemini atslēgas",
+        "noKeyMessage": "Šai funkcijai ir nepieciešama Gemini API atslēga. To varat ievadīt iestatījumos.",
+        "openSettings": "Iestatījumi",
+        "done": "Dziesmu vārdi ar laika zīmogiem ir ģenerēti. Lūdzu, pārbaudiet tekstu un saglabājiet izmaiņas.",
+        "empty": "AI neizdevās atpazīt dziesmu vārdus.",
+        "tooLarge": "Kompresētais fails ({{size}} MB) pārsniedz {{limit}} MB ierobežojumu.",
+        "errorKey": "Gemini atslēga tika noraidīta. Lūdzu, pārbaudiet to iestatījumos.",
+        "errorLimit": "Gemini atslēgas kvota ir izsmelta. Lūdzu, mēģiniet vēlāk.",
+        "errorNetwork": "Nav savienojuma ar Google. Lūdzu, pārbaudiet interneta savienojumu.",
+        "errorRegion": "Gemini ar šo atslēgu jūsu reģionā nav pieejams.",
+        "errorGeneric": "Neizdevās ģenerēt dziesmu vārdus. Lūdzu, mēģiniet vēlreiz."
+      }
     }
   },
   "settings": {

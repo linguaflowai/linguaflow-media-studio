@@ -150,7 +150,26 @@
       "replaceTitle": "Erstat eksisterende tekst?",
       "replaceMessage": "Tekstfeltet indeholder allerede tekst. Vil du erstatte den?",
       "replace": "Erstat",
-      "attribution": "Sangtekst via LRCLIB (lrclib.net)"
+      "attribution": "Sangtekst via LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Generer med AI",
+        "compressing": "Komprimerer lyd...",
+        "generating": "AI genererer sangtekst...",
+        "confirmTitle": "Generer sangtekst med AI",
+        "confirmMessage": "En komprimeret kopi af sporet sendes til Google Gemini. Originalen forbliver uændret. Vil du fortsætte?",
+        "start": "Start",
+        "noKeyTitle": "Gemini-nøgle mangler",
+        "noKeyMessage": "Denne funktion kræver en Gemini API-nøgle. Du kan indtaste den i indstillingerne.",
+        "openSettings": "Indstillinger",
+        "done": "Sangtekst med tidsstempler er blevet genereret. Gennemgå venligst teksten og gem ændringerne.",
+        "empty": "AI'en kunne ikke finde nogen sangtekst.",
+        "tooLarge": "Den komprimerede fil er {{size}} MB, hvilket er større end grænsen på {{limit}} MB.",
+        "errorKey": "Gemini-nøglen blev afvist. Tjek den venligst i indstillingerne.",
+        "errorLimit": "Kvoten for Gemini-nøglen er opbrugt. Prøv igen senere.",
+        "errorNetwork": "Ingen forbindelse til Google. Tjek venligst din internetforbindelse.",
+        "errorRegion": "Gemini er ikke tilgængelig i din region med denne nøgle.",
+        "errorGeneric": "Sangteksten kunne ikke genereres. Prøv venligst igen."
+      }
     }
   },
   "settings": {

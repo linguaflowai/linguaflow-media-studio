@@ -150,7 +150,26 @@
       "replaceTitle": "Kas asendada olemasolev tekst?",
       "replaceMessage": "Laulusõnade väli sisaldab juba teksti. Kas soovid selle asendada?",
       "replace": "Asenda",
-      "attribution": "Laulusõnad: LRCLIB (lrclib.net)"
+      "attribution": "Laulusõnad: LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Loo tehisintellektiga",
+        "compressing": "Heli tihendamine...",
+        "generating": "Tehisintellekt loob laulusõnu...",
+        "confirmTitle": "Loo laulusõnad tehisintellektiga",
+        "confirmMessage": "Loo tihendatud koopia saadetakse Google Gemini teenusesse. Originaal jääb muutmata. Kas jätkata?",
+        "start": "Alusta",
+        "noKeyTitle": "Gemini võti puudub",
+        "noKeyMessage": "Selle funktsiooni kasutamiseks on vaja Gemini API võtit. Saad selle sisestada seadetes.",
+        "openSettings": "Seaded",
+        "done": "Ajatemplitega laulusõnad on loodud. Palun kontrolli teksti ja salvesta muudatused.",
+        "empty": "Tehisintellekt ei suutnud lauldud teksti tuvastada.",
+        "tooLarge": "Tihendatud fail suurusega {{size}} MB ületab {{limit}} MB piiri.",
+        "errorKey": "Gemini võti lükati tagasi. Palun kontrolli seda seadetes.",
+        "errorLimit": "Gemini võtme limiit on ammendunud. Palun proovi hiljem uuesti.",
+        "errorNetwork": "Ühendus Google'iga puudub. Palun kontrolli oma internetiühendust.",
+        "errorRegion": "Gemini ei ole selle võtmega sinu piirkonnas saadaval.",
+        "errorGeneric": "Laulusõnu ei õnnestunud luua. Palun proovi uuesti."
+      }
     }
   },
   "settings": {

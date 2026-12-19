@@ -150,7 +150,26 @@
       "replaceTitle": "Ganti teks sedia ada?",
       "replaceMessage": "Medan lirik sudah mengandungi teks. Adakah anda mahu menggantikannya?",
       "replace": "Ganti",
-      "attribution": "Lirik melalui LRCLIB (lrclib.net)"
+      "attribution": "Lirik melalui LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Jana dengan AI",
+        "compressing": "Sedang memampatkan audio...",
+        "generating": "AI sedang menjana lirik...",
+        "confirmTitle": "Jana Lirik dengan AI",
+        "confirmMessage": "Salinan audio yang dimampatkan akan dihantar ke Google Gemini. Fail asal tidak akan diubah. Teruskan?",
+        "start": "Mula",
+        "noKeyTitle": "Kunci Gemini Tiada",
+        "noKeyMessage": "Kunci API Gemini diperlukan untuk ciri ini. Anda boleh memasukkannya dalam tetapan.",
+        "openSettings": "Tetapan",
+        "done": "Lirik dengan tanda masa telah dijana. Sila semak teks dan simpan perubahan.",
+        "empty": "AI tidak dapat mengesan sebarang lirik yang dinyanyikan.",
+        "tooLarge": "Fail yang dimampatkan bersaiz {{size}} MB, melebihi had {{limit}} MB.",
+        "errorKey": "Kunci Gemini ditolak. Sila semak semula dalam tetapan.",
+        "errorLimit": "Kuota kunci Gemini telah habis. Sila cuba lagi nanti.",
+        "errorNetwork": "Tiada sambungan ke Google. Sila semak sambungan internet anda.",
+        "errorRegion": "Gemini tidak tersedia di rantau anda dengan kunci ini.",
+        "errorGeneric": "Lirik tidak dapat dijana. Sila cuba lagi."
+      }
     }
   },
   "settings": {

@@ -150,7 +150,26 @@
       "replaceTitle": "Ersätta befintlig text?",
       "replaceMessage": "Textfältet innehåller redan text. Vill du ersätta den?",
       "replace": "Ersätt",
-      "attribution": "Sångtexter via LRCLIB (lrclib.net)"
+      "attribution": "Sångtexter via LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Skapa med AI",
+        "compressing": "Komprimerar ljud...",
+        "generating": "AI skapar text...",
+        "confirmTitle": "Skapa text med AI",
+        "confirmMessage": "En komprimerad kopia av spåret skickas till Google Gemini. Originalet förblir oförändrat. Vill du fortsätta?",
+        "start": "Starta",
+        "noKeyTitle": "Gemini-nyckel saknas",
+        "noKeyMessage": "Den här funktionen kräver en Gemini API-nyckel. Du kan lägga till den i inställningarna.",
+        "openSettings": "Inställningar",
+        "done": "Text med tidsstämplar har skapats. Vänligen kontrollera texten och spara ändringarna.",
+        "empty": "AI kunde inte identifiera någon sjungen text.",
+        "tooLarge": "Den komprimerade filen på {{size}} MB är större än gränsen på {{limit}} MB.",
+        "errorKey": "Gemini-nyckeln avvisades. Vänligen kontrollera den i inställningarna.",
+        "errorLimit": "Kvoten för Gemini-nyckeln är slut. Försök igen senare.",
+        "errorNetwork": "Ingen anslutning till Google. Vänligen kontrollera din internetanslutning.",
+        "errorRegion": "Gemini är inte tillgängligt i din region med den här nyckeln.",
+        "errorGeneric": "Det gick inte att skapa texten. Vänligen försök igen."
+      }
     }
   },
   "settings": {

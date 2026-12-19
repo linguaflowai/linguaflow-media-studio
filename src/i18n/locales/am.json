@@ -150,7 +150,26 @@
       "replaceTitle": "ያለውን ጽሁፍ መተካት?",
       "replaceMessage": "የግጥም መስኩ ቀድሞውኑ ጽሁፍ ይዟል። እንዲተካ ይፈልጋሉ?",
       "replace": "ተካ",
-      "attribution": "ግጥሞች በ LRCLIB (lrclib.net)"
+      "attribution": "ግጥሞች በ LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "በAI ፍጠር",
+        "compressing": "ኦዲዮው እየተጨመቀ ነው...",
+        "generating": "AI ግጥሙን እያዘጋጀ ነው...",
+        "confirmTitle": "ግጥም በAI ፍጠር",
+        "confirmMessage": "የኦዲዮው የታመቀ ቅጂ ወደ Google Gemini ይላካል። ኦሪጅናሉ ፋይል ሳይቀየር ይቆያል። መቀጠል ይፈልጋሉ?",
+        "start": "ጀምር",
+        "noKeyTitle": "የGemini ቁልፍ አልተገኘም",
+        "noKeyMessage": "ይህንን ባህሪ ለመጠቀም የGemini API ቁልፍ ያስፈልጋል። በቅንብሮች ውስጥ ማስገባት ይችላሉ።",
+        "openSettings": "ቅንብሮች",
+        "done": "የጊዜ ማህተም ያላቸው ግጥሞች ተዘጋጅተዋል። እባክዎ ጽሁፉን ይገምግሙ እና ለውጦቹን ያስቀምጡ።",
+        "empty": "AI የተዘፈነ ቃል ማግኘት አልቻለም።",
+        "tooLarge": "የታመቀው ፋይል መጠን {{size}} MB ከሚፈቀደው {{limit}} MB ገደብ በላይ ነው።",
+        "errorKey": "የGemini ቁልፍ ውድቅ ተደርጓል። እባክዎ በቅንብሮች ውስጥ ያረጋግጡ።",
+        "errorLimit": "የGemini ቁልፍ ኮታ አልቋል። እባክዎ ቆይተው እንደገና ይሞክሩ።",
+        "errorNetwork": "ከGoogle ጋር መገናኘት አልተቻለም። እባክዎ የኢንተርኔት ግንኙነትዎን ይፈትሹ።",
+        "errorRegion": "Gemini በዚህ ቁልፍ በእርስዎ አካባቢ አይገኝም።",
+        "errorGeneric": "ግጥሙን ማዘጋጀት አልተቻለም። እባክዎ እንደገና ይሞክሩ።"
+      }
     }
   },
   "settings": {

@@ -150,7 +150,26 @@
       "replaceTitle": "Zamenjam obstoječe besedilo?",
       "replaceMessage": "Polje za besedilo že vsebuje vnos. Ali ga želiš zamenjati?",
       "replace": "Zamenjaj",
-      "attribution": "Besedilo prek LRCLIB (lrclib.net)"
+      "attribution": "Besedilo prek LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Ustvari z umetno inteligenco",
+        "compressing": "Stiskanje zvoka...",
+        "generating": "Umetna inteligenca ustvarja besedilo...",
+        "confirmTitle": "Ustvari besedilo z umetno inteligenco",
+        "confirmMessage": "Stisnjena kopija skladbe bo poslana v Google Gemini. Izvirnik ostane nespremenjen. Nadaljujem?",
+        "start": "Začni",
+        "noKeyTitle": "Manjka ključ Gemini",
+        "noKeyMessage": "Za to funkcijo je potreben ključ API Gemini. Vneseš ga lahko v nastavitvah.",
+        "openSettings": "Nastavitve",
+        "done": "Besedilo s časovnimi žigi je ustvarjeno. Preveri besedilo in shrani spremembe.",
+        "empty": "Umetna inteligenca ni mogla zaznati nobenega besedila.",
+        "tooLarge": "Stisnjena datoteka velikosti {{size}} MB presega omejitev {{limit}} MB.",
+        "errorKey": "Ključ Gemini je bil zavrnjen. Preveri ga v nastavitvah.",
+        "errorLimit": "Kvotni obseg ključa Gemini je izčrpan. Poskusi znova pozneje.",
+        "errorNetwork": "Ni povezave z Googlom. Preveri svojo internetno povezavo.",
+        "errorRegion": "Storitev Gemini s tem ključem v tvoji regiji ni na voljo.",
+        "errorGeneric": "Besedila ni bilo mogoče ustvariti. Poskusi znova."
+      }
     }
   },
   "settings": {

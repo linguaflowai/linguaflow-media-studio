@@ -150,7 +150,26 @@
       "replaceTitle": "Mevcut metin değiştirilsin mi?",
       "replaceMessage": "Şarkı sözü alanı zaten metin içeriyor. Üzerine yazılsın mı?",
       "replace": "Değiştir",
-      "attribution": "Şarkı sözleri LRCLIB aracılığıyla sağlanmıştır (lrclib.net)"
+      "attribution": "Şarkı sözleri LRCLIB aracılığıyla sağlanmıştır (lrclib.net)",
+      "ai": {
+        "button": "Yapay Zeka ile oluştur",
+        "compressing": "Ses sıkıştırılıyor...",
+        "generating": "Yapay Zeka şarkı sözlerini oluşturuyor...",
+        "confirmTitle": "Yapay Zeka ile şarkı sözü oluştur",
+        "confirmMessage": "Parçanın sıkıştırılmış bir kopyası Google Gemini'ye gönderilecek. Orijinal dosya değiştirilmeyecek. Devam edilsin mi?",
+        "start": "Başlat",
+        "noKeyTitle": "Gemini anahtarı eksik",
+        "noKeyMessage": "Bu özellik için bir Gemini API anahtarı gerekiyor. Anahtarı ayarlardan girebilirsin.",
+        "openSettings": "Ayarlar",
+        "done": "Zaman damgalı şarkı sözleri oluşturuldu. Lütfen metni kontrol et ve değişiklikleri kaydet.",
+        "empty": "Yapay zeka herhangi bir şarkı sözü algılayamadı.",
+        "tooLarge": "Sıkıştırılan dosya {{size}} MB boyutuyla {{limit}} MB sınırını aşıyor.",
+        "errorKey": "Gemini anahtarı reddedildi. Lütfen ayarlardan kontrol et.",
+        "errorLimit": "Gemini anahtarının kotası tükendi. Lütfen daha sonra tekrar dene.",
+        "errorNetwork": "Google ile bağlantı kurulamadı. Lütfen internet bağlantını kontrol et.",
+        "errorRegion": "Gemini, bu anahtarla bulunduğun bölgede kullanılamıyor.",
+        "errorGeneric": "Şarkı sözleri oluşturulamadı. Lütfen tekrar dene."
+      }
     }
   },
   "settings": {

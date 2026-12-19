@@ -150,7 +150,26 @@
       "replaceTitle": "Palitan ang kasalukuyang teksto?",
       "replaceMessage": "Naglalaman na ng teksto ang field ng lyrics. Gusto mo ba itong palitan?",
       "replace": "Palitan",
-      "attribution": "Lyrics via LRCLIB (lrclib.net)"
+      "attribution": "Lyrics via LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Gumawa gamit ang AI",
+        "compressing": "Kino-compress ang audio...",
+        "generating": "Gumagawa ang AI ng lyrics...",
+        "confirmTitle": "Gumawa ng lyrics gamit ang AI",
+        "confirmMessage": "Isang naka-compress na kopya ng track ang ipapadala sa Google Gemini. Hindi mababago ang orihinal na file. Magpatuloy?",
+        "start": "Simulan",
+        "noKeyTitle": "Walang Gemini key",
+        "noKeyMessage": "Kailangan ng Gemini API key para sa feature na ito. Maaari mo itong ilagay sa mga setting.",
+        "openSettings": "Mga Setting",
+        "done": "Nagawa na ang lyrics na may mga timestamp. Pakisuri ang teksto at i-save ang mga pagbabago.",
+        "empty": "Hindi matukoy ng AI ang anumang lyrics sa audio.",
+        "tooLarge": "Ang naka-compress na file na {{size}} MB ay lampas sa limitasyon na {{limit}} MB.",
+        "errorKey": "Tinanggihan ang Gemini key. Pakisuri ito sa mga setting.",
+        "errorLimit": "Naubos na ang quota ng iyong Gemini key. Pakisubukan ulit mamaya.",
+        "errorNetwork": "Walang koneksyon sa Google. Pakisuri ang iyong internet.",
+        "errorRegion": "Hindi available ang Gemini sa iyong rehiyon gamit ang key na ito.",
+        "errorGeneric": "Hindi nagawang gawin ang lyrics. Pakisubukan ulit."
+      }
     }
   },
   "settings": {

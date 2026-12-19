@@ -150,7 +150,26 @@
       "replaceTitle": "Nahradiť existujúci text?",
       "replaceMessage": "Pole s textom už obsahuje obsah. Chcete ho nahradiť?",
       "replace": "Nahradiť",
-      "attribution": "Texty cez LRCLIB (lrclib.net)"
+      "attribution": "Texty cez LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Vytvoriť pomocou AI",
+        "compressing": "Komprimuje sa zvuk...",
+        "generating": "AI vytvára text piesne...",
+        "confirmTitle": "Vytvoriť text piesne pomocou AI",
+        "confirmMessage": "Komprimovaná kópia skladby sa odošle do Google Gemini. Originál zostane nezmenený. Chcete pokračovať?",
+        "start": "Spustiť",
+        "noKeyTitle": "Chýba kľúč Gemini",
+        "noKeyMessage": "Na túto funkciu je potrebný API kľúč Gemini. Môžete ho zadať v nastaveniach.",
+        "openSettings": "Nastavenia",
+        "done": "Text piesne s časovými značkami bol vytvorený. Skontrolujte text a uložte zmeny.",
+        "empty": "AI nedokázala detekovať žiadny spievaný text.",
+        "tooLarge": "Komprimovaný súbor má veľkosť {{size}} MB, čo prekračuje limit {{limit}} MB.",
+        "errorKey": "Kľúč Gemini bol zamietnutý. Skontrolujte ho v nastaveniach.",
+        "errorLimit": "Kvóta kľúča Gemini je vyčerpaná. Skúste to znova neskôr.",
+        "errorNetwork": "Žiadne pripojenie k službe Google. Skontrolujte pripojenie na internet.",
+        "errorRegion": "Služba Gemini nie je s týmto kľúčom vo vašom regióne dostupná.",
+        "errorGeneric": "Nepodarilo sa vytvoriť text piesne. Skúste to znova."
+      }
     }
   },
   "settings": {

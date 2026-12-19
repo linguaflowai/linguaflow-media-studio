@@ -150,7 +150,26 @@
       "replaceTitle": "Sostituire il testo esistente?",
       "replaceMessage": "Il campo del testo contiene già del contenuto. Vuoi sostituirlo?",
       "replace": "Sostituisci",
-      "attribution": "Testo fornito da LRCLIB (lrclib.net)"
+      "attribution": "Testo fornito da LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Genera con IA",
+        "compressing": "Compressione audio in corso...",
+        "generating": "L'IA sta generando il testo...",
+        "confirmTitle": "Genera testo con IA",
+        "confirmMessage": "Una copia compressa del brano verrà inviata a Google Gemini. L'originale rimarrà invariato. Vuoi procedere?",
+        "start": "Avvia",
+        "noKeyTitle": "Chiave Gemini mancante",
+        "noKeyMessage": "Questa funzione richiede una chiave API di Gemini. Puoi inserirla nelle impostazioni.",
+        "openSettings": "Impostazioni",
+        "done": "Il testo con timestamp è stato generato. Controllalo e salva le modifiche.",
+        "empty": "L'IA non è riuscita a rilevare alcun testo cantato.",
+        "tooLarge": "Il file compresso è di {{size}} MB e supera il limite di {{limit}} MB.",
+        "errorKey": "La chiave Gemini è stata rifiutata. Verificala nelle impostazioni.",
+        "errorLimit": "La quota della chiave Gemini è esaurita. Riprova più tardi.",
+        "errorNetwork": "Nessuna connessione a Google. Controlla la tua connessione internet.",
+        "errorRegion": "Gemini non è disponibile nella tua regione con questa chiave.",
+        "errorGeneric": "Impossibile generare il testo. Riprova."
+      }
     }
   },
   "settings": {

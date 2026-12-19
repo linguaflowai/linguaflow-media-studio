@@ -150,7 +150,26 @@
       "replaceTitle": "Ganti teks yang ada?",
       "replaceMessage": "Kolom lirik sudah berisi teks. Apakah Anda ingin menggantinya?",
       "replace": "Ganti",
-      "attribution": "Lirik via LRCLIB (lrclib.net)"
+      "attribution": "Lirik via LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Buat dengan AI",
+        "compressing": "Mengompresi audio...",
+        "generating": "AI sedang membuat lirik...",
+        "confirmTitle": "Buat lirik dengan AI",
+        "confirmMessage": "Salinan terkompresi dari trek ini akan dikirim ke Google Gemini. File asli tidak akan berubah. Lanjutkan?",
+        "start": "Mulai",
+        "noKeyTitle": "Kunci Gemini tidak ditemukan",
+        "noKeyMessage": "Kunci API Gemini diperlukan untuk fitur ini. Anda dapat memasukkannya di Pengaturan.",
+        "openSettings": "Pengaturan",
+        "done": "Lirik dengan stempel waktu telah dibuat. Harap periksa teksnya dan simpan perubahan.",
+        "empty": "AI tidak dapat mendeteksi lirik yang dinyanyikan.",
+        "tooLarge": "File terkompresi berukuran {{size}} MB, melebihi batas {{limit}} MB.",
+        "errorKey": "Kunci Gemini ditolak. Harap periksa kembali di Pengaturan.",
+        "errorLimit": "Kuota kunci Gemini telah habis. Silakan coba lagi nanti.",
+        "errorNetwork": "Tidak ada koneksi ke Google. Harap periksa koneksi internet Anda.",
+        "errorRegion": "Gemini tidak tersedia di wilayah Anda dengan kunci ini.",
+        "errorGeneric": "Lirik gagal dibuat. Silakan coba lagi."
+      }
     }
   },
   "settings": {

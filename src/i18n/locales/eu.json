@@ -150,7 +150,26 @@
       "replaceTitle": "Dagoen testua ordezkatu?",
       "replaceMessage": "Letren eremuak badauka testua jada. Ordeztu nahi duzu?",
       "replace": "Ordeztu",
-      "attribution": "Letrak LRCLIB bidez (lrclib.net)"
+      "attribution": "Letrak LRCLIB bidez (lrclib.net)",
+      "ai": {
+        "button": "Sortu AI bidez",
+        "compressing": "Audioa konprimitzen...",
+        "generating": "AI letrak sortzen ari da...",
+        "confirmTitle": "Sortu letrak AI bidez",
+        "confirmMessage": "Abestiaren kopia konprimitu bat Google Geminira bidaliko da. Jatorrizko fitxategia ez da aldatuko. Jarraitu nahi duzu?",
+        "start": "Hasi",
+        "noKeyTitle": "Gemini gakoa falta da",
+        "noKeyMessage": "Funtzio hau erabiltzeko Gemini API gakoa behar da. Ezarpenetan sar dezakezu.",
+        "openSettings": "Ezarpenak",
+        "done": "Denbora-markadun letrak sortu dira. Mesedez, berrikusi testua eta gorde aldaketak.",
+        "empty": "AI-ak ezin izan du abestutako testurik antzeman.",
+        "tooLarge": "Fitxategi konprimitua {{size}} MB-koa da, {{limit}} MB-ko muga gaindituz.",
+        "errorKey": "Gemini gakoa baztertu egin da. Mesedez, egiaztatu ezarpenetan.",
+        "errorLimit": "Gemini gakoaren kuota agortu da. Mesedez, saiatu berriro geroago.",
+        "errorNetwork": "Ez dago konexiorik Googlerekin. Mesedez, egiaztatu zure interneteko konexioa.",
+        "errorRegion": "Gemini ez dago erabilgarri zure eskualdean gako honekin.",
+        "errorGeneric": "Ezin izan dira letrak sortu. Mesedez, saiatu berriro."
+      }
     }
   },
   "settings": {

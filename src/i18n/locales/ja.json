@@ -150,7 +150,26 @@
       "replaceTitle": "既存の歌詞を置き換えますか？",
       "replaceMessage": "歌詞フィールドにはすでにテキストが入力されています。置き換えてもよろしいですか？",
       "replace": "置き換える",
-      "attribution": "Lyrics via LRCLIB (lrclib.net)"
+      "attribution": "Lyrics via LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "AIで作成",
+        "compressing": "オーディオを圧縮中...",
+        "generating": "AIが歌詞を生成中...",
+        "confirmTitle": "AIで歌詞を作成",
+        "confirmMessage": "楽曲の圧縮コピーがGoogle Geminiに送信されます。オリジナルファイルは変更されません。続行しますか？",
+        "start": "開始",
+        "noKeyTitle": "Gemini APIキーが未設定です",
+        "noKeyMessage": "この機能を使用するにはGemini APIキーが必要です。設定画面から入力してください。",
+        "openSettings": "設定を開く",
+        "done": "タイムスタンプ付きの歌詞が作成されました。内容を確認して保存してください。",
+        "empty": "AIが歌声を検出できませんでした。",
+        "tooLarge": "圧縮後のファイルサイズが {{size}} MBとなり、制限の {{limit}} MBを超えています。",
+        "errorKey": "Gemini APIキーが無効です。設定を確認してください。",
+        "errorLimit": "Gemini APIの利用制限に達しました。後ほど再度お試しください。",
+        "errorNetwork": "Googleサーバーに接続できません。インターネット接続を確認してください。",
+        "errorRegion": "お住まいの地域では、このGemini APIキーは利用できません。",
+        "errorGeneric": "歌詞を生成できませんでした。もう一度お試しください。"
+      }
     }
   },
   "settings": {

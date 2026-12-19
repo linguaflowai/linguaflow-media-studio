@@ -150,7 +150,26 @@
       "replaceTitle": "Zastąpić istniejący tekst?",
       "replaceMessage": "Pole tekstu zawiera już treść. Czy chcesz ją zastąpić?",
       "replace": "Zastąp",
-      "attribution": "Tekst dzięki uprzejmości LRCLIB (lrclib.net)"
+      "attribution": "Tekst dzięki uprzejmości LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Generuj przez AI",
+        "compressing": "Kompresowanie dźwięku...",
+        "generating": "AI generuje tekst...",
+        "confirmTitle": "Generowanie tekstu przez AI",
+        "confirmMessage": "Skompresowana kopia utworu zostanie wysłana do Google Gemini. Oryginał pozostanie bez zmian. Kontynuować?",
+        "start": "Rozpocznij",
+        "noKeyTitle": "Brak klucza Gemini",
+        "noKeyMessage": "Ta funkcja wymaga klucza API Gemini. Możesz go wprowadzić w ustawieniach.",
+        "openSettings": "Ustawienia",
+        "done": "Wygenerowano tekst ze znacznikami czasu. Sprawdź tekst i zapisz zmiany.",
+        "empty": "Sztuczna inteligencja nie wykryła śpiewanego tekstu.",
+        "tooLarge": "Skompresowany plik o rozmiarze {{size}} MB przekracza limit {{limit}} MB.",
+        "errorKey": "Klucz Gemini został odrzucony. Sprawdź go w ustawieniach.",
+        "errorLimit": "Limit klucza Gemini został wyczerpany. Spróbuj ponownie później.",
+        "errorNetwork": "Brak połączenia z Google. Sprawdź swoje połączenie internetowe.",
+        "errorRegion": "Usługa Gemini jest niedostępna w Twoim regionie przy użyciu tego klucza.",
+        "errorGeneric": "Nie udało się wygenerować tekstu. Spróbuj ponownie."
+      }
     }
   },
   "settings": {

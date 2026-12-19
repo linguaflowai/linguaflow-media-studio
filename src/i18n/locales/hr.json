@@ -150,7 +150,26 @@
       "replaceTitle": "Zamijeniti postojeći tekst?",
       "replaceMessage": "Polje za tekst već sadrži sadržaj. Želite li ga zamijeniti?",
       "replace": "Zamijeni",
-      "attribution": "Tekst putem LRCLIB-a (lrclib.net)"
+      "attribution": "Tekst putem LRCLIB-a (lrclib.net)",
+      "ai": {
+        "button": "Generiraj pomoću AI",
+        "compressing": "Sažimanje audija...",
+        "generating": "AI generira tekst pjesme...",
+        "confirmTitle": "Generiraj tekst pomoću AI",
+        "confirmMessage": "Sažeta kopija pjesme bit će poslana na Google Gemini. Izvornik ostaje nepromijenjen. Nastaviti?",
+        "start": "Pokreni",
+        "noKeyTitle": "Nedostaje Gemini ključ",
+        "noKeyMessage": "Za ovu je značajku potreban Gemini API ključ. Možeš ga unijeti u postavkama.",
+        "openSettings": "Postavke",
+        "done": "Tekst s vremenskim oznakama je generiran. Provjeri tekst i spremi promjene.",
+        "empty": "AI nije uspio prepoznati otpjevani tekst.",
+        "tooLarge": "Sažeta datoteka od {{size}} MB veća je od ograničenja od {{limit}} MB.",
+        "errorKey": "Gemini ključ je odbijen. Provjeri ga u postavkama.",
+        "errorLimit": "Kvota Gemini ključa je iscrpljena. Pokušaj ponovno kasnije.",
+        "errorNetwork": "Nema veze s Googleom. Provjeri internetsku vezu.",
+        "errorRegion": "Gemini nije dostupan u tvojoj regiji s ovim ključem.",
+        "errorGeneric": "Tekst nije bilo moguće generirati. Pokušaj ponovno."
+      }
     }
   },
   "settings": {

@@ -150,7 +150,26 @@
       "replaceTitle": "Thay thế nội dung hiện tại?",
       "replaceMessage": "Lời bài hát đã có nội dung. Bạn có muốn thay thế không?",
       "replace": "Thay thế",
-      "attribution": "Lời bài hát qua LRCLIB (lrclib.net)"
+      "attribution": "Lời bài hát qua LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Tạo bằng AI",
+        "compressing": "Đang nén âm thanh...",
+        "generating": "AI đang tạo lời bài hát...",
+        "confirmTitle": "Tạo lời bài hát bằng AI",
+        "confirmMessage": "Một bản sao đã nén của bài hát sẽ được gửi tới Google Gemini. Bản gốc vẫn được giữ nguyên. Bạn có muốn tiếp tục?",
+        "start": "Bắt đầu",
+        "noKeyTitle": "Thiếu khóa Gemini",
+        "noKeyMessage": "Tính năng này yêu cầu khóa API Gemini. Bạn có thể nhập khóa này trong phần cài đặt.",
+        "openSettings": "Cài đặt",
+        "done": "Lời bài hát kèm dấu thời gian đã được tạo. Vui lòng kiểm tra lại nội dung và lưu các thay đổi.",
+        "empty": "AI không thể nhận dạng được lời bài hát nào.",
+        "tooLarge": "Tệp đã nén có dung lượng {{size}} MB, vượt quá giới hạn cho phép là {{limit}} MB.",
+        "errorKey": "Khóa Gemini không hợp lệ. Vui lòng kiểm tra lại trong phần cài đặt.",
+        "errorLimit": "Hạn mức sử dụng của khóa Gemini đã cạn kiệt. Vui lòng thử lại sau.",
+        "errorNetwork": "Không thể kết nối với Google. Vui lòng kiểm tra lại kết nối internet của bạn.",
+        "errorRegion": "Gemini không khả dụng tại khu vực của bạn với khóa này.",
+        "errorGeneric": "Không thể tạo lời bài hát. Vui lòng thử lại sau."
+      }
     }
   },
   "settings": {

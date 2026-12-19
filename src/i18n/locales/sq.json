@@ -150,7 +150,26 @@
       "replaceTitle": "Të zëvendësohet teksti ekzistues?",
       "replaceMessage": "Fusha e tekstit përmban tashmë tekst. Dëshironi ta zëvendësoni atë?",
       "replace": "Zëvendëso",
-      "attribution": "Teksti përmes LRCLIB (lrclib.net)"
+      "attribution": "Teksti përmes LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Gjenero me AI",
+        "compressing": "Duke kompresuar audion...",
+        "generating": "AI po gjeneron tekstin...",
+        "confirmTitle": "Gjenero tekstin me AI",
+        "confirmMessage": "Një kopje e kompresuar e këngës do t'i dërgohet Google Gemini. Origjinali do të mbetet i pandryshuar. Dëshironi të vazhdoni?",
+        "start": "Fillo",
+        "noKeyTitle": "Mungon çelësi i Gemini",
+        "noKeyMessage": "Për këtë funksion nevojitet një çelës API i Gemini. Mund ta vendosni atë te cilësimet.",
+        "openSettings": "Cilësimet",
+        "done": "Teksti me vula kohore u gjenerua. Ju lutemi kontrolloni tekstin dhe ruani ndryshimet.",
+        "empty": "AI nuk arriti të identifikonte asnjë tekst të kënduar.",
+        "tooLarge": "Skedari i kompresuar prej {{size}} MB e tejkalon kufirin prej {{limit}} MB.",
+        "errorKey": "Çelësi i Gemini u refuzua. Ju lutemi kontrolloni atë te cilësimet.",
+        "errorLimit": "Kuota e çelësit të Gemini është shteruar. Ju lutemi provoni përsëri më vonë.",
+        "errorNetwork": "Nuk ka lidhje me Google. Ju lutemi kontrolloni lidhjen tuaj të internetit.",
+        "errorRegion": "Gemini nuk është i disponueshëm në rajonin tuaj me këtë çelës.",
+        "errorGeneric": "Teksti nuk mund të gjenerohej. Ju lutemi provoni përsëri."
+      }
     }
   },
   "settings": {

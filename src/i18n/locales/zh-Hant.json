@@ -150,7 +150,26 @@
       "replaceTitle": "取代現有文字？",
       "replaceMessage": "歌詞欄位中已有文字。是否要將其取代？",
       "replace": "取代",
-      "attribution": "歌詞來源：LRCLIB (lrclib.net)"
+      "attribution": "歌詞來源：LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "使用 AI 產生",
+        "compressing": "正在壓縮音訊...",
+        "generating": "AI 正在產生歌詞...",
+        "confirmTitle": "使用 AI 產生歌詞",
+        "confirmMessage": "系統將傳送一份音訊的壓縮副本至 Google Gemini。原始檔案將保持不變。是否繼續？",
+        "start": "開始",
+        "noKeyTitle": "缺少 Gemini 金鑰",
+        "noKeyMessage": "此功能需要 Gemini API 金鑰，您可以在設定中輸入。",
+        "openSettings": "前往設定",
+        "done": "已產生帶有時間戳記的歌詞。請檢查文字內容並儲存變更。",
+        "empty": "AI 無法識別出任何歌詞內容。",
+        "tooLarge": "壓縮後的檔案大小為 {{size}} MB，已超過 {{limit}} MB 的限制。",
+        "errorKey": "Gemini 金鑰驗證失敗，請前往設定檢查。",
+        "errorLimit": "Gemini 金鑰配額已耗盡，請稍後再試。",
+        "errorNetwork": "無法連線至 Google，請檢查您的網路連線。",
+        "errorRegion": "Gemini 在您所在的地區無法使用此金鑰。",
+        "errorGeneric": "無法產生歌詞，請再試一次。"
+      }
     }
   },
   "settings": {

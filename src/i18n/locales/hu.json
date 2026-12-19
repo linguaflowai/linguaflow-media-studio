@@ -150,7 +150,26 @@
       "replaceTitle": "Lecseréled a meglévő szöveget?",
       "replaceMessage": "A dalszöveg mező már tartalmaz szöveget. Szeretnéd lecserélni?",
       "replace": "Csere",
-      "attribution": "Dalszöveg az LRCLIB (lrclib.net) által"
+      "attribution": "Dalszöveg az LRCLIB (lrclib.net) által",
+      "ai": {
+        "button": "Létrehozás MI-vel",
+        "compressing": "Hang tömörítése...",
+        "generating": "Dalszöveg generálása MI-vel...",
+        "confirmTitle": "Dalszöveg készítése MI-vel",
+        "confirmMessage": "A dal egy tömörített másolata elküldésre kerül a Google Gemini szolgáltatásnak. Az eredeti fájl változatlan marad. Folytatod?",
+        "start": "Indítás",
+        "noKeyTitle": "Hiányzó Gemini-kulcs",
+        "noKeyMessage": "Ehhez a funkcióhoz egy Gemini API-kulcs szükséges. A beállításokban adhatod meg.",
+        "openSettings": "Beállítások",
+        "done": "Az időbélyeggel ellátott dalszöveg elkészült. Kérlek, ellenőrizd a szöveget, és mentsd a módosításokat.",
+        "empty": "A mesterséges intelligencia nem tudott dalszöveget felismerni.",
+        "tooLarge": "A tömörített fájl mérete {{size}} MB, ami meghaladja a {{limit}} MB-os korlátot.",
+        "errorKey": "A Gemini-kulcs érvénytelen. Kérlek, ellenőrizd a beállításokban.",
+        "errorLimit": "A Gemini-kulcs kerete kimerült. Kérlek, próbáld meg később.",
+        "errorNetwork": "Nincs kapcsolat a Google-lal. Kérlek, ellenőrizd az internetkapcsolatodat.",
+        "errorRegion": "A Gemini ezzel a kulccsal nem érhető el a régiódban.",
+        "errorGeneric": "A dalszöveget nem sikerült létrehozni. Kérlek, próbáld újra."
+      }
     }
   },
   "settings": {

@@ -150,7 +150,26 @@
       "replaceTitle": "Korvataanko nykyinen teksti?",
       "replaceMessage": "Sanoituskentässä on jo tekstiä. Haluatko korvata sen?",
       "replace": "Korvaa",
-      "attribution": "Sanoitukset: LRCLIB (lrclib.net)"
+      "attribution": "Sanoitukset: LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Luo tekoälyllä",
+        "compressing": "Pakataan audiota...",
+        "generating": "Tekoäly luo sanoituksia...",
+        "confirmTitle": "Luo sanoitukset tekoälyllä",
+        "confirmMessage": "Kappaleesta lähetetään pakattu kopio Google Gemini -palveluun. Alkuperäinen tiedosto säilyy ennallaan. Jatketaanko?",
+        "start": "Aloita",
+        "noKeyTitle": "Gemini-avain puuttuu",
+        "noKeyMessage": "Tämä toiminto vaatii Gemini API -avaimen. Voit lisätä sen asetuksista.",
+        "openSettings": "Asetukset",
+        "done": "Aikaleimoilla varustetut sanoitukset on luotu. Tarkista teksti ja tallenna muutokset.",
+        "empty": "Tekoäly ei tunnistanut laulua.",
+        "tooLarge": "Pakattu tiedosto on {{size}} MB, mikä ylittää {{limit}} MB:n rajan.",
+        "errorKey": "Gemini-avain hylättiin. Tarkista se asetuksista.",
+        "errorLimit": "Gemini-avaimen kiintiö on täynnä. Yritä myöhemmin uudelleen.",
+        "errorNetwork": "Ei yhteyttä Googleen. Tarkista internetyhteytesi.",
+        "errorRegion": "Gemini ei ole käytettävissä alueellasi tällä avaimella.",
+        "errorGeneric": "Sanoitusten luominen epäonnistui. Yritä uudelleen."
+      }
     }
   },
   "settings": {

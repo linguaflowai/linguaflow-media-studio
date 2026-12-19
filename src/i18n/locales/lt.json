@@ -150,7 +150,26 @@
       "replaceTitle": "Pakeisti esamą tekstą?",
       "replaceMessage": "Teksto lauke jau yra įrašytas tekstas. Ar norite jį pakeisti?",
       "replace": "Pakeisti",
-      "attribution": "Tekstai per LRCLIB (lrclib.net)"
+      "attribution": "Tekstai per LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Kurti su DI",
+        "compressing": "Glaudinamas garsas...",
+        "generating": "DI kuria dainų tekstą...",
+        "confirmTitle": "Kurti dainų tekstą su DI",
+        "confirmMessage": "Suspausta kūrinio kopija bus išsiųsta į „Google Gemini“. Originalas liks nepakeistas. Tęsti?",
+        "start": "Pradėti",
+        "noKeyTitle": "Trūksta „Gemini“ rakto",
+        "noKeyMessage": "Šiai funkcijai reikalingas „Gemini“ API raktas. Galite jį įvesti nustatymuose.",
+        "openSettings": "Nustatymai",
+        "done": "Dainų tekstas su laiko žymomis sukurtas. Patikrinkite tekstą ir išsaugokite pakeitimus.",
+        "empty": "DI nepavyko aptikti dainuojamo teksto.",
+        "tooLarge": "Suspaustas failas ({{size}} MB) viršija {{limit}} MB limitą.",
+        "errorKey": "„Gemini“ raktas atmestas. Patikrinkite jį nustatymuose.",
+        "errorLimit": "„Gemini“ rakto kvota išnaudota. Bandykite dar kartą vėliau.",
+        "errorNetwork": "Nėra ryšio su „Google“. Patikrinkite interneto ryšį.",
+        "errorRegion": "„Gemini“ jūsų regione su šiuo raktu nepasiekiamas.",
+        "errorGeneric": "Nepavyko sukurti dainų teksto. Bandykite dar kartą."
+      }
     }
   },
   "settings": {

@@ -150,7 +150,26 @@
       "replaceTitle": "Mavjud matn almashtirilsinmi?",
       "replaceMessage": "Matn maydonida allaqachon ma'lumot mavjud. Uni almashtirishni xohlaysizmi?",
       "replace": "Almashtirish",
-      "attribution": "Qo'shiq matni LRCLIB orqali (lrclib.net)"
+      "attribution": "Qo'shiq matni LRCLIB orqali (lrclib.net)",
+      "ai": {
+        "button": "AI yordamida yaratish",
+        "compressing": "Audio siqilmoqda...",
+        "generating": "AI matnni yaratmoqda...",
+        "confirmTitle": "AI yordamida matn yaratish",
+        "confirmMessage": "Trekning siqilgan nusxasi Google Gemini'ga yuboriladi. Asl nusxa o'zgarishsiz qoladi. Davom etasizmi?",
+        "start": "Boshlash",
+        "noKeyTitle": "Gemini kaliti topilmadi",
+        "noKeyMessage": "Ushbu funksiya uchun Gemini API kaliti talab qilinadi. Uni sozlamalar orqali kiritishingiz mumkin.",
+        "openSettings": "Sozlamalar",
+        "done": "Vaqt belgilari bilan matn yaratildi. Iltimos, matnni tekshiring va o'zgarishlarni saqlang.",
+        "empty": "AI qo'shiq matnini aniqlay olmadi.",
+        "tooLarge": "Siqilgan fayl hajmi {{size}} MB, bu {{limit}} MB limitdan kattaroq.",
+        "errorKey": "Gemini kaliti rad etildi. Iltimos, sozlamalarda uni tekshiring.",
+        "errorLimit": "Gemini kalitining limiti tugadi. Iltimos, keyinroq qayta urinib ko'ring.",
+        "errorNetwork": "Google bilan aloqa yo'q. Iltimos, internet aloqangizni tekshiring.",
+        "errorRegion": "Gemini ushbu kalit bilan mintaqangizda mavjud emas.",
+        "errorGeneric": "Matnni yaratib bo'lmadi. Iltimos, qayta urinib ko'ring."
+      }
     }
   },
   "settings": {

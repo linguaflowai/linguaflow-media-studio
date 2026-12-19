@@ -150,7 +150,26 @@
       "replaceTitle": "Înlocuiești textul existent?",
       "replaceMessage": "Câmpul pentru versuri conține deja text. Dorești să îl înlocuiești?",
       "replace": "Înlocuiește",
-      "attribution": "Versuri prin LRCLIB (lrclib.net)"
+      "attribution": "Versuri prin LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Generează cu AI",
+        "compressing": "Se comprimă fișierul audio...",
+        "generating": "AI generează versurile...",
+        "confirmTitle": "Generare versuri prin AI",
+        "confirmMessage": "O copie comprimată a piesei va fi trimisă către Google Gemini. Originalul va rămâne neschimbat. Continui?",
+        "start": "Start",
+        "noKeyTitle": "Cheia API Gemini lipsește",
+        "noKeyMessage": "Această funcție necesită o cheie API Gemini. O poți introduce în setări.",
+        "openSettings": "Setări",
+        "done": "Versurile cu marcaje temporale au fost generate. Te rugăm să verifici textul și să salvezi modificările.",
+        "empty": "AI-ul nu a putut detecta niciun text cântat.",
+        "tooLarge": "Fișierul comprimat are {{size}} MB și depășește limita de {{limit}} MB.",
+        "errorKey": "Cheia Gemini a fost respinsă. Te rugăm să o verifici în setări.",
+        "errorLimit": "Cota pentru cheia Gemini a fost epuizată. Te rugăm să încerci din nou mai târziu.",
+        "errorNetwork": "Nu există conexiune cu Google. Te rugăm să verifici conexiunea la internet.",
+        "errorRegion": "Gemini nu este disponibil în regiunea ta cu această cheie.",
+        "errorGeneric": "Versurile nu au putut fi generate. Te rugăm să încerci din nou."
+      }
     }
   },
   "settings": {

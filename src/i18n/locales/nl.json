@@ -150,7 +150,26 @@
       "replaceTitle": "Bestaande tekst vervangen?",
       "replaceMessage": "Het songtekstveld bevat al tekst. Wil je deze vervangen?",
       "replace": "Vervangen",
-      "attribution": "Songtekst via LRCLIB (lrclib.net)"
+      "attribution": "Songtekst via LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Genereren met AI",
+        "compressing": "Audio wordt gecomprimeerd...",
+        "generating": "AI genereert songtekst...",
+        "confirmTitle": "Songtekst genereren met AI",
+        "confirmMessage": "Een gecomprimeerde kopie van het nummer wordt naar Google Gemini verzonden. Het origineel blijft ongewijzigd. Doorgaan?",
+        "start": "Starten",
+        "noKeyTitle": "Gemini-sleutel ontbreekt",
+        "noKeyMessage": "Voor deze functie is een Gemini-API-sleutel vereist. Je kunt deze invoeren in de instellingen.",
+        "openSettings": "Instellingen",
+        "done": "Songtekst met tijdstempels is gegenereerd. Controleer de tekst en sla de wijzigingen op.",
+        "empty": "De AI kon geen gezongen tekst detecteren.",
+        "tooLarge": "Het gecomprimeerde bestand is met {{size}} MB groter dan de limiet van {{limit}} MB.",
+        "errorKey": "De Gemini-sleutel is geweigerd. Controleer deze in de instellingen.",
+        "errorLimit": "Het quotum van de Gemini-sleutel is verbruikt. Probeer het later opnieuw.",
+        "errorNetwork": "Geen verbinding met Google. Controleer je internetverbinding.",
+        "errorRegion": "Gemini is in jouw regio niet beschikbaar met deze sleutel.",
+        "errorGeneric": "De songtekst kon niet worden gegenereerd. Probeer het opnieuw."
+      }
     }
   },
   "settings": {

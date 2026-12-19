@@ -150,7 +150,26 @@
       "replaceTitle": "Remplacer le texte existant ?",
       "replaceMessage": "Le champ des paroles contient déjà du texte. Voulez-vous le remplacer ?",
       "replace": "Remplacer",
-      "attribution": "Paroles via LRCLIB (lrclib.net)"
+      "attribution": "Paroles via LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Générer avec l'IA",
+        "compressing": "Compression de l'audio en cours...",
+        "generating": "L'IA génère les paroles...",
+        "confirmTitle": "Générer les paroles avec l'IA",
+        "confirmMessage": "Une copie compressée du titre sera envoyée à Google Gemini. L'original restera inchangé. Continuer ?",
+        "start": "Démarrer",
+        "noKeyTitle": "Clé Gemini manquante",
+        "noKeyMessage": "Cette fonctionnalité nécessite une clé d'API Gemini. Vous pouvez l'ajouter dans les paramètres.",
+        "openSettings": "Paramètres",
+        "done": "Les paroles horodatées ont été générées. Veuillez vérifier le texte et enregistrer les modifications.",
+        "empty": "L'IA n'a pas pu détecter de paroles chantées.",
+        "tooLarge": "Avec {{size}} Mo, le fichier compressé dépasse la limite autorisée de {{limit}} Mo.",
+        "errorKey": "La clé Gemini a été refusée. Veuillez la vérifier dans les paramètres.",
+        "errorLimit": "Le quota de la clé Gemini est épuisé. Veuillez réessayer plus tard.",
+        "errorNetwork": "Impossible de se connecter à Google. Veuillez vérifier votre connexion Internet.",
+        "errorRegion": "Gemini n'est pas disponible dans votre région avec cette clé.",
+        "errorGeneric": "Les paroles n'ont pas pu être générées. Veuillez réessayer."
+      }
     }
   },
   "settings": {

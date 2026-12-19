@@ -150,7 +150,26 @@
       "replaceTitle": "Badilisha maandishi yaliyopo?",
       "replaceMessage": "Sehemu ya maneno ya wimbo tayari ina maandishi. Je, ungependa kuyaondoa na kuweka haya mapya?",
       "replace": "Badilisha",
-      "attribution": "Maneno ya wimbo kupitia LRCLIB (lrclib.net)"
+      "attribution": "Maneno ya wimbo kupitia LRCLIB (lrclib.net)",
+      "ai": {
+        "button": "Tengeneza kwa AI",
+        "compressing": "Inabana sauti...",
+        "generating": "AI inatengeneza maneno ya wimbo...",
+        "confirmTitle": "Tengeneza maneno ya wimbo kwa AI",
+        "confirmMessage": "Nakala iliyobanwa ya wimbo huu itatumwa kwa Google Gemini. Faili asilia haitabadilishwa. Je, unataka kuendelea?",
+        "start": "Anza",
+        "noKeyTitle": "Ufunguo wa Gemini haupatikani",
+        "noKeyMessage": "Kipengele hiki kinahitaji ufunguo wa API ya Gemini. Unaweza kuuongeza kwenye mipangilio.",
+        "openSettings": "Mipangilio",
+        "done": "Maneno ya wimbo yenye mihuri ya muda yameundwa. Tafadhali kagua maandishi na uhifadhi mabadiliko.",
+        "empty": "AI haikuweza kutambua maneno yoyote yanayoimbwa.",
+        "tooLarge": "Faili iliyobanwa ina ukubwa wa MB {{size}}, ambayo ni kubwa kuliko kikomo cha MB {{limit}}.",
+        "errorKey": "Ufunguo wa Gemini umekataliwa. Tafadhali uweke upya katika mipangilio.",
+        "errorLimit": "Kikomo cha matumizi ya ufunguo wa Gemini kimefikiwa. Tafadhali jaribu tena baadaye.",
+        "errorNetwork": "Hakuna muunganisho kwa Google. Tafadhali angalia muunganisho wako wa intaneti.",
+        "errorRegion": "Gemini haipatikani katika eneo lako kwa kutumia ufunguo huu.",
+        "errorGeneric": "Imeshindwa kutengeneza maneno ya wimbo. Tafadhali jaribu tena."
+      }
     }
   },
   "settings": {

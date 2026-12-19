@@ -150,7 +150,26 @@
       "replaceTitle": "Mövcud mətn əvəz olunsun?",
       "replaceMessage": "Mahnı sözləri sahəsində artıq mətn var. O, əvəz olunsunmu?",
       "replace": "Əvəz et",
-      "attribution": "Mahnı sözləri LRCLIB vasitəsilə (lrclib.net)"
+      "attribution": "Mahnı sözləri LRCLIB vasitəsilə (lrclib.net)",
+      "ai": {
+        "button": "Süni intellektlə yarat",
+        "compressing": "Audio sıxılır...",
+        "generating": "Süni intellekt sözləri yaradır...",
+        "confirmTitle": "Süni intellektlə sözləri yarat",
+        "confirmMessage": "Trekin sıxılmış surəti Google Gemini-yə göndəriləcək. Orijinal fayl dəyişməz qalacaq. Davam edilsin?",
+        "start": "Başla",
+        "noKeyTitle": "Gemini açarı tapılmadı",
+        "noKeyMessage": "Bu funksiya üçün Gemini API açarı tələb olunur. Onu tənzimləmələrdə daxil edə bilərsiniz.",
+        "openSettings": "Tənzimləmələr",
+        "done": "Zaman damğalı sözlər yaradıldı. Zəhmət olmasa mətni yoxlayın və dəyişiklikləri yadda saxlayın.",
+        "empty": "Süni intellekt oxunan mətn aşkar edə bilmədi.",
+        "tooLarge": "Sıxılmış fayl {{size}} MB ölçüsü ilə {{limit}} MB limitindən böyükdür.",
+        "errorKey": "Gemini açarı qəbul edilmədi. Zəhmət olmasa tənzimləmələrdə onu yoxlayın.",
+        "errorLimit": "Gemini açarının kvotası tükənib. Zəhmət olmasa bir az sonra yenidən cəhd edin.",
+        "errorNetwork": "Google ilə əlaqə qurmaq mümkün deyil. Zəhmət olmasa internet bağlantınızı yoxlayın.",
+        "errorRegion": "Gemini bu açarla sizin regionda əlçatan deyil.",
+        "errorGeneric": "Sözləri yaratmaq mümkün olmadı. Zəhmət olmasa yenidən cəhd edin."
+      }
     }
   },
   "settings": {
