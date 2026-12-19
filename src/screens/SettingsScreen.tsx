@@ -15,6 +15,7 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import Constants from 'expo-constants';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
+import { AiKeySettings } from '@/components/settings/AiKeySettings';
 import { LicensesModal } from '@/components/settings/LicensesModal';
 import { ThemeEditorModal } from '@/components/settings/ThemeEditorModal';
 import { GENERATED_LICENSES } from '@/constants/licensesData';
@@ -373,6 +374,16 @@ export const SettingsScreen: React.FC = () => {
             color={theme.colors.textMuted}
           />
         </TouchableOpacity>
+        <Text
+          style={[
+            styles.sectionHeader,
+            { color: theme.colors.textMuted, fontSize: scaledFont(12) },
+          ]}
+        >
+          {t('settings.sections.ai')}
+        </Text>
+        <AiKeySettings />
+
         <Text
           style={[
             styles.sectionHeader,
