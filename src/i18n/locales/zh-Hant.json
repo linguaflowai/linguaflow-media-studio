@@ -136,6 +136,21 @@
       "searchError": "線上搜尋失敗。請檢查您的網路連線。",
       "downloadingCover": "正在下載封面圖片...",
       "attribution": "中繼資料由 MusicBrainz (CC0) 與 Cover Art Archive 提供"
+    },
+    "lyrics": {
+      "label": "歌詞",
+      "hint": "提示：使用 [mm:ss.xx] 格式的時間戳記，歌詞稍後將會在播放器中以卡拉 OK 形式顯示。",
+      "searchButton": "線上搜尋歌詞 (LRCLIB)",
+      "searching": "正在 LRCLIB 中搜尋...",
+      "missingQuery": "請先輸入標題與演出者。",
+      "noResults": "找不到歌詞。",
+      "searchError": "歌詞搜尋失敗。請檢查您的網路連線。",
+      "foundSynced": "已找到帶有時間戳記的同步歌詞。",
+      "foundPlain": "已找到無時間戳記的歌詞。",
+      "replaceTitle": "取代現有文字？",
+      "replaceMessage": "歌詞欄位中已有文字。是否要將其取代？",
+      "replace": "取代",
+      "attribution": "歌詞來源：LRCLIB (lrclib.net)"
     }
   },
   "settings": {

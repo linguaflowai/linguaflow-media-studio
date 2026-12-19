@@ -136,6 +136,21 @@
       "searchError": "Lineako bilaketak huts egin du. Mesedez, egiaztatu zure interneteko konexioa.",
       "downloadingCover": "Azaleko irudia deskargatzen...",
       "attribution": "Metadatuak MusicBrainz (CC0) eta Cover Art Archive bidez"
+    },
+    "lyrics": {
+      "label": "Letrak",
+      "hint": "Aholkua: [mm:ss.xx] formatuko denbora-markak erabiliz, testua erreproduzitzailean karaoke gisa agertuko da.",
+      "searchButton": "Bilatu letrak online (LRCLIB)",
+      "searching": "LRCLIB-en bilatzen...",
+      "missingQuery": "Mesedez, idatzi abestiaren izenburua eta artista lehenik.",
+      "noResults": "Ez da letrarik aurkitu.",
+      "searchError": "Letren bilaketak huts egin du. Mesedez, egiaztatu zure interneteko konexioa.",
+      "foundSynced": "Denbora-markak dituzten letra sinkronizatuak aurkitu dira.",
+      "foundPlain": "Denbora-markarik gabeko letrak aurkitu dira.",
+      "replaceTitle": "Dagoen testua ordezkatu?",
+      "replaceMessage": "Letren eremuak badauka testua jada. Ordeztu nahi duzu?",
+      "replace": "Ordeztu",
+      "attribution": "Letrak LRCLIB bidez (lrclib.net)"
     }
   },
   "settings": {

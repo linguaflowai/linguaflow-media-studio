@@ -136,6 +136,21 @@
       "searchError": "Netleit mistókst. Vinsamlegast athugaðu nettenginguna þína.",
       "downloadingCover": "Sæki umslag...",
       "attribution": "Lýsigögn í gegnum MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Söngtexti",
+      "hint": "Ábending: Með tímamerkjum á sniðinu [mm:ss.xx] birtist textinn sem karaoke-texti í spilaranum.",
+      "searchButton": "Leita að söngtexta á netinu (LRCLIB)",
+      "searching": "Leita í LRCLIB...",
+      "missingQuery": "Vinsamlegast sláðu fyrst inn titil og flytjanda.",
+      "noResults": "Enginn söngtexti fannst.",
+      "searchError": "Leit að söngtexta mistókst. Vinsamlegast athugaðu nettenginguna.",
+      "foundSynced": "Samstilltur söngtexti með tímamerkjum fannst.",
+      "foundPlain": "Söngtexti án tímamerkja fannst.",
+      "replaceTitle": "Skipta út núverandi texta?",
+      "replaceMessage": "Textareiturinn inniheldur nú þegar texta. Viltu skipta honum út?",
+      "replace": "Skipta út",
+      "attribution": "Söngtexti frá LRCLIB (lrclib.net)"
     }
   },
   "settings": {

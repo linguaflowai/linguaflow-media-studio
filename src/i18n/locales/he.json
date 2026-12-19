@@ -136,6 +136,21 @@
       "searchError": "החיפוש המקוון נכשל. נא לבדוק את חיבור האינטרנט שלך.",
       "downloadingCover": "מוריד תמונת עטיפה...",
       "attribution": "מטא-דאטה באמצעות MusicBrainz (CC0) ו-Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "מילים / טקסט השיר",
+      "hint": "טיפ: שימוש בחותמות זמן בפורמט [mm:ss.xx] יציג את הטקסט בנגן כקריוקי.",
+      "searchButton": "חיפוש מילים באינטרנט (LRCLIB)",
+      "searching": "מחפש ב-LRCLIB...",
+      "missingQuery": "אנא הזן תחילה את שם השיר והאמן.",
+      "noResults": "לא נמצאו מילים.",
+      "searchError": "חיפוש המילים נכשל. אנא בדוק את חיבור האינטרנט שלך.",
+      "foundSynced": "נמצאו מילים מסונכרנות עם חותמות זמן.",
+      "foundPlain": "נמצאו מילים ללא חותמות זמן.",
+      "replaceTitle": "להחליף טקסט קיים?",
+      "replaceMessage": "שדה המילים כבר מכיל טקסט. האם להחליף אותו?",
+      "replace": "החלף",
+      "attribution": "מילים באדיבות LRCLIB (lrclib.net)"
     }
   },
   "settings": {

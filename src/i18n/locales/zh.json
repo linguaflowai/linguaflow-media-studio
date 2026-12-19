@@ -136,6 +136,21 @@
       "searchError": "在线搜索失败，请检查您的网络连接。",
       "downloadingCover": "正在下载封面图片...",
       "attribution": "元数据由 MusicBrainz (CC0) & Cover Art Archive 提供"
+    },
+    "lyrics": {
+      "label": "歌词",
+      "hint": "提示：使用 [mm:ss.xx] 格式的时间戳，歌词将在播放器中以卡拉OK模式显示。",
+      "searchButton": "在线搜索歌词 (LRCLIB)",
+      "searching": "正在 LRCLIB 中搜索...",
+      "missingQuery": "请先输入歌曲标题和艺术家。",
+      "noResults": "未找到歌词。",
+      "searchError": "歌词搜索失败，请检查您的网络连接。",
+      "foundSynced": "已找到带时间戳的同步歌词。",
+      "foundPlain": "已找到无时间戳的纯文本歌词。",
+      "replaceTitle": "是否替换现有歌词？",
+      "replaceMessage": "歌词区域已有内容，是否要替换？",
+      "replace": "替换",
+      "attribution": "歌词由 LRCLIB (lrclib.net) 提供"
     }
   },
   "settings": {

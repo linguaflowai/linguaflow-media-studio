@@ -136,6 +136,21 @@
       "searchError": "Tiešsaistes meklēšana neizdevās. Lūdzu, pārbaudi interneta savienojumu.",
       "downloadingCover": "Notiek vāciņa attēla lejupielāde...",
       "attribution": "Metadati no MusicBrainz (CC0) un Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Dziesmu vārdi",
+      "hint": "Padoms: izmantojot laika zīmes formātā [mm:ss.xx], teksts atskaņotājā tiks rādīts kā karaoke.",
+      "searchButton": "Meklēt dziesmu vārdus tiešsaistē (LRCLIB)",
+      "searching": "Meklē LRCLIB...",
+      "missingQuery": "Lūdzu, vispirms ievadiet nosaukumu un izpildītāju.",
+      "noResults": "Dziesmu vārdi nav atrasti.",
+      "searchError": "Dziesmu vārdu meklēšana neizdevās. Lūdzu, pārbaudiet interneta savienojumu.",
+      "foundSynced": "Atrasti sinhronizēti dziesmu vārdi ar laika zīmēm.",
+      "foundPlain": "Atrasti dziesmu vārdi bez laika zīmēm.",
+      "replaceTitle": "Aizstāt esošo tekstu?",
+      "replaceMessage": "Dziesmu vārdu laukā jau ir teksts. Vai vēlaties to aizstāt?",
+      "replace": "Aizstāt",
+      "attribution": "Dziesmu vārdi no LRCLIB (lrclib.net)"
     }
   },
   "settings": {

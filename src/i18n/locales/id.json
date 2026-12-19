@@ -136,6 +136,21 @@
       "searchError": "Pencarian online gagal. Harap periksa koneksi internet Anda.",
       "downloadingCover": "Mengunduh gambar sampul...",
       "attribution": "Metadata melalui MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Lirik",
+      "hint": "Tips: Dengan stempel waktu dalam format [mm:ss.xx], teks akan ditampilkan sebagai lirik karaoke di pemutar.",
+      "searchButton": "Cari lirik online (LRCLIB)",
+      "searching": "Mencari di LRCLIB...",
+      "missingQuery": "Silakan masukkan judul dan artis terlebih dahulu.",
+      "noResults": "Lirik tidak ditemukan.",
+      "searchError": "Pencarian lirik gagal. Harap periksa koneksi internet Anda.",
+      "foundSynced": "Lirik tersinkronisasi dengan stempel waktu ditemukan.",
+      "foundPlain": "Lirik tanpa stempel waktu ditemukan.",
+      "replaceTitle": "Ganti teks yang ada?",
+      "replaceMessage": "Kolom lirik sudah berisi teks. Apakah Anda ingin menggantinya?",
+      "replace": "Ganti",
+      "attribution": "Lirik via LRCLIB (lrclib.net)"
     }
   },
   "settings": {

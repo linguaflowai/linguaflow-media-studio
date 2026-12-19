@@ -136,6 +136,21 @@
       "searchError": "Nabigo ang online search. Pakisuri ang iyong koneksyon sa internet.",
       "downloadingCover": "Dina-download ang cover image...",
       "attribution": "Metadata sa pamamagitan ng MusicBrainz (CC0) at Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Lyrics / Titik ng Kanta",
+      "hint": "Tip: Ang paggamit ng mga timestamp sa format na [mm:ss.xx] ay magpapakita ng teksto bilang karaoke sa player mamaya.",
+      "searchButton": "Maghanap ng lyrics online (LRCLIB)",
+      "searching": "Naghahanap sa LRCLIB...",
+      "missingQuery": "Mangyaring ilagay muna ang pamagat at artist.",
+      "noResults": "Walang natagpuang lyrics.",
+      "searchError": "Nabigo ang paghahanap ng lyrics. Mangyaring suriin ang iyong koneksyon sa internet.",
+      "foundSynced": "Nakahanap ng mga naka-sync na lyrics na may mga timestamp.",
+      "foundPlain": "Nakahanap ng mga lyrics na walang timestamp.",
+      "replaceTitle": "Palitan ang kasalukuyang teksto?",
+      "replaceMessage": "Naglalaman na ng teksto ang field ng lyrics. Gusto mo ba itong palitan?",
+      "replace": "Palitan",
+      "attribution": "Lyrics via LRCLIB (lrclib.net)"
     }
   },
   "settings": {

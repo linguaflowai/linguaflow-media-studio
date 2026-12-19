@@ -136,6 +136,21 @@
       "searchError": "Carian dalam talian gagal. Sila semak sambungan internet anda.",
       "downloadingCover": "Sedang memuat turun imej kulit...",
       "attribution": "Metadata melalui MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Lirik",
+      "hint": "Petua: Dengan menggunakan cap masa dalam format [mm:ss.xx], lirik akan dipaparkan sebagai teks karaoke dalam pemain nanti.",
+      "searchButton": "Cari lirik dalam talian (LRCLIB)",
+      "searching": "Mencari dalam LRCLIB...",
+      "missingQuery": "Sila masukkan tajuk dan artis terlebih dahulu.",
+      "noResults": "Tiada lirik ditemui.",
+      "searchError": "Carian lirik gagal. Sila semak sambungan internet anda.",
+      "foundSynced": "Lirik disegerakkan dengan cap masa ditemui.",
+      "foundPlain": "Lirik tanpa cap masa ditemui.",
+      "replaceTitle": "Ganti teks sedia ada?",
+      "replaceMessage": "Medan lirik sudah mengandungi teks. Adakah anda mahu menggantikannya?",
+      "replace": "Ganti",
+      "attribution": "Lirik melalui LRCLIB (lrclib.net)"
     }
   },
   "settings": {

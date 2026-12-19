@@ -136,6 +136,21 @@
       "searchError": "Onlayn qidiruv amalga oshmadi. Iltimos, internet aloqangizni tekshiring.",
       "downloadingCover": "Muqova rasmi yuklab olinmoqda...",
       "attribution": "Metama'lumotlar MusicBrainz (CC0) va Cover Art Archive orqali"
+    },
+    "lyrics": {
+      "label": "Qo'shiq matni",
+      "hint": "Maslahat: [mm:ss.xx] formatidagi vaqt belgilari bilan matn pleyerda karaoke tarzida ko'rsatiladi.",
+      "searchButton": "Onlayn matnni qidirish (LRCLIB)",
+      "searching": "LRCLIB'dan qidirilmoqda...",
+      "missingQuery": "Iltimos, avval qo'shiq nomi va ijrochisini kiriting.",
+      "noResults": "Qo'shiq matni topilmadi.",
+      "searchError": "Matnni qidirishda xatolik yuz berdi. Iltimos, internet aloqangizni tekshiring.",
+      "foundSynced": "Vaqt belgilari bilan sinxronlashtirilgan matn topildi.",
+      "foundPlain": "Vaqt belgilarisiz matn topildi.",
+      "replaceTitle": "Mavjud matn almashtirilsinmi?",
+      "replaceMessage": "Matn maydonida allaqachon ma'lumot mavjud. Uni almashtirishni xohlaysizmi?",
+      "replace": "Almashtirish",
+      "attribution": "Qo'shiq matni LRCLIB orqali (lrclib.net)"
     }
   },
   "settings": {

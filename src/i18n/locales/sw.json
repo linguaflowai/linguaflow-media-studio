@@ -136,6 +136,21 @@
       "searchError": "Utafutaji mtandaoni umeshindwa. Tafadhali angalia muunganisho wako wa intaneti.",
       "downloadingCover": "Inapakua picha ya jalada...",
       "attribution": "Metadeta kupitia MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Maneno ya Wimbo",
+      "hint": "Kidokezo: Kwa kutumia mihuri ya muda katika mfumo wa [mm:ss.xx], maneno yataonyeshwa kama karaoke kwenye kicheza media.",
+      "searchButton": "Tafuta maneno ya wimbo mtandaoni (LRCLIB)",
+      "searching": "Inatafuta kwenye LRCLIB...",
+      "missingQuery": "Tafadhali ingiza jina la wimbo na msanii kwanza.",
+      "noResults": "Maneno ya wimbo hayakupatikana.",
+      "searchError": "Utafutaji wa maneno umeshindwa. Tafadhali angalia muunganisho wako wa intaneti.",
+      "foundSynced": "Maneno yenye mihuri ya muda yamepatikana.",
+      "foundPlain": "Maneno yasiyo na mihuri ya muda yamepatikana.",
+      "replaceTitle": "Badilisha maandishi yaliyopo?",
+      "replaceMessage": "Sehemu ya maneno ya wimbo tayari ina maandishi. Je, ungependa kuyaondoa na kuweka haya mapya?",
+      "replace": "Badilisha",
+      "attribution": "Maneno ya wimbo kupitia LRCLIB (lrclib.net)"
     }
   },
   "settings": {

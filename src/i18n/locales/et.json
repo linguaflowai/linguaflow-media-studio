@@ -136,6 +136,21 @@
       "searchError": "Veebiotsing ebaõnnestus. Palun kontrolli oma internetiühendust.",
       "downloadingCover": "Kaanepildi allalaadimine...",
       "attribution": "Metadanded: MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Laulusõnad",
+      "hint": "Vihje: [mm:ss.xx] vormingus ajamärgiste kasutamisel kuvatakse laulusõnu pleieris karaokerežiimis.",
+      "searchButton": "Otsi laulusõnu veebist (LRCLIB)",
+      "searching": "Otsimine LRCLIB-ist...",
+      "missingQuery": "Palun sisesta esmalt pealkiri ja esitaja.",
+      "noResults": "Laulusõnu ei leitud.",
+      "searchError": "Laulusõnade otsing ebaõnnestus. Palun kontrolli oma internetiühendust.",
+      "foundSynced": "Leiti ajamärgistega sünkroonitud laulusõnad.",
+      "foundPlain": "Leiti laulusõnad ilma ajamärgisteta.",
+      "replaceTitle": "Kas asendada olemasolev tekst?",
+      "replaceMessage": "Laulusõnade väli sisaldab juba teksti. Kas soovid selle asendada?",
+      "replace": "Asenda",
+      "attribution": "Laulusõnad: LRCLIB (lrclib.net)"
     }
   },
   "settings": {

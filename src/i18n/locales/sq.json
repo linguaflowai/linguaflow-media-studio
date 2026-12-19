@@ -136,6 +136,21 @@
       "searchError": "Kërkimi online dështoi. Ju lutemi kontrolloni lidhjen tuaj të internetit.",
       "downloadingCover": "Po shkarkohet imazhi i kopertinës...",
       "attribution": "Metadatat përmes MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Teksti i këngës",
+      "hint": "Këshillë: Duke përdorur vula kohore në formatin [mm:ss.xx], teksti do të shfaqet si tekst karaoke në player.",
+      "searchButton": "Kërko tekstin në internet (LRCLIB)",
+      "searching": "Duke kërkuar në LRCLIB...",
+      "missingQuery": "Ju lutemi shkruani fillimisht titullin dhe artistin.",
+      "noResults": "Nuk u gjet asnjë tekst.",
+      "searchError": "Kërkimi i tekstit dështoi. Ju lutemi kontrolloni lidhjen tuaj të internetit.",
+      "foundSynced": "U gjet tekst i sinkronizuar me vula kohore.",
+      "foundPlain": "U gjet tekst pa vula kohore.",
+      "replaceTitle": "Të zëvendësohet teksti ekzistues?",
+      "replaceMessage": "Fusha e tekstit përmban tashmë tekst. Dëshironi ta zëvendësoni atë?",
+      "replace": "Zëvendëso",
+      "attribution": "Teksti përmes LRCLIB (lrclib.net)"
     }
   },
   "settings": {

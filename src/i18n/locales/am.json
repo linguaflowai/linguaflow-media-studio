@@ -136,6 +136,21 @@
       "searchError": "የመስመር ላይ ፍለጋ አልተሳካም። እባክዎ የበይነመረብ ግንኙነትዎን ያረጋግጡ።",
       "downloadingCover": "የሽፋን ምስል እየወረደ ነው...",
       "attribution": "ሜታዳታ በMusicBrainz (CC0) እና በCover Art Archive የቀረበ"
+    },
+    "lyrics": {
+      "label": "ግጥም / የዘፈን ግጥም",
+      "hint": "ጠቃሚ ምክር፡ በ [mm:ss.xx] ቅርጸት የሰዓት ማህተሞችን ከተጠቀሙ፣ ግጥሙ በፕሌየሩ ላይ እንደ ካራኦኬ ጽሁፍ ይታያል።",
+      "searchButton": "ግጥሞችን በመስመር ላይ ፈልግ (LRCLIB)",
+      "searching": "በ LRCLIB በመፈለግ ላይ...",
+      "missingQuery": "እባክዎ መጀመሪያ የዘፈኑን ርዕስ እና አርቲስት ያስገቡ።",
+      "noResults": "ምንም ግጥም አልተገኘም።",
+      "searchError": "የግጥም ፍለጋ አልተሳካም። እባክዎ የኢንተርኔት ግንኙነትዎን ያረጋግጡ።",
+      "foundSynced": "የሰዓት ማህተም ያላቸው የተመሳሰሉ ግጥሞች ተገኝተዋል።",
+      "foundPlain": "የሰዓት ማህተም የሌላቸው ግጥሞች ተገኝተዋል።",
+      "replaceTitle": "ያለውን ጽሁፍ መተካት?",
+      "replaceMessage": "የግጥም መስኩ ቀድሞውኑ ጽሁፍ ይዟል። እንዲተካ ይፈልጋሉ?",
+      "replace": "ተካ",
+      "attribution": "ግጥሞች በ LRCLIB (lrclib.net)"
     }
   },
   "settings": {

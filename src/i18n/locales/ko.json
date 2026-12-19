@@ -136,6 +136,21 @@
       "searchError": "온라인 검색에 실패했습니다. 인터넷 연결을 확인하세요.",
       "downloadingCover": "커버 이미지를 다운로드하는 중...",
       "attribution": "MusicBrainz (CC0) 및 Cover Art Archive를 통한 메타데이터"
+    },
+    "lyrics": {
+      "label": "가사",
+      "hint": "팁: [mm:ss.xx] 형식의 타임스탬프를 사용하면 플레이어에서 노래방 자막처럼 표시됩니다.",
+      "searchButton": "온라인에서 가사 검색 (LRCLIB)",
+      "searching": "LRCLIB에서 검색 중...",
+      "missingQuery": "먼저 제목과 아티스트를 입력해 주세요.",
+      "noResults": "가사를 찾을 수 없습니다.",
+      "searchError": "가사 검색에 실패했습니다. 인터넷 연결을 확인해 주세요.",
+      "foundSynced": "타임스탬프가 포함된 동기화 가사를 찾았습니다.",
+      "foundPlain": "타임스탬프가 없는 가사를 찾았습니다.",
+      "replaceTitle": "기존 텍스트를 바꾸시겠습니까?",
+      "replaceMessage": "가사 필드에 이미 텍스트가 있습니다. 바꾸시겠습니까?",
+      "replace": "바꾸기",
+      "attribution": "LRCLIB 제공 가사 (lrclib.net)"
     }
   },
   "settings": {

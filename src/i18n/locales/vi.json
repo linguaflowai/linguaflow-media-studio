@@ -136,6 +136,21 @@
       "searchError": "Tìm kiếm trực tuyến thất bại. Vui lòng kiểm tra kết nối internet của bạn.",
       "downloadingCover": "Đang tải xuống ảnh bìa...",
       "attribution": "Siêu dữ liệu qua MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Lời bài hát",
+      "hint": "Mẹo: Sử dụng mốc thời gian theo định dạng [mm:ss.xx] để lời bài hát hiển thị dưới dạng karaoke trong trình phát.",
+      "searchButton": "Tìm lời bài hát trực tuyến (LRCLIB)",
+      "searching": "Đang tìm kiếm trên LRCLIB...",
+      "missingQuery": "Vui lòng nhập tên bài hát và nghệ sĩ trước.",
+      "noResults": "Không tìm thấy lời bài hát.",
+      "searchError": "Tìm kiếm lời bài hát thất bại. Vui lòng kiểm tra kết nối internet của bạn.",
+      "foundSynced": "Đã tìm thấy lời bài hát đồng bộ có mốc thời gian.",
+      "foundPlain": "Đã tìm thấy lời bài hát không có mốc thời gian.",
+      "replaceTitle": "Thay thế nội dung hiện tại?",
+      "replaceMessage": "Lời bài hát đã có nội dung. Bạn có muốn thay thế không?",
+      "replace": "Thay thế",
+      "attribution": "Lời bài hát qua LRCLIB (lrclib.net)"
     }
   },
   "settings": {

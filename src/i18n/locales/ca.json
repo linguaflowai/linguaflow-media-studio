@@ -136,6 +136,21 @@
       "searchError": "La cerca en línia ha fallat. Comproveu la vostra connexió a Internet.",
       "downloadingCover": "S'està descarregant la caràtula...",
       "attribution": "Metadades via MusicBrainz (CC0) i Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Lletra",
+      "hint": "Consell: Amb marques de temps en format [mm:ss.xx], la lletra es mostrarà al reproductor com a karaoke.",
+      "searchButton": "Cercar lletra en línia (LRCLIB)",
+      "searching": "Cercant a LRCLIB...",
+      "missingQuery": "Introduïu primer el títol i l'artista.",
+      "noResults": "No s'ha trobat cap lletra.",
+      "searchError": "La cerca de lletra ha fallat. Comproveu la vostra connexió a Internet.",
+      "foundSynced": "S'ha trobat lletra sincronitzada amb marques de temps.",
+      "foundPlain": "S'ha trobat lletra sense marques de temps.",
+      "replaceTitle": "Voleu substituir el text existent?",
+      "replaceMessage": "El camp de lletra ja conté text. Voleu substituir-lo?",
+      "replace": "Substituir",
+      "attribution": "Lletra via LRCLIB (lrclib.net)"
     }
   },
   "settings": {

@@ -136,6 +136,21 @@
       "searchError": "Aanlyn-soektog het misluk. Kontroleer asseblief jou internetverbinding.",
       "downloadingCover": "Besig om omslagbeeld af te laai...",
       "attribution": "Metadata via MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Lirieke",
+      "hint": "Wenk: Met tydstempels in die formaat [mm:ss.xx] word die teks later in die speler as karaoke-teks vertoon.",
+      "searchButton": "Soek lirieke aanlyn (LRCLIB)",
+      "searching": "Besig om in LRCLIB te soek...",
+      "missingQuery": "Voer asseblief eers die titel en kunstenaar in.",
+      "noResults": "Geen lirieke gevind nie.",
+      "searchError": "Liriekesoektog het misluk. Gaan asseblief jou internetverbinding na.",
+      "foundSynced": "Gesinchroniseerde lirieke met tydstempels gevind.",
+      "foundPlain": "Lirieke sonder tydstempels gevind.",
+      "replaceTitle": "Bestaande teks vervang?",
+      "replaceMessage": "Die lirieke-veld bevat reeds teks. Wil jy dit vervang?",
+      "replace": "Vervang",
+      "attribution": "Lirieke via LRCLIB (lrclib.net)"
     }
   },
   "settings": {

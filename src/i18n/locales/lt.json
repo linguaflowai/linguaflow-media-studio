@@ -136,6 +136,21 @@
       "searchError": "Paieška internete nepavyko. Patikrinkite interneto ryšį.",
       "downloadingCover": "Atsisiunčiamas viršelis...",
       "attribution": "Metaduomenys per „MusicBrainz“ (CC0) ir „Cover Art Archive“"
+    },
+    "lyrics": {
+      "label": "Dainų tekstai",
+      "hint": "Patarimas: naudojant laiko žymas formatu [mm:ss.xx], tekstas grotuve bus rodomas kaip karaoke.",
+      "searchButton": "Ieškoti tekstų internete (LRCLIB)",
+      "searching": "Ieškoma LRCLIB...",
+      "missingQuery": "Pirmiausia įveskite kūrinio pavadinimą ir atlikėją.",
+      "noResults": "Tekstų nerasta.",
+      "searchError": "Tekstų paieška nepavyko. Patikrinkite interneto ryšį.",
+      "foundSynced": "Rasti sinchronizuoti tekstai su laiko žymomis.",
+      "foundPlain": "Rasti tekstai be laiko žymų.",
+      "replaceTitle": "Pakeisti esamą tekstą?",
+      "replaceMessage": "Teksto lauke jau yra įrašytas tekstas. Ar norite jį pakeisti?",
+      "replace": "Pakeisti",
+      "attribution": "Tekstai per LRCLIB (lrclib.net)"
     }
   },
   "settings": {

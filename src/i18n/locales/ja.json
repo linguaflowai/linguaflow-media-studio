@@ -136,6 +136,21 @@
       "searchError": "オンライン検索に失敗しました。インターネット接続を確認してください。",
       "downloadingCover": "カバー画像をダウンロード中...",
       "attribution": "メタデータ提供: MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "歌詞",
+      "hint": "ヒント: [mm:ss.xx] 形式のタイムスタンプを含めると、プレイヤーでカラオケのように歌詞が表示されます。",
+      "searchButton": "オンラインで歌詞を検索 (LRCLIB)",
+      "searching": "LRCLIBを検索中...",
+      "missingQuery": "先にタイトルとアーティストを入力してください。",
+      "noResults": "歌詞が見つかりませんでした。",
+      "searchError": "歌詞の検索に失敗しました。インターネット接続を確認してください。",
+      "foundSynced": "タイムスタンプ付きの同期歌詞が見つかりました。",
+      "foundPlain": "タイムスタンプなしの歌詞が見つかりました。",
+      "replaceTitle": "既存の歌詞を置き換えますか？",
+      "replaceMessage": "歌詞フィールドにはすでにテキストが入力されています。置き換えてもよろしいですか？",
+      "replace": "置き換える",
+      "attribution": "Lyrics via LRCLIB (lrclib.net)"
     }
   },
   "settings": {
