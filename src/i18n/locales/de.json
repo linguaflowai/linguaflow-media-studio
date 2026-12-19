@@ -136,6 +136,21 @@
       "searchError": "Online-Suche fehlgeschlagen. Bitte prüfe deine Internetverbindung.",
       "downloadingCover": "Coverbild wird heruntergeladen...",
       "attribution": "Metadaten via MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Lyrics / Liedtext",
+      "hint": "Tipp: Mit Zeitstempeln im Format [mm:ss.xx] wird der Text später im Player als Karaoke-Text angezeigt.",
+      "searchButton": "Lyrics online suchen (LRCLIB)",
+      "searching": "Suche in LRCLIB...",
+      "missingQuery": "Bitte gib zuerst Titel und Interpret ein.",
+      "noResults": "Keine Lyrics gefunden.",
+      "searchError": "Lyrics-Suche fehlgeschlagen. Bitte prüfe deine Internetverbindung.",
+      "foundSynced": "Synchronisierte Lyrics mit Zeitstempeln gefunden.",
+      "foundPlain": "Lyrics ohne Zeitstempel gefunden.",
+      "replaceTitle": "Vorhandenen Text ersetzen?",
+      "replaceMessage": "Das Lyrics-Feld enthält bereits Text. Soll er ersetzt werden?",
+      "replace": "Ersetzen",
+      "attribution": "Lyrics via LRCLIB (lrclib.net)"
     }
   },
   "settings": {

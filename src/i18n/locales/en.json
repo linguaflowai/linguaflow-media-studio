@@ -136,6 +136,21 @@
       "searchError": "Online search failed. Please check your internet connection.",
       "downloadingCover": "Downloading cover artwork...",
       "attribution": "Metadata via MusicBrainz (CC0) & Cover Art Archive"
+    },
+    "lyrics": {
+      "label": "Lyrics",
+      "hint": "Tip: With timestamps in the format [mm:ss.xx] the text will later appear in the player as karaoke text.",
+      "searchButton": "Search lyrics online (LRCLIB)",
+      "searching": "Searching LRCLIB...",
+      "missingQuery": "Please enter a title and an artist first.",
+      "noResults": "No lyrics found.",
+      "searchError": "Lyrics search failed. Please check your internet connection.",
+      "foundSynced": "Synchronized lyrics with timestamps found.",
+      "foundPlain": "Lyrics without timestamps found.",
+      "replaceTitle": "Replace existing text?",
+      "replaceMessage": "The lyrics field already contains text. Do you want to replace it?",
+      "replace": "Replace",
+      "attribution": "Lyrics via LRCLIB (lrclib.net)"
     }
   },
   "settings": {
