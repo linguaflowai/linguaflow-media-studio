@@ -1,7 +1,7 @@
 import * as SQLite from 'expo-sqlite';
 
 export const DATABASE_NAME = 'linguaflow_media_studio.db';
-export const DATABASE_VERSION = 1;
+export const DATABASE_VERSION = 2;
 
 let dbPromise: Promise<SQLite.SQLiteDatabase> | null = null;
 
@@ -72,6 +72,16 @@ async function runMigrations(db: SQLite.SQLiteDatabase): Promise<void> {
 
     CREATE INDEX IF NOT EXISTS idx_playlist_items_order ON playlist_items (playlist_id, position ASC);
   `);
+
+  // Migration auf Version 2: Spalte "lyrics" (idempotent, auch für neue Installationen)
+  const columns = await db.getAllAsync<{ name: string }>(
+    `PRAGMA table_info(media_items);`
+  );
+  if (!columns.some((column) => column.name === 'lyrics')) {
+    await db.execAsync(
+      `ALTER TABLE media_items ADD COLUMN lyrics TEXT NOT NULL DEFAULT '';`
+    );
+  }
 
   await db.runAsync(
     `INSERT OR REPLACE INTO schema_meta (key, value) VALUES (?, ?);`,

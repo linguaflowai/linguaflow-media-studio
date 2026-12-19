@@ -29,6 +29,7 @@ interface MediaRow {
   track_number: string;
   genre: string;
   comment: string;
+  lyrics: string | null;
   is_favorite: number;
   play_count: number;
   last_played_at: number | null;
@@ -67,6 +68,7 @@ function mapRowToMediaItem(row: MediaRow): MediaItem {
       trackNumber: row.track_number || '',
       genre: row.genre || '',
       comment: row.comment || '',
+      lyrics: row.lyrics || '',
     },
     isFavorite: row.is_favorite === 1,
     playCount: row.play_count ?? 0,
@@ -126,6 +128,7 @@ export async function upsertMediaItem(input: UpsertMediaInput): Promise<MediaIte
     trackNumber: input.tags?.trackNumber?.trim() ?? existing?.track_number ?? '',
     genre: input.tags?.genre?.trim() ?? existing?.genre ?? '',
     comment: input.tags?.comment?.trim() ?? existing?.comment ?? '',
+    lyrics: input.tags?.lyrics?.trim() ?? existing?.lyrics ?? '',
   };
 
   const coverUri =
@@ -135,9 +138,9 @@ export async function upsertMediaItem(input: UpsertMediaInput): Promise<MediaIte
     `INSERT INTO media_items (
       id, uri, file_name, mime_type, kind, duration_ms, size_bytes,
       width, height, bitrate, sample_rate, cover_uri,
-      title, artist, album, album_artist, year, track_number, genre, comment,
+      title, artist, album, album_artist, year, track_number, genre, comment, lyrics,
       is_favorite, play_count, last_played_at, created_at, updated_at
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     ON CONFLICT(uri) DO UPDATE SET
       file_name = excluded.file_name,
       mime_type = excluded.mime_type,
@@ -157,6 +160,7 @@ export async function upsertMediaItem(input: UpsertMediaInput): Promise<MediaIte
       track_number = excluded.track_number,
       genre = excluded.genre,
       comment = excluded.comment,
+      lyrics = excluded.lyrics,
       updated_at = excluded.updated_at;`,
     [
       id,
@@ -179,6 +183,7 @@ export async function upsertMediaItem(input: UpsertMediaInput): Promise<MediaIte
       mergedTags.trackNumber,
       mergedTags.genre,
       mergedTags.comment,
+      mergedTags.lyrics ?? '',
       existing?.is_favorite ?? 0,
       existing?.play_count ?? 0,
       existing?.last_played_at ?? null,
@@ -275,6 +280,7 @@ export async function updateMediaMetadataInDb(
       track_number = ?,
       genre = ?,
       comment = ?,
+      lyrics = COALESCE(?, lyrics),
       cover_uri = ?,
       updated_at = ?
     WHERE id = ?;`,
@@ -289,6 +295,7 @@ export async function updateMediaMetadataInDb(
       updates.tags.trackNumber,
       updates.tags.genre,
       updates.tags.comment,
+      updates.tags.lyrics ?? null,
       updates.coverUri !== undefined ? updates.coverUri : null,
       now,
       id,
