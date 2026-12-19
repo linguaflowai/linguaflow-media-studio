@@ -81,7 +81,8 @@
     "noMediaSelected": "ఏ మీడియా ఎంచుకోలేదు",
     "lyricsNone": "లిరిక్స్ అందుబాటులో లేవు",
     "lyricsAdd": "ట్యాగ్ ఎడిటర్‌లో లిరిక్స్‌ని జోడించండి",
-    "lyricsUnsyncedHint": "టైమ్‌స్టాంప్ లేని లిరిక్స్"
+    "lyricsUnsyncedHint": "టైమ్‌స్టాంప్ లేని లిరిక్స్",
+    "lyricsToggle": "సాహిత్యం"
   },
   "editor": {
     "title": "ఆడియో & వీడియో ఎడిటర్",

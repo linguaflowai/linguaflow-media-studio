@@ -81,7 +81,8 @@
     "noMediaSelected": "Δεν έχει επιλεγεί μέσο",
     "lyricsNone": "Δεν βρέθηκαν στίχοι",
     "lyricsAdd": "Προσθήκη στίχων στον επεξεργαστή Tags",
-    "lyricsUnsyncedHint": "Στίχοι χωρίς χρονική σήμανση"
+    "lyricsUnsyncedHint": "Στίχοι χωρίς χρονική σήμανση",
+    "lyricsToggle": "Στίχοι"
   },
   "editor": {
     "title": "Επεξεργαστής ήχου & βίντεο",

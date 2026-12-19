@@ -81,7 +81,8 @@
     "noMediaSelected": "Niciun fișier media selectat",
     "lyricsNone": "Nu există versuri disponibile",
     "lyricsAdd": "Adaugă versuri în editorul de Tags",
-    "lyricsUnsyncedHint": "Versuri fără marcaj temporal"
+    "lyricsUnsyncedHint": "Versuri fără marcaj temporal",
+    "lyricsToggle": "Versuri"
   },
   "editor": {
     "title": "Editor audio și video",

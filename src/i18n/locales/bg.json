@@ -81,7 +81,8 @@
     "noMediaSelected": "Няма избрана медия",
     "lyricsNone": "Няма налични текстове",
     "lyricsAdd": "Добавете текст в редактора на Tags",
-    "lyricsUnsyncedHint": "Текст без времеви отпечатъци"
+    "lyricsUnsyncedHint": "Текст без времеви отпечатъци",
+    "lyricsToggle": "Текст"
   },
   "editor": {
     "title": "Аудио и видео редактор",

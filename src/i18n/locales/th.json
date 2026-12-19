@@ -81,7 +81,8 @@
     "noMediaSelected": "ไม่ได้เลือกสื่อ",
     "lyricsNone": "ไม่มีเนื้อเพลง",
     "lyricsAdd": "เพิ่มเนื้อเพลงในตัวแก้ไข Tags",
-    "lyricsUnsyncedHint": "เนื้อเพลงแบบไม่มีการประทับเวลา"
+    "lyricsUnsyncedHint": "เนื้อเพลงแบบไม่มีการประทับเวลา",
+    "lyricsToggle": "เนื้อร้อง"
   },
   "editor": {
     "title": "เครื่องมือแก้ไขเสียงและวิดีโอ",

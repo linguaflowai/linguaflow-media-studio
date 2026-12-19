@@ -81,7 +81,8 @@
     "noMediaSelected": "Enginn miðill valinn",
     "lyricsNone": "Engir textar í boði",
     "lyricsAdd": "Bæta við textum í merkjaritlinum",
-    "lyricsUnsyncedHint": "Textar án tímatags"
+    "lyricsUnsyncedHint": "Textar án tímatags",
+    "lyricsToggle": "Textar"
   },
   "editor": {
     "title": "Hljóð- og myndbandsritill",

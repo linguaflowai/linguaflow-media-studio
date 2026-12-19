@@ -81,7 +81,8 @@
     "noMediaSelected": "Не е избран медиум",
     "lyricsNone": "Нема достапни стихови",
     "lyricsAdd": "Додајте стихови во уредувачот на Tags",
-    "lyricsUnsyncedHint": "Стихови без временски ознаки"
+    "lyricsUnsyncedHint": "Стихови без временски ознаки",
+    "lyricsToggle": "Текст"
   },
   "editor": {
     "title": "Аудио и видео уредувач",

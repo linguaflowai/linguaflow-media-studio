@@ -81,7 +81,8 @@
     "noMediaSelected": "Nie wybrano pliku",
     "lyricsNone": "Brak dostępnych tekstów",
     "lyricsAdd": "Dodaj tekst w edytorze Tags",
-    "lyricsUnsyncedHint": "Tekst bez znacznika czasu"
+    "lyricsUnsyncedHint": "Tekst bez znacznika czasu",
+    "lyricsToggle": "Tekst"
   },
   "editor": {
     "title": "Edytor audio i wideo",

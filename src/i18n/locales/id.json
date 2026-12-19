@@ -81,7 +81,8 @@
     "noMediaSelected": "Tidak ada media yang dipilih",
     "lyricsNone": "Tidak ada lirik",
     "lyricsAdd": "Tambahkan lirik di penyunting Tags",
-    "lyricsUnsyncedHint": "Lirik tanpa stempel waktu"
+    "lyricsUnsyncedHint": "Lirik tanpa stempel waktu",
+    "lyricsToggle": "Lirik"
   },
   "editor": {
     "title": "Editor Audio & Video",

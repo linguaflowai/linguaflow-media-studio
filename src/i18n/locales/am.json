@@ -81,7 +81,8 @@
     "noMediaSelected": "ምንም የሚዲያ ፋይል አልተመረጠም",
     "lyricsNone": "ምንም ግጥም የለም",
     "lyricsAdd": "በTags ማስተካከያ ውስጥ ግጥም ያክሉ",
-    "lyricsUnsyncedHint": "የሰዓት ማህተም የሌለው ግጥም"
+    "lyricsUnsyncedHint": "የሰዓት ማህተም የሌለው ግጥም",
+    "lyricsToggle": "ግጥሞች"
   },
   "editor": {
     "title": "የኦዲዮ እና ቪዲዮ አርታኢ",

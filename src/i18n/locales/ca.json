@@ -81,7 +81,8 @@
     "noMediaSelected": "Cap element multimèdia seleccionat",
     "lyricsNone": "No hi ha lletres disponibles",
     "lyricsAdd": "Afegeix lletres a l'editor de Tags",
-    "lyricsUnsyncedHint": "Lletres sense marca de temps"
+    "lyricsUnsyncedHint": "Lletres sense marca de temps",
+    "lyricsToggle": "Lletres"
   },
   "editor": {
     "title": "Editor d'àudio i vídeo",

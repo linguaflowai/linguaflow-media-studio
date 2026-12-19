@@ -81,7 +81,8 @@
     "noMediaSelected": "Մեդիա ընտրված չէ",
     "lyricsNone": "Տեքստը բացակայում է",
     "lyricsAdd": "Ավելացնել տեքստը Tags խմբագրիչում",
-    "lyricsUnsyncedHint": "Տեքստ առանց ժամանակնիշի"
+    "lyricsUnsyncedHint": "Տեքստ առանց ժամանակնիշի",
+    "lyricsToggle": "Երգի բառեր"
   },
   "editor": {
     "title": "Աուդիո և վիդեո խմբագրիչ",

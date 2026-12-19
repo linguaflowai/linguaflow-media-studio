@@ -81,7 +81,8 @@
     "noMediaSelected": "Hakuna midia iliyochaguliwa",
     "lyricsNone": "Hakuna maneno ya wimbo",
     "lyricsAdd": "Ongeza maneno ya wimbo kwenye kihariri cha Tags",
-    "lyricsUnsyncedHint": "Maneno ya wimbo bila muhuri wa muda"
+    "lyricsUnsyncedHint": "Maneno ya wimbo bila muhuri wa muda",
+    "lyricsToggle": "Maneno ya wimbo"
   },
   "editor": {
     "title": "Mhariri wa Sauti na Video",

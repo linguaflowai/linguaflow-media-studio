@@ -81,7 +81,8 @@
     "noMediaSelected": "Inget medium valt",
     "lyricsNone": "Inga låttexter tillgängliga",
     "lyricsAdd": "Lägg till låttexter i taggredigeraren",
-    "lyricsUnsyncedHint": "Låttexter utan tidsstämplar"
+    "lyricsUnsyncedHint": "Låttexter utan tidsstämplar",
+    "lyricsToggle": "Text"
   },
   "editor": {
     "title": "Ljud- och videoredigerare",

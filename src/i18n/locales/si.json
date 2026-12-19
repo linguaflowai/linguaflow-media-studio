@@ -81,7 +81,8 @@
     "noMediaSelected": "කිසිදු මාධ්‍යයක් තෝරා නැත",
     "lyricsNone": "පද රචනා නොමැත",
     "lyricsAdd": "Tags සංස්කාරකයේ පද රචනා එක් කරන්න",
-    "lyricsUnsyncedHint": "කාල මුද්‍රා නොමැති පද රචනා"
+    "lyricsUnsyncedHint": "කාල මුද්‍රා නොමැති පද රචනා",
+    "lyricsToggle": "පද රචනා"
   },
   "editor": {
     "title": "ශ්‍රව්‍ය සහ දෘශ්‍ය සංස්කාරකය",

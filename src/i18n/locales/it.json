@@ -81,7 +81,8 @@
     "noMediaSelected": "Nessun elemento multimediale selezionato",
     "lyricsNone": "Nessun testo disponibile",
     "lyricsAdd": "Aggiungi il testo nell'editor dei Tag",
-    "lyricsUnsyncedHint": "Testo senza timestamp"
+    "lyricsUnsyncedHint": "Testo senza timestamp",
+    "lyricsToggle": "Testo"
   },
   "editor": {
     "title": "Editor audio e video",

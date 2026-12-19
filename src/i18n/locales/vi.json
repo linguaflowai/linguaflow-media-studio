@@ -81,7 +81,8 @@
     "noMediaSelected": "Chưa chọn phương tiện nào",
     "lyricsNone": "Không có lời bài hát",
     "lyricsAdd": "Thêm lời bài hát trong trình chỉnh sửa Tags",
-    "lyricsUnsyncedHint": "Lời bài hát không có dấu thời gian"
+    "lyricsUnsyncedHint": "Lời bài hát không có dấu thời gian",
+    "lyricsToggle": "Lời bài hát"
   },
   "editor": {
     "title": "Trình chỉnh sửa âm thanh & video",

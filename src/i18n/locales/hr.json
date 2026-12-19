@@ -81,7 +81,8 @@
     "noMediaSelected": "Nema odabranog medija",
     "lyricsNone": "Nema dostupnih stihova",
     "lyricsAdd": "Dodaj stihove u uređivaču oznaka",
-    "lyricsUnsyncedHint": "Stihovi bez vremenske oznake"
+    "lyricsUnsyncedHint": "Stihovi bez vremenske oznake",
+    "lyricsToggle": "Stihovi"
   },
   "editor": {
     "title": "Audio i video uređivač",

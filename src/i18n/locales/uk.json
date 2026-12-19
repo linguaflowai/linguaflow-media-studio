@@ -81,7 +81,8 @@
     "noMediaSelected": "Медіа не вибрано",
     "lyricsNone": "Текст пісні відсутній",
     "lyricsAdd": "Додати текст у редакторі тегів",
-    "lyricsUnsyncedHint": "Текст без часових міток"
+    "lyricsUnsyncedHint": "Текст без часових міток",
+    "lyricsToggle": "Текст пісні"
   },
   "editor": {
     "title": "Аудіо- та відеоредактор",

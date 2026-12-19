@@ -81,7 +81,8 @@
     "noMediaSelected": "Není vybráno žádné médium",
     "lyricsNone": "Žádné texty nejsou k dispozici",
     "lyricsAdd": "Přidat texty v editoru Tags",
-    "lyricsUnsyncedHint": "Texty bez časových značek"
+    "lyricsUnsyncedHint": "Texty bez časových značek",
+    "lyricsToggle": "Texty"
   },
   "editor": {
     "title": "Editor audia a videa",

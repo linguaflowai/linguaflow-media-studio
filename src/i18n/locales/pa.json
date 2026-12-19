@@ -81,7 +81,8 @@
     "noMediaSelected": "ਕੋਈ ਮੀਡੀਆ ਨਹੀਂ ਚੁਣਿਆ ਗਿਆ",
     "lyricsNone": "ਕੋਈ ਬੋਲ ਉਪਲਬਧ ਨਹੀਂ ਹਨ",
     "lyricsAdd": "ਟੈਗ-ਏਡੀਟਰ ਵਿੱਚ ਬੋਲ ਸ਼ਾਮਲ ਕਰੋ",
-    "lyricsUnsyncedHint": "ਬਿਨਾਂ ਟਾਈਮਸਟੈਂਪ ਵਾਲੇ ਬੋਲ"
+    "lyricsUnsyncedHint": "ਬਿਨਾਂ ਟਾਈਮਸਟੈਂਪ ਵਾਲੇ ਬੋਲ",
+    "lyricsToggle": "ਬੋਲ"
   },
   "editor": {
     "title": "ਆਡੀਓ ਅਤੇ ਵੀਡੀਓ ਐਡੀਟਰ",

@@ -81,7 +81,8 @@
     "noMediaSelected": "Nuk është zgjedhur asnjë medium",
     "lyricsNone": "Nuk ka tekste të disponueshme",
     "lyricsAdd": "Shto tekstin në redaktuesin e Tags",
-    "lyricsUnsyncedHint": "Tekst pa vulë kohore"
+    "lyricsUnsyncedHint": "Tekst pa vulë kohore",
+    "lyricsToggle": "Tekstet"
   },
   "editor": {
     "title": "Editori i audios dhe videos",

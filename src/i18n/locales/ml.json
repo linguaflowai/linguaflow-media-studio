@@ -81,7 +81,8 @@
     "noMediaSelected": "മീഡിയയൊന്നും തിരഞ്ഞെടുത്തിട്ടില്ല",
     "lyricsNone": "വരികൾ ലഭ്യമല്ല",
     "lyricsAdd": "ടാഗ് എഡിറ്ററിൽ വരികൾ ചേർക്കുക",
-    "lyricsUnsyncedHint": "ടൈംസ്റ്റാമ്പ് ഇല്ലാത്ത വരികൾ"
+    "lyricsUnsyncedHint": "ടൈംസ്റ്റാമ്പ് ഇല്ലാത്ത വരികൾ",
+    "lyricsToggle": "ഗാനരചന"
   },
   "editor": {
     "title": "ഓഡിയോ & വീഡിയോ എഡിറ്റർ",

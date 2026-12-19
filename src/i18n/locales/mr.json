@@ -81,7 +81,8 @@
     "noMediaSelected": "कोणताही मीडिया निवडलेला नाही",
     "lyricsNone": "कोणतेही बोल उपलब्ध नाहीत",
     "lyricsAdd": "टॅग-एडिटरमध्ये बोल जोडा",
-    "lyricsUnsyncedHint": "वेळ-नोंद नसलेले बोल"
+    "lyricsUnsyncedHint": "वेळ-नोंद नसलेले बोल",
+    "lyricsToggle": "गीत"
   },
   "editor": {
     "title": "ऑडिओ आणि व्हिडिओ एडिटर",

@@ -81,7 +81,8 @@
     "noMediaSelected": "Medija nepasirinkta",
     "lyricsNone": "Dainų tekstų nėra",
     "lyricsAdd": "Pridėti dainų tekstą žymų redaktoriuje",
-    "lyricsUnsyncedHint": "Dainų tekstas be laiko žymų"
+    "lyricsUnsyncedHint": "Dainų tekstas be laiko žymų",
+    "lyricsToggle": "Dainų tekstai"
   },
   "editor": {
     "title": "Garso ir vaizdo redaktorius",

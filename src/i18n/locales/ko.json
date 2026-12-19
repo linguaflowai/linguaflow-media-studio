@@ -81,7 +81,8 @@
     "noMediaSelected": "선택된 미디어 없음",
     "lyricsNone": "가사가 없습니다",
     "lyricsAdd": "태그 편집기에서 가사 추가",
-    "lyricsUnsyncedHint": "타임스탬프가 없는 가사"
+    "lyricsUnsyncedHint": "타임스탬프가 없는 가사",
+    "lyricsToggle": "가사"
   },
   "editor": {
     "title": "오디오 및 비디오 편집기",

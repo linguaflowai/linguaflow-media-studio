@@ -81,7 +81,8 @@
     "noMediaSelected": "Nincs média kiválasztva",
     "lyricsNone": "Nincsenek dalszövegek",
     "lyricsAdd": "Dalszöveg hozzáadása a Tag-szerkesztőben",
-    "lyricsUnsyncedHint": "Időbélyeg nélküli dalszöveg"
+    "lyricsUnsyncedHint": "Időbélyeg nélküli dalszöveg",
+    "lyricsToggle": "Dalszöveg"
   },
   "editor": {
     "title": "Audio- és videószerkesztő",

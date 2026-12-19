@@ -81,7 +81,8 @@
     "noMediaSelected": "Geen media gekies nie",
     "lyricsNone": "Geen lirieke beskikbaar nie",
     "lyricsAdd": "Voeg lirieke by in die Tags-redigeerder",
-    "lyricsUnsyncedHint": "Lirieke sonder tydstempel"
+    "lyricsUnsyncedHint": "Lirieke sonder tydstempel",
+    "lyricsToggle": "Lirieke"
   },
   "editor": {
     "title": "Oudio- en videoredigeerder",

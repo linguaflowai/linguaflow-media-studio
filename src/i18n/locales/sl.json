@@ -81,7 +81,8 @@
     "noMediaSelected": "Noben medij ni izbran",
     "lyricsNone": "Besedilo ni na voljo",
     "lyricsAdd": "Dodaj besedilo v urejevalniku Tags",
-    "lyricsUnsyncedHint": "Besedilo brez časovnih žigov"
+    "lyricsUnsyncedHint": "Besedilo brez časovnih žigov",
+    "lyricsToggle": "Besedila"
   },
   "editor": {
     "title": "Urejevalnik zvoka in videa",

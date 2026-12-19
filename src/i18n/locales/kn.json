@@ -81,7 +81,8 @@
     "noMediaSelected": "ಯಾವುದೇ ಮಾಧ್ಯಮವನ್ನು ಆಯ್ಕೆ ಮಾಡಲಾಗಿಲ್ಲ",
     "lyricsNone": "ಯಾವುದೇ ಸಾಹಿತ್ಯ ಲಭ್ಯವಿಲ್ಲ",
     "lyricsAdd": "Tags ಸಂಪಾದಕದಲ್ಲಿ ಸಾಹಿತ್ಯವನ್ನು ಸೇರಿಸಿ",
-    "lyricsUnsyncedHint": "ಸಮಯ ಮುದ್ರೆಯಿಲ್ಲದ ಸಾಹಿತ್ಯ"
+    "lyricsUnsyncedHint": "ಸಮಯ ಮುದ್ರೆಯಿಲ್ಲದ ಸಾಹಿತ್ಯ",
+    "lyricsToggle": "ಸಾಹಿತ್ಯ"
   },
   "editor": {
     "title": "ಆಡಿಯೋ ಮತ್ತು ವೀಡಿಯೋ ಸಂಪಾದಕ",

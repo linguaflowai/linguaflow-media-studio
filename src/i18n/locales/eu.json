@@ -81,7 +81,8 @@
     "noMediaSelected": "Ez da mediorik hautatu",
     "lyricsNone": "Ez dago letren informaziorik",
     "lyricsAdd": "Gehitu letrak Tags editorean",
-    "lyricsUnsyncedHint": "Denbora-markarik gabeko letrak"
+    "lyricsUnsyncedHint": "Denbora-markarik gabeko letrak",
+    "lyricsToggle": "Letrak"
   },
   "editor": {
     "title": "Audio eta bideo editorea",

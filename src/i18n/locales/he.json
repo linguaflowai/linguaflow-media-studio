@@ -81,7 +81,8 @@
     "noMediaSelected": "לא נבחר מדיה",
     "lyricsNone": "אין מילים זמינות",
     "lyricsAdd": "הוספת מילים בעורך ה-Tags",
-    "lyricsUnsyncedHint": "מילים ללא חותמת זמן"
+    "lyricsUnsyncedHint": "מילים ללא חותמת זמן",
+    "lyricsToggle": "מילים"
   },
   "editor": {
     "title": "עורך אודיו ווידאו",

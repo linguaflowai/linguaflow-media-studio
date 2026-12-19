@@ -81,7 +81,8 @@
     "noMediaSelected": "Медиа таңдалмады",
     "lyricsNone": "Мәтін табылмады",
     "lyricsAdd": "Тег редакторында мәтін қосу",
-    "lyricsUnsyncedHint": "Уақыт белгісі жоқ мәтін"
+    "lyricsUnsyncedHint": "Уақыт белгісі жоқ мәтін",
+    "lyricsToggle": "Ән мәтіні"
   },
   "editor": {
     "title": "Аудио және видео редакторы",

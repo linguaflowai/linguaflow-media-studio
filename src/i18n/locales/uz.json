@@ -81,7 +81,8 @@
     "noMediaSelected": "Media tanlanmagan",
     "lyricsNone": "Matn mavjud emas",
     "lyricsAdd": "Tags muharririda matn qo'shish",
-    "lyricsUnsyncedHint": "Vaqt belgisiz matn"
+    "lyricsUnsyncedHint": "Vaqt belgisiz matn",
+    "lyricsToggle": "Matnlar"
   },
   "editor": {
     "title": "Audio va video muharriri",

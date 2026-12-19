@@ -81,7 +81,8 @@
     "noMediaSelected": "لم يتم اختيار وسائط",
     "lyricsNone": "لا توجد كلمات متاحة",
     "lyricsAdd": "إضافة الكلمات في محرر Tags",
-    "lyricsUnsyncedHint": "كلمات بدون طابع زمني"
+    "lyricsUnsyncedHint": "كلمات بدون طابع زمني",
+    "lyricsToggle": "كلمات الأغاني"
   },
   "editor": {
     "title": "محرر الصوت والفيديو",

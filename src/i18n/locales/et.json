@@ -81,7 +81,8 @@
     "noMediaSelected": "Meediat pole valitud",
     "lyricsNone": "Sõnad puuduvad",
     "lyricsAdd": "Lisa sõnad Tags-redaktoris",
-    "lyricsUnsyncedHint": "Ajatemplita sõnad"
+    "lyricsUnsyncedHint": "Ajatemplita sõnad",
+    "lyricsToggle": "Laulusõnad"
   },
   "editor": {
     "title": "Heli- ja videoredaktor",

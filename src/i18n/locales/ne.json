@@ -81,7 +81,8 @@
     "noMediaSelected": "कुनै मिडिया चयन गरिएको छैन",
     "lyricsNone": "कुनै लिरिक्स उपलब्ध छैनन्",
     "lyricsAdd": "ट्याग-सम्पादकमा लिरिक्स थप्नुहोस्",
-    "lyricsUnsyncedHint": "समय-चिनो नभएका लिरिक्स"
+    "lyricsUnsyncedHint": "समय-चिनो नभएका लिरिक्स",
+    "lyricsToggle": "गीतका शब्दहरू"
   },
   "editor": {
     "title": "अडियो र भिडियो सम्पादक",

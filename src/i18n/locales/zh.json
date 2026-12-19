@@ -81,7 +81,8 @@
     "noMediaSelected": "未选择媒体",
     "lyricsNone": "暂无歌词",
     "lyricsAdd": "在标签编辑器中添加歌词",
-    "lyricsUnsyncedHint": "无时间戳歌词"
+    "lyricsUnsyncedHint": "无时间戳歌词",
+    "lyricsToggle": "歌词"
   },
   "editor": {
     "title": "音视频编辑器",

@@ -81,7 +81,8 @@
     "noMediaSelected": "Medya seçilmedi",
     "lyricsNone": "Şarkı sözü bulunamadı",
     "lyricsAdd": "Etiket düzenleyicide şarkı sözü ekleyin",
-    "lyricsUnsyncedHint": "Zaman damgası olmayan şarkı sözleri"
+    "lyricsUnsyncedHint": "Zaman damgası olmayan şarkı sözleri",
+    "lyricsToggle": "Şarkı Sözleri"
   },
   "editor": {
     "title": "Ses ve Video Düzenleyici",

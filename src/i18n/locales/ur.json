@@ -81,7 +81,8 @@
     "noMediaSelected": "کوئی میڈیا منتخب نہیں ہے",
     "lyricsNone": "کوئی بول (Lyrics) موجود نہیں",
     "lyricsAdd": "ٹیگ ایڈیٹر میں بول (Lyrics) شامل کریں",
-    "lyricsUnsyncedHint": "بغیر ٹائم اسٹیمپ کے بول (Lyrics)"
+    "lyricsUnsyncedHint": "بغیر ٹائم اسٹیمپ کے بول (Lyrics)",
+    "lyricsToggle": "لیرکس"
   },
   "editor": {
     "title": "آڈیو اور ویڈیو ایڈیٹر",

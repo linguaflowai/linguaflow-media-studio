@@ -81,7 +81,8 @@
     "noMediaSelected": "Geen media geselecteerd",
     "lyricsNone": "Geen songtekst beschikbaar",
     "lyricsAdd": "Songtekst toevoegen in de Tag-editor",
-    "lyricsUnsyncedHint": "Songtekst zonder tijdstempel"
+    "lyricsUnsyncedHint": "Songtekst zonder tijdstempel",
+    "lyricsToggle": "Songteksten"
   },
   "editor": {
     "title": "Audio- en video-editor",

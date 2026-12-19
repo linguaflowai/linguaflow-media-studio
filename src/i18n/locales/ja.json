@@ -81,7 +81,8 @@
     "noMediaSelected": "メディアが選択されていません",
     "lyricsNone": "歌詞が登録されていません",
     "lyricsAdd": "タグエディターで歌詞を追加してください",
-    "lyricsUnsyncedHint": "タイムスタンプなしの歌詞"
+    "lyricsUnsyncedHint": "タイムスタンプなしの歌詞",
+    "lyricsToggle": "歌詞"
   },
   "editor": {
     "title": "オーディオ＆ビデオエディター",

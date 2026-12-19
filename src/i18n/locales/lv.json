@@ -81,7 +81,8 @@
     "noMediaSelected": "Nav izvēlēts neviens fails",
     "lyricsNone": "Dziesmu teksti nav pieejami",
     "lyricsAdd": "Pievienot dziesmu tekstu tagu redaktorā",
-    "lyricsUnsyncedHint": "Dziesmu teksts bez laika zīmogiem"
+    "lyricsUnsyncedHint": "Dziesmu teksts bez laika zīmogiem",
+    "lyricsToggle": "Dziesmu teksti"
   },
   "editor": {
     "title": "Audio un video redaktors",

@@ -81,7 +81,8 @@
     "noMediaSelected": "Tiada media dipilih",
     "lyricsNone": "Tiada lirik tersedia",
     "lyricsAdd": "Tambah lirik dalam editor Tags",
-    "lyricsUnsyncedHint": "Lirik tanpa cap masa"
+    "lyricsUnsyncedHint": "Lirik tanpa cap masa",
+    "lyricsToggle": "Lirik"
   },
   "editor": {
     "title": "Editor Audio & Video",

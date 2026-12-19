@@ -81,7 +81,8 @@
     "noMediaSelected": "कोई मीडिया नहीं चुना गया",
     "lyricsNone": "कोई लिरिक्स उपलब्ध नहीं हैं",
     "lyricsAdd": "टैग-एडिटर में लिरिक्स जोड़ें",
-    "lyricsUnsyncedHint": "बिना टाइमस्टैम्प वाले लिरिक्स"
+    "lyricsUnsyncedHint": "बिना टाइमस्टैम्प वाले लिरिक्स",
+    "lyricsToggle": "गीत"
   },
   "editor": {
     "title": "ऑडियो और वीडियो एडिटर",

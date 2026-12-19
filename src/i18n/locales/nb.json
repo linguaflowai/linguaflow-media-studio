@@ -81,7 +81,8 @@
     "noMediaSelected": "Ingen medier valgt",
     "lyricsNone": "Ingen tekst tilgjengelig",
     "lyricsAdd": "Legg til tekst i Tags-redigering",
-    "lyricsUnsyncedHint": "Tekst uten tidsstempel"
+    "lyricsUnsyncedHint": "Tekst uten tidsstempel",
+    "lyricsToggle": "Sangtekster"
   },
   "editor": {
     "title": "Lyd- og videoredigering",

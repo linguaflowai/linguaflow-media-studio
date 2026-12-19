@@ -81,7 +81,8 @@
     "noMediaSelected": "কোনো মিডিয়া নির্বাচিত হয়নি",
     "lyricsNone": "কোনো লিরিক্স পাওয়া যায়নি",
     "lyricsAdd": "ট্যাগ এডিটরে লিরিক্স যোগ করুন",
-    "lyricsUnsyncedHint": "টাইমস্ট্যাম্প ছাড়া লিরিক্স"
+    "lyricsUnsyncedHint": "টাইমস্ট্যাম্প ছাড়া লিরিক্স",
+    "lyricsToggle": "গানের কথা"
   },
   "editor": {
     "title": "অডিও ও ভিডিও এডিটর",

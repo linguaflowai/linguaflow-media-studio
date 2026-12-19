@@ -81,7 +81,8 @@
     "noMediaSelected": "Није изабран ниједан медиј",
     "lyricsNone": "Текст песме није доступан",
     "lyricsAdd": "Додајте текст у уређивачу Tags-а",
-    "lyricsUnsyncedHint": "Текст без временских ознака"
+    "lyricsUnsyncedHint": "Текст без временских ознака",
+    "lyricsToggle": "Текст песме"
   },
   "editor": {
     "title": "Аудио и видео уређивач",

@@ -81,7 +81,8 @@
     "noMediaSelected": "Mediaa ei ole valittu",
     "lyricsNone": "Ei sanoituksia",
     "lyricsAdd": "Lisää sanoitukset Tag-editorissa",
-    "lyricsUnsyncedHint": "Sanoitukset ilman aikaleimoja"
+    "lyricsUnsyncedHint": "Sanoitukset ilman aikaleimoja",
+    "lyricsToggle": "Sanoitukset"
   },
   "editor": {
     "title": "Ääni- ja videoeditori",

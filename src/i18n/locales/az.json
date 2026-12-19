@@ -81,7 +81,8 @@
     "noMediaSelected": "Heç bir media seçilməyib",
     "lyricsNone": "Mətn tapılmadı",
     "lyricsAdd": "Tag redaktorunda mətn əlavə edin",
-    "lyricsUnsyncedHint": "Vaxt işarəsi olmayan mətn"
+    "lyricsUnsyncedHint": "Vaxt işarəsi olmayan mətn",
+    "lyricsToggle": "Mahnı sözləri"
   },
   "editor": {
     "title": "Audio və video redaktoru",

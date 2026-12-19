@@ -81,7 +81,8 @@
     "noMediaSelected": "Walang napiling media",
     "lyricsNone": "Walang available na lyrics",
     "lyricsAdd": "Magdagdag ng lyrics sa Tag Editor",
-    "lyricsUnsyncedHint": "Lyrics na walang timestamp"
+    "lyricsUnsyncedHint": "Lyrics na walang timestamp",
+    "lyricsToggle": "Lyrics"
   },
   "editor": {
     "title": "Audio at Video Editor",

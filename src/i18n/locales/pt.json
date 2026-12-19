@@ -81,7 +81,8 @@
     "noMediaSelected": "Nenhum ficheiro selecionado",
     "lyricsNone": "Nenhuma letra disponível",
     "lyricsAdd": "Adicionar letras no editor de Tags",
-    "lyricsUnsyncedHint": "Letras sem marcação de tempo"
+    "lyricsUnsyncedHint": "Letras sem marcação de tempo",
+    "lyricsToggle": "Letras"
   },
   "editor": {
     "title": "Editor de áudio e vídeo",

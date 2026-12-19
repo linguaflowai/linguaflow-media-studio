@@ -81,7 +81,8 @@
     "noMediaSelected": "કોઈ મીડિયા પસંદ કરેલ નથી",
     "lyricsNone": "કોઈ લિરિક્સ ઉપલબ્ધ નથી",
     "lyricsAdd": "Tags એડિટરમાં લિરિક્સ ઉમેરો",
-    "lyricsUnsyncedHint": "ટાઈમસ્ટેમ્પ વગરના લિરિક્સ"
+    "lyricsUnsyncedHint": "ટાઈમસ્ટેમ્પ વગરના લિરિક્સ",
+    "lyricsToggle": "ગીતના શબ્દો"
   },
   "editor": {
     "title": "ઓડિયો અને વિડિયો એડિટર",

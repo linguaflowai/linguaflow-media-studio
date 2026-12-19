@@ -81,7 +81,8 @@
     "noMediaSelected": "هیچ رسانه‌ای انتخاب نشده است",
     "lyricsNone": "متنی موجود نیست",
     "lyricsAdd": "افزودن متن در ویرایشگر Tags",
-    "lyricsUnsyncedHint": "متن بدون زمان‌بندی"
+    "lyricsUnsyncedHint": "متن بدون زمان‌بندی",
+    "lyricsToggle": "متن آهنگ"
   },
   "editor": {
     "title": "ویرایشگر صوت و تصویر",

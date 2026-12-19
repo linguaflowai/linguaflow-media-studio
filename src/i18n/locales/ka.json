@@ -81,7 +81,8 @@
     "noMediaSelected": "მედია არ არის არჩეული",
     "lyricsNone": "ტექსტი არ არის ხელმისაწვდომი",
     "lyricsAdd": "ტექსტის დამატება Tags რედაქტორში",
-    "lyricsUnsyncedHint": "ტექსტი დროის ნიშნულების გარეშე"
+    "lyricsUnsyncedHint": "ტექსტი დროის ნიშნულების გარეშე",
+    "lyricsToggle": "სიმღერის ტექსტი"
   },
   "editor": {
     "title": "აუდიო და ვიდეო რედაქტორი",

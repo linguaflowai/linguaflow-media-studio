@@ -81,7 +81,8 @@
     "noMediaSelected": "Медиафайл не выбран",
     "lyricsNone": "Текст песни отсутствует",
     "lyricsAdd": "Добавить текст в редакторе тегов",
-    "lyricsUnsyncedHint": "Текст без временных меток"
+    "lyricsUnsyncedHint": "Текст без временных меток",
+    "lyricsToggle": "Текст"
   },
   "editor": {
     "title": "Аудио- и видеоредактор",
