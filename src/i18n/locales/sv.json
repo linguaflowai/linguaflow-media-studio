@@ -241,7 +241,11 @@
       "unlockButton": "Lås upp fullversion",
       "restoreButton": "Återställ köp",
       "devBypassEnabled": "Utvecklarläge aktivt (full åtkomst)",
-      "devBypassDisabled": "Utvecklarläge inaktiverat"
+      "devBypassDisabled": "Utvecklarläge inaktiverat",
+      "purchaseSuccess": "Tack! Pro-versionen har låsts upp.",
+      "purchaseCancelled": "Köpet avbröts.",
+      "productUnavailable": "Produkten kunde inte läsas in. Kontrollera din internetanslutning och försök igen senare.",
+      "purchaseFailed": "Köpet kunde inte slutföras."
     },
     "ai": {
       "keyLabel": "Gemini API-nyckel",

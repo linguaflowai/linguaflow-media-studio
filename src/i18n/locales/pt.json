@@ -241,7 +241,11 @@
       "unlockButton": "Desbloquear versão completa",
       "restoreButton": "Restaurar compra",
       "devBypassEnabled": "Modo de desenvolvedor ativo (acesso total)",
-      "devBypassDisabled": "Modo de desenvolvedor desativado"
+      "devBypassDisabled": "Modo de desenvolvedor desativado",
+      "purchaseSuccess": "Muito obrigado! A versão completa foi desbloqueada.",
+      "purchaseCancelled": "A compra foi cancelada.",
+      "productUnavailable": "Não foi possível carregar o produto. Verifique a sua ligação à internet e tente novamente mais tarde.",
+      "purchaseFailed": "Não foi possível concluir a compra."
     },
     "ai": {
       "keyLabel": "Chave da API Gemini",

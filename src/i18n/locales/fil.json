@@ -241,7 +241,11 @@
       "unlockButton": "I-unlock ang buong bersyon",
       "restoreButton": "I-restore ang binili",
       "devBypassEnabled": "Aktibo ang developer mode (Full access)",
-      "devBypassDisabled": "Hindi aktibo ang developer mode"
+      "devBypassDisabled": "Hindi aktibo ang developer mode",
+      "purchaseSuccess": "Maraming salamat! Na-unlock na ang buong bersyon.",
+      "purchaseCancelled": "Kinansela ang pagbili.",
+      "productUnavailable": "Hindi ma-load ang produkto. Pakisuri ang iyong koneksyon sa internet at subukan muli mamaya.",
+      "purchaseFailed": "Hindi natapos ang pagbili."
     },
     "ai": {
       "keyLabel": "Gemini API Key",

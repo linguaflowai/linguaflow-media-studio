@@ -241,7 +241,11 @@
       "unlockButton": "Desblokeatu bertsio osoa",
       "restoreButton": "Berreskuratu erosketa",
       "devBypassEnabled": "Garatzaile-modua aktibo (sarbide osoa)",
-      "devBypassDisabled": "Garatzaile-modua desaktibatuta"
+      "devBypassDisabled": "Garatzaile-modua desaktibatuta",
+      "purchaseSuccess": "Mila esker! Bertsio osoa desblokeatu da.",
+      "purchaseCancelled": "Erosketa bertan behera utzi da.",
+      "productUnavailable": "Ezin izan da produktua kargatu. Mesedez, egiaztatu interneteko konexioa eta saiatu berriro geroago.",
+      "purchaseFailed": "Ezin izan da erosketa burutu."
     },
     "ai": {
       "keyLabel": "Gemini API gakoa",

@@ -241,7 +241,11 @@
       "unlockButton": "ሙሉ ስሪት ክፈት",
       "restoreButton": "ግዢን መልስ",
       "devBypassEnabled": "የገንቢ ሁነታ ገቢር ሆኗል (ሙሉ መዳረሻ)",
-      "devBypassDisabled": "የገንቢ ሁነታ ተሰናክሏል"
+      "devBypassDisabled": "የገንቢ ሁነታ ተሰናክሏል",
+      "purchaseSuccess": "እናመሰግናለን! ሙሉው እትም ተከፍቷል።",
+      "purchaseCancelled": "ግዢው ተሰርዟል።",
+      "productUnavailable": "ምርቱን መጫን አልተቻለም። እባክዎ የበይነመረብ ግንኙነትዎን ያረጋግጡ እና በኋላ እንደገና ይሞክሩ።",
+      "purchaseFailed": "ግዢውን ማጠናቀቅ አልተቻለም።"
     },
     "ai": {
       "keyLabel": "የGemini API ቁልፍ",

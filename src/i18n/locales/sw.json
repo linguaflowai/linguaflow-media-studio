@@ -241,7 +241,11 @@
       "unlockButton": "Fungua toleo kamili",
       "restoreButton": "Rejesha ununuzi",
       "devBypassEnabled": "Hali ya msanidi programu imewashwa (Ufikiaji kamili)",
-      "devBypassDisabled": "Hali ya msanidi programu imezimwa"
+      "devBypassDisabled": "Hali ya msanidi programu imezimwa",
+      "purchaseSuccess": "Asante sana! Toleo kamili limefunguliwa.",
+      "purchaseCancelled": "Ununuzi umeghairiwa.",
+      "productUnavailable": "Bidhaa haikuweza kupakiwa. Tafadhali angalia muunganisho wako wa intaneti na ujaribu tena baadaye.",
+      "purchaseFailed": "Ununuzi haukuweza kukamilishwa."
     },
     "ai": {
       "keyLabel": "Ufunguo wa API ya Gemini",

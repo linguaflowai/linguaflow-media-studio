@@ -241,7 +241,11 @@
       "unlockButton": "पूर्ण संस्करण अनलक गर्नुहोस्",
       "restoreButton": "खरिद पुनर्स्थापना गर्नुहोस्",
       "devBypassEnabled": "विकासकर्ता मोड सक्रिय (पूर्ण पहुँच)",
-      "devBypassDisabled": "विकासकर्ता मोड निष्क्रिय"
+      "devBypassDisabled": "विकासकर्ता मोड निष्क्रिय",
+      "purchaseSuccess": "धन्यवाद! पूर्ण संस्करण अनलक गरिएको छ।",
+      "purchaseCancelled": "खरिद रद्द गरियो।",
+      "productUnavailable": "उत्पादन लोड गर्न सकिएन। कृपया आफ्नो इन्टरनेट जडान जाँच गर्नुहोस् र पछि फेरि प्रयास गर्नुहोस्।",
+      "purchaseFailed": "खरिद पूरा गर्न सकिएन।"
     },
     "ai": {
       "keyLabel": "Gemini API कुञ्जी",

@@ -241,7 +241,11 @@
       "unlockButton": "ਪੂਰਾ ਸੰਸਕਰਣ ਅਨਲੌਕ ਕਰੋ",
       "restoreButton": "ਖਰੀਦ ਬਹਾਲ ਕਰੋ",
       "devBypassEnabled": "ਡਿਵੈਲਪਰ ਮੋਡ ਕਿਰਿਆਸ਼ੀਲ (ਪੂਰੀ ਪਹੁੰਚ)",
-      "devBypassDisabled": "ਡਿਵੈਲਪਰ ਮੋਡ ਅਕਿਰਿਆਸ਼ੀਲ"
+      "devBypassDisabled": "ਡਿਵੈਲਪਰ ਮੋਡ ਅਕਿਰਿਆਸ਼ੀਲ",
+      "purchaseSuccess": "ਤੁਹਾਡਾ ਧੰਨਵਾਦ! ਪ੍ਰੋ ਸੰਸਕਰਣ ਅਨਲੌਕ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ।",
+      "purchaseCancelled": "ਖਰੀਦਦਾਰੀ ਰੱਦ ਕਰ ਦਿੱਤੀ ਗਈ ਹੈ।",
+      "productUnavailable": "ਉਤਪਾਦ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+      "purchaseFailed": "ਖਰੀਦਦਾਰੀ ਪੂਰੀ ਨਹੀਂ ਹੋ ਸਕੀ।"
     },
     "ai": {
       "keyLabel": "Gemini API ਕੁੰਜੀ",

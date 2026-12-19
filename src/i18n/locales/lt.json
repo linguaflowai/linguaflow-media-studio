@@ -241,7 +241,11 @@
       "unlockButton": "Atrakinti pilną versiją",
       "restoreButton": "Atkurti pirkinį",
       "devBypassEnabled": "Kūrėjo režimas aktyvus (visiškas priėjimas)",
-      "devBypassDisabled": "Kūrėjo režimas išjungtas"
+      "devBypassDisabled": "Kūrėjo režimas išjungtas",
+      "purchaseSuccess": "Dėkojame! Pilna versija sėkmingai atrakinta.",
+      "purchaseCancelled": "Pirkimas atšauktas.",
+      "productUnavailable": "Nepavyko įkelti produkto. Patikrinkite interneto ryšį ir bandykite vėliau.",
+      "purchaseFailed": "Nepavyko užbaigti pirkimo."
     },
     "ai": {
       "keyLabel": "Gemini API raktas",

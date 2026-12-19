@@ -241,7 +241,11 @@
       "unlockButton": "פתח את הגרסה המלאה",
       "restoreButton": "שחזר רכישה",
       "devBypassEnabled": "מצב מפתח פעיל (גישה מלאה)",
-      "devBypassDisabled": "מצב מפתח מושבת"
+      "devBypassDisabled": "מצב מפתח מושבת",
+      "purchaseSuccess": "תודה רבה! הגרסה המלאה הופעלה.",
+      "purchaseCancelled": "הרכישה בוטלה.",
+      "productUnavailable": "לא ניתן לטעון את המוצר. אנא בדקו את חיבור האינטרנט ונסו שוב מאוחר יותר.",
+      "purchaseFailed": "לא ניתן היה להשלים את הרכישה."
     },
     "ai": {
       "keyLabel": "מפתח API של Gemini",

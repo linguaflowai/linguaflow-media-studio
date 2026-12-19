@@ -241,7 +241,11 @@
       "unlockButton": "Lås fuld version op",
       "restoreButton": "Gendan køb",
       "devBypassEnabled": "Udviklertilstand aktiv (fuld adgang)",
-      "devBypassDisabled": "Udviklertilstand deaktiveret"
+      "devBypassDisabled": "Udviklertilstand deaktiveret",
+      "purchaseSuccess": "Mange tak! Den fulde version er blevet aktiveret.",
+      "purchaseCancelled": "Købet blev annulleret.",
+      "productUnavailable": "Produktet kunne ikke indlæses. Tjek venligst din internetforbindelse, og prøv igen senere.",
+      "purchaseFailed": "Købet kunne ikke gennemføres."
     },
     "ai": {
       "keyLabel": "Gemini-API-nøgle",

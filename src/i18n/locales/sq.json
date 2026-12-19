@@ -241,7 +241,11 @@
       "unlockButton": "Zhblloko versionin e plotë",
       "restoreButton": "Rikthe blerjen",
       "devBypassEnabled": "Modaliteti i zhvilluesit aktiv (qasje e plotë)",
-      "devBypassDisabled": "Modaliteti i zhvilluesit i çaktivizuar"
+      "devBypassDisabled": "Modaliteti i zhvilluesit i çaktivizuar",
+      "purchaseSuccess": "Faleminderit! Versioni i plotë u zhbllokua.",
+      "purchaseCancelled": "Blerja u anulua.",
+      "productUnavailable": "Produkti nuk mund të ngarkohej. Ju lutemi kontrolloni lidhjen e internetit dhe provoni përsëri më vonë.",
+      "purchaseFailed": "Blerja nuk mund të përfundohej."
     },
     "ai": {
       "keyLabel": "Çelësi API i Gemini",

@@ -241,7 +241,11 @@
       "unlockButton": "解锁完整版",
       "restoreButton": "恢复购买",
       "devBypassEnabled": "开发者模式已激活（完全访问权限）",
-      "devBypassDisabled": "开发者模式已停用"
+      "devBypassDisabled": "开发者模式已停用",
+      "purchaseSuccess": "感谢您的支持！完整版已成功解锁。",
+      "purchaseCancelled": "购买已取消。",
+      "productUnavailable": "无法加载商品信息。请检查网络连接后稍后再试。",
+      "purchaseFailed": "购买失败，请稍后再试。"
     },
     "ai": {
       "keyLabel": "Gemini API 密钥",

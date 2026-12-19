@@ -241,7 +241,11 @@
       "unlockButton": "Tam versiyanı aktivləşdir",
       "restoreButton": "Alışı bərpa et",
       "devBypassEnabled": "Tərtibatçı rejimi aktivdir (Tam giriş)",
-      "devBypassDisabled": "Tərtibatçı rejimi deaktiv edilib"
+      "devBypassDisabled": "Tərtibatçı rejimi deaktiv edilib",
+      "purchaseSuccess": "Təşəkkür edirik! Tam versiya aktivləşdirildi.",
+      "purchaseCancelled": "Alış ləğv edildi.",
+      "productUnavailable": "Məhsulu yükləmək mümkün olmadı. Zəhmət olmasa internet bağlantınızı yoxlayın və bir az sonra yenidən cəhd edin.",
+      "purchaseFailed": "Alışı tamamlamaq mümkün olmadı."
     },
     "ai": {
       "keyLabel": "Gemini API açarı",

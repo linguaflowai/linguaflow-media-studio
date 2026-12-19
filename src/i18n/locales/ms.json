@@ -241,7 +241,11 @@
       "unlockButton": "Buka kunci versi penuh",
       "restoreButton": "Pulihkan pembelian",
       "devBypassEnabled": "Mod pembangun aktif (Akses penuh)",
-      "devBypassDisabled": "Mod pembangun dinyahaktifkan"
+      "devBypassDisabled": "Mod pembangun dinyahaktifkan",
+      "purchaseSuccess": "Terima kasih! Versi penuh telah dibuka kunci.",
+      "purchaseCancelled": "Pembelian telah dibatalkan.",
+      "productUnavailable": "Produk tidak dapat dimuatkan. Sila semak sambungan internet anda dan cuba lagi nanti.",
+      "purchaseFailed": "Pembelian tidak dapat diselesaikan."
     },
     "ai": {
       "keyLabel": "Kunci API Gemini",

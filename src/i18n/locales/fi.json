@@ -241,7 +241,11 @@
       "unlockButton": "Avaa täysversio",
       "restoreButton": "Palauta osto",
       "devBypassEnabled": "Kehittäjätila aktiivinen (täydet oikeudet)",
-      "devBypassDisabled": "Kehittäjätila poistettu käytöstä"
+      "devBypassDisabled": "Kehittäjätila poistettu käytöstä",
+      "purchaseSuccess": "Kiitos! Täysversio on nyt käytössäsi.",
+      "purchaseCancelled": "Osto peruutettiin.",
+      "productUnavailable": "Tuotetta ei voitu ladata. Tarkista internetyhteytesi ja yritä myöhemmin uudelleen.",
+      "purchaseFailed": "Ostoa ei voitu suorittaa loppuun."
     },
     "ai": {
       "keyLabel": "Gemini-API-avain",

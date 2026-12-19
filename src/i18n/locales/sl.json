@@ -241,7 +241,11 @@
       "unlockButton": "Odkleni polno različico",
       "restoreButton": "Obnovi nakup",
       "devBypassEnabled": "Razvijalski način aktiven (polni dostop)",
-      "devBypassDisabled": "Razvijalski način izklopljen"
+      "devBypassDisabled": "Razvijalski način izklopljen",
+      "purchaseSuccess": "Hvala! Polna različica je bila odklenjena.",
+      "purchaseCancelled": "Nakup je bil preklican.",
+      "productUnavailable": "Izdelka ni bilo mogoče naložiti. Preverite internetno povezavo in poskusite znova pozneje.",
+      "purchaseFailed": "Nakupa ni bilo mogoče dokončati."
     },
     "ai": {
       "keyLabel": "API-ključ Gemini",

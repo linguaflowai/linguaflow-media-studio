@@ -241,7 +241,11 @@
       "unlockButton": "Ontsluit volledige weergawe",
       "restoreButton": "Herstel aankoop",
       "devBypassEnabled": "Ontwikkelaarmodus aktief (volle toegang)",
-      "devBypassDisabled": "Ontwikkelaarmodus gedeaktiveer"
+      "devBypassDisabled": "Ontwikkelaarmodus gedeaktiveer",
+      "purchaseSuccess": "Baie dankie! Die volledige weergawe is ontsluit.",
+      "purchaseCancelled": "Die aankoop is gekanselleer.",
+      "productUnavailable": "Die produk kon nie gelaai word nie. Gaan asseblief jou internetverbinding na en probeer later weer.",
+      "purchaseFailed": "Die aankoop kon nie voltooi word nie."
     },
     "ai": {
       "keyLabel": "Gemini API-sleutel",

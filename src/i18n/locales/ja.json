@@ -241,7 +241,11 @@
       "unlockButton": "フルバージョンをアンロック",
       "restoreButton": "購入を復元",
       "devBypassEnabled": "開発者モード有効（フルアクセス）",
-      "devBypassDisabled": "開発者モード無効"
+      "devBypassDisabled": "開発者モード無効",
+      "purchaseSuccess": "ご購入ありがとうございます！フルバージョンが有効になりました。",
+      "purchaseCancelled": "購入がキャンセルされました。",
+      "productUnavailable": "商品を読み込めませんでした。インターネット接続を確認し、後ほどもう一度お試しください。",
+      "purchaseFailed": "購入を完了できませんでした。"
     },
     "ai": {
       "keyLabel": "Gemini APIキー",

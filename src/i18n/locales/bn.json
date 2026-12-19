@@ -241,7 +241,11 @@
       "unlockButton": "ফুল ভার্সন আনলক করুন",
       "restoreButton": "পারচেজ রিস্টোর করুন",
       "devBypassEnabled": "ডেভেলপার মোড সক্রিয় (ফুল অ্যাক্সেস)",
-      "devBypassDisabled": "ডেভেলপার মোড নিষ্ক্রিয়"
+      "devBypassDisabled": "ডেভেলপার মোড নিষ্ক্রিয়",
+      "purchaseSuccess": "আপনাকে ধন্যবাদ! সম্পূর্ণ সংস্করণটি আনলক করা হয়েছে।",
+      "purchaseCancelled": "ক্রয়টি বাতিল করা হয়েছে।",
+      "productUnavailable": "পণ্যটি লোড করা যায়নি। অনুগ্রহ করে আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন এবং পরে আবার চেষ্টা করুন।",
+      "purchaseFailed": "ক্রয়টি সম্পন্ন করা যায়নি।"
     },
     "ai": {
       "keyLabel": "Gemini API কি (Key)",

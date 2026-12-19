@@ -241,7 +241,11 @@
       "unlockButton": "解鎖完整版",
       "restoreButton": "恢復購買",
       "devBypassEnabled": "開發者模式已啟用（完整存取權）",
-      "devBypassDisabled": "開發者模式已停用"
+      "devBypassDisabled": "開發者模式已停用",
+      "purchaseSuccess": "非常感謝！完整版已解鎖。",
+      "purchaseCancelled": "購買已取消。",
+      "productUnavailable": "無法載入商品。請檢查網路連線後再試一次。",
+      "purchaseFailed": "無法完成購買。"
     },
     "ai": {
       "keyLabel": "Gemini API 金鑰",

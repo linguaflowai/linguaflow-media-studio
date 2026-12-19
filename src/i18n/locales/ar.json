@@ -241,7 +241,11 @@
       "unlockButton": "فتح النسخة الكاملة",
       "restoreButton": "استعادة المشتريات",
       "devBypassEnabled": "وضع المطور مفعل (وصول كامل)",
-      "devBypassDisabled": "وضع المطور معطل"
+      "devBypassDisabled": "وضع المطور معطل",
+      "purchaseSuccess": "شكراً لك! تم تفعيل النسخة الكاملة بنجاح.",
+      "purchaseCancelled": "تم إلغاء عملية الشراء.",
+      "productUnavailable": "تعذر تحميل المنتج. يرجى التحقق من اتصال الإنترنت والمحاولة مرة أخرى لاحقاً.",
+      "purchaseFailed": "تعذر إتمام عملية الشراء."
     },
     "ai": {
       "keyLabel": "مفتاح Gemini API",

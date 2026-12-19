@@ -241,7 +241,11 @@
       "unlockButton": "정식 버전 잠금 해제",
       "restoreButton": "구매 내역 복원",
       "devBypassEnabled": "개발자 모드 활성화됨 (전체 액세스)",
-      "devBypassDisabled": "개발자 모드 비활성화됨"
+      "devBypassDisabled": "개발자 모드 비활성화됨",
+      "purchaseSuccess": "감사합니다! 정식 버전이 활성화되었습니다.",
+      "purchaseCancelled": "구매가 취소되었습니다.",
+      "productUnavailable": "상품 정보를 불러올 수 없습니다. 인터넷 연결을 확인한 후 나중에 다시 시도해 주세요.",
+      "purchaseFailed": "구매를 완료할 수 없습니다."
     },
     "ai": {
       "keyLabel": "Gemini API 키",

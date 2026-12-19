@@ -241,7 +241,11 @@
       "unlockButton": "Lås opp fullversjon",
       "restoreButton": "Gjenopprett kjøp",
       "devBypassEnabled": "Utviklermodus aktiv (full tilgang)",
-      "devBypassDisabled": "Utviklermodus deaktivert"
+      "devBypassDisabled": "Utviklermodus deaktivert",
+      "purchaseSuccess": "Tusen takk! Fullversjonen er nå aktivert.",
+      "purchaseCancelled": "Kjøpet ble avbrutt.",
+      "productUnavailable": "Kunne ikke laste inn produktet. Vennligst sjekk internettforbindelsen og prøv igjen senere.",
+      "purchaseFailed": "Kjøpet kunne ikke fullføres."
     },
     "ai": {
       "keyLabel": "Gemini-API-nøkkel",

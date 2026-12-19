@@ -241,7 +241,11 @@
       "unlockButton": "Teljes verzió feloldása",
       "restoreButton": "Vásárlás visszaállítása",
       "devBypassEnabled": "Fejlesztői mód aktív (teljes hozzáférés)",
-      "devBypassDisabled": "Fejlesztői mód kikapcsolva"
+      "devBypassDisabled": "Fejlesztői mód kikapcsolva",
+      "purchaseSuccess": "Köszönjük! A teljes verzió aktiválva lett.",
+      "purchaseCancelled": "A vásárlás megszakítva.",
+      "productUnavailable": "A termék nem tölthető be. Kérjük, ellenőrizze az internetkapcsolatát, és próbálja meg később újra.",
+      "purchaseFailed": "A vásárlást nem sikerült végrehajtani."
     },
     "ai": {
       "keyLabel": "Gemini API-kulcs",

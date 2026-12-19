@@ -241,7 +241,11 @@
       "unlockButton": "Ava täisversioon",
       "restoreButton": "Taasta ost",
       "devBypassEnabled": "Arendajarežiim on aktiivne (täielik juurdepääs)",
-      "devBypassDisabled": "Arendajarežiim on keelatud"
+      "devBypassDisabled": "Arendajarežiim on keelatud",
+      "purchaseSuccess": "Suur tänu! Täisversioon on nüüd aktiveeritud.",
+      "purchaseCancelled": "Ost tühistati.",
+      "productUnavailable": "Toodet ei õnnestunud laadida. Palun kontrollige internetiühendust ja proovige hiljem uuesti.",
+      "purchaseFailed": "Ostu sooritamine ebaõnnestus."
     },
     "ai": {
       "keyLabel": "Gemini API-võti",

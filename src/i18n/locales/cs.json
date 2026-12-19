@@ -241,7 +241,11 @@
       "unlockButton": "Odemknout plnou verzi",
       "restoreButton": "Obnovit nákup",
       "devBypassEnabled": "Vývojářský režim aktivní (plný přístup)",
-      "devBypassDisabled": "Vývojářský režim deaktivován"
+      "devBypassDisabled": "Vývojářský režim deaktivován",
+      "purchaseSuccess": "Děkujeme! Plná verze byla odemčena.",
+      "purchaseCancelled": "Nákup byl zrušen.",
+      "productUnavailable": "Produkt se nepodařilo načíst. Zkontrolujte připojení k internetu a zkuste to později znovu.",
+      "purchaseFailed": "Nákup se nepodařilo dokončit."
     },
     "ai": {
       "keyLabel": "API klíč Gemini",

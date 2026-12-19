@@ -241,7 +241,11 @@
       "unlockButton": "पूर्ण आवृत्ती अनलॉक करा",
       "restoreButton": "खरेदी पुनर्संचयित करा",
       "devBypassEnabled": "डेव्हलपर मोड सक्रिय (पूर्ण प्रवेश)",
-      "devBypassDisabled": "डेव्हलपर मोड निष्क्रिय"
+      "devBypassDisabled": "डेव्हलपर मोड निष्क्रिय",
+      "purchaseSuccess": "मनःपूर्वक धन्यवाद! संपूर्ण आवृत्ती अनलॉक करण्यात आली आहे.",
+      "purchaseCancelled": "खरेदी रद्द करण्यात आली आहे.",
+      "productUnavailable": "उत्पादन लोड होऊ शकले नाही. कृपया इंटरनेट कनेक्शन तपासा आणि नंतर पुन्हा प्रयत्न करा.",
+      "purchaseFailed": "खरेदी पूर्ण होऊ शकली नाही."
     },
     "ai": {
       "keyLabel": "Gemini API की",

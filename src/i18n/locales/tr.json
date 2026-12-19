@@ -241,7 +241,11 @@
       "unlockButton": "Tam sürümün kilidini aç",
       "restoreButton": "Satın alımı geri yükle",
       "devBypassEnabled": "Geliştirici modu etkin (Tam erişim)",
-      "devBypassDisabled": "Geliştirici modu devre dışı"
+      "devBypassDisabled": "Geliştirici modu devre dışı",
+      "purchaseSuccess": "Teşekkür ederiz! Tam sürümün kilidi açıldı.",
+      "purchaseCancelled": "Satın alma işlemi iptal edildi.",
+      "productUnavailable": "Ürün yüklenemedi. Lütfen internet bağlantınızı kontrol edin ve daha sonra tekrar deneyin.",
+      "purchaseFailed": "Satın alma işlemi tamamlanamadı."
     },
     "ai": {
       "keyLabel": "Gemini API Anahtarı",

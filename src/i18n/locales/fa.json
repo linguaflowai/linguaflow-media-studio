@@ -241,7 +241,11 @@
       "unlockButton": "فعال‌سازی نسخه کامل",
       "restoreButton": "بازیابی خرید",
       "devBypassEnabled": "حالت توسعه‌دهنده فعال (دسترسی کامل)",
-      "devBypassDisabled": "حالت توسعه‌دهنده غیرفعال است"
+      "devBypassDisabled": "حالت توسعه‌دهنده غیرفعال است",
+      "purchaseSuccess": "سپاسگزاریم! نسخه کامل فعال شد.",
+      "purchaseCancelled": "خرید لغو شد.",
+      "productUnavailable": "بارگیری محصول امکان‌پذیر نبود. لطفاً اتصال اینترنت خود را بررسی کرده و بعداً دوباره تلاش کنید.",
+      "purchaseFailed": "تکمیل خرید امکان‌پذیر نبود."
     },
     "ai": {
       "keyLabel": "کلید Gemini API",

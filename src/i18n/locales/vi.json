@@ -241,7 +241,11 @@
       "unlockButton": "Mở khóa phiên bản đầy đủ",
       "restoreButton": "Khôi phục giao dịch mua",
       "devBypassEnabled": "Chế độ nhà phát triển đang bật (Toàn quyền truy cập)",
-      "devBypassDisabled": "Chế độ nhà phát triển đã tắt"
+      "devBypassDisabled": "Chế độ nhà phát triển đã tắt",
+      "purchaseSuccess": "Cảm ơn bạn! Phiên bản đầy đủ đã được mở khóa.",
+      "purchaseCancelled": "Giao dịch đã bị hủy.",
+      "productUnavailable": "Không thể tải sản phẩm. Vui lòng kiểm tra kết nối internet và thử lại sau.",
+      "purchaseFailed": "Không thể hoàn tất giao dịch."
     },
     "ai": {
       "keyLabel": "Khóa API Gemini",

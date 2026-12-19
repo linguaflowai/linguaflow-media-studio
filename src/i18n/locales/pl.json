@@ -241,7 +241,11 @@
       "unlockButton": "Odblokuj pełną wersję",
       "restoreButton": "Przywróć zakup",
       "devBypassEnabled": "Tryb deweloperski aktywny (pełny dostęp)",
-      "devBypassDisabled": "Tryb deweloperski wyłączony"
+      "devBypassDisabled": "Tryb deweloperski wyłączony",
+      "purchaseSuccess": "Dziękujemy! Wersja pełna została odblokowana.",
+      "purchaseCancelled": "Zakup został anulowany.",
+      "productUnavailable": "Nie udało się załadować produktu. Sprawdź połączenie z internetem i spróbuj ponownie później.",
+      "purchaseFailed": "Nie udało się ukończyć zakupu."
     },
     "ai": {
       "keyLabel": "Klucz API Gemini",

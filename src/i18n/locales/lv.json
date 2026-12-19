@@ -241,7 +241,11 @@
       "unlockButton": "Atbloķēt pilno versiju",
       "restoreButton": "Atjaunot pirkumu",
       "devBypassEnabled": "Izstrādātāja režīms ir aktīvs (pilna piekļuve)",
-      "devBypassDisabled": "Izstrādātāja režīms ir atspējots"
+      "devBypassDisabled": "Izstrādātāja režīms ir atspējots",
+      "purchaseSuccess": "Paldies! Pilna versija ir aktivizēta.",
+      "purchaseCancelled": "Pirkums tika atcelts.",
+      "productUnavailable": "Produktu neizdevās ielādēt. Lūdzu, pārbaudiet interneta savienojumu un mēģiniet vēlreiz vēlāk.",
+      "purchaseFailed": "Pirkumu neizdevās pabeigt."
     },
     "ai": {
       "keyLabel": "Gemini API atslēga",

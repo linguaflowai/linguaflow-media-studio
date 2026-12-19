@@ -241,7 +241,11 @@
       "unlockButton": "Otključaj punu verziju",
       "restoreButton": "Vrati kupovinu",
       "devBypassEnabled": "Razvojni režim aktivan (potpuni pristup)",
-      "devBypassDisabled": "Razvojni režim deaktiviran"
+      "devBypassDisabled": "Razvojni režim deaktiviran",
+      "purchaseSuccess": "Hvala! Puna verzija je otključana.",
+      "purchaseCancelled": "Kupovina je otkazana.",
+      "productUnavailable": "Proizvod nije moguće učitati. Provjerite internetsku vezu i pokušajte ponovo kasnije.",
+      "purchaseFailed": "Kupovina nije mogla biti dovršena."
     },
     "ai": {
       "keyLabel": "Gemini API ključ",

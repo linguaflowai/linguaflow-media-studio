@@ -241,7 +241,11 @@
       "unlockButton": "To‘liq versiyani ochish",
       "restoreButton": "Xaridni tiklash",
       "devBypassEnabled": "Dasturchi rejimi faol (to‘liq kirish)",
-      "devBypassDisabled": "Dasturchi rejimi o‘chirildi"
+      "devBypassDisabled": "Dasturchi rejimi o‘chirildi",
+      "purchaseSuccess": "Rahmat! To'liq versiya faollashtirildi.",
+      "purchaseCancelled": "Xarid bekor qilindi.",
+      "productUnavailable": "Mahsulotni yuklab bo'lmadi. Iltimos, internet aloqasini tekshiring va keyinroq qayta urinib ko'ring.",
+      "purchaseFailed": "Xaridni yakunlab bo'lmadi."
     },
     "ai": {
       "keyLabel": "Gemini API kaliti",
