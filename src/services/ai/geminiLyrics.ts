@@ -1,7 +1,7 @@
 import * as FileSystem from 'expo-file-system/legacy';
 import { LrcLine } from '@/types/media';
 import { generateAudioJsonWithGemini, verifyGeminiConnection } from './aiClient';
-import { parseLrcString } from './lrcParser';
+import { formatMsToLrcTimestamp, parseLrcString, parseLrcTimestampToMs } from './lrcParser';
 
 export interface GeminiLyricsResult {
   detectedLanguage: string;
@@ -110,4 +110,178 @@ export const generateSyncedLyricsWithGemini = async (
     rawLrc,
     usedModel,
   };
+};
+
+export interface GeminiSyncResult {
+  /** Fertiger LRC-Text; der Wortlaut jeder Zeile stammt unverändert aus der Vorlage. */
+  lrc: string;
+  /** Anzahl Zeilen, für die die KI keine brauchbare Zeit geliefert hat (Zeit wurde geschätzt). */
+  estimatedCount: number;
+  usedModel: string;
+}
+
+/** Abschnittsüberschriften wie "[Chorus]" oder "[Strophe 1]" sind keine gesungenen Zeilen. */
+const SECTION_HEADER_REGEX = /^\[[^\]]*\]$/;
+
+/**
+ * Liefert die Textzeilen, die mit Zeitstempeln versehen werden sollen.
+ * Enthält der Text bereits LRC-Zeitstempel, werden diese entfernt und nur der Text verwendet.
+ */
+export const extractTemplateLines = (rawLyrics: string): string[] => {
+  const trimmed = rawLyrics.trim();
+  if (trimmed.length === 0) return [];
+
+  const synced = parseLrcString(trimmed);
+  if (synced.length > 0) {
+    return synced.map((line) => line.text);
+  }
+
+  return trimmed
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter((line) => line.length > 0 && !SECTION_HEADER_REGEX.test(line));
+};
+
+const SYNC_RESPONSE_SCHEMA = {
+  type: 'OBJECT',
+  properties: {
+    lines: {
+      type: 'ARRAY',
+      items: {
+        type: 'OBJECT',
+        properties: {
+          index: { type: 'INTEGER' },
+          time: { type: 'STRING' },
+        },
+        required: ['index', 'time'],
+      },
+    },
+  },
+  required: ['lines'],
+};
+
+/**
+ * Füllt fehlende Zeiten (null) durch Schätzung auf und erzwingt eine nicht fallende Reihenfolge.
+ * Rückgabe: Zeiten in Millisekunden und die Anzahl geschätzter Einträge.
+ */
+export const fillMissingTimes = (
+  times: Array<number | null>
+): { times: number[]; estimatedCount: number } => {
+  const result: number[] = new Array(times.length).fill(0);
+  const estimated = new Array<boolean>(times.length).fill(false);
+  const validIdx = times
+    .map((value, idx) => (value === null ? -1 : idx))
+    .filter((idx) => idx >= 0);
+
+  if (validIdx.length === 0) {
+    // Gar keine Zeit erkannt: Zeilen im festen Abstand verteilen
+    times.forEach((_, idx) => {
+      result[idx] = idx * 4000;
+      estimated[idx] = true;
+    });
+    return { times: result, estimatedCount: times.length };
+  }
+
+  for (let i = 0; i < times.length; i++) {
+    const value = times[i];
+    if (value !== null) {
+      result[i] = value;
+      continue;
+    }
+    estimated[i] = true;
+    const prev = [...validIdx].reverse().find((idx) => idx < i);
+    const next = validIdx.find((idx) => idx > i);
+    if (prev !== undefined && next !== undefined) {
+      const span = (times[next] as number) - (times[prev] as number);
+      result[i] = (times[prev] as number) + (span * (i - prev)) / (next - prev);
+    } else if (prev !== undefined) {
+      result[i] = (times[prev] as number) + (i - prev) * 3000;
+    } else if (next !== undefined) {
+      result[i] = Math.max(0, (times[next] as number) - (next - i) * 3000);
+    }
+  }
+
+  for (let i = 1; i < result.length; i++) {
+    if (result[i] < result[i - 1]) {
+      result[i] = result[i - 1];
+    }
+  }
+
+  return {
+    times: result,
+    estimatedCount: estimated.filter(Boolean).length,
+  };
+};
+
+/**
+ * Ergänzt Zeitstempel zu vorhandenem Text. Die KI liefert nur Zeilennummer und Zeit,
+ * den LRC-Text baut die App aus der Vorlage zusammen. Der Wortlaut bleibt dadurch unverändert.
+ */
+export const syncLyricsTimestampsWithGemini = async (
+  compressedAudioUri: string,
+  templateLines: string[],
+  apiKey: string
+): Promise<GeminiSyncResult> => {
+  if (templateLines.length === 0) {
+    throw new Error('NO_TEMPLATE_LINES');
+  }
+
+  const info = await FileSystem.getInfoAsync(compressedAudioUri);
+  const sizeBytes = info.exists && 'size' in info ? Number(info.size) : 0;
+  if (sizeBytes > MAX_INLINE_AUDIO_BYTES) {
+    throw new AudioTooLargeError(sizeBytes);
+  }
+
+  const base64Audio = await FileSystem.readAsStringAsync(compressedAudioUri, {
+    encoding: FileSystem.EncodingType.Base64,
+  });
+
+  const system =
+    'You are a precision lyric synchronization engineer. ' +
+    'You receive an audio track and the numbered lyric lines of that track. ' +
+    'For every numbered line, find the moment in the audio where the line starts being sung ' +
+    'and answer with that start time in the format mm:ss.xx. ' +
+    'Never change, translate, add or remove lyric lines. Answer only with valid JSON matching the schema.';
+
+  const numbered = templateLines.map((line, idx) => `${idx + 1}: ${line}`).join('\n');
+
+  const userPrompt =
+    'Below are the lyric lines of the attached audio track, numbered from 1.\n' +
+    'Return a JSON object with a "lines" array. Each entry has "index" (the line number) and ' +
+    '"time" (start time in mm:ss.xx, for example "01:23.40").\n' +
+    'Include every line exactly once and keep the order. If a line is not sung in the audio, ' +
+    'use an empty string as time for that line.\n\n' +
+    numbered;
+
+  const { text: rawText, model: usedModel } = await generateAudioJsonWithGemini({
+    apiKey,
+    system,
+    userPrompt,
+    audioBase64: base64Audio,
+    mimeType: getAudioMimeType(compressedAudioUri),
+    responseSchema: SYNC_RESPONSE_SCHEMA,
+    temperature: 0.1,
+  });
+
+  const cleanedJson = rawText.replace(/```json|```/g, '').trim();
+  const payload = JSON.parse(cleanedJson) as {
+    lines?: Array<{ index?: number; time?: string }>;
+  };
+
+  const rawTimes: Array<number | null> = new Array(templateLines.length).fill(null);
+  (payload.lines ?? []).forEach((entry) => {
+    const idx = Number(entry.index) - 1;
+    if (!Number.isInteger(idx) || idx < 0 || idx >= templateLines.length) return;
+    if (rawTimes[idx] !== null) return;
+    const parsed = parseLrcTimestampToMs(String(entry.time ?? ''));
+    rawTimes[idx] = parsed;
+  });
+
+  const { times, estimatedCount } = fillMissingTimes(rawTimes);
+
+  const lrc = templateLines
+    .map((line, idx) => `${formatMsToLrcTimestamp(times[idx])} ${line}`)
+    .join('\n');
+
+  return { lrc, estimatedCount, usedModel };
 };
