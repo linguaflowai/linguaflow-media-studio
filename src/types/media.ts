@@ -37,6 +37,10 @@ export interface MediaItem {
   bitrate?: number;
   sampleRate?: number;
   coverUri?: string | null;
+  /** content://-URI der Originaldatei, falls über den Dokument-Picker hinzugefügt. */
+  sourceUri?: string | null;
+  /** true, wenn die Originaldatei dauerhaft beschrieben werden darf. */
+  sourceWritable?: boolean;
   tags: MediaTags;
   isFavorite: boolean;
   playCount?: number;
