@@ -31,6 +31,16 @@ export interface SharedIntentFile {
   mimeType: string;
 }
 
+export interface PickedDocument {
+  /** content://-URI der Originaldatei (Rechte sind dauerhaft gesichert). */
+  uri: string;
+  fileName: string;
+  mimeType: string;
+  sizeBytes: number;
+  /** true, wenn die Originaldatei beschrieben werden darf. */
+  canWrite: boolean;
+}
+
 export interface MetadataWriteResult {
   uri: string;
   fileName: string;
@@ -54,6 +64,7 @@ interface NativeMediaEngineSpec {
   trimAndExportMedia(request: TrimExportRequest): Promise<ExportResult>;
   writeMediaMetadata(request: MetadataWriteRequest): Promise<MetadataWriteResult>;
   consumePendingSharedFiles(): Promise<SharedIntentFile[]>;
+  pickDocuments(multiple: boolean): Promise<PickedDocument[]>;
   getTrialSecurityStatus(): Promise<TrialStatus>;
   recordTrialUsage(kind: 'edit' | 'export'): Promise<TrialStatus>;
   setDeveloperBypass(enabled: boolean): Promise<TrialStatus>;
@@ -149,6 +160,13 @@ export async function compressAudioForAi(uri: string): Promise<CompressedAudioRe
     throw new Error('NativeMediaEngine is only available on Android builds.');
   }
   return NativeModule.compressAudioForAi(uri);
+}
+
+export async function pickDocuments(multiple = true): Promise<PickedDocument[]> {
+  if (!NativeModule) {
+    return [];
+  }
+  return NativeModule.pickDocuments(multiple);
 }
 
 export async function consumePendingSharedFiles(): Promise<SharedIntentFile[]> {
