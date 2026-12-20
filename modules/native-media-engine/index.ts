@@ -32,13 +32,43 @@ export interface SharedIntentFile {
 }
 
 export interface PickedDocument {
-  /** content://-URI der Originaldatei (Rechte sind dauerhaft gesichert). */
+  /** content://-URI der gewählten Datei (ohne dauerhaftes Recht). */
   uri: string;
   fileName: string;
   mimeType: string;
   sizeBytes: number;
-  /** true, wenn die Originaldatei beschrieben werden darf. */
-  canWrite: boolean;
+}
+
+export type WriteBackErrorCode =
+  | 'NOT_A_SOURCE'
+  | 'WORKING_FILE_MISSING'
+  | 'NO_WRITE_PERMISSION'
+  | 'SOURCE_UNREADABLE'
+  | 'WRITE_FAILED'
+  | 'VERIFY_FAILED'
+  | 'CANCELLED'
+  | 'WRONG_FILE'
+  | 'NATIVE_UNAVAILABLE';
+
+export interface WriteBackResult {
+  ok: boolean;
+  bytesWritten?: number;
+  errorCode?: WriteBackErrorCode;
+  /** true, wenn das Original nach einem Fehler unverändert ist (oder nie angefasst wurde). */
+  restored?: boolean;
+  /** Pfad der Sicherung, nur gesetzt, wenn die Wiederherstellung fehlgeschlagen ist. */
+  backupPath?: string | null;
+}
+
+export interface WriteAccessResult {
+  /** granted = Nutzer hat erlaubt, denied = abgelehnt, unsupported = Dialog nicht möglich. */
+  status: 'granted' | 'denied' | 'unsupported';
+  /** Medien-URI, auf die sich die Erlaubnis bezieht (nur bei granted). */
+  uri: string;
+  /** Name der Datei laut System, leer wenn nicht lesbar (nur bei granted). */
+  fileName: string;
+  /** Größe in Bytes, -1 wenn nicht lesbar (nur bei granted). */
+  sizeBytes: number;
 }
 
 export interface MetadataWriteResult {
@@ -65,6 +95,9 @@ interface NativeMediaEngineSpec {
   writeMediaMetadata(request: MetadataWriteRequest): Promise<MetadataWriteResult>;
   consumePendingSharedFiles(): Promise<SharedIntentFile[]>;
   pickDocuments(multiple: boolean): Promise<PickedDocument[]>;
+  requestWriteAccess(sourceUri: string): Promise<WriteAccessResult>;
+  pickSourceForWrite(initialUri: string): Promise<PickedDocument[]>;
+  writeBackToSource(sourceUri: string, workingUri: string): Promise<WriteBackResult>;
   getTrialSecurityStatus(): Promise<TrialStatus>;
   recordTrialUsage(kind: 'edit' | 'export'): Promise<TrialStatus>;
   setDeveloperBypass(enabled: boolean): Promise<TrialStatus>;
@@ -160,6 +193,30 @@ export async function compressAudioForAi(uri: string): Promise<CompressedAudioRe
     throw new Error('NativeMediaEngine is only available on Android builds.');
   }
   return NativeModule.compressAudioForAi(uri);
+}
+
+export async function writeBackToSource(
+  sourceUri: string,
+  workingUri: string
+): Promise<WriteBackResult> {
+  if (!NativeModule) {
+    return { ok: false, errorCode: 'NATIVE_UNAVAILABLE', restored: true };
+  }
+  return NativeModule.writeBackToSource(sourceUri, workingUri);
+}
+
+export async function requestWriteAccess(sourceUri: string): Promise<WriteAccessResult> {
+  if (!NativeModule) {
+    return { status: 'unsupported', uri: '', fileName: '', sizeBytes: -1 };
+  }
+  return NativeModule.requestWriteAccess(sourceUri);
+}
+
+export async function pickSourceForWrite(initialUri: string): Promise<PickedDocument[]> {
+  if (!NativeModule) {
+    return [];
+  }
+  return NativeModule.pickSourceForWrite(initialUri);
 }
 
 export async function pickDocuments(multiple = true): Promise<PickedDocument[]> {
