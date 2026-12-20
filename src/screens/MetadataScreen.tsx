@@ -16,6 +16,7 @@ import {
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
+import { hasOriginal, saveToOriginal } from '@/services/originalFile';
 import * as FileSystem from 'expo-file-system/legacy';
 import { compressAudioForAi, probeMedia, writeMediaMetadata } from 'native-media-engine';
 import { CoverArtPicker } from '@/components/metadata/CoverArtPicker';
@@ -445,6 +446,15 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
       if (updatedItem) {
         syncUpdatedMediaItem(updatedItem);
       }
+
+      // Originaldatei: nur bei Dateien aus dem Dokument-Picker, mit kurzem Erlauben per Systemdialog.
+      if (hasOriginal(metadataTargetItem)) {
+        const writeBack = await saveToOriginal(metadataTargetItem, result.uri);
+        if (!writeBack.ok) {
+          console.warn('[Original]', writeBack.errorCode);
+        }
+      }
+
       onLibraryChanged?.();
       Alert.alert(t('common.success'), t('metadata.writeSuccess'));
       openInMetadataEditor(null);

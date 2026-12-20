@@ -156,7 +156,8 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
         uri: string;
         name?: string;
         sourceUri?: string;
-        sourceWritable?: boolean;
+        sourceName?: string;
+        sourceSize?: number;
       }>,
       showSharedBanner = false
     ) => {
@@ -191,7 +192,8 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
               sampleRate: probed.sampleRate,
               coverUri: resolvedCover,
               sourceUri: entry.sourceUri,
-              sourceWritable: entry.sourceWritable,
+              sourceName: entry.sourceName,
+              sourceSize: entry.sourceSize,
               tags: {
                 ...probed.tags,
                 title:
@@ -260,7 +262,8 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           uri: doc.uri,
           name: doc.fileName,
           sourceUri: doc.uri,
-          sourceWritable: doc.canWrite,
+          sourceName: doc.fileName,
+          sourceSize: doc.sizeBytes,
         })),
         false
       );
