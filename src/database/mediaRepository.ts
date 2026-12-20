@@ -31,7 +31,8 @@ interface MediaRow {
   comment: string;
   lyrics: string | null;
   source_uri: string | null;
-  source_writable: number | null;
+  source_name: string | null;
+  source_size: number | null;
   is_favorite: number;
   play_count: number;
   last_played_at: number | null;
@@ -62,7 +63,8 @@ function mapRowToMediaItem(row: MediaRow): MediaItem {
     sampleRate: row.sample_rate ?? undefined,
     coverUri: row.cover_uri ?? null,
     sourceUri: row.source_uri ?? null,
-    sourceWritable: row.source_writable === 1,
+    sourceName: row.source_name ?? null,
+    sourceSize: row.source_size ?? null,
     tags: {
       title: row.title || stripExtension(row.file_name),
       artist: row.artist || '',
@@ -103,7 +105,8 @@ export interface UpsertMediaInput {
   tags?: Partial<MediaTags>;
   /** Originaldatei (content://-URI), nur beim Import über den Dokument-Picker gesetzt. */
   sourceUri?: string | null;
-  sourceWritable?: boolean;
+  sourceName?: string | null;
+  sourceSize?: number | null;
 }
 
 export interface MediaQueryOptions {
@@ -201,8 +204,8 @@ export async function upsertMediaItem(input: UpsertMediaInput): Promise<MediaIte
 
   if (input.sourceUri) {
     await db.runAsync(
-      `UPDATE media_items SET source_uri = ?, source_writable = ? WHERE id = ?;`,
-      [input.sourceUri, input.sourceWritable ? 1 : 0, id]
+      `UPDATE media_items SET source_uri = ?, source_name = ?, source_size = ? WHERE id = ?;`,
+      [input.sourceUri, input.sourceName ?? null, input.sourceSize ?? null, id]
     );
   }
 
@@ -216,6 +219,11 @@ export async function upsertMediaItem(input: UpsertMediaInput): Promise<MediaIte
   }
 
   return mapRowToMediaItem(saved);
+}
+
+export async function updateMediaSourceSize(id: string, sourceSize: number): Promise<void> {
+  const db = await getDatabase();
+  await db.runAsync(`UPDATE media_items SET source_size = ? WHERE id = ?;`, [sourceSize, id]);
 }
 
 export async function findMediaBySourceUri(sourceUri: string): Promise<MediaItem | null> {

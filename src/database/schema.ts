@@ -83,14 +83,15 @@ async function runMigrations(db: SQLite.SQLiteDatabase): Promise<void> {
     );
   }
 
-  // Migration auf Version 3: Verweis auf die Originaldatei (content://-URI) und Schreibrecht
+  // Migration auf Version 3: Verweis auf die Originaldatei (content://-URI), Name und Größe
   if (!columns.some((column) => column.name === 'source_uri')) {
     await db.execAsync(`ALTER TABLE media_items ADD COLUMN source_uri TEXT;`);
   }
-  if (!columns.some((column) => column.name === 'source_writable')) {
-    await db.execAsync(
-      `ALTER TABLE media_items ADD COLUMN source_writable INTEGER NOT NULL DEFAULT 0;`
-    );
+  if (!columns.some((column) => column.name === 'source_name')) {
+    await db.execAsync(`ALTER TABLE media_items ADD COLUMN source_name TEXT;`);
+  }
+  if (!columns.some((column) => column.name === 'source_size')) {
+    await db.execAsync(`ALTER TABLE media_items ADD COLUMN source_size INTEGER;`);
   }
   await db.execAsync(
     `CREATE INDEX IF NOT EXISTS idx_media_items_source_uri ON media_items (source_uri);`
