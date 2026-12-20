@@ -200,7 +200,11 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
       compressedUri = compressed.outputUri;
 
       setAiPhase('generating');
-      const result = await generateSyncedLyricsWithGemini(compressed.outputUri, apiKey);
+      const result = await generateSyncedLyricsWithGemini(
+        compressed.outputUri,
+        apiKey,
+        metadataTargetItem.durationMs
+      );
 
       if (result.lyrics.length === 0) {
         Alert.alert(t('metadata.lyrics.label'), t('metadata.lyrics.ai.empty'));
@@ -268,7 +272,8 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
       const result = await syncLyricsTimestampsWithGemini(
         compressed.outputUri,
         templateLines,
-        apiKey
+        apiKey,
+        metadataTargetItem.durationMs
       );
 
       applyFoundLyrics(result.lrc);
