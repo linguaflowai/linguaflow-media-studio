@@ -25,6 +25,40 @@ export class AudioTooLargeError extends Error {
   }
 }
 
+/** Mindestabstand zwischen zwei Zeilenstarts; kürzere Abstände gelten als unbrauchbar. */
+const MIN_LINE_GAP_MS = 300;
+/** Toleranz über die Songlänge hinaus, bevor eine Zeit als unplausibel gilt. */
+const DURATION_TOLERANCE_MS = 1000;
+
+/** Songlänge als mm:ss für den Prompt (leer, wenn unbekannt). */
+const formatDurationForPrompt = (durationMs?: number): string => {
+  if (!durationMs || durationMs <= 0) return '';
+  const totalSeconds = Math.round(durationMs / 1000);
+  const mm = String(Math.floor(totalSeconds / 60)).padStart(2, '0');
+  const ss = String(totalSeconds % 60).padStart(2, '0');
+  return `${mm}:${ss}`;
+};
+
+/**
+ * Prüft die Zeiten der KI auf Plausibilität. Unbrauchbare Werte werden zu null und
+ * anschließend wie fehlende Zeiten geschätzt. Unbrauchbar sind Zeiten, die hinter der
+ * Songlänge liegen, vor einer bereits akzeptierten Zeit liegen oder weniger als
+ * MIN_LINE_GAP_MS nach der letzten akzeptierten Zeit folgen.
+ */
+export const sanitizeTimes = (
+  times: Array<number | null>,
+  durationMs?: number
+): Array<number | null> => {
+  let lastAccepted = -Infinity;
+  return times.map((value) => {
+    if (value === null) return null;
+    if (durationMs && durationMs > 0 && value > durationMs + DURATION_TOLERANCE_MS) return null;
+    if (lastAccepted !== -Infinity && value < lastAccepted + MIN_LINE_GAP_MS) return null;
+    lastAccepted = value;
+    return value;
+  });
+};
+
 const LYRICS_RESPONSE_SCHEMA = {
   type: 'OBJECT',
   properties: {
@@ -59,7 +93,8 @@ export const testGeminiApiKey = async (apiKey: string): Promise<boolean> => {
 
 export const generateSyncedLyricsWithGemini = async (
   compressedAudioUri: string,
-  apiKey: string
+  apiKey: string,
+  durationMs?: number
 ): Promise<GeminiLyricsResult> => {
   const info = await FileSystem.getInfoAsync(compressedAudioUri);
   const sizeBytes = info.exists && 'size' in info ? Number(info.size) : 0;
@@ -71,18 +106,27 @@ export const generateSyncedLyricsWithGemini = async (
     encoding: FileSystem.EncodingType.Base64,
   });
 
+  const durationText = formatDurationForPrompt(durationMs);
+
   const system =
     'You are a precision karaoke lyric transcription and synchronization engineer. ' +
     'Listen carefully to the attached audio track, detect the primary language of the vocals, ' +
-    'transcribe every sung line accurately in its original language, and assign exact start ' +
-    'timestamps in standard LRC format [mm:ss.xx]. Answer only with valid JSON matching the schema.';
+    'transcribe every sung line accurately in its original language, and assign the exact start ' +
+    'time of each line in the format [mm:ss.xx] (minutes, seconds, hundredths of a second). ' +
+    'The start time of a line is the moment its first sung syllable becomes audible. ' +
+    'Instrumental intros, instrumental breaks and non-vocal sounds are not part of any line. ' +
+    'Answer only with valid JSON matching the schema.';
 
   const userPrompt =
-    '1. Detect the primary language of the vocals (return ISO 639-1 code like "de", "en", "es", "fr").\n' +
-    '2. Transcribe every sung line accurately in its original language.\n' +
-    '3. Assign exact start timestamps in standard LRC format [mm:ss.xx] where each line begins.\n' +
+    '1. Detect the primary language of the vocals (return ISO 639-1 code like \"de\", \"en\", \"es\", \"fr\").\n' +
+    '2. Transcribe every sung line accurately in its original language. Do not merge lines and do not skip repeated lines such as a chorus: every repetition gets its own line.\n' +
+    '3. Assign the start time of each line in the format [mm:ss.xx] with two digits for the hundredths. Do not round to whole seconds.\n' +
+    '4. The start times must rise from line to line. Never go back in time.\n' +
+    (durationText
+      ? `5. The track is ${durationText} long. No start time may be later than that.\n`
+      : '') +
     'Put each lyric line on its own line inside the lrc string, separated by a single newline escape. Never output the two characters backslash and n as visible text.\n' +
-    'Example lrc value: "[00:12.40] First line of the song\\n[00:16.80] Second line"';
+    'Example lrc value: \"[00:12.40] First line of the song\\n[00:16.80] Second line\"';
 
   const { text: rawText, model: usedModel } = await generateAudioJsonWithGemini({
     apiKey,
@@ -102,7 +146,10 @@ export const generateSyncedLyricsWithGemini = async (
 
   const detectedLanguage = (parsedPayload.language || 'en').toLowerCase().slice(0, 5);
   const rawLrc = parsedPayload.lrc || '';
-  const lyrics = parseLrcString(rawLrc);
+  const maxStartMs = durationMs && durationMs > 0 ? durationMs : Infinity;
+  const lyrics = parseLrcString(rawLrc).map((line) =>
+    line.startTimeMs > maxStartMs ? { ...line, startTimeMs: maxStartMs } : line
+  );
 
   return {
     detectedLanguage,
@@ -220,7 +267,8 @@ export const fillMissingTimes = (
 export const syncLyricsTimestampsWithGemini = async (
   compressedAudioUri: string,
   templateLines: string[],
-  apiKey: string
+  apiKey: string,
+  durationMs?: number
 ): Promise<GeminiSyncResult> => {
   if (templateLines.length === 0) {
     throw new Error('NO_TEMPLATE_LINES');
@@ -236,21 +284,30 @@ export const syncLyricsTimestampsWithGemini = async (
     encoding: FileSystem.EncodingType.Base64,
   });
 
+  const durationText = formatDurationForPrompt(durationMs);
+
   const system =
     'You are a precision lyric synchronization engineer. ' +
     'You receive an audio track and the numbered lyric lines of that track. ' +
-    'For every numbered line, find the moment in the audio where the line starts being sung ' +
-    'and answer with that start time in the format mm:ss.xx. ' +
+    'For every numbered line, find the moment in the audio where the first sung syllable of that line ' +
+    'becomes audible and answer with that time in the format mm:ss.xx (minutes, seconds, hundredths of a second). ' +
+    'Instrumental intros, instrumental breaks and non-vocal sounds are not part of any line. ' +
     'Never change, translate, add or remove lyric lines. Answer only with valid JSON matching the schema.';
 
   const numbered = templateLines.map((line, idx) => `${idx + 1}: ${line}`).join('\n');
 
   const userPrompt =
     'Below are the lyric lines of the attached audio track, numbered from 1.\n' +
-    'Return a JSON object with a "lines" array. Each entry has "index" (the line number) and ' +
-    '"time" (start time in mm:ss.xx, for example "01:23.40").\n' +
-    'Include every line exactly once and keep the order. If a line is not sung in the audio, ' +
-    'use an empty string as time for that line.\n\n' +
+    'Return a JSON object with a \"lines\" array. Each entry has \"index\" (the line number) and ' +
+    '\"time\" (start time in mm:ss.xx with two digits for the hundredths, for example \"01:23.40\"). ' +
+    'Do not round to whole seconds.\n' +
+    'Rules:\n' +
+    '- Include every line exactly once and keep the order.\n' +
+    '- The times must rise from line to line. Never go back in time.\n' +
+    '- Some lines occur several times, for example a chorus. Assign the occurrences in the order of the list: ' +
+    'each later occurrence gets a later time than the one before.\n' +
+    (durationText ? `- The track is ${durationText} long. No time may be later than that.\n` : '') +
+    '- If a line is not sung in the audio, use an empty string as time for that line.\n\n' +
     numbered;
 
   const { text: rawText, model: usedModel } = await generateAudioJsonWithGemini({
@@ -277,7 +334,7 @@ export const syncLyricsTimestampsWithGemini = async (
     rawTimes[idx] = parsed;
   });
 
-  const { times, estimatedCount } = fillMissingTimes(rawTimes);
+  const { times, estimatedCount } = fillMissingTimes(sanitizeTimes(rawTimes, durationMs));
 
   const lrc = templateLines
     .map((line, idx) => `${formatMsToLrcTimestamp(times[idx])} ${line}`)
