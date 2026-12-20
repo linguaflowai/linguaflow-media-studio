@@ -1,4 +1,9 @@
-import { pickSourceForWrite, writeBackToSource, WriteBackResult } from 'native-media-engine';
+import {
+  pickSourceForWrite,
+  requestWriteAccess,
+  writeBackToSource,
+  WriteBackResult,
+} from 'native-media-engine';
 import { updateMediaSourceSize } from '@/database/mediaRepository';
 import { MediaItem } from '@/types/media';
 
@@ -7,14 +12,46 @@ export function hasOriginal(item: MediaItem): boolean {
   return Boolean(item.sourceUri);
 }
 
+/** Passt eine gefundene Datei (Name, Größe) zum Original vom Import? Unbekannte Werte zählen als passend. */
+function matchesOriginal(item: MediaItem, fileName: string, sizeBytes: number): boolean {
+  const nameMismatch = Boolean(item.sourceName) && Boolean(fileName) && fileName !== item.sourceName;
+  const sizeMismatch = Boolean(item.sourceSize) && sizeBytes >= 0 && sizeBytes !== item.sourceSize;
+  return !nameMismatch && !sizeMismatch;
+}
+
+async function finishWrite(
+  item: MediaItem,
+  targetUri: string,
+  workingUri: string
+): Promise<WriteBackResult> {
+  const result = await writeBackToSource(targetUri, workingUri);
+  if (result.ok && result.bytesWritten) {
+    await updateMediaSourceSize(item.id, result.bytesWritten);
+  }
+  return result;
+}
+
+/** Ausweg: Dateidialog, in dem die Originaldatei einmal angetippt wird. */
+async function saveViaPicker(item: MediaItem, workingUri: string): Promise<WriteBackResult> {
+  const picked = await pickSourceForWrite(item.sourceUri ?? '');
+  if (picked.length === 0) {
+    return { ok: false, errorCode: 'CANCELLED', restored: true };
+  }
+  const doc = picked[0];
+  if (!matchesOriginal(item, doc.fileName, doc.sizeBytes)) {
+    return { ok: false, errorCode: 'WRONG_FILE', restored: true };
+  }
+  return finishWrite(item, doc.uri, workingUri);
+}
+
 /**
  * Schreibt die bearbeitete Arbeitskopie in die Originaldatei.
  *
- * Das Schreibrecht wird nur für diesen Vorgang erteilt: Der Systemdialog öffnet sich, du
- * tippst die Originaldatei an, danach wird geschrieben und das Recht verfällt wieder.
- * Vorher prüft die App Dateiname und Größe der gewählten Datei gegen das Original vom
- * Import, damit nicht versehentlich eine andere Datei überschrieben wird.
- * Das Original wird vor dem Schreiben gesichert und bei einem Fehler wiederhergestellt.
+ * 1. Android fragt per Systemdialog, ob die App diese Datei ändern darf (ab Android 11).
+ *    Es bleibt kein Recht gespeichert.
+ * 2. Ist das nicht möglich oder scheitert es, öffnet sich der Dateidialog als Ausweg.
+ * Name und Größe werden gegen das Original vom Import geprüft. Das Original wird vor dem
+ * Schreiben gesichert und bei einem Fehler wiederhergestellt.
  */
 export async function saveToOriginal(
   item: MediaItem,
@@ -24,21 +61,25 @@ export async function saveToOriginal(
     return { ok: false, errorCode: 'NOT_A_SOURCE', restored: true };
   }
 
-  const picked = await pickSourceForWrite(item.sourceUri);
-  if (picked.length === 0) {
+  const access = await requestWriteAccess(item.sourceUri);
+
+  if (access.status === 'denied') {
     return { ok: false, errorCode: 'CANCELLED', restored: true };
   }
 
-  const doc = picked[0];
-  const nameMismatch = Boolean(item.sourceName) && doc.fileName !== item.sourceName;
-  const sizeMismatch = Boolean(item.sourceSize) && doc.sizeBytes !== item.sourceSize;
-  if (nameMismatch || sizeMismatch) {
-    return { ok: false, errorCode: 'WRONG_FILE', restored: true };
+  if (access.status === 'granted') {
+    if (!matchesOriginal(item, access.fileName, access.sizeBytes)) {
+      return { ok: false, errorCode: 'WRONG_FILE', restored: true };
+    }
+    const result = await finishWrite(item, access.uri, workingUri);
+    if (result.ok) {
+      return result;
+    }
+    // Erlaubnis reichte nicht aus (z. B. Original nicht lesbar): Ausweg über den Dateidialog
+    if (result.errorCode !== 'NO_WRITE_PERMISSION' && result.errorCode !== 'SOURCE_UNREADABLE') {
+      return result;
+    }
   }
 
-  const result = await writeBackToSource(doc.uri, workingUri);
-  if (result.ok && result.bytesWritten) {
-    await updateMediaSourceSize(item.id, result.bytesWritten);
-  }
-  return result;
+  return saveViaPicker(item, workingUri);
 }
