@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadata zijn rechtstreeks naar het bestand geschreven.",
     "writeError": "Metadata konden niet worden opgeslagen.",
+    "originalTitle": "Origineel bestand",
+    "originalLibraryOnly": "De wijzigingen zijn opgeslagen in de bibliotheek. Dit bestand is niet toegevoegd via de bestandsselectie, waardoor het origineel ongewijzigd blijft.",
+    "originalNotChanged": "De wijzigingen zijn opgeslagen in de bibliotheek. Het originele bestand is niet gewijzigd.",
+    "originalWrongFile": "Het gekozen bestand komt niet overeen met het origineel. De wijzigingen zijn opgeslagen in de bibliotheek; het originele bestand is niet gewijzigd.",
+    "originalRestoreFailed": "Er is een fout opgetreden tijdens het schrijven en het originele bestand kon niet worden hersteld. Controleer het bestand.",
     "onlineSearch": {
       "title": "Online zoeken naar tags & covers",
       "button": "Online zoeken naar tags & covers",

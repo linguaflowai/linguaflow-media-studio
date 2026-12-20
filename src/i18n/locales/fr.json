@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Les métadonnées ont été écrites directement dans le fichier.",
     "writeError": "Impossible d'enregistrer les métadonnées.",
+    "originalTitle": "Fichier d'origine",
+    "originalLibraryOnly": "Les modifications sont enregistrées dans la médiathèque. Ce fichier n'ayant pas été ajouté via le sélecteur de fichiers, le fichier d'origine reste inchangé.",
+    "originalNotChanged": "Les modifications sont enregistrées dans la médiathèque. Le fichier d'origine n'a pas été modifié.",
+    "originalWrongFile": "Le fichier sélectionné ne correspond pas à l'original. Les modifications sont enregistrées dans la médiathèque et le fichier d'origine n'a pas été modifié.",
+    "originalRestoreFailed": "Une erreur est survenue lors de l'écriture et le fichier d'origine n'a pas pu être restauré. Veuillez vérifier le fichier.",
     "onlineSearch": {
       "title": "Recherche en ligne de tags et de pochettes",
       "button": "Rechercher des tags et des pochettes en ligne",

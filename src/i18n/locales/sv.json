@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadata har skrivits direkt till filen.",
     "writeError": "Metadata kunde inte sparas.",
+    "originalTitle": "Originalfil",
+    "originalLibraryOnly": "Ändringarna har sparats i mediebiblioteket. Den här filen lades inte till via filväljaren, så originalet förblir oförändrat.",
+    "originalNotChanged": "Ändringarna har sparats i mediebiblioteket. Originalfilen har inte ändrats.",
+    "originalWrongFile": "Den valda filen matchar inte originalet. Ändringarna har sparats i mediebiblioteket, men originalfilen har inte ändrats.",
+    "originalRestoreFailed": "Ett fel uppstod vid skrivning och originalfilen kunde inte återställas. Vänligen kontrollera filen.",
     "onlineSearch": {
       "title": "Online-sökning efter taggar och omslag",
       "button": "Sök online efter taggar och omslag",

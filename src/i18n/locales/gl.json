@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Os metadatos escribíronse directamente no ficheiro.",
     "writeError": "Non se puideron gardar os metadatos.",
+    "originalTitle": "Ficheiro orixinal",
+    "originalLibraryOnly": "Os cambios están gardados na biblioteca. Este ficheiro non se engadiu mediante o selector de ficheiros, polo que o orixinal permanece intacto.",
+    "originalNotChanged": "Os cambios están gardados na biblioteca. O ficheiro orixinal non foi modificado.",
+    "originalWrongFile": "O ficheiro seleccionado non coincide co orixinal. Os cambios están gardados na biblioteca; o ficheiro orixinal non foi modificado.",
+    "originalRestoreFailed": "Produciuse un erro ao escribir e non foi posible restaurar o ficheiro orixinal. Comproba o ficheiro.",
     "onlineSearch": {
       "title": "Busca en liña de Tags e portadas",
       "button": "Buscar Tags e portadas en liña",

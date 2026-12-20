@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadata blev skrevet direkte til filen.",
     "writeError": "Metadata kunne ikke gemmes.",
+    "originalTitle": "Originalfil",
+    "originalLibraryOnly": "Ændringerne er gemt i mediebiblioteket. Da denne fil ikke blev tilføjet via filvælgeren, forbliver originalen uændret.",
+    "originalNotChanged": "Ændringerne er gemt i mediebiblioteket. Den originale fil er ikke blevet ændret.",
+    "originalWrongFile": "Den valgte fil matcher ikke originalen. Ændringerne er gemt i mediebiblioteket, og den originale fil er ikke blevet ændret.",
+    "originalRestoreFailed": "Der opstod en fejl under skrivning, og originalfilen kunne ikke gendannes. Kontrollér venligst filen.",
     "onlineSearch": {
       "title": "Online-søgning af Tags & Cover",
       "button": "Søg efter Tags & Cover online",

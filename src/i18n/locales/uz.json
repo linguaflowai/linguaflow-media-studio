@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metama'lumotlar faylga muvaffaqiyatli yozildi.",
     "writeError": "Metama'lumotlarni saqlab bo'lmadi.",
+    "originalTitle": "Asl fayl",
+    "originalLibraryOnly": "O‘zgarishlar media kutubxonada saqlandi. Ushbu fayl fayllar tanlovi orqali qo‘shilmagani sababli, asl nusxasi o‘zgarishsiz qoladi.",
+    "originalNotChanged": "O‘zgarishlar media kutubxonada saqlandi. Asl fayl o‘zgartirilmadi.",
+    "originalWrongFile": "Tanlangan fayl asl nusxaga mos kelmaydi. O‘zgarishlar media kutubxonada saqlandi, asl fayl o‘zgartirilmadi.",
+    "originalRestoreFailed": "Yozish jarayonida xatolik yuz berdi va asl faylni tiklab bo‘lmadi. Iltimos, faylni tekshiring.",
     "onlineSearch": {
       "title": "Onlayn teg va muqova qidiruvi",
       "button": "Teglar va muqovani onlayn qidirish",

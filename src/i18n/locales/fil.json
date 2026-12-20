@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Direktang naisulat ang metadata sa file.",
     "writeError": "Hindi na-save ang metadata.",
+    "originalTitle": "Orihinal na file",
+    "originalLibraryOnly": "Ang mga pagbabago ay naka-save sa library. Ang file na ito ay hindi idinagdag sa pamamagitan ng file picker, kaya mananatiling hindi nagbabago ang orihinal.",
+    "originalNotChanged": "Ang mga pagbabago ay naka-save sa library. Ang orihinal na file ay hindi binago.",
+    "originalWrongFile": "Ang napiling file ay hindi tumutugma sa orihinal. Ang mga pagbabago ay naka-save sa library, at ang orihinal na file ay hindi binago.",
+    "originalRestoreFailed": "Nagkaroon ng error sa pagsusulat at hindi naibalik ang orihinal na file. Pakisuri ang file.",
     "onlineSearch": {
       "title": "Online na Paghahanap ng Tag at Cover",
       "button": "Maghanap ng mga Tag at Cover online",

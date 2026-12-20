@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadati scritti direttamente nel file.",
     "writeError": "Impossibile salvare i metadati.",
+    "originalTitle": "File originale",
+    "originalLibraryOnly": "Le modifiche sono state salvate nella libreria. Questo file non è stato aggiunto tramite la selezione file, pertanto l'originale rimane invariato.",
+    "originalNotChanged": "Le modifiche sono state salvate nella libreria. Il file originale non è stato modificato.",
+    "originalWrongFile": "Il file selezionato non corrisponde all'originale. Le modifiche sono state salvate nella libreria, il file originale non è stato modificato.",
+    "originalRestoreFailed": "Si è verificato un errore durante la scrittura e non è stato possibile ripristinare il file originale. Verifica il file.",
     "onlineSearch": {
       "title": "Ricerca online di tag e copertine",
       "button": "Cerca online tag e copertine",

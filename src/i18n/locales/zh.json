@@ -131,6 +131,11 @@
     },
     "writeSuccess": "元数据已成功写入文件。",
     "writeError": "无法保存元数据。",
+    "originalTitle": "原始文件",
+    "originalLibraryOnly": "更改已保存在媒体库中。此文件并非通过文件选择器添加，因此原始文件保持不变。",
+    "originalNotChanged": "更改已保存在媒体库中。原始文件未被修改。",
+    "originalWrongFile": "所选文件与原始文件不匹配。更改已保存在媒体库中，原始文件未被修改。",
+    "originalRestoreFailed": "写入时发生错误，无法恢复原始文件。请检查该文件。",
     "onlineSearch": {
       "title": "在线标签与封面搜索",
       "button": "在线搜索标签与封面",

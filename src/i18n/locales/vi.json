@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Đã ghi siêu dữ liệu trực tiếp vào tệp.",
     "writeError": "Không thể lưu siêu dữ liệu.",
+    "originalTitle": "Tệp gốc",
+    "originalLibraryOnly": "Các thay đổi đã được lưu trong thư viện. Tệp này không được thêm thông qua trình chọn tệp, do đó tệp gốc vẫn không thay đổi.",
+    "originalNotChanged": "Các thay đổi đã được lưu trong thư viện. Tệp gốc không bị thay đổi.",
+    "originalWrongFile": "Tệp đã chọn không khớp với tệp gốc. Các thay đổi đã được lưu trong thư viện, tệp gốc không bị thay đổi.",
+    "originalRestoreFailed": "Đã xảy ra lỗi khi ghi và không thể khôi phục tệp gốc. Vui lòng kiểm tra lại tệp.",
     "onlineSearch": {
       "title": "Tìm kiếm Tags & Ảnh bìa trực tuyến",
       "button": "Tìm kiếm Tags & Ảnh bìa trực tuyến",

@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metapodaci su uspješno upisani direktno u datoteku.",
     "writeError": "Metapodaci nisu mogli biti sačuvani.",
+    "originalTitle": "Originalna datoteka",
+    "originalLibraryOnly": "Izmjene su sačuvane u biblioteci. Ova datoteka nije dodana putem birača datoteka, stoga original ostaje neizmijenjen.",
+    "originalNotChanged": "Izmjene su sačuvane u biblioteci. Originalna datoteka nije promijenjena.",
+    "originalWrongFile": "Odabrana datoteka ne odgovara originalu. Izmjene su sačuvane u biblioteci, originalna datoteka nije promijenjena.",
+    "originalRestoreFailed": "Došlo je do greške pri pisanju i originalna datoteka nije mogla biti vraćena. Molimo provjerite datoteku.",
     "onlineSearch": {
       "title": "Online pretraga oznaka i omota",
       "button": "Potraži oznake i omote online",

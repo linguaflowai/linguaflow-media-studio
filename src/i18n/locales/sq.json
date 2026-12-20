@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadatat u shkruan direkt në skedar.",
     "writeError": "Metadatat nuk mund të ruheshin.",
+    "originalTitle": "Skedari origjinal",
+    "originalLibraryOnly": "Ndryshimet janë ruajtur në bibliotekë. Ky skedar nuk është shtuar përmes përzgjedhësit të skedarëve, prandaj origjinali mbetet i pandryshuar.",
+    "originalNotChanged": "Ndryshimet janë ruajtur në bibliotekë. Skedari origjinal nuk është ndryshuar.",
+    "originalWrongFile": "Skedari i zgjedhur nuk përputhet me origjinalin. Ndryshimet janë ruajtur në bibliotekë, skedari origjinal nuk është ndryshuar.",
+    "originalRestoreFailed": "Ndodhi një gabim gjatë shkrimit dhe skedari origjinal nuk mund të rivendosej. Ju lutemi kontrolloni skedarin.",
     "onlineSearch": {
       "title": "Kërkimi online i Tags & Cover",
       "button": "Kërko online për Tags & Cover",

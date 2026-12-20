@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Los metadatos se han escrito directamente en el archivo.",
     "writeError": "No se pudieron guardar los metadatos.",
+    "originalTitle": "Archivo original",
+    "originalLibraryOnly": "Los cambios se han guardado en la biblioteca. Este archivo no se añadió a través del selector de archivos, por lo que el original permanece intacto.",
+    "originalNotChanged": "Los cambios se han guardado en la biblioteca. El archivo original no ha sido modificado.",
+    "originalWrongFile": "El archivo seleccionado no coincide con el original. Los cambios se han guardado en la biblioteca y el archivo original no ha sido modificado.",
+    "originalRestoreFailed": "Se produjo un error al escribir y no se pudo restaurar el archivo original. Por favor, comprueba el archivo.",
     "onlineSearch": {
       "title": "Búsqueda online de Tags y carátulas",
       "button": "Buscar Tags y carátulas online",

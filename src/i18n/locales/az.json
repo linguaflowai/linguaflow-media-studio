@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadatalar birbaşa fayla yazıldı.",
     "writeError": "Metadataları yadda saxlamaq mümkün olmadı.",
+    "originalTitle": "Orijinal fayl",
+    "originalLibraryOnly": "Dəyişikliklər media kitabxanasında saxlanıldı. Bu fayl fayl seçicisi vasitəsilə əlavə edilmədiyi üçün orijinal fayl dəyişməz qaldı.",
+    "originalNotChanged": "Dəyişikliklər media kitabxanasında saxlanıldı. Orijinal fayl dəyişdirilmədi.",
+    "originalWrongFile": "Seçilmiş fayl orijinala uyğun deyil. Dəyişikliklər media kitabxanasında saxlanıldı, orijinal fayl dəyişdirilmədi.",
+    "originalRestoreFailed": "Yazılma zamanı xəta baş verdi və orijinal faylı bərpa etmək mümkün olmadı. Zəhmət olmasa, faylı yoxlayın.",
     "onlineSearch": {
       "title": "Onlayn Teq və Üz qabığı axtarışı",
       "button": "Onlayn teq və üz qabığı axtar",

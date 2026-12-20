@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Meta veriler doğrudan dosyaya yazıldı.",
     "writeError": "Meta veriler kaydedilemedi.",
+    "originalTitle": "Orijinal dosya",
+    "originalLibraryOnly": "Değişiklikler medya kitaplığına kaydedildi. Bu dosya dosya seçici üzerinden eklenmediği için orijinal dosya değiştirilmedi.",
+    "originalNotChanged": "Değişiklikler medya kitaplığına kaydedildi. Orijinal dosya değiştirilmedi.",
+    "originalWrongFile": "Seçilen dosya orijinaliyle eşleşmiyor. Değişiklikler medya kitaplığına kaydedildi, orijinal dosya değiştirilmedi.",
+    "originalRestoreFailed": "Yazma sırasında bir hata oluştu ve orijinal dosya geri yüklenemedi. Lütfen dosyayı kontrol edin.",
     "onlineSearch": {
       "title": "Çevrimiçi Etiket ve Kapak Araması",
       "button": "Etiketleri ve kapağı çevrimiçi ara",

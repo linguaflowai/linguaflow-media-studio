@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadata is direk na die lêer geskryf.",
     "writeError": "Kon nie metadata stoor nie.",
+    "originalTitle": "Oorspronklike lêer",
+    "originalLibraryOnly": "Die wysigings is in die mediabiblioteek gestoor. Hierdie lêer is nie via die lêerkieser bygevoeg nie, daarom bly die oorspronklike onveranderd.",
+    "originalNotChanged": "Die wysigings is in die mediabiblioteek gestoor. Die oorspronklike lêer is nie verander nie.",
+    "originalWrongFile": "Die gekose lêer pas nie by die oorspronklike nie. Die wysigings is in die mediabiblioteek gestoor, die oorspronklike lêer is nie verander nie.",
+    "originalRestoreFailed": "'n Fout het tydens die skryfproses voorgekom en die oorspronklike lêer kon nie herstel word nie. Kontroleer asseblief die lêer.",
     "onlineSearch": {
       "title": "Aanlyn-soektog vir Tags & Omslae",
       "button": "Soek aanlyn vir Tags & Omslae",

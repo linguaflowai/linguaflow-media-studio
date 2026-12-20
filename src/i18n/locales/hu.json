@@ -131,6 +131,11 @@
     },
     "writeSuccess": "A metaadatok sikeresen a fájlba írva.",
     "writeError": "A metaadatokat nem sikerült elmenteni.",
+    "originalTitle": "Eredeti fájl",
+    "originalLibraryOnly": "A módosítások a médiatárban lettek elmentve. Mivel ezt a fájlt nem a fájlválasztón keresztül adtad hozzá, az eredeti fájl változatlan maradt.",
+    "originalNotChanged": "A módosítások a médiatárban lettek elmentve. Az eredeti fájl nem módosult.",
+    "originalWrongFile": "A kiválasztott fájl nem egyezik az eredetivel. A módosítások a médiatárban lettek elmentve, az eredeti fájl nem módosult.",
+    "originalRestoreFailed": "Hiba történt az írás során, és az eredeti fájlt nem sikerült visszaállítani. Kérlek, ellenőrizd a fájlt.",
     "onlineSearch": {
       "title": "Online címke- és borítókép-keresés",
       "button": "Online címkék és borítók keresése",

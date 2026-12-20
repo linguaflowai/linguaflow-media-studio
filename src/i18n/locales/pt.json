@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadados gravados diretamente no arquivo.",
     "writeError": "Não foi possível salvar os metadados.",
+    "originalTitle": "Arquivo original",
+    "originalLibraryOnly": "As alterações estão salvas na biblioteca. Este arquivo não foi adicionado através do seletor de arquivos, portanto o original permanece inalterado.",
+    "originalNotChanged": "As alterações estão salvas na biblioteca. O arquivo original não foi alterado.",
+    "originalWrongFile": "O arquivo selecionado não corresponde ao original. As alterações estão salvas na biblioteca, mas o arquivo original não foi alterado.",
+    "originalRestoreFailed": "Ocorreu um erro ao gravar e não foi possível restaurar o arquivo original. Por favor, verifique o arquivo.",
     "onlineSearch": {
       "title": "Pesquisa online de Tags e capas",
       "button": "Pesquisar Tags e capas online",

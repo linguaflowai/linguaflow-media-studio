@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadata telah berjaya ditulis ke dalam fail.",
     "writeError": "Metadata gagal disimpan.",
+    "originalTitle": "Fail asal",
+    "originalLibraryOnly": "Perubahan telah disimpan dalam pustaka media. Fail ini tidak ditambah melalui pemilih fail, jadi fail asal kekal tidak berubah.",
+    "originalNotChanged": "Perubahan telah disimpan dalam pustaka media. Fail asal tidak diubah.",
+    "originalWrongFile": "Fail yang dipilih tidak sepadan dengan fail asal. Perubahan telah disimpan dalam pustaka media, fail asal tidak diubah.",
+    "originalRestoreFailed": "Ralat berlaku semasa proses penulisan dan fail asal tidak dapat dipulihkan. Sila semak fail tersebut.",
     "onlineSearch": {
       "title": "Carian Tag & Kulit Dalam Talian",
       "button": "Cari Tag & Kulit dalam talian",

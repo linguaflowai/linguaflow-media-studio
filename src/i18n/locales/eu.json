@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadatuak zuzenean idatzi dira fitxategian.",
     "writeError": "Ezin izan dira metadatuak gorde.",
+    "originalTitle": "Jatorrizko fitxategia",
+    "originalLibraryOnly": "Aldaketak mediatekan gordeta daude. Fitxategi hau ez da fitxategi-hautatzailearen bidez gehitu; beraz, jatorrizkoak bere horretan jarraitzen du.",
+    "originalNotChanged": "Aldaketak mediatekan gordeta daude. Jatorrizko fitxategia ez da aldatu.",
+    "originalWrongFile": "Hautatutako fitxategia ez dator bat jatorrizkoarekin. Aldaketak mediatekan gordeta daude; jatorrizko fitxategia ez da aldatu.",
+    "originalRestoreFailed": "Errore bat gertatu da idaztean eta ezin izan da jatorrizko fitxategia leheneratu. Mesedez, egiaztatu fitxategia.",
     "onlineSearch": {
       "title": "Lineako etiketa eta azal-bilaketa",
       "button": "Bilatu etiketak eta azalak linean",

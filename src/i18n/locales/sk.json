@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadáta boli úspešne zapísané do súboru.",
     "writeError": "Metadáta sa nepodarilo uložiť.",
+    "originalTitle": "Pôvodný súbor",
+    "originalLibraryOnly": "Zmeny sú uložené v knižnici. Tento súbor nebol pridaný cez výber súborov, preto pôvodný súbor zostáva nezmenený.",
+    "originalNotChanged": "Zmeny sú uložené v knižnici. Pôvodný súbor nebol zmenený.",
+    "originalWrongFile": "Vybraný súbor sa nezhoduje s originálom. Zmeny sú uložené v knižnici, pôvodný súbor nebol zmenený.",
+    "originalRestoreFailed": "Počas zápisu sa vyskytla chyba a pôvodný súbor sa nepodarilo obnoviť. Skontrolujte súbor.",
     "onlineSearch": {
       "title": "Online vyhľadávanie tagov a obalov",
       "button": "Hľadať tagy a obaly online",

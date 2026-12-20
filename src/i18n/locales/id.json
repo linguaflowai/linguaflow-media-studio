@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadata berhasil ditulis langsung ke file.",
     "writeError": "Metadata gagal disimpan.",
+    "originalTitle": "File asli",
+    "originalLibraryOnly": "Perubahan disimpan di pustaka media. File ini tidak ditambahkan melalui pemilih file, sehingga file asli tidak diubah.",
+    "originalNotChanged": "Perubahan disimpan di pustaka media. File asli tidak diubah.",
+    "originalWrongFile": "File yang dipilih tidak cocok dengan aslinya. Perubahan disimpan di pustaka media, file asli tidak diubah.",
+    "originalRestoreFailed": "Terjadi kesalahan saat menulis dan file asli tidak dapat dipulihkan. Harap periksa file tersebut.",
     "onlineSearch": {
       "title": "Pencarian Tag & Sampul Online",
       "button": "Cari Tag & Sampul secara Online",

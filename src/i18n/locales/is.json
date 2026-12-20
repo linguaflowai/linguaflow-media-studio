@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Lýsigögn voru skrifuð beint í skrána.",
     "writeError": "Ekki tókst að vista lýsigögn.",
+    "originalTitle": "Upprunaleg skrá",
+    "originalLibraryOnly": "Breytingarnar eru vistaðar í safninu. Þessari skrá var ekki bætt við í gegnum skráaval, þannig að upprunalega skráin helst óbreytt.",
+    "originalNotChanged": "Breytingarnar eru vistaðar í safninu. Upprunalega skráin var ekki breytt.",
+    "originalWrongFile": "Valda skráin passar ekki við upprunalegu skrána. Breytingarnar eru vistaðar í safninu og upprunalega skráin var ekki breytt.",
+    "originalRestoreFailed": "Villa kom upp við ritun og ekki tókst að endurheimta upprunalegu skrána. Vinsamlegast athugaðu skrána.",
     "onlineSearch": {
       "title": "Leit að Tags og umslögum á netinu",
       "button": "Leita að Tags og umslögum á netinu",

@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadata byla zapsána přímo do souboru.",
     "writeError": "Metadata se nepodařilo uložit.",
+    "originalTitle": "Původní soubor",
+    "originalLibraryOnly": "Změny jsou uloženy v knihovně médií. Tento soubor nebyl přidán přes výběr souborů, proto původní soubor zůstává nezměněn.",
+    "originalNotChanged": "Změny jsou uloženy v knihovně médií. Původní soubor nebyl změněn.",
+    "originalWrongFile": "Vybraný soubor neodpovídá originálu. Změny jsou uloženy v knihovně médií, původní soubor nebyl změněn.",
+    "originalRestoreFailed": "Při zápisu došlo k chybě a původní soubor se nepodařilo obnovit. Zkontrolujte prosím daný soubor.",
     "onlineSearch": {
       "title": "Online vyhledávání tagů a obalů",
       "button": "Hledat tagy a obaly online",

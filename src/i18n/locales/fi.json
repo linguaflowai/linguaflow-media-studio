@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metatiedot kirjoitettiin suoraan tiedostoon.",
     "writeError": "Metatietojen tallennus epäonnistui.",
+    "originalTitle": "Alkuperäinen tiedosto",
+    "originalLibraryOnly": "Muutokset on tallennettu mediakirjastoon. Tätä tiedostoa ei lisätty tiedostonvalitsimen kautta, joten alkuperäinen tiedosto pysyy muuttumattomana.",
+    "originalNotChanged": "Muutokset on tallennettu mediakirjastoon. Alkuperäistä tiedostoa ei ole muutettu.",
+    "originalWrongFile": "Valittu tiedosto ei vastaa alkuperäistä. Muutokset on tallennettu mediakirjastoon, eikä alkuperäistä tiedostoa ole muutettu.",
+    "originalRestoreFailed": "Tiedostoa kirjoitettaessa tapahtui virhe, eikä alkuperäistä tiedostoa voitu palauttaa. Tarkista tiedosto.",
     "onlineSearch": {
       "title": "Online-tunnisteiden ja kansikuvien haku",
       "button": "Hae tunnisteita ja kansikuvia verkosta",

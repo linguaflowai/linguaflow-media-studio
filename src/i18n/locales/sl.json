@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metapodatki so bili zapisani neposredno v datoteko.",
     "writeError": "Metapodatkov ni bilo mogoče shraniti.",
+    "originalTitle": "Izvirna datoteka",
+    "originalLibraryOnly": "Spremembe so shranjene v knjižnici. Ta datoteka ni bila dodana prek izbirnika datotek, zato izvirnik ostaja nespremenjen.",
+    "originalNotChanged": "Spremembe so shranjene v knjižnici. Izvirna datoteka ni bila spremenjena.",
+    "originalWrongFile": "Izbrana datoteka ne ustreza izvirniku. Spremembe so shranjene v knjižnici, izvirna datoteka pa ni bila spremenjena.",
+    "originalRestoreFailed": "Pri pisanju je prišlo do napake in izvirne datoteke ni bilo mogoče obnoviti. Prosimo, preverite datoteko.",
     "onlineSearch": {
       "title": "Spletno iskanje oznak in naslovnic",
       "button": "Poišči oznake in naslovnice v spletu",

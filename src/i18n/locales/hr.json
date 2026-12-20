@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metapodatci su upisani izravno u datoteku.",
     "writeError": "Metapodatci nisu mogli biti spremljeni.",
+    "originalTitle": "Izvorna datoteka",
+    "originalLibraryOnly": "Promjene su spremljene u medijateku. Ova datoteka nije dodana putem odabira datoteka, stoga izvorna datoteka ostaje nepromijenjena.",
+    "originalNotChanged": "Promjene su spremljene u medijateku. Izvorna datoteka nije promijenjena.",
+    "originalWrongFile": "Odabrana datoteka ne odgovara izvornoj. Promjene su spremljene u medijateku, izvorna datoteka nije promijenjena.",
+    "originalRestoreFailed": "Došlo je do pogreške tijekom pisanja i izvorna se datoteka nije mogla vratiti. Molimo provjerite datoteku.",
     "onlineSearch": {
       "title": "Online pretraga oznaka i naslovnica",
       "button": "Potraži oznake i naslovnice na mreži",

@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadatele au fost scrise direct în fișier.",
     "writeError": "Metadatele nu au putut fi salvate.",
+    "originalTitle": "Fișier original",
+    "originalLibraryOnly": "Modificările sunt salvate în bibliotecă. Acest fișier nu a fost adăugat prin selectorul de fișiere, prin urmare originalul rămâne neschimbat.",
+    "originalNotChanged": "Modificările sunt salvate în bibliotecă. Fișierul original nu a fost modificat.",
+    "originalWrongFile": "Fișierul selectat nu corespunde originalului. Modificările sunt salvate în bibliotecă, iar fișierul original nu a fost modificat.",
+    "originalRestoreFailed": "A apărut o eroare la scriere și fișierul original nu a putut fi restaurat. Te rugăm să verifici fișierul.",
     "onlineSearch": {
       "title": "Căutare online de etichete și coperți",
       "button": "Caută online etichete și coperți",

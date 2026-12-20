@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Les metadades s'han escrit directament al fitxer.",
     "writeError": "No s'han pogut desar les metadades.",
+    "originalTitle": "Fitxer original",
+    "originalLibraryOnly": "Els canvis s'han desat a la biblioteca. Aquest fitxer no s'ha afegit mitjançant el selector de fitxers, per tant l'original es manté intacte.",
+    "originalNotChanged": "Els canvis s'han desat a la biblioteca. No s'ha modificat el fitxer original.",
+    "originalWrongFile": "El fitxer seleccionat no coincideix amb l'original. Els canvis s'han desat a la biblioteca i el fitxer original no s'ha modificat.",
+    "originalRestoreFailed": "S'ha produït un error en escriure i no s'ha pogut restaurar el fitxer original. Comproveu el fitxer.",
     "onlineSearch": {
       "title": "Cerca en línia d'etiquetes i caràtules",
       "button": "Cerca etiquetes i caràtules en línia",

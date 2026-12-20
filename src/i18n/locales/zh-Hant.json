@@ -131,6 +131,11 @@
     },
     "writeSuccess": "中繼資料已直接寫入檔案。",
     "writeError": "無法儲存中繼資料。",
+    "originalTitle": "原始檔案",
+    "originalLibraryOnly": "變更已儲存至媒體庫。此檔案並非透過檔案選擇器新增，因此原始檔案保持不變。",
+    "originalNotChanged": "變更已儲存至媒體庫。原始檔案未經變更。",
+    "originalWrongFile": "所選檔案與原始檔案不符。變更已儲存至媒體庫，原始檔案未經變更。",
+    "originalRestoreFailed": "寫入時發生錯誤，無法還原原始檔案。請檢查該檔案。",
     "onlineSearch": {
       "title": "線上 Tags 與封面搜尋",
       "button": "線上搜尋 Tags 與封面",

@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadane zostały zapisane bezpośrednio w pliku.",
     "writeError": "Nie udało się zapisać metadanych.",
+    "originalTitle": "Plik oryginalny",
+    "originalLibraryOnly": "Zmiany zostały zapisane w bibliotece. Ten plik nie został dodany za pomocą selektora plików, dlatego oryginał pozostaje niezmieniony.",
+    "originalNotChanged": "Zmiany zostały zapisane w bibliotece. Plik oryginalny nie został zmieniony.",
+    "originalWrongFile": "Wybrany plik nie pasuje do oryginału. Zmiany zostały zapisane w bibliotece, plik oryginalny nie został zmieniony.",
+    "originalRestoreFailed": "Wystąpił błąd podczas zapisu i nie udało się przywrócić pliku oryginalnego. Sprawdź plik.",
     "onlineSearch": {
       "title": "Wyszukiwanie tagów i okładek online",
       "button": "Szukaj tagów i okładek online",

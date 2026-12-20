@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metaandmed kirjutati otse faili.",
     "writeError": "Metaandmete salvestamine ebaõnnestus.",
+    "originalTitle": "Algne fail",
+    "originalLibraryOnly": "Muudatused on salvestatud meediakogusse. Seda faili ei lisatud failivalija kaudu, seetõttu jääb originaal muutmata.",
+    "originalNotChanged": "Muudatused on salvestatud meediakogusse. Algset faili ei muudetud.",
+    "originalWrongFile": "Valitud fail ei vasta originaalile. Muudatused on salvestatud meediakogusse, algset faili ei muudetud.",
+    "originalRestoreFailed": "Kirjutamisel ilmnes viga ja algset faili ei õnnestunud taastada. Palun kontrolli faili.",
     "onlineSearch": {
       "title": "Veebipõhine siltide ja kaanepildi otsing",
       "button": "Otsi silte ja kaanepilti veebist",

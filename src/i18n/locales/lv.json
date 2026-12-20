@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadati tika ierakstīti tieši failā.",
     "writeError": "Metadatus neizdevās saglabāt.",
+    "originalTitle": "Oriģinālais fails",
+    "originalLibraryOnly": "Izmaiņas ir saglabātas multivides bibliotēkā. Šis fails netika pievienots, izmantojot failu atlasītāju, tāpēc oriģināls paliek nemainīts.",
+    "originalNotChanged": "Izmaiņas ir saglabātas multivides bibliotēkā. Oriģinālais fails nav mainīts.",
+    "originalWrongFile": "Izvēlētais fails neatbilst oriģinālam. Izmaiņas ir saglabātas multivides bibliotēkā, oriģinālais fails nav mainīts.",
+    "originalRestoreFailed": "Rakstīšanas laikā radās kļūda, un oriģinālo failu neizdevās atjaunot. Lūdzu, pārbaudiet failu.",
     "onlineSearch": {
       "title": "Tiešsaistes tagu un vāciņu meklēšana",
       "button": "Meklēt tagus un vāciņus tiešsaistē",

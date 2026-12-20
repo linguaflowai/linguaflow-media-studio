@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadata imeandikwa moja kwa moja kwenye faili.",
     "writeError": "Metadata haikuweza kuhifadhiwa.",
+    "originalTitle": "Faili asili",
+    "originalLibraryOnly": "Mabadiliko yamehifadhiwa kwenye maktaba ya midia. Faili hii haikuongezwa kupitia kiteuzi cha faili, kwa hivyo faili asili haijabadilishwa.",
+    "originalNotChanged": "Mabadiliko yamehifadhiwa kwenye maktaba ya midia. Faili asili haijabadilishwa.",
+    "originalWrongFile": "Faili iliyochaguliwa hailingani na faili asili. Mabadiliko yamehifadhiwa kwenye maktaba ya midia, faili asili haijabadilishwa.",
+    "originalRestoreFailed": "Hitilafu imetokea wakati wa kuandika na faili asili haikuweza kurejeshwa. Tafadhali kagua faili hiyo.",
     "onlineSearch": {
       "title": "Utafutaji wa Tags & Cover Mtandaoni",
       "button": "Tafuta Tags & Cover mtandaoni",

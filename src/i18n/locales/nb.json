@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadata ble skrevet direkte til filen.",
     "writeError": "Kunne ikke lagre metadata.",
+    "originalTitle": "Originalfil",
+    "originalLibraryOnly": "Endringene er lagret i mediebiblioteket. Siden denne filen ikke ble lagt til via filvelgeren, forblir originalen uendret.",
+    "originalNotChanged": "Endringene er lagret i mediebiblioteket. Originalfilen ble ikke endret.",
+    "originalWrongFile": "Den valgte filen samsvarer ikke med originalen. Endringene er lagret i mediebiblioteket, og originalfilen ble ikke endret.",
+    "originalRestoreFailed": "Det oppstod en feil under skriving, og originalfilen kunne ikke gjenopprettes. Vennligst kontroller filen.",
     "onlineSearch": {
       "title": "Online-søk etter Tags og cover",
       "button": "Søk etter Tags og cover på nett",
