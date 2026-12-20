@@ -5,6 +5,7 @@ import android.content.Intent
 import android.net.Uri
 import android.os.Build
 import android.util.Rational
+import expo.modules.kotlin.Promise
 import expo.modules.kotlin.functions.Coroutine
 import expo.modules.kotlin.modules.Module
 import expo.modules.kotlin.modules.ModuleDefinition
@@ -17,6 +18,8 @@ class NativeMediaEngineModule : Module() {
 
   private val pendingSharedQueue = ConcurrentLinkedQueue<Map<String, String>>()
   private var lastHandledIntentHash: Int = 0
+
+  private val sourcePicker = SourceDocumentPicker { appContext.reactContext }
 
   private val tagEditor: MetadataTagEditor by lazy {
     val ctx = appContext.reactContext ?: throw IllegalStateException("ReactContext unavailable")
@@ -47,6 +50,14 @@ class NativeMediaEngineModule : Module() {
 
     OnNewIntent { intent ->
       collectSharedUrisFromIntent(intent)
+    }
+
+    OnActivityResult { _, payload ->
+      sourcePicker.handleResult(payload.requestCode, payload.resultCode, payload.data)
+    }
+
+    AsyncFunction("pickDocuments") { multiple: Boolean, promise: Promise ->
+      sourcePicker.launch(appContext.currentActivity, multiple, promise)
     }
 
     AsyncFunction("probeMedia") Coroutine { uri: String ->
