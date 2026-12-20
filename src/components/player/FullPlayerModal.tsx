@@ -25,6 +25,7 @@ import { useTheme } from '@/context/ThemeContext';
 import { formatDuration, stripExtension } from '@/utils/formatters';
 
 const SHOW_LYRICS_STORAGE_KEY = 'media-studio.player.showLyrics';
+const LYRICS_OFFSET_STORAGE_PREFIX = 'media-studio.player.lyricsOffset.';
 
 interface FullPlayerModalProps {
   onNavigateToEditor: () => void;
@@ -88,6 +89,36 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
       AsyncStorage.setItem(SHOW_LYRICS_STORAGE_KEY, next ? 'on' : 'off').catch(() => {});
       return next;
     });
+  };
+
+  // Lyrics-Verschiebung gilt pro Song und bleibt nach App-Neustart erhalten.
+  const [lyricsOffsetMs, setLyricsOffsetMs] = useState(0);
+  const lyricsItemId = currentItem?.id;
+  useEffect(() => {
+    setLyricsOffsetMs(0);
+    if (lyricsItemId === undefined || lyricsItemId === null) return;
+    let cancelled = false;
+    AsyncStorage.getItem(`${LYRICS_OFFSET_STORAGE_PREFIX}${lyricsItemId}`)
+      .then((value) => {
+        if (cancelled || value === null) return;
+        const parsed = Number(value);
+        if (Number.isFinite(parsed)) setLyricsOffsetMs(parsed);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [lyricsItemId]);
+
+  const changeLyricsOffset = (nextMs: number) => {
+    setLyricsOffsetMs(nextMs);
+    if (lyricsItemId === undefined || lyricsItemId === null) return;
+    const key = `${LYRICS_OFFSET_STORAGE_PREFIX}${lyricsItemId}`;
+    if (nextMs === 0) {
+      AsyncStorage.removeItem(key).catch(() => {});
+    } else {
+      AsyncStorage.setItem(key, String(nextMs)).catch(() => {});
+    }
   };
   const videoViewRef = useRef<VideoView | null>(null);
 
@@ -483,6 +514,8 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                         lyrics={currentItem.tags.lyrics ?? ''}
                         positionMs={activePosition}
                         onSeek={requestSeek}
+                        offsetMs={lyricsOffsetMs}
+                        onOffsetChange={changeLyricsOffset}
                         onRequestAddLyrics={() => {
                           openInMetadataEditor(currentItem);
                           onNavigateToMetadata();
