@@ -67,23 +67,45 @@ export const PlayerProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     return queue[currentIndex];
   }, [queue, currentIndex]);
 
-  const playItem = useCallback((item: MediaItem, contextQueue?: MediaItem[]) => {
-    const nextQueue =
-      contextQueue && contextQueue.length > 0 ? [...contextQueue] : [item];
-    let idx = nextQueue.findIndex((entry) => entry.id === item.id);
-    if (idx < 0) {
-      nextQueue.unshift(item);
-      idx = 0;
-    }
+  const playItem = useCallback(
+    (item: MediaItem, contextQueue?: MediaItem[]) => {
+      let nextQueue: MediaItem[];
+      let idx: number;
 
-    setQueue(nextQueue);
-    setCurrentIndex(idx);
-    setPositionMs(0);
-    setDurationMs(item.durationMs || 0);
-    setIsPlaying(true);
-    setIsPlayerModalVisible(true);
-    recordMediaPlayback(item.id).catch(() => {});
-  }, []);
+      if (contextQueue && contextQueue.length > 0) {
+        // Ausdrücklich übergebene Liste ersetzt die Warteschlange (z. B. Editor-Vorschau).
+        nextQueue = [...contextQueue];
+        idx = nextQueue.findIndex((entry) => entry.id === item.id);
+        if (idx < 0) {
+          nextQueue.unshift(item);
+          idx = 0;
+        }
+      } else {
+        // Einzelne Datei: Warteschlange bleibt erhalten, sie wird nur manuell gefüllt.
+        const existingIdx = queue.findIndex((entry) => entry.id === item.id);
+        if (existingIdx >= 0) {
+          nextQueue = queue;
+          idx = existingIdx;
+        } else if (currentIndex < 0 || currentIndex >= queue.length) {
+          nextQueue = [item, ...queue];
+          idx = 0;
+        } else {
+          nextQueue = [...queue];
+          idx = currentIndex + 1;
+          nextQueue.splice(idx, 0, item);
+        }
+      }
+
+      setQueue(nextQueue);
+      setCurrentIndex(idx);
+      setPositionMs(0);
+      setDurationMs(item.durationMs || 0);
+      setIsPlaying(true);
+      setIsPlayerModalVisible(true);
+      recordMediaPlayback(item.id).catch(() => {});
+    },
+    [queue, currentIndex]
+  );
 
   const enqueueItem = useCallback((item: MediaItem) => {
     setQueue((prev) => {
