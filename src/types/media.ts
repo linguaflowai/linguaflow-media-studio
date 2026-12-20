@@ -39,8 +39,10 @@ export interface MediaItem {
   coverUri?: string | null;
   /** content://-URI der Originaldatei, falls über den Dokument-Picker hinzugefügt. */
   sourceUri?: string | null;
-  /** true, wenn die Originaldatei dauerhaft beschrieben werden darf. */
-  sourceWritable?: boolean;
+  /** Dateiname der Originaldatei beim Import (zur Kontrolle beim Zurückschreiben). */
+  sourceName?: string | null;
+  /** Größe der Originaldatei in Bytes (zur Kontrolle beim Zurückschreiben). */
+  sourceSize?: number | null;
   tags: MediaTags;
   isFavorite: boolean;
   playCount?: number;
