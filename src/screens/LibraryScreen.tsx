@@ -14,12 +14,12 @@ import {
   View,
 } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
-import * as DocumentPicker from 'expo-document-picker';
 import * as VideoThumbnails from 'expo-video-thumbnails';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import {
   consumePendingSharedFiles,
+  pickDocuments,
   probeMedia,
 } from 'native-media-engine';
 import { usePlayer } from '@/context/PlayerContext';
@@ -29,6 +29,7 @@ import {
   createPlaylist,
   deleteMediaItem,
   deletePlaylist,
+  findMediaBySourceUri,
   getAllPlaylists,
   queryMediaItems,
   toggleMediaFavorite,
@@ -150,13 +151,25 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
     }
   }, [activeFilter, searchQuery]);
   const ingestEntries = useCallback(
-    async (entries: Array<{ uri: string; name?: string }>, showSharedBanner = false) => {
+    async (
+      entries: Array<{
+        uri: string;
+        name?: string;
+        sourceUri?: string;
+        sourceWritable?: boolean;
+      }>,
+      showSharedBanner = false
+    ) => {
       if (entries.length === 0) return;
       setImporting(true);
       try {
         let importedCount = 0;
         for (const entry of entries) {
           try {
+            if (entry.sourceUri && (await findMediaBySourceUri(entry.sourceUri))) {
+              // Diese Originaldatei ist bereits in der Mediathek.
+              continue;
+            }
             const probed = await probeMedia(entry.uri);
             const cleanName = entry.name?.trim() || probed.fileName;
             const resolvedCover =
@@ -177,6 +190,8 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
               bitrate: probed.bitrate,
               sampleRate: probed.sampleRate,
               coverUri: resolvedCover,
+              sourceUri: entry.sourceUri,
+              sourceWritable: entry.sourceWritable,
               tags: {
                 ...probed.tags,
                 title:
@@ -238,15 +253,15 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   }, [checkIncomingSharedFiles]);
 
   const handleImportFiles = async () => {
-    const res = await DocumentPicker.getDocumentAsync({
-      type: ['audio/*', 'video/*'],
-      multiple: true,
-      copyToCacheDirectory: true,
-    });
-
-    if (!res.canceled && res.assets.length > 0) {
+    const picked = await pickDocuments(true);
+    if (picked.length > 0) {
       await ingestEntries(
-        res.assets.map((asset) => ({ uri: asset.uri, name: asset.name })),
+        picked.map((doc) => ({
+          uri: doc.uri,
+          name: doc.fileName,
+          sourceUri: doc.uri,
+          sourceWritable: doc.canWrite,
+        })),
         false
       );
     }
