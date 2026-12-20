@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadata written directly to file.",
     "writeError": "Failed to save metadata.",
+    "originalTitle": "Original file",
+    "originalLibraryOnly": "The changes are saved in the library. This file was not added through the file picker, so the original stays unchanged.",
+    "originalNotChanged": "The changes are saved in the library. The original file was not changed.",
+    "originalWrongFile": "The selected file does not match the original. The changes are saved in the library, the original file was not changed.",
+    "originalRestoreFailed": "An error occurred while writing and the original file could not be restored. Please check the file.",
     "onlineSearch": {
       "title": "Online Tag & Cover Search",
       "button": "Search online for tags & cover",

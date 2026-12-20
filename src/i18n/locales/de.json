@@ -131,6 +131,11 @@
     },
     "writeSuccess": "Metadaten wurden direkt in die Datei geschrieben.",
     "writeError": "Metadaten konnten nicht gespeichert werden.",
+    "originalTitle": "Originaldatei",
+    "originalLibraryOnly": "Die Änderungen sind in der Mediathek gespeichert. Diese Datei wurde nicht über die Dateiauswahl hinzugefügt, deshalb bleibt das Original unverändert.",
+    "originalNotChanged": "Die Änderungen sind in der Mediathek gespeichert. Die Originaldatei wurde nicht geändert.",
+    "originalWrongFile": "Die gewählte Datei passt nicht zum Original. Die Änderungen sind in der Mediathek gespeichert, die Originaldatei wurde nicht geändert.",
+    "originalRestoreFailed": "Beim Schreiben ist ein Fehler aufgetreten und die Originaldatei konnte nicht wiederhergestellt werden. Bitte prüfe die Datei.",
     "onlineSearch": {
       "title": "Online-Tag- & Cover-Suche",
       "button": "Online nach Tags & Cover suchen",
