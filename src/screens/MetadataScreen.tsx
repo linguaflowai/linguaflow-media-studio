@@ -448,15 +448,24 @@ export const MetadataScreen: React.FC<MetadataScreenProps> = ({
       }
 
       // Originaldatei: nur bei Dateien aus dem Dokument-Picker, mit kurzem Erlauben per Systemdialog.
-      if (hasOriginal(metadataTargetItem)) {
+      onLibraryChanged?.();
+      if (!hasOriginal(metadataTargetItem)) {
+        Alert.alert(t('metadata.originalTitle'), t('metadata.originalLibraryOnly'));
+      } else {
         const writeBack = await saveToOriginal(metadataTargetItem, result.uri);
-        if (!writeBack.ok) {
+        if (writeBack.ok) {
+          Alert.alert(t('common.success'), t('metadata.writeSuccess'));
+        } else {
           console.warn('[Original]', writeBack.errorCode);
+          let messageKey = 'metadata.originalNotChanged';
+          if (writeBack.restored === false) {
+            messageKey = 'metadata.originalRestoreFailed';
+          } else if (writeBack.errorCode === 'WRONG_FILE') {
+            messageKey = 'metadata.originalWrongFile';
+          }
+          Alert.alert(t('metadata.originalTitle'), t(messageKey));
         }
       }
-
-      onLibraryChanged?.();
-      Alert.alert(t('common.success'), t('metadata.writeSuccess'));
       openInMetadataEditor(null);
     } catch (err) {
       const detail = err instanceof Error ? err.message : t('metadata.writeError');
