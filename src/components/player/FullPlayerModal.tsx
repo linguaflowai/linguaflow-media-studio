@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Alert,
   BackHandler,
@@ -20,6 +20,8 @@ import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { AppSlider } from '@/components/common/AppSlider';
 import { KaraokeLyrics } from '@/components/player/KaraokeLyrics';
+import { LyricsOffsetControl } from '@/components/player/LyricsOffsetControl';
+import { parseLrcString } from '@/services/ai/lrcParser';
 import { PLAYBACK_SPEEDS, usePlayer } from '@/context/PlayerContext';
 import { useTheme } from '@/context/ThemeContext';
 import { formatDuration, stripExtension } from '@/utils/formatters';
@@ -109,6 +111,12 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
       cancelled = true;
     };
   }, [lyricsItemId]);
+
+  const lyricsRaw = currentItem?.tags.lyrics ?? '';
+  const hasSyncedLyrics = useMemo(
+    () => lyricsRaw.trim().length > 0 && parseLrcString(lyricsRaw.trim()).length > 0,
+    [lyricsRaw]
+  );
 
   const changeLyricsOffset = (nextMs: number) => {
     setLyricsOffsetMs(nextMs);
@@ -515,7 +523,6 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                         positionMs={activePosition}
                         onSeek={requestSeek}
                         offsetMs={lyricsOffsetMs}
-                        onOffsetChange={changeLyricsOffset}
                         onRequestAddLyrics={() => {
                           openInMetadataEditor(currentItem);
                           onNavigateToMetadata();
@@ -644,36 +651,35 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                       </Text>
                     </TouchableOpacity>
 
-                    {isCompactAudio && (
-                      <TouchableOpacity
-                        onPress={toggleLyrics}
-                        accessibilityRole="button"
-                        accessibilityState={{ selected: showLyrics }}
-                        style={[
-                          styles.actionChip,
-                          {
-                            backgroundColor: theme.colors.surface,
-                            borderColor: showLyrics ? theme.colors.primary : theme.colors.border,
-                            borderRadius: theme.borderRadius,
-                          },
-                        ]}
+                    <TouchableOpacity
+                      onPress={() => {
+                        openInMetadataEditor(currentItem);
+                        onNavigateToMetadata();
+                      }}
+                      style={[
+                        styles.actionChip,
+                        {
+                          backgroundColor: theme.colors.surface,
+                          borderColor: theme.colors.border,
+                          borderRadius: theme.borderRadius,
+                        },
+                      ]}
+                    >
+                      <Ionicons
+                        name="pricetag-outline"
+                        size={16}
+                        color={theme.colors.accent}
+                      />
+                      <Text
+                        style={{
+                          color: theme.colors.text,
+                          fontSize: scaledFont(12),
+                          fontWeight: '600',
+                        }}
                       >
-                        <Ionicons
-                          name={showLyrics ? 'text' : 'text-outline'}
-                          size={16}
-                          color={showLyrics ? theme.colors.primary : theme.colors.textMuted}
-                        />
-                        <Text
-                          style={{
-                            color: showLyrics ? theme.colors.primary : theme.colors.text,
-                            fontSize: scaledFont(12),
-                            fontWeight: '700',
-                          }}
-                        >
-                          {t('player.lyricsToggle')}
-                        </Text>
-                      </TouchableOpacity>
-                    )}
+                        Tags
+                      </Text>
+                    </TouchableOpacity>
 
                     {currentItem.kind === 'video' && (
                       <TouchableOpacity
@@ -759,35 +765,43 @@ export const FullPlayerModal: React.FC<FullPlayerModalProps> = ({
                       </Text>
                     </TouchableOpacity>
 
-                    <TouchableOpacity
-                      onPress={() => {
-                        openInMetadataEditor(currentItem);
-                        onNavigateToMetadata();
-                      }}
-                      style={[
-                        styles.actionChip,
-                        {
-                          backgroundColor: theme.colors.surface,
-                          borderColor: theme.colors.border,
-                          borderRadius: theme.borderRadius,
-                        },
-                      ]}
-                    >
-                      <Ionicons
-                        name="pricetag-outline"
-                        size={16}
-                        color={theme.colors.accent}
-                      />
-                      <Text
-                        style={{
-                          color: theme.colors.text,
-                          fontSize: scaledFont(12),
-                          fontWeight: '600',
-                        }}
+                    {isCompactAudio && (
+                      <TouchableOpacity
+                        onPress={toggleLyrics}
+                        accessibilityRole="button"
+                        accessibilityState={{ selected: showLyrics }}
+                        style={[
+                          styles.actionChip,
+                          {
+                            backgroundColor: theme.colors.surface,
+                            borderColor: showLyrics ? theme.colors.primary : theme.colors.border,
+                            borderRadius: theme.borderRadius,
+                          },
+                        ]}
                       >
-                        Tags
-                      </Text>
-                    </TouchableOpacity>
+                        <Ionicons
+                          name={showLyrics ? 'text' : 'text-outline'}
+                          size={16}
+                          color={showLyrics ? theme.colors.primary : theme.colors.textMuted}
+                        />
+                        <Text
+                          style={{
+                            color: showLyrics ? theme.colors.primary : theme.colors.text,
+                            fontSize: scaledFont(12),
+                            fontWeight: '700',
+                          }}
+                        >
+                          {t('player.lyricsToggle')}
+                        </Text>
+                      </TouchableOpacity>
+                    )}
+
+                    {isCompactAudio && showLyrics && hasSyncedLyrics && (
+                      <LyricsOffsetControl
+                        offsetMs={lyricsOffsetMs}
+                        onOffsetChange={changeLyricsOffset}
+                      />
+                    )}
                   </View>
                 </>
               )}

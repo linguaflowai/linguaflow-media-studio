@@ -1,6 +1,5 @@
 import React, { useEffect, useMemo, useRef } from 'react';
 import { Animated, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import { useTheme } from '@/context/ThemeContext';
 import { parseLrcString } from '@/services/ai/lrcParser';
@@ -17,12 +16,7 @@ interface KaraokeLyricsProps {
   onRequestAddLyrics: () => void;
   /** Zeitliche Verschiebung der Lyrics in Millisekunden (positiv = Zeilen erscheinen früher). */
   offsetMs: number;
-  /** Wird mit dem neuen absoluten Verschiebungswert aufgerufen. */
-  onOffsetChange: (offsetMs: number) => void;
 }
-
-export const LYRICS_OFFSET_STEP_MS = 250;
-export const LYRICS_OFFSET_MAX_MS = 10_000;
 
 /**
  * Liefert den Index der letzten Zeile, deren Startzeit kleiner oder gleich der Position ist.
@@ -83,7 +77,6 @@ export const KaraokeLyrics: React.FC<KaraokeLyricsProps> = ({
   onSeek,
   onRequestAddLyrics,
   offsetMs,
-  onOffsetChange,
 }) => {
   const { t } = useTranslation();
   const { theme, scaledFont } = useTheme();
@@ -166,20 +159,6 @@ export const KaraokeLyrics: React.FC<KaraokeLyricsProps> = ({
   }
 
   // Fall 3: Synchronisierte Lyrics -> aktuelle und nächste Zeile
-  const changeOffset = (deltaMs: number) => {
-    const next = Math.max(
-      -LYRICS_OFFSET_MAX_MS,
-      Math.min(LYRICS_OFFSET_MAX_MS, offsetMs + deltaMs)
-    );
-    onOffsetChange(next);
-  };
-  // Anzeige wie in der Karaoke-App: "+" = Lyrics später, "-" = Lyrics früher.
-  const shiftSeconds = -offsetMs / 1000;
-  const shiftLabel =
-    shiftSeconds === 0
-      ? '0.00 s'
-      : `${shiftSeconds > 0 ? '+' : '-'}${Math.abs(shiftSeconds).toFixed(2)} s`;
-
   const currentLine = activeIndex >= 0 ? lines[activeIndex] : null;
   const nextLine = activeIndex + 1 < lines.length ? lines[activeIndex + 1] : null;
   const { tokens: currentTokens, separator: tokenSeparator } = splitLineIntoTokens(
@@ -231,43 +210,6 @@ export const KaraokeLyrics: React.FC<KaraokeLyricsProps> = ({
           <View style={styles.lineSlot} />
         )}
       </View>
-
-      <View
-        style={[
-          styles.offsetPill,
-          { backgroundColor: theme.colors.surfaceElevated, borderColor: theme.colors.border },
-        ]}
-      >
-        <TouchableOpacity
-          onPress={() => changeOffset(LYRICS_OFFSET_STEP_MS)}
-          hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
-          style={styles.offsetPillButton}
-        >
-          <Ionicons name="remove" size={20} color={theme.colors.text} />
-        </TouchableOpacity>
-        <TouchableOpacity
-          onPress={() => onOffsetChange(0)}
-          disabled={offsetMs === 0}
-          style={styles.offsetPillValue}
-        >
-          <Text
-            style={{
-              color: offsetMs === 0 ? theme.colors.textMuted : theme.colors.primary,
-              fontSize: scaledFont(13),
-              fontWeight: '700',
-            }}
-          >
-            {shiftLabel}
-          </Text>
-        </TouchableOpacity>
-        <TouchableOpacity
-          onPress={() => changeOffset(-LYRICS_OFFSET_STEP_MS)}
-          hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
-          style={styles.offsetPillButton}
-        >
-          <Ionicons name="add" size={20} color={theme.colors.text} />
-        </TouchableOpacity>
-      </View>
     </View>
   );
 };
@@ -275,7 +217,7 @@ export const KaraokeLyrics: React.FC<KaraokeLyricsProps> = ({
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    minHeight: 140,
+    minHeight: 96,
     justifyContent: 'center',
   },
   centerBox: {
@@ -309,7 +251,6 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 6,
     paddingHorizontal: 8,
-    paddingTop: 36,
   },
   lineSlot: {
     minHeight: 32,
@@ -328,24 +269,5 @@ const styles = StyleSheet.create({
   currentLine: {
     textAlign: 'center',
     fontWeight: '800',
-  },
-  offsetPill: {
-    position: 'absolute',
-    top: 0,
-    right: 8,
-    flexDirection: 'row',
-    alignItems: 'center',
-    borderWidth: 1,
-    borderRadius: 18,
-    paddingHorizontal: 4,
-  },
-  offsetPillButton: {
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-  },
-  offsetPillValue: {
-    minWidth: 68,
-    alignItems: 'center',
-    paddingVertical: 6,
   },
 });

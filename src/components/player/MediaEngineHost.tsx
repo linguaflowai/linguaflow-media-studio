@@ -39,7 +39,7 @@ export const MediaEngineHost: React.FC = () => {
   const isAudioTrack = currentItem?.kind === 'audio';
   const audioSource = isAudioTrack && currentItem?.uri ? currentItem.uri : null;
 
-  const audioPlayer = useAudioPlayer(audioSource, { updateInterval: 100 });
+  const audioPlayer = useAudioPlayer(audioSource, { updateInterval: 50 });
   const audioStatus = useAudioPlayerStatus(audioPlayer);
   const endedTriggeredRef = useRef(false);
   const notificationPermissionAskedRef = useRef(false);
