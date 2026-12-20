@@ -308,7 +308,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
     return (
       <TouchableOpacity
         activeOpacity={0.85}
-        onPress={() => playItem(item, displayedItems)}
+        onPress={() => playItem(item)}
         onLongPress={() => setActionItem(item)}
         style={[
           isGrid ? styles.gridCard : styles.listCard,
@@ -710,7 +710,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
                     onPress: () => {
                       const target = actionItem;
                       setActionItem(null);
-                      playItem(target, displayedItems);
+                      playItem(target);
                     },
                   },
                   {
