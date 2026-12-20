@@ -30,6 +30,8 @@ interface MediaRow {
   genre: string;
   comment: string;
   lyrics: string | null;
+  source_uri: string | null;
+  source_writable: number | null;
   is_favorite: number;
   play_count: number;
   last_played_at: number | null;
@@ -59,6 +61,8 @@ function mapRowToMediaItem(row: MediaRow): MediaItem {
     bitrate: row.bitrate ?? undefined,
     sampleRate: row.sample_rate ?? undefined,
     coverUri: row.cover_uri ?? null,
+    sourceUri: row.source_uri ?? null,
+    sourceWritable: row.source_writable === 1,
     tags: {
       title: row.title || stripExtension(row.file_name),
       artist: row.artist || '',
@@ -97,6 +101,9 @@ export interface UpsertMediaInput {
   sampleRate?: number;
   coverUri?: string | null;
   tags?: Partial<MediaTags>;
+  /** Originaldatei (content://-URI), nur beim Import über den Dokument-Picker gesetzt. */
+  sourceUri?: string | null;
+  sourceWritable?: boolean;
 }
 
 export interface MediaQueryOptions {
@@ -192,6 +199,13 @@ export async function upsertMediaItem(input: UpsertMediaInput): Promise<MediaIte
     ]
   );
 
+  if (input.sourceUri) {
+    await db.runAsync(
+      `UPDATE media_items SET source_uri = ?, source_writable = ? WHERE id = ?;`,
+      [input.sourceUri, input.sourceWritable ? 1 : 0, id]
+    );
+  }
+
   const saved = await db.getFirstAsync<MediaRow>(
     `SELECT * FROM media_items WHERE id = ? LIMIT 1;`,
     [id]
@@ -202,6 +216,15 @@ export async function upsertMediaItem(input: UpsertMediaInput): Promise<MediaIte
   }
 
   return mapRowToMediaItem(saved);
+}
+
+export async function findMediaBySourceUri(sourceUri: string): Promise<MediaItem | null> {
+  const db = await getDatabase();
+  const row = await db.getFirstAsync<MediaRow>(
+    `SELECT * FROM media_items WHERE source_uri = ? LIMIT 1;`,
+    [sourceUri]
+  );
+  return row ? mapRowToMediaItem(row) : null;
 }
 
 export async function queryMediaItems(options: MediaQueryOptions = {}): Promise<MediaItem[]> {

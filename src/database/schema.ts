@@ -1,7 +1,7 @@
 import * as SQLite from 'expo-sqlite';
 
 export const DATABASE_NAME = 'linguaflow_media_studio.db';
-export const DATABASE_VERSION = 2;
+export const DATABASE_VERSION = 3;
 
 let dbPromise: Promise<SQLite.SQLiteDatabase> | null = null;
 
@@ -82,6 +82,19 @@ async function runMigrations(db: SQLite.SQLiteDatabase): Promise<void> {
       `ALTER TABLE media_items ADD COLUMN lyrics TEXT NOT NULL DEFAULT '';`
     );
   }
+
+  // Migration auf Version 3: Verweis auf die Originaldatei (content://-URI) und Schreibrecht
+  if (!columns.some((column) => column.name === 'source_uri')) {
+    await db.execAsync(`ALTER TABLE media_items ADD COLUMN source_uri TEXT;`);
+  }
+  if (!columns.some((column) => column.name === 'source_writable')) {
+    await db.execAsync(
+      `ALTER TABLE media_items ADD COLUMN source_writable INTEGER NOT NULL DEFAULT 0;`
+    );
+  }
+  await db.execAsync(
+    `CREATE INDEX IF NOT EXISTS idx_media_items_source_uri ON media_items (source_uri);`
+  );
 
   await db.runAsync(
     `INSERT OR REPLACE INTO schema_meta (key, value) VALUES (?, ?);`,
