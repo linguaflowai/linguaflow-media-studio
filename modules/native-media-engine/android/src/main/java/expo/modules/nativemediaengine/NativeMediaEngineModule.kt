@@ -21,6 +21,11 @@ class NativeMediaEngineModule : Module() {
 
   private val sourcePicker = SourceDocumentPicker { appContext.reactContext }
 
+  private val sourceWriter: SourceFileWriter by lazy {
+    val ctx = appContext.reactContext ?: throw IllegalStateException("ReactContext unavailable")
+    SourceFileWriter(ctx)
+  }
+
   private val tagEditor: MetadataTagEditor by lazy {
     val ctx = appContext.reactContext ?: throw IllegalStateException("ReactContext unavailable")
     MetadataTagEditor(ctx)
@@ -56,8 +61,23 @@ class NativeMediaEngineModule : Module() {
       sourcePicker.handleResult(payload.requestCode, payload.resultCode, payload.data)
     }
 
+    AsyncFunction("writeBackToSource") Coroutine { sourceUri: String, workingUri: String ->
+      withContext(Dispatchers.IO) {
+        val workingFile = tagEditor.resolveReadableFile(workingUri)
+        sourceWriter.writeBack(sourceUri, workingFile)
+      }
+    }
+
     AsyncFunction("pickDocuments") { multiple: Boolean, promise: Promise ->
-      sourcePicker.launch(appContext.currentActivity, multiple, promise)
+      sourcePicker.launch(appContext.currentActivity, multiple, false, null, promise)
+    }
+
+    AsyncFunction("requestWriteAccess") { sourceUri: String, promise: Promise ->
+      sourcePicker.requestWriteAccess(appContext.currentActivity, sourceUri, promise)
+    }
+
+    AsyncFunction("pickSourceForWrite") { initialUri: String, promise: Promise ->
+      sourcePicker.launch(appContext.currentActivity, false, true, initialUri, promise)
     }
 
     AsyncFunction("probeMedia") Coroutine { uri: String ->
