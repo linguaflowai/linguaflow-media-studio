@@ -31,6 +31,7 @@ import {
   deletePlaylist,
   findMediaBySourceUri,
   getAllPlaylists,
+  removeMediaFromPlaylist,
   queryMediaItems,
   toggleMediaFavorite,
   upsertMediaItem,
@@ -96,6 +97,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   const [actionItem, setActionItem] = useState<MediaItem | null>(null);
   const [playlistPickerItem, setPlaylistPickerItem] = useState<MediaItem | null>(null);
   const [newPlaylistName, setNewPlaylistName] = useState('');
+  const [playlistCreateVisible, setPlaylistCreateVisible] = useState(false);
   const backfilledIdsRef = useRef<Set<string>>(new Set());
 
   const loadLibrary = useCallback(async () => {
@@ -291,7 +293,17 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       await addMediaToPlaylist(created.id, playlistPickerItem.id);
       setPlaylistPickerItem(null);
     }
+    if (playlistCreateVisible) {
+      setPlaylistCreateVisible(false);
+      setSelectedPlaylistId(created.id);
+    }
     await loadLibrary();
+  };
+
+  const closePlaylistModal = () => {
+    setPlaylistPickerItem(null);
+    setPlaylistCreateVisible(false);
+    setNewPlaylistName('');
   };
 
   const handleAssignToPlaylist = async (playlistId: string) => {
@@ -310,8 +322,12 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   };
 
   const displayedItems = React.useMemo(() => {
-    if (activeFilter !== 'playlists' || !selectedPlaylistId) {
+    if (activeFilter !== 'playlists') {
       return items;
+    }
+    // Im Reiter "Playlists" ohne Auswahl keine Titel zeigen (sonst wäre er wie "Alle").
+    if (!selectedPlaylistId) {
+      return [];
     }
     const targetPl = playlists.find((p) => p.id === selectedPlaylistId);
     if (!targetPl) return [];
@@ -597,6 +613,28 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       {activeFilter === 'playlists' && (
         <View style={styles.playlistStrip}>
           <ScrollView horizontal showsHorizontalScrollIndicator={false}>
+            <TouchableOpacity
+              onPress={() => setPlaylistCreateVisible(true)}
+              style={[
+                styles.playlistPill,
+                {
+                  backgroundColor: theme.colors.primary,
+                  borderColor: theme.colors.border,
+                  borderRadius: theme.borderRadius,
+                },
+              ]}
+            >
+              <Ionicons name="add" size={16} color={theme.colors.primaryContrast} />
+              <Text
+                style={{
+                  color: theme.colors.primaryContrast,
+                  fontSize: scaledFont(12),
+                  fontWeight: '700',
+                }}
+              >
+                {t('library.playlists.create')}
+              </Text>
+            </TouchableOpacity>
             {playlists.map((pl) => {
               const selected = selectedPlaylistId === pl.id;
               return (
@@ -658,19 +696,25 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
               textAlign: 'center',
             }}
           >
-            {t('library.emptyTitle')}
+            {activeFilter === 'playlists'
+              ? selectedPlaylistId
+                ? t('library.playlists.emptyPlaylist')
+                : t('library.playlists.selectHint')
+              : t('library.emptyTitle')}
           </Text>
-          <Text
-            style={{
-              color: theme.colors.textMuted,
-              fontSize: scaledFont(13),
-              marginTop: 6,
-              textAlign: 'center',
-              paddingHorizontal: 28,
-            }}
-          >
-            {t('library.emptySubtitle')}
-          </Text>
+          {activeFilter !== 'playlists' && (
+            <Text
+              style={{
+                color: theme.colors.textMuted,
+                fontSize: scaledFont(13),
+                marginTop: 6,
+                textAlign: 'center',
+                paddingHorizontal: 28,
+              }}
+            >
+              {t('library.emptySubtitle')}
+            </Text>
+          )}
         </View>
       ) : (
         <FlatList
@@ -748,6 +792,21 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
                       setPlaylistPickerItem(target);
                     },
                   },
+                  ...(activeFilter === 'playlists' && selectedPlaylistId
+                    ? [
+                        {
+                          icon: 'remove-circle-outline' as const,
+                          label: t('library.actions.removeFromPlaylist'),
+                          onPress: async () => {
+                            const target = actionItem;
+                            const playlistId = selectedPlaylistId;
+                            setActionItem(null);
+                            await removeMediaFromPlaylist(playlistId, target.id);
+                            await loadLibrary();
+                          },
+                        },
+                      ]
+                    : []),
                   {
                     icon: 'pricetag-outline',
                     label: t('library.actions.editTags'),
@@ -810,14 +869,14 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       </Modal>
 
       <Modal
-        visible={Boolean(playlistPickerItem)}
+        visible={Boolean(playlistPickerItem) || playlistCreateVisible}
         transparent
         animationType="fade"
-        onRequestClose={() => setPlaylistPickerItem(null)}
+        onRequestClose={closePlaylistModal}
       >
         <TouchableOpacity
           activeOpacity={1}
-          onPress={() => setPlaylistPickerItem(null)}
+          onPress={closePlaylistModal}
           style={[
             styles.modalBackdrop,
             { paddingBottom: Math.max(20, insets.bottom + 14) },
@@ -841,7 +900,9 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
                 marginBottom: 10,
               }}
             >
-              {t('library.playlists.title')}
+              {playlistCreateVisible
+                ? t('library.playlists.create')
+                : t('library.playlists.title')}
             </Text>
 
             <View style={styles.newPlaylistRow}>
@@ -875,7 +936,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
               </TouchableOpacity>
             </View>
 
-            {playlists.map((pl) => (
+            {!playlistCreateVisible && playlists.map((pl) => (
               <TouchableOpacity
                 key={pl.id}
                 onPress={() => handleAssignToPlaylist(pl.id)}
