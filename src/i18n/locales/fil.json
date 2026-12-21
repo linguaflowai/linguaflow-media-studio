@@ -288,8 +288,7 @@
       "privacyPolicy": "Patakaran sa Pagkapribado",
       "imprint": "Imprenta",
       "openSourceLicenses": "Mga lisensya ng Open-Source",
-      "licensesSubtitle": "Mga ginamit na library ng JavaScript at Android",
-      "localOnlyNote": "100% lokal: Walang data ng paggamit, media, o metadata ang ipinapadala sa mga server."
+      "licensesSubtitle": "Mga ginamit na library ng JavaScript at Android"
     },
     "versionLabel": "Bersyon {{version}}"
   }

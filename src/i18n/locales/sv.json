@@ -288,8 +288,7 @@
       "privacyPolicy": "Integritetspolicy",
       "imprint": "Impressum",
       "openSourceLicenses": "Open Source-licenser",
-      "licensesSubtitle": "Använda JavaScript- och Android-bibliotek",
-      "localOnlyNote": "100 % lokalt: Inga användardata, media eller metadata skickas till servrar."
+      "licensesSubtitle": "Använda JavaScript- och Android-bibliotek"
     },
     "versionLabel": "Version {{version}}"
   }

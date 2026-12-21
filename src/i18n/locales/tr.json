@@ -288,8 +288,7 @@
       "privacyPolicy": "Gizlilik politikası",
       "imprint": "Künye",
       "openSourceLicenses": "Açık kaynak lisansları",
-      "licensesSubtitle": "Kullanılan JavaScript ve Android kütüphaneleri",
-      "localOnlyNote": "%100 yerel: Sunuculara hiçbir kullanım verisi, medya veya meta veri aktarılmaz."
+      "licensesSubtitle": "Kullanılan JavaScript ve Android kütüphaneleri"
     },
     "versionLabel": "Sürüm {{version}}"
   }

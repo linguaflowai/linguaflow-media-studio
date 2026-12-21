@@ -288,8 +288,7 @@
       "privacyPolicy": "Kebijakan Privasi",
       "imprint": "Impresum",
       "openSourceLicenses": "Lisensi Sumber Terbuka",
-      "licensesSubtitle": "Pustaka JavaScript & Android yang digunakan",
-      "localOnlyNote": "100% lokal: Tidak ada data penggunaan, media, atau metadata yang dikirimkan ke server."
+      "licensesSubtitle": "Pustaka JavaScript & Android yang digunakan"
     },
     "versionLabel": "Versi {{version}}"
   }

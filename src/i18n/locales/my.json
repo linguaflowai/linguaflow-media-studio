@@ -288,8 +288,7 @@
       "privacyPolicy": "ကိုယ်ရေးကိုယ်တာ မူဝါဒ",
       "imprint": "ထုတ်ဝေသူအချက်အလက်",
       "openSourceLicenses": "Open-Source လိုင်စင်များ",
-      "licensesSubtitle": "အသုံးပြုထားသော JavaScript နှင့် Android လိုင်ဘရီများ",
-      "localOnlyNote": "၁၀၀% ဒေသတွင်းသာ - အသုံးပြုမှု အချက်အလက်များ၊ မီဒီယာ သို့မဟုတ် မက်တာဒေတာများကို ဆာဗာသို့ ပေးပို့ခြင်း မရှိပါ။"
+      "licensesSubtitle": "အသုံးပြုထားသော JavaScript နှင့် Android လိုင်ဘရီများ"
     },
     "versionLabel": "ဗားရှင်း {{version}}"
   }

@@ -288,8 +288,7 @@
       "privacyPolicy": "Privātuma politika",
       "imprint": "Juridiskā informācija",
       "openSourceLicenses": "Atklātā pirmkoda licences",
-      "licensesSubtitle": "Izmantotās JavaScript un Android bibliotēkas",
-      "localOnlyNote": "100% lokāli: serveriem netiek nosūtīti nekādi lietošanas dati, mediji vai metadati."
+      "licensesSubtitle": "Izmantotās JavaScript un Android bibliotēkas"
     },
     "versionLabel": "Versija {{version}}"
   }

@@ -288,8 +288,7 @@
       "privacyPolicy": "Zásady ochrany osobných údajov",
       "imprint": "Impressum",
       "openSourceLicenses": "Open-Source licencie",
-      "licensesSubtitle": "Použité knižnice JavaScriptu a systému Android",
-      "localOnlyNote": "100 % lokálne: na servery sa neodosielajú žiadne údaje o používaní, médiá ani metadáta."
+      "licensesSubtitle": "Použité knižnice JavaScriptu a systému Android"
     },
     "versionLabel": "Verzia {{version}}"
   }

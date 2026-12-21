@@ -288,8 +288,7 @@
       "privacyPolicy": "Política de privacidade",
       "imprint": "Impressum",
       "openSourceLicenses": "Licenças de código aberto",
-      "licensesSubtitle": "Bibliotecas JavaScript e Android utilizadas",
-      "localOnlyNote": "100% local: nenhum dado de uso, mídia ou metadados é enviado para servidores."
+      "licensesSubtitle": "Bibliotecas JavaScript e Android utilizadas"
     },
     "versionLabel": "Versão {{version}}"
   }

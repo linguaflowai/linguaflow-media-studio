@@ -288,8 +288,7 @@
       "privacyPolicy": "Privaatheidsbeleid",
       "imprint": "Regsinligting",
       "openSourceLicenses": "Openbron-lisensies",
-      "licensesSubtitle": "Gebruikte JavaScript- en Android-biblioteke",
-      "localOnlyNote": "100% lokaal: Geen gebruiksdata, media of metadata word na bedieners oorgedra nie."
+      "licensesSubtitle": "Gebruikte JavaScript- en Android-biblioteke"
     },
     "versionLabel": "Weergawe {{version}}"
   }

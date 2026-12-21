@@ -288,8 +288,7 @@
       "privacyPolicy": "Πολιτική απορρήτου",
       "imprint": "Στοιχεία εταιρείας",
       "openSourceLicenses": "Άδειες ανοιχτού κώδικα",
-      "licensesSubtitle": "Βιβλιοθήκες JavaScript & Android που χρησιμοποιούνται",
-      "localOnlyNote": "100% τοπικά: Δεν μεταδίδονται δεδομένα χρήσης, πολυμέσα ή μεταδεδομένα σε διακομιστές."
+      "licensesSubtitle": "Βιβλιοθήκες JavaScript & Android που χρησιμοποιούνται"
     },
     "versionLabel": "Έκδοση {{version}}"
   }

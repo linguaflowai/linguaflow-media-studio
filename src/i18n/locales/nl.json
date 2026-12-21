@@ -288,8 +288,7 @@
       "privacyPolicy": "Privacybeleid",
       "imprint": "Colofon",
       "openSourceLicenses": "Open-source-licenties",
-      "licensesSubtitle": "Gebruikte JavaScript- en Android-bibliotheken",
-      "localOnlyNote": "100% lokaal: er worden geen gebruiksgegevens, media of metagegevens naar servers verzonden."
+      "licensesSubtitle": "Gebruikte JavaScript- en Android-bibliotheken"
     },
     "versionLabel": "Versie {{version}}"
   }

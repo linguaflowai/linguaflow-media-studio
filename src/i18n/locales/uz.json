@@ -288,8 +288,7 @@
       "privacyPolicy": "Maxfiylik siyosati",
       "imprint": "Huquqiy ma’lumot",
       "openSourceLicenses": "Ochiq kodli litsenziyalar",
-      "licensesSubtitle": "Foydalanilgan JavaScript va Android kutubxonalari",
-      "localOnlyNote": "100% lokal: Hech qanday foydalanish ma’lumotlari, media yoki metama’lumotlar serverlarga uzatilmaydi."
+      "licensesSubtitle": "Foydalanilgan JavaScript va Android kutubxonalari"
     },
     "versionLabel": "Versiya {{version}}"
   }

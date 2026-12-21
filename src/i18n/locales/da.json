@@ -288,8 +288,7 @@
       "privacyPolicy": "Privatlivspolitik",
       "imprint": "Impressum",
       "openSourceLicenses": "Open source-licenser",
-      "licensesSubtitle": "Anvendte JavaScript- og Android-biblioteker",
-      "localOnlyNote": "100 % lokalt: Ingen brugsdata, medier eller metadata overføres til servere."
+      "licensesSubtitle": "Anvendte JavaScript- og Android-biblioteker"
     },
     "versionLabel": "Version {{version}}"
   }

@@ -288,8 +288,7 @@
       "privacyPolicy": "Persónuverndarstefna",
       "imprint": "Útgefandi",
       "openSourceLicenses": "Open-Source leyfi",
-      "licensesSubtitle": "Notuð JavaScript- og Android-forritasöfn",
-      "localOnlyNote": "100% staðbundið: Engum notkunargögnum, miðlum eða lýsigögnum er miðlað til netþjóna."
+      "licensesSubtitle": "Notuð JavaScript- og Android-forritasöfn"
     },
     "versionLabel": "Útgáfa {{version}}"
   }

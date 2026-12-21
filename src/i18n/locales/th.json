@@ -288,8 +288,7 @@
       "privacyPolicy": "นโยบายความเป็นส่วนตัว",
       "imprint": "ข้อมูลทางกฎหมาย",
       "openSourceLicenses": "ไลเซนส์โอเพนซอร์ส",
-      "licensesSubtitle": "ไลบรารี JavaScript และ Android ที่ใช้",
-      "localOnlyNote": "ทำงานบนเครื่อง 100%: ไม่มีการส่งข้อมูลการใช้งาน สื่อ หรือเมทาดาตาใดๆ ไปยังเซิร์ฟเวอร์"
+      "licensesSubtitle": "ไลบรารี JavaScript และ Android ที่ใช้"
     },
     "versionLabel": "เวอร์ชัน {{version}}"
   }

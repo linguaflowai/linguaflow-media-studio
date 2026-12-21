@@ -288,8 +288,7 @@
       "privacyPolicy": "Pravila o privatnosti",
       "imprint": "Impresum",
       "openSourceLicenses": "Open-Source licence",
-      "licensesSubtitle": "Korištene JavaScript i Android biblioteke",
-      "localOnlyNote": "100 % lokalno: Nikakvi se podaci o korištenju, mediji ili metapodaci ne prenose na poslužitelje."
+      "licensesSubtitle": "Korištene JavaScript i Android biblioteke"
     },
     "versionLabel": "Verzija {{version}}"
   }

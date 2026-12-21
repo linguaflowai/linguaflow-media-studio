@@ -288,8 +288,7 @@
       "privacyPolicy": "Chính sách quyền riêng tư",
       "imprint": "Thông tin pháp lý",
       "openSourceLicenses": "Giấy phép mã nguồn mở",
-      "licensesSubtitle": "Các thư viện JavaScript & Android được sử dụng",
-      "localOnlyNote": "100% cục bộ: Không có dữ liệu sử dụng, phương tiện hoặc siêu dữ liệu nào được gửi đến máy chủ."
+      "licensesSubtitle": "Các thư viện JavaScript & Android được sử dụng"
     },
     "versionLabel": "Phiên bản {{version}}"
   }

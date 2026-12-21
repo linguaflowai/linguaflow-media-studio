@@ -288,8 +288,7 @@
       "privacyPolicy": "رازداری کی پالیسی",
       "imprint": "امپرنٹ",
       "openSourceLicenses": "اوپن سورس لائسنس",
-      "licensesSubtitle": "استعمال شدہ JavaScript اور Android لائبریریاں",
-      "localOnlyNote": "100% مقامی: کوئی بھی استعمال کا ڈیٹا، میڈیا یا میٹا ڈیٹا سرورز پر منتقل نہیں کیا جاتا۔"
+      "licensesSubtitle": "استعمال شدہ JavaScript اور Android لائبریریاں"
     },
     "versionLabel": "ورژن {{version}}"
   }

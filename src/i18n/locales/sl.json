@@ -288,8 +288,7 @@
       "privacyPolicy": "Politika zasebnosti",
       "imprint": "Kolofon",
       "openSourceLicenses": "Licence odprte kode",
-      "licensesSubtitle": "Uporabljene knjižnice JavaScript in Android",
-      "localOnlyNote": "100 % lokalno: na strežnike se ne prenašajo nobeni podatki o uporabi, predstavnostne vsebine ali metapodatki."
+      "licensesSubtitle": "Uporabljene knjižnice JavaScript in Android"
     },
     "versionLabel": "Različica {{version}}"
   }

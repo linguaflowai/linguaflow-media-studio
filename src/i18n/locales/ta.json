@@ -288,8 +288,7 @@
       "privacyPolicy": "தனியுரிமைக் கொள்கை",
       "imprint": "பதிப்பு விவரம்",
       "openSourceLicenses": "Open-Source உரிமங்கள்",
-      "licensesSubtitle": "பயன்படுத்தப்பட்ட JavaScript மற்றும் Android நூலகங்கள்",
-      "localOnlyNote": "100% உள்ளூர்: பயன்பாட்டுத் தரவு, ஊடகம் அல்லது மெட்டாடேட்டா எதுவும் சேவையகங்களுக்கு அனுப்பப்படுவதில்லை."
+      "licensesSubtitle": "பயன்படுத்தப்பட்ட JavaScript மற்றும் Android நூலகங்கள்"
     },
     "versionLabel": "பதிப்பு {{version}}"
   }

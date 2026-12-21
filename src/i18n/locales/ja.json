@@ -288,8 +288,7 @@
       "privacyPolicy": "プライバシーポリシー",
       "imprint": "インプリント",
       "openSourceLicenses": "オープンソースライセンス",
-      "licensesSubtitle": "使用されているJavaScriptおよびAndroidライブラリ",
-      "localOnlyNote": "100%ローカル処理: 利用データ、メディア、メタデータはサーバーに送信されません。"
+      "licensesSubtitle": "使用されているJavaScriptおよびAndroidライブラリ"
     },
     "versionLabel": "バージョン {{version}}"
   }

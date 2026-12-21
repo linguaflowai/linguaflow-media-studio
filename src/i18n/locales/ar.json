@@ -288,8 +288,7 @@
       "privacyPolicy": "سياسة الخصوصية",
       "imprint": "معلومات الناشر",
       "openSourceLicenses": "تراخيص المصدر المفتوح",
-      "licensesSubtitle": "مكتبات JavaScript و Android المستخدمة",
-      "localOnlyNote": "محلي 100%: لا يتم نقل أي بيانات استخدام أو وسائط أو بيانات وصفية إلى الخوادم."
+      "licensesSubtitle": "مكتبات JavaScript و Android المستخدمة"
     },
     "versionLabel": "الإصدار {{version}}"
   }

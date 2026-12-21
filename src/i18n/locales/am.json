@@ -288,8 +288,7 @@
       "privacyPolicy": "የግል መረጃ ፖሊሲ",
       "imprint": "ህጋዊ ማስታወሻ",
       "openSourceLicenses": "የክፍት ምንጭ ፈቃዶች",
-      "licensesSubtitle": "ጥቅም ላይ የዋሉ የJavaScript እና Android ቤተ-መጻሕፍት",
-      "localOnlyNote": "100% በአካባቢያዊ መሣሪያ ላይ፡ ምንም ዓይነት የአጠቃቀም ውሂብ፣ ሚዲያ ወይም ሜታዳታ ወደ አገልጋዮች አይተላለፍም።"
+      "licensesSubtitle": "ጥቅም ላይ የዋሉ የJavaScript እና Android ቤተ-መጻሕፍት"
     },
     "versionLabel": "ስሪት {{version}}"
   }

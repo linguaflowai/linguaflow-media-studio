@@ -288,8 +288,7 @@
       "privacyPolicy": "Политика за поверителност",
       "imprint": "Правна информация",
       "openSourceLicenses": "Лицензи с отворен код",
-      "licensesSubtitle": "Използвани JavaScript и Android библиотеки",
-      "localOnlyNote": "100% локално: никакви данни за употреба, медийни файлове или метаданни не се изпращат към сървъри."
+      "licensesSubtitle": "Използвани JavaScript и Android библиотеки"
     },
     "versionLabel": "Версия {{version}}"
   }

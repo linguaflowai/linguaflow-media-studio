@@ -288,8 +288,7 @@
       "privacyPolicy": "රහස්‍යතා ප්‍රතිපත්තිය",
       "imprint": "Impressum",
       "openSourceLicenses": "විවෘත මූලාශ්‍ර බලපත්‍ර",
-      "licensesSubtitle": "භාවිතා කරන ලද JavaScript සහ Android පුස්තකාල",
-      "localOnlyNote": "100% දේශීයයි: කිසිදු භාවිත දත්තයක්, මාධ්‍යයක් හෝ පාරදත්ත සේවාදායක වෙත සම්ප්‍රේෂණය නොකෙරේ."
+      "licensesSubtitle": "භාවිතා කරන ලද JavaScript සහ Android පුස්තකාල"
     },
     "versionLabel": "අනුවාදය {{version}}"
   }

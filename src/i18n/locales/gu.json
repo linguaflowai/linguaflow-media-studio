@@ -288,8 +288,7 @@
       "privacyPolicy": "ગોપનીયતા નીતિ",
       "imprint": "ઇમ્પ્રિન્ટ",
       "openSourceLicenses": "ઓપન-સોર્સ લાયસન્સ",
-      "licensesSubtitle": "વપરાયેલ JavaScript અને Android લાયબ્રેરીઓ",
-      "localOnlyNote": "૧૦૦% સ્થાનિક: કોઈપણ વપરાશ ડેટા, મીડિયા અથવા મેટાડેટા સર્વર પર મોકલવામાં આવતા નથી."
+      "licensesSubtitle": "વપરાયેલ JavaScript અને Android લાયબ્રેરીઓ"
     },
     "versionLabel": "સંસ્કરણ {{version}}"
   }

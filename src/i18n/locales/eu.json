@@ -288,8 +288,7 @@
       "privacyPolicy": "Pribatutasun-politika",
       "imprint": "Lege-oharra",
       "openSourceLicenses": "Open-Source lizentziak",
-      "licensesSubtitle": "Erabilitako JavaScript eta Android liburutegiak",
-      "localOnlyNote": "%100 lokala: Ez da erabileraren daturik, mediarik edo metadaturik zerbitzarietara bidaltzen."
+      "licensesSubtitle": "Erabilitako JavaScript eta Android liburutegiak"
     },
     "versionLabel": "{{version}} bertsioa"
   }

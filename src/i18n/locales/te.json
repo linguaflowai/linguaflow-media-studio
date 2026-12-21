@@ -288,8 +288,7 @@
       "privacyPolicy": "గోప్యతా విధానం",
       "imprint": "ఇంప్రెంట్",
       "openSourceLicenses": "ఓపెన్ సోర్స్ లైసెన్స్‌లు",
-      "licensesSubtitle": "ఉపయోగించిన JavaScript & Android లైబ్రరీలు",
-      "localOnlyNote": "100% స్థానికం: ఎటువంటి వినియోగ డేటా, మీడియా లేదా మెటాడేటా సర్వర్‌లకు పంపబడవు."
+      "licensesSubtitle": "ఉపయోగించిన JavaScript & Android లైబ్రరీలు"
     },
     "versionLabel": "వెర్షన్ {{version}}"
   }

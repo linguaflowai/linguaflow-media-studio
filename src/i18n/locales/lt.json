@@ -288,8 +288,7 @@
       "privacyPolicy": "Privatumo politika",
       "imprint": "Teisinė informacija",
       "openSourceLicenses": "Atvirojo kodo licencijos",
-      "licensesSubtitle": "Naudojamos JavaScript ir Android bibliotekos",
-      "localOnlyNote": "100 % vietoje: jokie naudojimo duomenys, medija ar metaduomenys nėra siunčiami į serverius."
+      "licensesSubtitle": "Naudojamos JavaScript ir Android bibliotekos"
     },
     "versionLabel": "Versija {{version}}"
   }

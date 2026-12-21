@@ -288,8 +288,7 @@
       "privacyPolicy": "개인정보 처리방침",
       "imprint": "법적 고지",
       "openSourceLicenses": "오픈 소스 라이선스",
-      "licensesSubtitle": "사용된 JavaScript 및 Android 라이브러리",
-      "localOnlyNote": "100% 로컬: 사용 데이터, 미디어 또는 메타데이터가 서버로 전송되지 않습니다."
+      "licensesSubtitle": "사용된 JavaScript 및 Android 라이브러리"
     },
     "versionLabel": "버전 {{version}}"
   }

@@ -288,8 +288,7 @@
       "privacyPolicy": "კონფიდენციალურობის პოლიტიკა",
       "imprint": "იურიდიული ინფორმაცია",
       "openSourceLicenses": "ღია კოდის ლიცენზიები",
-      "licensesSubtitle": "გამოყენებული JavaScript და Android ბიბლიოთეკები",
-      "localOnlyNote": "100% ლოკალური: სერვერზე არ იგზავნება არანაირი მონაცემი, მედია ან მეტამონაცემი."
+      "licensesSubtitle": "გამოყენებული JavaScript და Android ბიბლიოთეკები"
     },
     "versionLabel": "ვერსია {{version}}"
   }

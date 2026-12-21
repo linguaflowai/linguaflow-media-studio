@@ -288,8 +288,7 @@
       "privacyPolicy": "מדיניות פרטיות",
       "imprint": "הודעה משפטית",
       "openSourceLicenses": "רישיונות קוד פתוח",
-      "licensesSubtitle": "ספריות JavaScript ו-Android בשימוש",
-      "localOnlyNote": "100% מקומי: נתוני שימוש, מדיה או מטא-דאטה אינם מועברים לשרתים כלשהם."
+      "licensesSubtitle": "ספריות JavaScript ו-Android בשימוש"
     },
     "versionLabel": "גרסה {{version}}"
   }

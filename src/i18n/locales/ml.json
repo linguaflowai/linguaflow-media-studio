@@ -288,8 +288,7 @@
       "privacyPolicy": "സ്വകാര്യതാ നയം",
       "imprint": "ഇംപ്രിന്റ്",
       "openSourceLicenses": "ഓപ്പൺ സോഴ്സ് ലൈസൻസുകൾ",
-      "licensesSubtitle": "ഉപയോഗിച്ച JavaScript & Android ലൈബ്രറികൾ",
-      "localOnlyNote": "100% ലോക്കൽ: ഉപയോഗ ഡാറ്റയോ മീഡിയയോ മെറ്റാഡാറ്റയോ സെർവറുകളിലേക്ക് കൈമാറുന്നില്ല."
+      "licensesSubtitle": "ഉപയോഗിച്ച JavaScript & Android ലൈബ്രറികൾ"
     },
     "versionLabel": "പതിപ്പ് {{version}}"
   }

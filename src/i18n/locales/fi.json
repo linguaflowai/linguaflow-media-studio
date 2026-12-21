@@ -288,8 +288,7 @@
       "privacyPolicy": "Tietosuojakäytäntö",
       "imprint": "Impressum",
       "openSourceLicenses": "Avoimen lähdekoodin lisenssit",
-      "licensesSubtitle": "Käytetyt JavaScript- ja Android-kirjastot",
-      "localOnlyNote": "100 % paikallinen: Käyttötietoja, mediaa tai metatietoja ei lähetetä palvelimille."
+      "licensesSubtitle": "Käytetyt JavaScript- ja Android-kirjastot"
     },
     "versionLabel": "Versio {{version}}"
   }

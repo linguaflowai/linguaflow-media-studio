@@ -288,8 +288,7 @@
       "privacyPolicy": "Məxfilik siyasəti",
       "imprint": "İmprint",
       "openSourceLicenses": "Açıq mənbə lisenziyaları",
-      "licensesSubtitle": "İstifadə olunan JavaScript və Android kitabxanaları",
-      "localOnlyNote": "100% yerli: Heç bir istifadəçi məlumatı, media və ya metadatalar serverlərə ötürülmür."
+      "licensesSubtitle": "İstifadə olunan JavaScript və Android kitabxanaları"
     },
     "versionLabel": "Versiya {{version}}"
   }

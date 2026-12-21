@@ -288,8 +288,7 @@
       "privacyPolicy": "គោលការណ៍ឯកជនភាព",
       "imprint": "ព័ត៌មានច្បាប់",
       "openSourceLicenses": "អាជ្ញាប័ណ្ណប្រភពបើកចំហ",
-      "licensesSubtitle": "បណ្ណាល័យ JavaScript និង Android ដែលបានប្រើប្រាស់",
-      "localOnlyNote": "១០០% ក្នុងមូលដ្ឋាន៖ គ្មានទិន្នន័យប្រើប្រាស់ មេឌៀ ឬទិន្នន័យមេតាត្រូវបានបញ្ជូនទៅម៉ាស៊ីនមេឡើយ។"
+      "licensesSubtitle": "បណ្ណាល័យ JavaScript និង Android ដែលបានប្រើប្រាស់"
     },
     "versionLabel": "ជំនាន់ {{version}}"
   }

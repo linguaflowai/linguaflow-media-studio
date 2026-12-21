@@ -288,8 +288,7 @@
       "privacyPolicy": "Privaatsuspoliitika",
       "imprint": "Impressum",
       "openSourceLicenses": "Avatud lähtekoodiga litsentsid",
-      "licensesSubtitle": "Kasutatud JavaScripti ja Androidi teegid",
-      "localOnlyNote": "100% kohalik: ühtegi kasutusandmet, meediumit ega metainfot ei edastata serveritesse."
+      "licensesSubtitle": "Kasutatud JavaScripti ja Androidi teegid"
     },
     "versionLabel": "Versioon {{version}}"
   }

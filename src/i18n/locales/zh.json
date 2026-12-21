@@ -288,8 +288,7 @@
       "privacyPolicy": "隐私政策",
       "imprint": "法律声明",
       "openSourceLicenses": "开源许可",
-      "licensesSubtitle": "使用的 JavaScript 和 Android 库",
-      "localOnlyNote": "100% 本地运行：绝不向服务器传输任何使用数据、媒体或元数据。"
+      "licensesSubtitle": "使用的 JavaScript 和 Android 库"
     },
     "versionLabel": "版本 {{version}}"
   }

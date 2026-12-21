@@ -288,8 +288,7 @@
       "privacyPolicy": "Politika e privatësisë",
       "imprint": "Impresumi",
       "openSourceLicenses": "Licencat me burim të hapur",
-      "licensesSubtitle": "Bibliotekat e përdorura të JavaScript dhe Android",
-      "localOnlyNote": "100% lokale: Asnjë e dhënë përdorimi, media apo metadatë nuk dërgohet në serverë."
+      "licensesSubtitle": "Bibliotekat e përdorura të JavaScript dhe Android"
     },
     "versionLabel": "Versioni {{version}}"
   }

@@ -288,8 +288,7 @@
       "privacyPolicy": "ਗੋਪਨੀਯਤਾ ਨੀਤੀ",
       "imprint": "ਇੰਪ੍ਰਿੰਟ",
       "openSourceLicenses": "ਓਪਨ-ਸੋਰਸ ਲਾਇਸੰਸ",
-      "licensesSubtitle": "ਵਰਤੀਆਂ ਗਈਆਂ JavaScript ਅਤੇ Android ਲਾਇਬ੍ਰੇਰੀਆਂ",
-      "localOnlyNote": "100% ਸਥਾਨਕ: ਕੋਈ ਵੀ ਵਰਤੋਂ ਡਾਟਾ, ਮੀਡੀਆ ਜਾਂ ਮੈਟਾਡਾਟਾ ਸਰਵਰਾਂ 'ਤੇ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।"
+      "licensesSubtitle": "ਵਰਤੀਆਂ ਗਈਆਂ JavaScript ਅਤੇ Android ਲਾਇਬ੍ਰੇਰੀਆਂ"
     },
     "versionLabel": "ਸੰਸਕਰਣ {{version}}"
   }

@@ -288,8 +288,7 @@
       "privacyPolicy": "Adatvédelmi nyilatkozat",
       "imprint": "Impresszum",
       "openSourceLicenses": "Nyílt forráskódú licencek",
-      "licensesSubtitle": "Felhasznált JavaScript- és Android-könyvtárak",
-      "localOnlyNote": "100%-ban helyi: Semmilyen használati adat, média vagy metaadat nem kerül továbbításra szerverekre."
+      "licensesSubtitle": "Felhasznált JavaScript- és Android-könyvtárak"
     },
     "versionLabel": "{{version}} verzió"
   }

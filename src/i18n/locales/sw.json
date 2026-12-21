@@ -288,8 +288,7 @@
       "privacyPolicy": "Sera ya Faragha",
       "imprint": "Taarifa za kisheria",
       "openSourceLicenses": "Leseni za Open-Source",
-      "licensesSubtitle": "Maktaba za JavaScript na Android zilizotumiwa",
-      "localOnlyNote": "100% ndani ya kifaa: Hakuna data ya matumizi, media, au metadata inayotumwa kwa seva."
+      "licensesSubtitle": "Maktaba za JavaScript na Android zilizotumiwa"
     },
     "versionLabel": "Toleo {{version}}"
   }

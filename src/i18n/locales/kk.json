@@ -288,8 +288,7 @@
       "privacyPolicy": "Құпиялылық саясаты",
       "imprint": "Баспа деректері",
       "openSourceLicenses": "Ашық бастапқы код лицензиялары",
-      "licensesSubtitle": "Пайдаланылған JavaScript және Android кітапханалары",
-      "localOnlyNote": "100% жергілікті: Серверге ешқандай пайдалану деректері, медиа немесе метадеректер жіберілмейді."
+      "licensesSubtitle": "Пайдаланылған JavaScript және Android кітапханалары"
     },
     "versionLabel": "{{version}} нұсқасы"
   }

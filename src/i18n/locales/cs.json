@@ -288,8 +288,7 @@
       "privacyPolicy": "Zásady ochrany osobních údajů",
       "imprint": "Tiráž",
       "openSourceLicenses": "Open-Source licence",
-      "licensesSubtitle": "Použité JavaScriptové a Android knihovny",
-      "localOnlyNote": "100% lokální: Žádná data o používání, média ani metadata nejsou přenášena na servery."
+      "licensesSubtitle": "Použité JavaScriptové a Android knihovny"
     },
     "versionLabel": "Verze {{version}}"
   }
