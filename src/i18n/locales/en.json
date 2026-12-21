@@ -52,7 +52,8 @@
       "editTags": "Edit tags & cover",
       "openInEditor": "Open in editor",
       "toggleFavorite": "Toggle favorite",
-      "removeFromLibrary": "Remove from library"
+      "removeFromLibrary": "Remove from library",
+      "removeFromPlaylist": "Remove from playlist"
     },
     "playlists": {
       "title": "Playlists",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Playlist name",
       "empty": "No playlists created yet",
       "itemsCount_one": "{{count}} item",
-      "itemsCount_other": "{{count}} items"
+      "itemsCount_other": "{{count}} items",
+      "selectHint": "Select a playlist or create a new one.",
+      "emptyPlaylist": "This playlist is empty. Add tracks from a track's menu."
     },
     "importSuccess_one": "Added {{count}} file to library.",
     "importSuccess_other": "Added {{count}} files to library.",

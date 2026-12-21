@@ -52,7 +52,8 @@
       "editTags": "Tags & Cover bearbeiten",
       "openInEditor": "Im Editor öffnen",
       "toggleFavorite": "Favorit umschalten",
-      "removeFromLibrary": "Aus Mediathek entfernen"
+      "removeFromLibrary": "Aus Mediathek entfernen",
+      "removeFromPlaylist": "Aus Playlist entfernen"
     },
     "playlists": {
       "title": "Playlists",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Playlist-Name",
       "empty": "Keine Playlists vorhanden",
       "itemsCount_one": "{{count}} Titel",
-      "itemsCount_other": "{{count}} Titel"
+      "itemsCount_other": "{{count}} Titel",
+      "selectHint": "Wähle eine Playlist oder erstelle eine neue.",
+      "emptyPlaylist": "Diese Playlist ist leer. Füge Titel über das Menü eines Titels hinzu."
     },
     "importSuccess_one": "{{count}} Datei zur Mediathek hinzugefügt.",
     "importSuccess_other": "{{count}} Dateien zur Mediathek hinzugefügt.",
