@@ -337,12 +337,22 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
       .filter((m): m is MediaItem => Boolean(m));
   }, [activeFilter, selectedPlaylistId, playlists, items]);
 
+  // In einer gewählten Playlist läuft die ganze Playlist in die Warteschlange,
+  // in "Alle", "Audio" und "Video" wird nur der angetippte Titel abgespielt.
+  const playFromLibrary = (item: MediaItem) => {
+    if (activeFilter === 'playlists' && selectedPlaylistId) {
+      playItem(item, displayedItems);
+    } else {
+      playItem(item);
+    }
+  };
+
   const renderMediaCard = ({ item }: { item: MediaItem }) => {
     const isGrid = viewMode === 'grid';
     return (
       <TouchableOpacity
         activeOpacity={0.85}
-        onPress={() => playItem(item)}
+        onPress={() => playFromLibrary(item)}
         onLongPress={() => setActionItem(item)}
         style={[
           isGrid ? styles.gridCard : styles.listCard,
@@ -772,7 +782,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
                     onPress: () => {
                       const target = actionItem;
                       setActionItem(null);
-                      playItem(target);
+                      playFromLibrary(target);
                     },
                   },
                   {
