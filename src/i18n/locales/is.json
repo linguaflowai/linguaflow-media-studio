@@ -288,7 +288,8 @@
       "privacyPolicy": "Persónuverndarstefna",
       "imprint": "Útgefandi",
       "openSourceLicenses": "Open-Source leyfi",
-      "licensesSubtitle": "Notuð JavaScript- og Android-forritasöfn"
+      "licensesSubtitle": "Notuð JavaScript- og Android-forritasöfn",
+      "localOnlyNote": "Skrárnar þínar verða áfram í tækinu þínu og appið safnar engum notkunargögnum. Aðeins þegar notaðir eru nettengdir eiginleikar (leit að Tags, umslögum og textum, gervigreindartextar) eru nauðsynlegar upplýsingar sendar viðkomandi þjónustu, og fyrir gervigreindartexta er þjöppuð hljóðskrá af laginu send."
     },
     "versionLabel": "Útgáfa {{version}}"
   }

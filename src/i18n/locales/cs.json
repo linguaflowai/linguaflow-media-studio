@@ -288,7 +288,8 @@
       "privacyPolicy": "Zásady ochrany osobních údajů",
       "imprint": "Tiráž",
       "openSourceLicenses": "Open-Source licence",
-      "licensesSubtitle": "Použité JavaScriptové a Android knihovny"
+      "licensesSubtitle": "Použité JavaScriptové a Android knihovny",
+      "localOnlyNote": "Vaše soubory zůstávají v zařízení, aplikace neshromažďuje žádná uživatelská data. Pouze u online funkcí (vyhledávání tagů, obalů a textů, AI texty) se potřebné údaje odesílají příslušné službě, v případě AI textů komprimovaný zvukový soubor skladby."
     },
     "versionLabel": "Verze {{version}}"
   }

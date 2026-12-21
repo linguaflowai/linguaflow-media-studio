@@ -288,7 +288,8 @@
       "privacyPolicy": "Privatumo politika",
       "imprint": "Teisinė informacija",
       "openSourceLicenses": "Atvirojo kodo licencijos",
-      "licensesSubtitle": "Naudojamos JavaScript ir Android bibliotekos"
+      "licensesSubtitle": "Naudojamos JavaScript ir Android bibliotekos",
+      "localOnlyNote": "Jūsų failai lieka įrenginyje, programėlė nerenka jokių naudojimo duomenų. Tik naudojantis internetinėmis funkcijomis (Tags, viršelių ir dainų tekstų paieška, DI dainų tekstais), tam reikalingi duomenys siunčiami atitinkamam paslaugų teikėjui, o DI dainų tekstų atveju – suspaustas kūrinio garso failas."
     },
     "versionLabel": "Versija {{version}}"
   }

@@ -288,7 +288,8 @@
       "privacyPolicy": "Məxfilik siyasəti",
       "imprint": "İmprint",
       "openSourceLicenses": "Açıq mənbə lisenziyaları",
-      "licensesSubtitle": "İstifadə olunan JavaScript və Android kitabxanaları"
+      "licensesSubtitle": "İstifadə olunan JavaScript və Android kitabxanaları",
+      "localOnlyNote": "Fayllarınız cihazınızda qalır, tətbiq heç bir istifadə məlumatı toplamır. Yalnız onlayn funksiyalardan istifadə zamanı (Tags, üz qabığı və sözlərin axtarışı, süni intellekt vasitəsilə sözlərin tapılması) tələb olunan məlumatlar müvafiq xidmətə göndərilir; süni intellekt vasitəsilə sözlərin tapılması üçün isə mahnının sıxışdırılmış audio faylı göndərilir."
     },
     "versionLabel": "Versiya {{version}}"
   }

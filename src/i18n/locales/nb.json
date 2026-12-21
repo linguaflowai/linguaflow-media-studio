@@ -288,7 +288,8 @@
       "privacyPolicy": "Personvernerklæring",
       "imprint": "Impressum",
       "openSourceLicenses": "Open Source-lisenser",
-      "licensesSubtitle": "Brukte JavaScript- og Android-biblioteker"
+      "licensesSubtitle": "Brukte JavaScript- og Android-biblioteker",
+      "localOnlyNote": "Filene dine forblir på enheten din, og appen samler ikke inn bruksdata. Kun ved bruk av nettbaserte funksjoner (søk etter Tags, coverbilder og sangtekster, samt KI-tekster) sendes nødvendig informasjon til den aktuelle tjenesten; for KI-tekster sendes en komprimert lydfil av tittelen."
     },
     "versionLabel": "Versjon {{version}}"
   }

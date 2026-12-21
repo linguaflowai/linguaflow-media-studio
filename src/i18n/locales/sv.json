@@ -288,7 +288,8 @@
       "privacyPolicy": "Integritetspolicy",
       "imprint": "Impressum",
       "openSourceLicenses": "Open Source-licenser",
-      "licensesSubtitle": "Använda JavaScript- och Android-bibliotek"
+      "licensesSubtitle": "Använda JavaScript- och Android-bibliotek",
+      "localOnlyNote": "Dina filer stannar på din enhet och appen samlar inte in någon användardata. Endast vid användning av onlinefunktioner (sökning efter Tags, omslag och låttexter, samt AI-låttexter) skickas nödvändig information till respektive tjänst; för AI-låttexter skickas en komprimerad ljudfil av spåret."
     },
     "versionLabel": "Version {{version}}"
   }

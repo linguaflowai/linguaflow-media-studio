@@ -288,7 +288,8 @@
       "privacyPolicy": "プライバシーポリシー",
       "imprint": "インプリント",
       "openSourceLicenses": "オープンソースライセンス",
-      "licensesSubtitle": "使用されているJavaScriptおよびAndroidライブラリ"
+      "licensesSubtitle": "使用されているJavaScriptおよびAndroidライブラリ",
+      "localOnlyNote": "ファイルはデバイス内にのみ保存され、アプリが利用データを収集することはありません。オンライン機能（タグ、カバーアート、歌詞の検索、AI歌詞）を使用する場合に限り、必要な情報が各サービスへ送信されます。AI歌詞機能では、楽曲の圧縮音声ファイルが送信されます。"
     },
     "versionLabel": "バージョン {{version}}"
   }

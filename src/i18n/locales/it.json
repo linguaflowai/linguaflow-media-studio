@@ -288,7 +288,8 @@
       "privacyPolicy": "Informativa sulla privacy",
       "imprint": "Note legali",
       "openSourceLicenses": "Licenze open source",
-      "licensesSubtitle": "Librerie JavaScript e Android utilizzate"
+      "licensesSubtitle": "Librerie JavaScript e Android utilizzate",
+      "localOnlyNote": "I tuoi file rimangono sul dispositivo e l'app non raccoglie dati di utilizzo. Solo per le funzioni online (ricerca di Tag, copertine e testi, testi IA) i dati necessari vengono inviati al rispettivo servizio; nel caso dei testi IA, viene inviato un file audio compresso del brano."
     },
     "versionLabel": "Versione {{version}}"
   }

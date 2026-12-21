@@ -288,7 +288,8 @@
       "privacyPolicy": "Polityka prywatności",
       "imprint": "Impressum",
       "openSourceLicenses": "Licencje open source",
-      "licensesSubtitle": "Użyte biblioteki JavaScript i Android"
+      "licensesSubtitle": "Użyte biblioteki JavaScript i Android",
+      "localOnlyNote": "Twoje pliki pozostają na Twoim urządzeniu, aplikacja nie zbiera żadnych danych o użytkowaniu. Tylko w przypadku funkcji online (wyszukiwanie Tags, okładek i tekstów, teksty AI) niezbędne dane są wysyłane do odpowiedniej usługi, a w przypadku tekstów AI – skompresowany plik audio utworu."
     },
     "versionLabel": "Wersja {{version}}"
   }

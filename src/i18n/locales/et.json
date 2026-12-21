@@ -288,7 +288,8 @@
       "privacyPolicy": "Privaatsuspoliitika",
       "imprint": "Impressum",
       "openSourceLicenses": "Avatud lähtekoodiga litsentsid",
-      "licensesSubtitle": "Kasutatud JavaScripti ja Androidi teegid"
+      "licensesSubtitle": "Kasutatud JavaScripti ja Androidi teegid",
+      "localOnlyNote": "Sinu failid jäävad seadmesse ja rakendus ei kogu kasutusandmeid. Ainult võrgufunktsioonide (sildi-, kaane- ja laulusõnade otsing, tehisintellekti laulusõnad) kasutamisel saadetakse vajalikud andmed vastavale teenusele, tehisintellekti laulusõnade puhul saadetakse ka loo tihendatud helifail."
     },
     "versionLabel": "Versioon {{version}}"
   }

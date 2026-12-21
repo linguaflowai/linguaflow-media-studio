@@ -288,7 +288,8 @@
       "privacyPolicy": "Gizlilik politikası",
       "imprint": "Künye",
       "openSourceLicenses": "Açık kaynak lisansları",
-      "licensesSubtitle": "Kullanılan JavaScript ve Android kütüphaneleri"
+      "licensesSubtitle": "Kullanılan JavaScript ve Android kütüphaneleri",
+      "localOnlyNote": "Dosyalarınız cihazınızda kalır, uygulama kullanım verisi toplamaz. Yalnızca çevrimiçi özelliklerde (Tags, kapak ve şarkı sözü araması, yapay zeka şarkı sözleri) gerekli bilgiler ilgili servise gönderilir; yapay zeka şarkı sözleri için ise parçanın sıkıştırılmış bir ses dosyası gönderilir."
     },
     "versionLabel": "Sürüm {{version}}"
   }

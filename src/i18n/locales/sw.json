@@ -288,7 +288,8 @@
       "privacyPolicy": "Sera ya Faragha",
       "imprint": "Taarifa za kisheria",
       "openSourceLicenses": "Leseni za Open-Source",
-      "licensesSubtitle": "Maktaba za JavaScript na Android zilizotumiwa"
+      "licensesSubtitle": "Maktaba za JavaScript na Android zilizotumiwa",
+      "localOnlyNote": "Faili zako zinabaki kwenye kifaa chako, programu haikusanyi data ya matumizi. Ni kwa vipengele vya mtandaoni pekee (utafutaji wa Tags, jalada na maneno ya nyimbo, na maneno ya nyimbo ya AI) ndipo taarifa zinazohitajika hutumwa kwa huduma husika; kwa maneno ya nyimbo ya AI, faili iliyobanwa ya sauti ya wimbo hutumwa."
     },
     "versionLabel": "Toleo {{version}}"
   }

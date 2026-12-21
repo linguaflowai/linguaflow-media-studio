@@ -288,7 +288,8 @@
       "privacyPolicy": "Privātuma politika",
       "imprint": "Juridiskā informācija",
       "openSourceLicenses": "Atklātā pirmkoda licences",
-      "licensesSubtitle": "Izmantotās JavaScript un Android bibliotēkas"
+      "licensesSubtitle": "Izmantotās JavaScript un Android bibliotēkas",
+      "localOnlyNote": "Tavi faili paliek tavā ierīcē, lietotne neievāc lietošanas datus. Tikai tiešsaistes funkciju gadījumā (Tags, vāku un dziesmu tekstu meklēšana, AI dziesmu teksti) nepieciešamie dati tiek nosūtīti attiecīgajam pakalpojumam, bet AI dziesmu tekstu gadījumā – ieraksta saspiests audio fails."
     },
     "versionLabel": "Versija {{version}}"
   }

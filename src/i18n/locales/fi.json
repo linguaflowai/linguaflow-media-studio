@@ -288,7 +288,8 @@
       "privacyPolicy": "Tietosuojakäytäntö",
       "imprint": "Impressum",
       "openSourceLicenses": "Avoimen lähdekoodin lisenssit",
-      "licensesSubtitle": "Käytetyt JavaScript- ja Android-kirjastot"
+      "licensesSubtitle": "Käytetyt JavaScript- ja Android-kirjastot",
+      "localOnlyNote": "Tiedostosi pysyvät laitteellasi, eikä sovellus kerää käyttötietoja. Vain verkkotoimintojen (tunniste-, kansikuva- ja sanoitushaku sekä tekoälysanoitukset) yhteydessä tarvittavat tiedot lähetetään kyseiselle palvelulle; tekoälysanoitusten kohdalla kappaleesta lähetetään pakattu äänitiedosto."
     },
     "versionLabel": "Versio {{version}}"
   }

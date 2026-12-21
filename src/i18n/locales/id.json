@@ -288,7 +288,8 @@
       "privacyPolicy": "Kebijakan Privasi",
       "imprint": "Impresum",
       "openSourceLicenses": "Lisensi Sumber Terbuka",
-      "licensesSubtitle": "Pustaka JavaScript & Android yang digunakan"
+      "licensesSubtitle": "Pustaka JavaScript & Android yang digunakan",
+      "localOnlyNote": "File Anda tetap tersimpan di perangkat, aplikasi tidak mengumpulkan data penggunaan. Hanya saat menggunakan fitur online (pencarian Tags, sampul, dan lirik, serta lirik AI), informasi yang diperlukan akan dikirim ke layanan terkait; untuk lirik AI, file audio terkompresi dari lagu tersebut akan dikirim."
     },
     "versionLabel": "Versi {{version}}"
   }

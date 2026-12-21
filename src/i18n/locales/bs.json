@@ -288,7 +288,8 @@
       "privacyPolicy": "Politika privatnosti",
       "imprint": "Impresum",
       "openSourceLicenses": "Open-source licence",
-      "licensesSubtitle": "Korištene JavaScript i Android biblioteke"
+      "licensesSubtitle": "Korištene JavaScript i Android biblioteke",
+      "localOnlyNote": "Vaše datoteke ostaju na vašem uređaju, aplikacija ne prikuplja podatke o korištenju. Samo se za online funkcije (pretraga za Tags, omote i tekstove pjesama, AI tekstovi) podaci potrebni za to šalju odgovarajućem servisu, a za AI tekstove komprimirana audiodatoteka numere."
     },
     "versionLabel": "Verzija {{version}}"
   }

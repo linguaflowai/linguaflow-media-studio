@@ -288,7 +288,8 @@
       "privacyPolicy": "Politica de confidențialitate",
       "imprint": "Impressum",
       "openSourceLicenses": "Licențe Open Source",
-      "licensesSubtitle": "Biblioteci JavaScript și Android utilizate"
+      "licensesSubtitle": "Biblioteci JavaScript și Android utilizate",
+      "localOnlyNote": "Fișierele tale rămân pe dispozitivul tău, aplicația nu colectează date de utilizare. Doar pentru funcțiile online (căutarea de Tags, coperți și versuri, versuri AI), datele necesare sunt trimise serviciului respectiv, iar în cazul versurilor AI, un fișier audio comprimat al melodiei."
     },
     "versionLabel": "Versiunea {{version}}"
   }

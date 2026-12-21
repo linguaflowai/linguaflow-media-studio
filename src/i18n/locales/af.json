@@ -288,7 +288,8 @@
       "privacyPolicy": "Privaatheidsbeleid",
       "imprint": "Regsinligting",
       "openSourceLicenses": "Openbron-lisensies",
-      "licensesSubtitle": "Gebruikte JavaScript- en Android-biblioteke"
+      "licensesSubtitle": "Gebruikte JavaScript- en Android-biblioteke",
+      "localOnlyNote": "Jou lêers bly op jou toestel en die toepassing samel geen gebruiksdata in nie. Slegs vir aanlyn funksies (soektog na Tags, omslae en lirieke, asook KI-lirieke) word die nodige inligting na die betrokke diens gestuur; in die geval van KI-lirieke word 'n saamgeperste oudiolêer van die snit gestuur."
     },
     "versionLabel": "Weergawe {{version}}"
   }

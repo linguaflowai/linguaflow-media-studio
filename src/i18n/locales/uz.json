@@ -288,7 +288,8 @@
       "privacyPolicy": "Maxfiylik siyosati",
       "imprint": "Huquqiy ma’lumot",
       "openSourceLicenses": "Ochiq kodli litsenziyalar",
-      "licensesSubtitle": "Foydalanilgan JavaScript va Android kutubxonalari"
+      "licensesSubtitle": "Foydalanilgan JavaScript va Android kutubxonalari",
+      "localOnlyNote": "Fayllaringiz qurilmangizda qoladi, ilova foydalanish ma'lumotlarini yig'maydi. Faqat onlayn funksiyalar (Tags, muqova va qo'shiq matnini qidirish, sun'iy intellekt yordamida qo'shiq matnlari) ishlatilganda kerakli ma'lumotlar tegishli xizmatga yuboriladi, sun'iy intellekt yordamida qo'shiq matnlari uchun esa trekning siqilgan audiofayli yuboriladi."
     },
     "versionLabel": "Versiya {{version}}"
   }

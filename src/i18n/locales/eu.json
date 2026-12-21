@@ -288,7 +288,8 @@
       "privacyPolicy": "Pribatutasun-politika",
       "imprint": "Lege-oharra",
       "openSourceLicenses": "Open-Source lizentziak",
-      "licensesSubtitle": "Erabilitako JavaScript eta Android liburutegiak"
+      "licensesSubtitle": "Erabilitako JavaScript eta Android liburutegiak",
+      "localOnlyNote": "Zure fitxategiak zure gailuan geratzen dira, aplikazioak ez du erabilera-daturik biltzen. Lineako funtzioetan soilik (Tags, azal eta letren bilaketa, AI letrak) bidaltzen dira horretarako behar diren datuak dagokion zerbitzura; AI letren kasuan, tituluaren audio-fitxategi konprimitua."
     },
     "versionLabel": "{{version}} bertsioa"
   }

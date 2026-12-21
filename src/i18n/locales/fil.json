@@ -288,7 +288,8 @@
       "privacyPolicy": "Patakaran sa Pagkapribado",
       "imprint": "Imprenta",
       "openSourceLicenses": "Mga lisensya ng Open-Source",
-      "licensesSubtitle": "Mga ginamit na library ng JavaScript at Android"
+      "licensesSubtitle": "Mga ginamit na library ng JavaScript at Android",
+      "localOnlyNote": "Ang iyong mga file ay nananatili sa iyong device, at ang app ay hindi nangongolekta ng data sa paggamit. Tanging para sa mga online na feature (paghahanap ng Tags, cover, at lyrics, AI lyrics) ipapadala ang kinakailangang impormasyon sa kaukulang serbisyo, at para sa AI lyrics, ipapadala ang isang compressed na audio file ng kanta."
     },
     "versionLabel": "Bersyon {{version}}"
   }

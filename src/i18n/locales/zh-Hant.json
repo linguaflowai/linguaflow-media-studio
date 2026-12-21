@@ -288,7 +288,8 @@
       "privacyPolicy": "隱私權政策",
       "imprint": "法律聲明",
       "openSourceLicenses": "開源授權",
-      "licensesSubtitle": "使用的 JavaScript 與 Android 程式庫"
+      "licensesSubtitle": "使用的 JavaScript 與 Android 程式庫",
+      "localOnlyNote": "您的檔案會保留在您的裝置上，本應用程式不會收集任何使用數據。僅在您使用線上功能（標籤、封面與歌詞搜尋、AI 歌詞）時，才會將必要的資訊傳送至對應的服務；若使用 AI 歌詞功能，則會傳送該曲目的壓縮音訊檔案。"
     },
     "versionLabel": "版本 {{version}}"
   }

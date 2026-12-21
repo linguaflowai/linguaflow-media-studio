@@ -288,7 +288,8 @@
       "privacyPolicy": "Chính sách quyền riêng tư",
       "imprint": "Thông tin pháp lý",
       "openSourceLicenses": "Giấy phép mã nguồn mở",
-      "licensesSubtitle": "Các thư viện JavaScript & Android được sử dụng"
+      "licensesSubtitle": "Các thư viện JavaScript & Android được sử dụng",
+      "localOnlyNote": "Các tệp của bạn được lưu trữ cục bộ trên thiết bị, ứng dụng không thu thập dữ liệu sử dụng. Chỉ khi bạn sử dụng các tính năng trực tuyến (tìm kiếm Tags, ảnh bìa và lời bài hát, lời bài hát AI), các thông tin cần thiết mới được gửi đến dịch vụ tương ứng; riêng với tính năng lời bài hát AI, một tệp âm thanh nén của bài hát sẽ được gửi đi."
     },
     "versionLabel": "Phiên bản {{version}}"
   }

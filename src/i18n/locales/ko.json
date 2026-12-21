@@ -288,7 +288,8 @@
       "privacyPolicy": "개인정보 처리방침",
       "imprint": "법적 고지",
       "openSourceLicenses": "오픈 소스 라이선스",
-      "licensesSubtitle": "사용된 JavaScript 및 Android 라이브러리"
+      "licensesSubtitle": "사용된 JavaScript 및 Android 라이브러리",
+      "localOnlyNote": "파일은 기기에만 저장되며, 앱은 사용자 데이터를 수집하지 않습니다. 온라인 기능(태그, 커버 및 가사 검색, AI 가사)을 사용할 때만 필요한 정보가 해당 서비스로 전송되며, AI 가사의 경우 트랙의 압축된 오디오 파일이 전송됩니다."
     },
     "versionLabel": "버전 {{version}}"
   }

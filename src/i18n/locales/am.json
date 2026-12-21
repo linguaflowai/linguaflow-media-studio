@@ -288,7 +288,8 @@
       "privacyPolicy": "የግል መረጃ ፖሊሲ",
       "imprint": "ህጋዊ ማስታወሻ",
       "openSourceLicenses": "የክፍት ምንጭ ፈቃዶች",
-      "licensesSubtitle": "ጥቅም ላይ የዋሉ የJavaScript እና Android ቤተ-መጻሕፍት"
+      "licensesSubtitle": "ጥቅም ላይ የዋሉ የJavaScript እና Android ቤተ-መጻሕፍት",
+      "localOnlyNote": "ፋይሎችዎ በመሣሪያዎ ላይ ብቻ ይቀመጣሉ፤ አፕሊኬሽኑ ምንም ዓይነት የአጠቃቀም መረጃ አይሰበስብም። ለኦንላይን አገልግሎቶች (የTags፣ የሽፋን ምስል እና የግጥም ፍለጋ፣ እንዲሁም የAI ግጥሞች) ብቻ አስፈላጊው መረጃ ለሚመለከተው አገልግሎት ይላካል፤ ለAI ግጥሞች ደግሞ የዘፈኑ የታመቀ የድምፅ ፋይል ይላካል።"
     },
     "versionLabel": "ስሪት {{version}}"
   }

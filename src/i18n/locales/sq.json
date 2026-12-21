@@ -288,7 +288,8 @@
       "privacyPolicy": "Politika e privatësisë",
       "imprint": "Impresumi",
       "openSourceLicenses": "Licencat me burim të hapur",
-      "licensesSubtitle": "Bibliotekat e përdorura të JavaScript dhe Android"
+      "licensesSubtitle": "Bibliotekat e përdorura të JavaScript dhe Android",
+      "localOnlyNote": "Skedarët e tu mbeten në pajisjen tënde, aplikacioni nuk mbledh të dhëna përdorimi. Vetëm për funksionet online (kërkimi i Tags, kopertinave dhe teksteve, tekstet e fuqizuara nga AI), të dhënat e nevojshme dërgohen te shërbimi përkatës; për tekstet e AI dërgohet një skedar audio i ngjeshur i këngës."
     },
     "versionLabel": "Versioni {{version}}"
   }

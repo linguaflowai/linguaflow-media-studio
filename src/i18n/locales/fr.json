@@ -288,7 +288,8 @@
       "privacyPolicy": "Politique de confidentialité",
       "imprint": "Mentions légales",
       "openSourceLicenses": "Licences open source",
-      "licensesSubtitle": "Bibliothèques JavaScript et Android utilisées"
+      "licensesSubtitle": "Bibliothèques JavaScript et Android utilisées",
+      "localOnlyNote": "Vos fichiers restent sur votre appareil, l'application ne collecte aucune donnée d'utilisation. Seules les fonctions en ligne (recherche de Tags, de pochettes et de paroles, paroles IA) envoient les données nécessaires au service concerné ; pour les paroles IA, un fichier audio compressé du titre est transmis."
     },
     "versionLabel": "Version {{version}}"
   }

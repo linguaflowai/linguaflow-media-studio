@@ -288,7 +288,8 @@
       "privacyPolicy": "Zásady ochrany osobných údajov",
       "imprint": "Impressum",
       "openSourceLicenses": "Open-Source licencie",
-      "licensesSubtitle": "Použité knižnice JavaScriptu a systému Android"
+      "licensesSubtitle": "Použité knižnice JavaScriptu a systému Android",
+      "localOnlyNote": "Vaše súbory zostávajú vo vašom zariadení, aplikácia nezhromažďuje žiadne údaje o používaní. Iba pri online funkciách (vyhľadávanie Tags, obalov a textov piesní, AI texty) sa potrebné údaje odosielajú príslušnej službe, v prípade AI textov komprimovaný zvukový súbor skladby."
     },
     "versionLabel": "Verzia {{version}}"
   }

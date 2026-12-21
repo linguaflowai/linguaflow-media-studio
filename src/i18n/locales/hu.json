@@ -288,7 +288,8 @@
       "privacyPolicy": "Adatvédelmi nyilatkozat",
       "imprint": "Impresszum",
       "openSourceLicenses": "Nyílt forráskódú licencek",
-      "licensesSubtitle": "Felhasznált JavaScript- és Android-könyvtárak"
+      "licensesSubtitle": "Felhasznált JavaScript- és Android-könyvtárak",
+      "localOnlyNote": "A fájljaid a készülékeden maradnak, az alkalmazás nem gyűjt használati adatokat. Csak az online funkciók (címke-, borító- és dalszövegkeresés, AI-dalszövegek) használatakor kerülnek elküldésre a szükséges adatok az adott szolgáltatónak; AI-dalszövegek esetén a dal egy tömörített audiófájlja is."
     },
     "versionLabel": "{{version}} verzió"
   }

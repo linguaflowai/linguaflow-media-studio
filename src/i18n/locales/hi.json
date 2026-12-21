@@ -288,7 +288,8 @@
       "privacyPolicy": "गोपनीयता नीति",
       "imprint": "इम्प्रिंट",
       "openSourceLicenses": "ओपन-सोर्स लाइसेंस",
-      "licensesSubtitle": "उपयोग की गई JavaScript और Android लाइब्रेरीज़"
+      "licensesSubtitle": "उपयोग की गई JavaScript और Android लाइब्रेरीज़",
+      "localOnlyNote": "आपकी फ़ाइलें आपके डिवाइस पर ही रहती हैं, ऐप कोई उपयोग डेटा एकत्र नहीं करता है। केवल ऑनलाइन सुविधाओं (Tags, कवर और Lyrics खोज, AI Lyrics) के उपयोग के समय ही आवश्यक जानकारी संबंधित सेवा को भेजी जाती है, और AI Lyrics के लिए ट्रैक की एक संपीड़ित ऑडियो फ़ाइल भेजी जाती है।"
     },
     "versionLabel": "संस्करण {{version}}"
   }

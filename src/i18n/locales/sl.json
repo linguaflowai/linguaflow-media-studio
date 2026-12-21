@@ -288,7 +288,8 @@
       "privacyPolicy": "Politika zasebnosti",
       "imprint": "Kolofon",
       "openSourceLicenses": "Licence odprte kode",
-      "licensesSubtitle": "Uporabljene knjižnice JavaScript in Android"
+      "licensesSubtitle": "Uporabljene knjižnice JavaScript in Android",
+      "localOnlyNote": "Tvoje datoteke ostanejo v tvoji napravi, aplikacija ne zbira podatkov o uporabi. Samo pri spletnih funkcijah (iskanje oznak, ovitkov in besedil, AI besedila) se za to potrebni podatki pošljejo posamezni storitvi, pri AI besedilih pa stisnjena zvočna datoteka skladbe."
     },
     "versionLabel": "Različica {{version}}"
   }

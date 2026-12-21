@@ -288,7 +288,8 @@
       "privacyPolicy": "Política de privacidad",
       "imprint": "Aviso legal",
       "openSourceLicenses": "Licencias de código abierto",
-      "licensesSubtitle": "Bibliotecas de JavaScript y Android utilizadas"
+      "licensesSubtitle": "Bibliotecas de JavaScript y Android utilizadas",
+      "localOnlyNote": "Tus archivos permanecen en tu dispositivo y la aplicación no recopila datos de uso. Solo al utilizar funciones en línea (búsqueda de Tags, portadas y letras, y letras por IA), los datos necesarios se envían al servicio correspondiente; en el caso de las letras por IA, se envía un archivo de audio comprimido de la pista."
     },
     "versionLabel": "Versión {{version}}"
   }

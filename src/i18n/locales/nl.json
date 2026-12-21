@@ -288,7 +288,8 @@
       "privacyPolicy": "Privacybeleid",
       "imprint": "Colofon",
       "openSourceLicenses": "Open-source-licenties",
-      "licensesSubtitle": "Gebruikte JavaScript- en Android-bibliotheken"
+      "licensesSubtitle": "Gebruikte JavaScript- en Android-bibliotheken",
+      "localOnlyNote": "Je bestanden blijven op je apparaat; de app verzamelt geen gebruiksgegevens. Alleen bij online functies (zoeken naar Tags, covers en songteksten, AI-songteksten) worden de hiervoor benodigde gegevens naar de betreffende service verzonden, bij AI-songteksten een gecomprimeerd audiobestand van het nummer."
     },
     "versionLabel": "Versie {{version}}"
   }

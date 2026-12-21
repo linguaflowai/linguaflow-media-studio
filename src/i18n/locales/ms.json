@@ -288,7 +288,8 @@
       "privacyPolicy": "Dasar Privasi",
       "imprint": "Imprint",
       "openSourceLicenses": "Lesen Sumber Terbuka",
-      "licensesSubtitle": "Pustaka JavaScript & Android yang digunakan"
+      "licensesSubtitle": "Pustaka JavaScript & Android yang digunakan",
+      "localOnlyNote": "Fail anda kekal pada peranti anda dan aplikasi ini tidak mengumpul data penggunaan. Hanya untuk fungsi dalam talian (carian Tag, kulit album dan lirik, serta Lirik AI), data yang diperlukan akan dihantar kepada perkhidmatan berkaitan; bagi Lirik AI, fail audio mampat lagu tersebut akan dihantar."
     },
     "versionLabel": "Versi {{version}}"
   }
