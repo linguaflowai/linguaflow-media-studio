@@ -289,7 +289,7 @@
       "imprint": "Imprint",
       "openSourceLicenses": "Open-Source Licenses",
       "licensesSubtitle": "Included JavaScript & Android libraries",
-      "localOnlyNote": "100% local: No usage analytics, media files or metadata are sent to external servers."
+      "localOnlyNote": "Your files stay on your device and the app collects no usage data. Only when you use online features (tag, cover and lyrics search, AI lyrics) is the information needed for them sent to the respective service, for AI lyrics a compressed audio file of the track."
     },
     "versionLabel": "Version {{version}}"
   }

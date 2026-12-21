@@ -289,7 +289,7 @@
       "imprint": "Impressum",
       "openSourceLicenses": "Open-Source-Lizenzen",
       "licensesSubtitle": "Verwendete JavaScript- & Android-Bibliotheken",
-      "localOnlyNote": "100 % lokal: Es werden keine Nutzungsdaten, Medien oder Metadaten an Server übertragen."
+      "localOnlyNote": "Deine Dateien bleiben auf deinem Gerät, die App sammelt keine Nutzungsdaten. Nur bei Online-Funktionen (Tag-, Cover- und Lyrics-Suche, KI-Lyrics) werden die dafür nötigen Angaben an den jeweiligen Dienst gesendet, bei KI-Lyrics eine komprimierte Audiodatei des Titels."
     },
     "versionLabel": "Version {{version}}"
   }
