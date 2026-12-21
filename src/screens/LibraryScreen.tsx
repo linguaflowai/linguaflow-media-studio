@@ -15,6 +15,7 @@ import {
 } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import * as VideoThumbnails from 'expo-video-thumbnails';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 import {
@@ -71,6 +72,17 @@ async function generateVideoPreviewUri(uri: string): Promise<string | null> {
   }
 }
 
+type AudioGroupMode = 'title' | 'artist' | 'album' | 'genre';
+
+interface LibraryGroup {
+  name: string;
+  count: number;
+  coverUri: string | null;
+}
+
+const VIEW_MODE_STORAGE_KEY = 'media-studio.library.viewMode';
+const VIEW_MODES: LibraryViewMode[] = ['list', 'tiles', 'grid'];
+
 export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   refreshSignal,
   onNavigateToEditor,
@@ -91,6 +103,8 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
   const [activeFilter, setActiveFilter] = useState<ActiveTabFilter>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [viewMode, setViewMode] = useState<LibraryViewMode>('list');
+  const [audioGroup, setAudioGroup] = useState<AudioGroupMode>('title');
+  const [selectedGroup, setSelectedGroup] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
   const [importing, setImporting] = useState(false);
 
@@ -321,6 +335,22 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
     await loadLibrary();
   };
 
+  // Gewählte Ansicht (Liste, Kacheln, Raster) bleibt nach einem Neustart erhalten.
+  useEffect(() => {
+    AsyncStorage.getItem(VIEW_MODE_STORAGE_KEY)
+      .then((value) => {
+        if (value && (VIEW_MODES as string[]).includes(value)) {
+          setViewMode(value as LibraryViewMode);
+        }
+      })
+      .catch(() => {});
+  }, []);
+
+  const changeViewMode = (mode: LibraryViewMode) => {
+    setViewMode(mode);
+    AsyncStorage.setItem(VIEW_MODE_STORAGE_KEY, mode).catch(() => {});
+  };
+
   const displayedItems = React.useMemo(() => {
     if (activeFilter !== 'playlists') {
       return items;
@@ -347,15 +377,326 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
     }
   };
 
+  // Audio-Filter wie in der Karaoke-App: Titel, Künstler, Album, Genre
+  const unknownLabel = t('common.unknown');
+  const isAudioView = activeFilter === 'audio';
+  const isGrouping = isAudioView && audioGroup !== 'title';
+
+  const groupValueOf = (item: MediaItem, mode: AudioGroupMode): string => {
+    if (mode === 'title') return '';
+    return (item.tags[mode] ?? '').trim() || unknownLabel;
+  };
+
+  const sortByTitle = (list: MediaItem[]) =>
+    [...list].sort((a, b) =>
+      (a.tags.title || a.fileName).localeCompare(b.tags.title || b.fileName, undefined, {
+        sensitivity: 'base',
+      })
+    );
+
+  const groups: LibraryGroup[] = React.useMemo(() => {
+    if (!isGrouping) return [];
+    const map = new Map<string, MediaItem[]>();
+    for (const entry of displayedItems) {
+      const key = groupValueOf(entry, audioGroup);
+      const bucket = map.get(key);
+      if (bucket) {
+        bucket.push(entry);
+      } else {
+        map.set(key, [entry]);
+      }
+    }
+    return [...map.entries()]
+      .map(([name, bucket]) => ({
+        name,
+        count: bucket.length,
+        coverUri: bucket.find((m) => m.coverUri)?.coverUri ?? null,
+      }))
+      .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [displayedItems, isGrouping, audioGroup, unknownLabel]);
+
+  const showGroupList = isGrouping && selectedGroup === null;
+
+  const listItems: MediaItem[] = React.useMemo(() => {
+    if (!isAudioView) return displayedItems;
+    if (isGrouping) {
+      if (selectedGroup === null) return [];
+      return sortByTitle(displayedItems.filter((m) => groupValueOf(m, audioGroup) === selectedGroup));
+    }
+    return sortByTitle(displayedItems);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [displayedItems, isAudioView, isGrouping, audioGroup, selectedGroup, unknownLabel]);
+
+  // Liste und Kacheln: eine Spalte, Raster: drei Spalten
+  const columns = viewMode === 'grid' ? 3 : 1;
+  const coverRadius = Math.max(6, theme.borderRadius - 4);
+
+  const renderGroupCard = ({ item: group }: { item: LibraryGroup }) => {
+    const fallbackIcon =
+      audioGroup === 'artist' ? 'person' : audioGroup === 'album' ? 'albums' : 'pricetag';
+    const countLabel = t('library.playlists.itemsCount', { count: group.count });
+    const open = () => setSelectedGroup(group.name);
+
+    if (viewMode === 'grid') {
+      return (
+        <View style={styles.cellThird}>
+          <TouchableOpacity activeOpacity={0.85} onPress={open}>
+            <View
+              style={[
+                styles.rasterTile,
+                { borderRadius: coverRadius, backgroundColor: theme.colors.surfaceElevated },
+              ]}
+            >
+              {group.coverUri ? (
+                <Image source={{ uri: group.coverUri }} style={styles.rasterFill} resizeMode="cover" />
+              ) : (
+                <View style={[styles.rasterFill, styles.coverFallback]}>
+                  <Ionicons name={fallbackIcon} size={30} color={theme.colors.primary} />
+                </View>
+              )}
+            </View>
+            <Text
+              numberOfLines={1}
+              style={{
+                color: theme.colors.text,
+                fontSize: scaledFont(11),
+                fontWeight: '600',
+                marginTop: 4,
+              }}
+            >
+              {group.name}
+            </Text>
+          </TouchableOpacity>
+        </View>
+      );
+    }
+
+    if (viewMode === 'tiles') {
+      return (
+        <TouchableOpacity
+          activeOpacity={0.85}
+          onPress={open}
+          style={[
+            styles.bigCard,
+            {
+              backgroundColor: theme.colors.surface,
+              borderColor: theme.colors.border,
+              borderRadius: theme.borderRadius,
+            },
+          ]}
+        >
+          {group.coverUri ? (
+            <Image source={{ uri: group.coverUri }} style={styles.bigCover} resizeMode="cover" />
+          ) : (
+            <View
+              style={[
+                styles.bigCover,
+                styles.coverFallback,
+                { backgroundColor: theme.colors.surfaceElevated },
+              ]}
+            >
+              <Ionicons name={fallbackIcon} size={48} color={theme.colors.primary} />
+            </View>
+          )}
+          <View style={styles.bigMeta}>
+            <Text
+              numberOfLines={1}
+              style={{ color: theme.colors.text, fontSize: scaledFont(16), fontWeight: '700' }}
+            >
+              {group.name}
+            </Text>
+            <Text
+              numberOfLines={1}
+              style={{ color: theme.colors.textMuted, fontSize: scaledFont(12), marginTop: 2 }}
+            >
+              {countLabel}
+            </Text>
+          </View>
+        </TouchableOpacity>
+      );
+    }
+
+    return (
+      <TouchableOpacity
+        activeOpacity={0.85}
+        onPress={open}
+        style={[
+          styles.listCard,
+          {
+            backgroundColor: theme.colors.surface,
+            borderColor: theme.colors.border,
+            borderRadius: theme.borderRadius,
+          },
+        ]}
+      >
+        {group.coverUri ? (
+          <Image
+            source={{ uri: group.coverUri }}
+            style={[styles.listCover, { borderRadius: coverRadius }]}
+            resizeMode="cover"
+          />
+        ) : (
+          <View
+            style={[
+              styles.listCover,
+              styles.coverFallback,
+              { backgroundColor: theme.colors.surfaceElevated, borderRadius: coverRadius },
+            ]}
+          >
+            <Ionicons name={fallbackIcon} size={22} color={theme.colors.primary} />
+          </View>
+        )}
+        <View style={styles.listMeta}>
+          <Text
+            numberOfLines={1}
+            style={{ color: theme.colors.text, fontSize: scaledFont(14), fontWeight: '700' }}
+          >
+            {group.name}
+          </Text>
+          <Text
+            numberOfLines={1}
+            style={{ color: theme.colors.textMuted, fontSize: scaledFont(12), marginTop: 2 }}
+          >
+            {countLabel}
+          </Text>
+        </View>
+      </TouchableOpacity>
+    );
+  };
+
   const renderMediaCard = ({ item }: { item: MediaItem }) => {
-    const isGrid = viewMode === 'grid';
+    const title = item.tags.title || item.fileName;
+    const kindIcon = item.kind === 'video' ? 'videocam' : 'musical-notes';
+
+    // Raster: drei Spalten, nur Cover (wie in LuminaLab)
+    if (viewMode === 'grid') {
+      return (
+        <View style={styles.cellThird}>
+          <TouchableOpacity
+            activeOpacity={0.85}
+            onPress={() => playFromLibrary(item)}
+            onLongPress={() => setActionItem(item)}
+            style={[
+              styles.rasterTile,
+              { borderRadius: coverRadius, backgroundColor: theme.colors.surfaceElevated },
+            ]}
+          >
+            {item.coverUri ? (
+              <Image source={{ uri: item.coverUri }} style={styles.rasterFill} resizeMode="cover" />
+            ) : (
+              <View style={[styles.rasterFill, styles.coverFallback, { padding: 6 }]}>
+                <Ionicons name={kindIcon} size={24} color={theme.colors.primary} />
+                <Text
+                  numberOfLines={2}
+                  style={{
+                    color: theme.colors.text,
+                    fontSize: scaledFont(10),
+                    textAlign: 'center',
+                    marginTop: 4,
+                  }}
+                >
+                  {title}
+                </Text>
+              </View>
+            )}
+            {item.isFavorite && (
+              <View style={[styles.rasterBadge, { left: 6, bottom: 6 }]}>
+                <Ionicons name="heart" size={12} color={theme.colors.danger} />
+              </View>
+            )}
+            {item.kind === 'video' && (
+              <View style={[styles.rasterBadge, { right: 6, top: 6 }]}>
+                <Ionicons name="play" size={14} color="#FFFFFF" />
+              </View>
+            )}
+          </TouchableOpacity>
+        </View>
+      );
+    }
+
+    // Kacheln: große Karte mit Cover oben (wie in LuminaLab)
+    if (viewMode === 'tiles') {
+      return (
+        <TouchableOpacity
+          activeOpacity={0.85}
+          onPress={() => playFromLibrary(item)}
+          onLongPress={() => setActionItem(item)}
+          style={[
+            styles.bigCard,
+            {
+              backgroundColor: theme.colors.surface,
+              borderColor: theme.colors.border,
+              borderRadius: theme.borderRadius,
+            },
+          ]}
+        >
+          {item.coverUri ? (
+            <Image source={{ uri: item.coverUri }} style={styles.bigCover} resizeMode="cover" />
+          ) : (
+            <View
+              style={[
+                styles.bigCover,
+                styles.coverFallback,
+                { backgroundColor: theme.colors.surfaceElevated },
+              ]}
+            >
+              <Ionicons name={kindIcon} size={48} color={theme.colors.primary} />
+            </View>
+          )}
+          <View style={styles.bigMeta}>
+            <View style={styles.bigRow}>
+              <Text
+                numberOfLines={1}
+                style={{
+                  flex: 1,
+                  color: theme.colors.text,
+                  fontSize: scaledFont(16),
+                  fontWeight: '700',
+                }}
+              >
+                {title}
+              </Text>
+              <Text style={{ color: theme.colors.textMuted, fontSize: scaledFont(12) }}>
+                {formatDuration(item.durationMs)}
+              </Text>
+            </View>
+            <View style={[styles.bigRow, { marginTop: 4 }]}>
+              <Text
+                numberOfLines={1}
+                style={{ flex: 1, color: theme.colors.textMuted, fontSize: scaledFont(12) }}
+              >
+                {[item.tags.artist, item.tags.album].filter(Boolean).join(' · ') ||
+                  `${item.kind.toUpperCase()} · ${formatFileSize(item.sizeBytes)}`}
+              </Text>
+              {item.isFavorite && (
+                <Ionicons
+                  name="heart"
+                  size={16}
+                  color={theme.colors.danger}
+                  style={{ marginRight: 8 }}
+                />
+              )}
+              <TouchableOpacity
+                onPress={() => setActionItem(item)}
+                hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
+              >
+                <Ionicons name="ellipsis-vertical" size={18} color={theme.colors.textMuted} />
+              </TouchableOpacity>
+            </View>
+          </View>
+        </TouchableOpacity>
+      );
+    }
+
+    // Liste: kompakte Zeilen
     return (
       <TouchableOpacity
         activeOpacity={0.85}
         onPress={() => playFromLibrary(item)}
         onLongPress={() => setActionItem(item)}
         style={[
-          isGrid ? styles.gridCard : styles.listCard,
+          styles.listCard,
           {
             backgroundColor: theme.colors.surface,
             borderColor: theme.colors.border,
@@ -366,66 +707,40 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
         {item.coverUri ? (
           <Image
             source={{ uri: item.coverUri }}
-            style={[
-              isGrid ? styles.gridCover : styles.listCover,
-              { borderRadius: Math.max(6, theme.borderRadius - 4) },
-            ]}
+            style={[styles.listCover, { borderRadius: coverRadius }]}
             resizeMode="cover"
           />
         ) : (
           <View
             style={[
-              isGrid ? styles.gridCover : styles.listCover,
+              styles.listCover,
               styles.coverFallback,
-              {
-                backgroundColor: theme.colors.surfaceElevated,
-                borderRadius: Math.max(6, theme.borderRadius - 4),
-              },
+              { backgroundColor: theme.colors.surfaceElevated, borderRadius: coverRadius },
             ]}
           >
-            <Ionicons
-              name={item.kind === 'video' ? 'videocam' : 'musical-notes'}
-              size={isGrid ? 32 : 22}
-              color={theme.colors.primary}
-            />
+            <Ionicons name={kindIcon} size={22} color={theme.colors.primary} />
           </View>
         )}
 
-        <View style={isGrid ? styles.gridMeta : styles.listMeta}>
+        <View style={styles.listMeta}>
           <Text
             numberOfLines={1}
-            style={{
-              color: theme.colors.text,
-              fontSize: scaledFont(14),
-              fontWeight: '700',
-            }}
+            style={{ color: theme.colors.text, fontSize: scaledFont(14), fontWeight: '700' }}
           >
-            {item.tags.title || item.fileName}
+            {title}
           </Text>
           <Text
             numberOfLines={1}
-            style={{
-              color: theme.colors.textMuted,
-              fontSize: scaledFont(12),
-              marginTop: 2,
-            }}
+            style={{ color: theme.colors.textMuted, fontSize: scaledFont(12), marginTop: 2 }}
           >
-            {[item.tags.artist, formatDuration(item.durationMs)]
-              .filter(Boolean)
-              .join(' · ')}
+            {[item.tags.artist, formatDuration(item.durationMs)].filter(Boolean).join(' · ')}
           </Text>
-          {!isGrid && (
-            <Text
-              numberOfLines={1}
-              style={{
-                color: theme.colors.textMuted,
-                fontSize: scaledFont(11),
-                marginTop: 2,
-              }}
-            >
-              {item.kind.toUpperCase()} · {formatFileSize(item.sizeBytes)}
-            </Text>
-          )}
+          <Text
+            numberOfLines={1}
+            style={{ color: theme.colors.textMuted, fontSize: scaledFont(11), marginTop: 2 }}
+          >
+            {item.kind.toUpperCase()} · {formatFileSize(item.sizeBytes)}
+          </Text>
         </View>
 
         <View style={styles.cardButtons}>
@@ -441,11 +756,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
             onPress={() => setActionItem(item)}
             hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
           >
-            <Ionicons
-              name="ellipsis-vertical"
-              size={18}
-              color={theme.colors.textMuted}
-            />
+            <Ionicons name="ellipsis-vertical" size={18} color={theme.colors.textMuted} />
           </TouchableOpacity>
         </View>
       </TouchableOpacity>
@@ -474,9 +785,12 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
 
         <View style={styles.headerActions}>
           <TouchableOpacity
-            onPress={() =>
-              setViewMode((prev) => (prev === 'list' ? 'grid' : 'list'))
-            }
+            onPress={() => {
+              // Reihenfolge wie in LuminaLab: Kacheln, Raster, Liste, dann wieder Kacheln
+              const next: LibraryViewMode =
+                viewMode === 'tiles' ? 'grid' : viewMode === 'grid' ? 'list' : 'tiles';
+              changeViewMode(next);
+            }}
             style={[
               styles.iconHeaderBtn,
               {
@@ -487,7 +801,13 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
             ]}
           >
             <Ionicons
-              name={viewMode === 'list' ? 'grid-outline' : 'list-outline'}
+              name={
+                viewMode === 'tiles'
+                  ? 'grid-outline'
+                  : viewMode === 'grid'
+                    ? 'list-outline'
+                    : 'albums-outline'
+              }
               size={20}
               color={theme.colors.text}
             />
@@ -586,6 +906,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
                 key={chip.id}
                 onPress={() => {
                   setActiveFilter(chip.id);
+                  setSelectedGroup(null);
                   if (chip.id !== 'playlists') {
                     setSelectedPlaylistId(null);
                   }
@@ -619,6 +940,54 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           })}
         </ScrollView>
       </View>
+
+      {activeFilter === 'audio' && (
+        <View style={styles.filterStripWrap}>
+          <ScrollView
+            horizontal
+            showsHorizontalScrollIndicator={false}
+            contentContainerStyle={styles.filterStrip}
+          >
+            {(
+              [
+                { id: 'title', label: t('library.audioGroups.title') },
+                { id: 'artist', label: t('library.audioGroups.artist') },
+                { id: 'album', label: t('library.audioGroups.album') },
+                { id: 'genre', label: t('library.audioGroups.genre') },
+              ] as const
+            ).map((chip) => {
+              const active = audioGroup === chip.id;
+              return (
+                <TouchableOpacity
+                  key={chip.id}
+                  onPress={() => {
+                    setAudioGroup(chip.id);
+                    setSelectedGroup(null);
+                  }}
+                  style={[
+                    styles.filterChip,
+                    {
+                      backgroundColor: active ? theme.colors.surfaceElevated : 'transparent',
+                      borderColor: active ? theme.colors.primary : theme.colors.border,
+                      borderRadius: theme.borderRadius,
+                    },
+                  ]}
+                >
+                  <Text
+                    style={{
+                      color: active ? theme.colors.primary : theme.colors.textMuted,
+                      fontSize: scaledFont(12),
+                      fontWeight: active ? '700' : '500',
+                    }}
+                  >
+                    {chip.label}
+                  </Text>
+                </TouchableOpacity>
+              );
+            })}
+          </ScrollView>
+        </View>
+      )}
 
       {activeFilter === 'playlists' && (
         <View style={styles.playlistStrip}>
@@ -690,7 +1059,7 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
         <View style={styles.centeredBox}>
           <ActivityIndicator size="large" color={theme.colors.primary} />
         </View>
-      ) : displayedItems.length === 0 ? (
+      ) : (showGroupList ? groups.length === 0 : listItems.length === 0) ? (
         <View style={styles.centeredBox}>
           <Ionicons
             name="musical-notes-outline"
@@ -727,15 +1096,47 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
           )}
         </View>
       ) : (
-        <FlatList
-          key={viewMode}
-          data={displayedItems}
-          numColumns={viewMode === 'grid' ? 2 : 1}
-          keyExtractor={(item) => item.id}
-          renderItem={renderMediaCard}
-          contentContainerStyle={styles.listContent}
-          columnWrapperStyle={viewMode === 'grid' ? { gap: 10 } : undefined}
-        />
+        <>
+          {isGrouping && selectedGroup !== null && (
+            <TouchableOpacity
+              onPress={() => setSelectedGroup(null)}
+              style={styles.groupBackRow}
+              hitSlop={{ top: 6, bottom: 6, left: 6, right: 6 }}
+            >
+              <Ionicons name="arrow-back" size={20} color={theme.colors.text} />
+              <Text
+                numberOfLines={1}
+                style={{
+                  color: theme.colors.text,
+                  fontSize: scaledFont(16),
+                  fontWeight: '700',
+                  flex: 1,
+                }}
+              >
+                {selectedGroup}
+              </Text>
+            </TouchableOpacity>
+          )}
+          {showGroupList ? (
+            <FlatList
+              key={`g_${viewMode}`}
+              data={groups}
+              numColumns={columns}
+              keyExtractor={(group) => group.name}
+              renderItem={renderGroupCard}
+              contentContainerStyle={styles.listContent}
+            />
+          ) : (
+            <FlatList
+              key={`i_${viewMode}`}
+              data={listItems}
+              numColumns={columns}
+              keyExtractor={(entry) => entry.id}
+              renderItem={renderMediaCard}
+              contentContainerStyle={styles.listContent}
+            />
+          )}
+        </>
       )}
       <Modal
         visible={Boolean(actionItem)}
@@ -1045,11 +1446,49 @@ const styles = StyleSheet.create({
   },
   listCover: { width: 52, height: 52 },
   listMeta: { flex: 1 },
-  gridCard: {
-    flex: 1,
+  cellThird: { width: '33.3333%', padding: 5 },
+  rasterTile: {
+    width: '100%',
+    aspectRatio: 1,
+    overflow: 'hidden',
+  },
+  rasterFill: {
+    width: '100%',
+    height: '100%',
+  },
+  rasterCover: {
+    width: '100%',
+    aspectRatio: 1,
+    marginBottom: 4,
+  },
+  rasterBadge: {
+    position: 'absolute',
+    backgroundColor: 'rgba(0,0,0,0.55)',
+    borderRadius: 8,
+    paddingHorizontal: 6,
+    paddingVertical: 3,
+  },
+  bigCard: {
     borderWidth: 1,
-    padding: 10,
-    marginBottom: 10,
+    overflow: 'hidden',
+    marginBottom: 12,
+  },
+  bigCover: {
+    width: '100%',
+    aspectRatio: 1.4,
+  },
+  bigMeta: { padding: 12 },
+  bigRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+  },
+  groupBackRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    paddingHorizontal: 16,
+    paddingBottom: 10,
   },
   gridCover: {
     width: '100%',
