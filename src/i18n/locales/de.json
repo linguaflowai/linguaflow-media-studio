@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} Datei zur Mediathek hinzugefügt.",
     "importSuccess_other": "{{count}} Dateien zur Mediathek hinzugefügt.",
-    "sharedReceived": "Geteilte Mediendatei wurde importiert."
+    "sharedReceived": "Geteilte Mediendatei wurde importiert.",
+    "audioGroups": {
+      "title": "Titel",
+      "artist": "Künstler",
+      "album": "Album",
+      "genre": "Genre"
+    }
   },
   "player": {
     "nowPlaying": "Aktuelle Wiedergabe",

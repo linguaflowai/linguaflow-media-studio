@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "Added {{count}} file to library.",
     "importSuccess_other": "Added {{count}} files to library.",
-    "sharedReceived": "Shared media file imported."
+    "sharedReceived": "Shared media file imported.",
+    "audioGroups": {
+      "title": "Title",
+      "artist": "Artist",
+      "album": "Album",
+      "genre": "Genre"
+    }
   },
   "player": {
     "nowPlaying": "Now Playing",
