@@ -35,6 +35,9 @@ function readLangSecondaryLabel(lang: unknown): string {
   return String(rec.englishLabel ?? rec.englishName ?? rec.name ?? '');
 }
 
+// Rückfall, falls die Adressen nicht aus app.config.ts kommen.
+const LEGAL_BASE = 'https://linguaflowai.github.io/linguaflow-recht/Media-Studio/';
+
 export const SettingsScreen: React.FC = () => {
   const { t, i18n } = useTranslation();
   const { theme, scaledFont } = useTheme();
@@ -65,15 +68,15 @@ export const SettingsScreen: React.FC = () => {
 
   const privacyUrl = isGerman
     ? (Constants.expoConfig?.extra?.privacyUrlDe as string | undefined) ||
-      ['https://', 'linguaflow.app', '/datenschutz'].join('')
+      `${LEGAL_BASE}datenschutz`
     : (Constants.expoConfig?.extra?.privacyUrlEn as string | undefined) ||
-      ['https://', 'linguaflow.app', '/privacy'].join('');
+      `${LEGAL_BASE}privacy`;
 
   const imprintUrl = isGerman
     ? (Constants.expoConfig?.extra?.imprintUrlDe as string | undefined) ||
-      ['https://', 'linguaflow.app', '/impressum'].join('')
+      `${LEGAL_BASE}impressum`
     : (Constants.expoConfig?.extra?.imprintUrlEn as string | undefined) ||
-      ['https://', 'linguaflow.app', '/imprint'].join('');
+      `${LEGAL_BASE}imprint`;
 
   const currentLangMeta = getLanguageMeta(i18n.language);
 
