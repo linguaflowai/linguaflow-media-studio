@@ -104,10 +104,10 @@
       "expo-iap"
     ],
     "extra": {
-      "privacyUrlDe": "https://linguaflow.app",
-      "privacyUrlEn": "https://linguaflow.app",
-      "imprintUrlDe": "https://linguaflow.app",
-      "imprintUrlEn": "https://linguaflow.app"
+      "privacyUrlDe": "https://linguaflowai.github.io/linguaflow-recht/Media-Studio/datenschutz",
+      "privacyUrlEn": "https://linguaflowai.github.io/linguaflow-recht/Media-Studio/privacy",
+      "imprintUrlDe": "https://linguaflowai.github.io/linguaflow-recht/Media-Studio/impressum",
+      "imprintUrlEn": "https://linguaflowai.github.io/linguaflow-recht/Media-Studio/imprint"
     }
   }
 }

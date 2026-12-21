@@ -1,9 +1,12 @@
 import { ExpoConfig, ConfigContext } from 'expo/config';
 
-const PRIVACY_URL_DE = ['https://', 'linguaflow.app', '/datenschutz'].join('');
-const PRIVACY_URL_EN = ['https://', 'linguaflow.app', '/privacy'].join('');
-const IMPRINT_URL_DE = ['https://', 'linguaflow.app', '/impressum'].join('');
-const IMPRINT_URL_EN = ['https://', 'linguaflow.app', '/imprint'].join('');
+// Rechtstexte (GitHub Pages, Repository linguaflow-recht, Ordner Media-Studio):
+// deutsche Seiten bei deutscher Systemsprache, sonst die englischen.
+const LEGAL_BASE = 'https://linguaflowai.github.io/linguaflow-recht/Media-Studio/';
+const PRIVACY_URL_DE = LEGAL_BASE + 'datenschutz';
+const IMPRINT_URL_DE = LEGAL_BASE + 'impressum';
+const PRIVACY_URL_EN = LEGAL_BASE + 'privacy';
+const IMPRINT_URL_EN = LEGAL_BASE + 'imprint';
 
 export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
@@ -110,6 +113,6 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     privacyUrlEn: PRIVACY_URL_EN,
     imprintUrlDe: IMPRINT_URL_DE,
     imprintUrlEn: IMPRINT_URL_EN,
-    supportEmail: 'support@linguaflow.app',
+    contactUrl: LEGAL_BASE,
   },
 });
