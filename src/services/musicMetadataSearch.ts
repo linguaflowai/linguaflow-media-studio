@@ -16,11 +16,12 @@ const CAA_BASE = ['https://', 'coverartarchive.org'].join('');
 const ITUNES_API_URL = ['https://', 'itunes.', 'apple.com', '/search'].join('');
 
 const APP_VERSION = Constants.expoConfig?.version || '1.0.0';
-const SUPPORT_EMAIL =
-  (Constants.expoConfig?.extra?.supportEmail as string | undefined) ||
-  'support@linguaflow.app';
+// MusicBrainz verlangt eine Kontaktangabe (Adresse oder E-Mail) im User-Agent.
+const CONTACT =
+  (Constants.expoConfig?.extra?.contactUrl as string | undefined) ||
+  'https://linguaflowai.github.io/linguaflow-recht/Media-Studio/';
 
-const USER_AGENT = `LinguaFlowMediaStudio/${APP_VERSION} (${SUPPORT_EMAIL})`;
+const USER_AGENT = `LinguaFlowMediaStudio/${APP_VERSION} (${CONTACT})`;
 
 let lastMbRequestAt = 0;
 
