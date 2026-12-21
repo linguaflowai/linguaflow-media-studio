@@ -200,6 +200,67 @@ class MetadataTagEditor(private val context: Context) {
       )
     )
   }
+  /**
+   * Übernimmt Tags, Liedtext und Cover aus der Quelldatei in eine frisch exportierte Datei,
+   * weil der Transformer-Export diese Daten nicht mitnimmt. Schlägt etwas fehl, bleibt der
+   * Export gültig, es fehlen dann nur die Tags.
+   */
+  fun copyTagsAndCover(sourceFile: File, targetFile: File): Boolean {
+    return try {
+      val sourceTag = AudioFileIO.read(sourceFile).tag ?: return false
+      val targetAudio = AudioFileIO.read(targetFile)
+      val targetTag = targetAudio.tagOrCreateAndSetDefault
+
+      val keys = listOf(
+        FieldKey.TITLE,
+        FieldKey.ARTIST,
+        FieldKey.ALBUM,
+        FieldKey.ALBUM_ARTIST,
+        FieldKey.YEAR,
+        FieldKey.TRACK,
+        FieldKey.GENRE,
+        FieldKey.COMMENT,
+        FieldKey.LYRICS
+      )
+      for (key in keys) {
+        try {
+          val value = sourceTag.getFirst(key)
+          if (!value.isNullOrBlank()) {
+            targetTag.setField(key, value)
+          }
+        } catch (_: Exception) {
+        }
+      }
+
+      var tempCover: File? = null
+      try {
+        val art = sourceTag.firstArtwork
+        if (art != null) {
+          val data = art.binaryData
+          if (data != null && data.isNotEmpty()) {
+            val ext = if (art.mimeType?.contains("png", ignoreCase = true) == true) "png" else "jpg"
+            val temp = File(coverCacheDir, "export_cover_${System.currentTimeMillis()}.$ext")
+            FileOutputStream(temp).use { it.write(data) }
+            tempCover = temp
+            val artwork = ArtworkFactory.createArtworkFromFile(temp)
+            try {
+              targetTag.deleteArtworkField()
+            } catch (_: Exception) {
+            }
+            targetTag.setField(artwork)
+          }
+        }
+      } catch (_: Exception) {
+      }
+
+      targetAudio.commit()
+      tempCover?.delete()
+      true
+    } catch (_: Exception) {
+      false
+    }
+  }
+
   fun writeMetadata(request: Map<String, Any?>): Map<String, Any?> {
     val uriString = request["uri"] as? String
       ?: throw IllegalArgumentException("Missing uri in MetadataWriteRequest")

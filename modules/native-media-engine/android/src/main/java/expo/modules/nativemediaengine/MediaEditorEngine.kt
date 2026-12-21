@@ -316,6 +316,11 @@ class MediaEditorEngine(
       }
     }
 
+    // Tags, Liedtext und Cover aus der Quelldatei übernehmen (nur bei Audio-Ausgabe)
+    if (isOutputAudio) {
+      tagEditor.copyTagsAndCover(sourceFile, targetFile)
+    }
+
     MediaScannerConnection.scanFile(
       context,
       arrayOf(targetFile.absolutePath),
