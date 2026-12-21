@@ -1,0 +1,52 @@
+name: Schluessel entfernen
+
+# Einmaliger Helfer: entfernt einen Text in allen Sprachen ausser Deutsch und Englisch,
+# damit "Nachuebersetzen" ihn danach neu uebersetzt. Nur manueller Start.
+on:
+  workflow_dispatch:
+    inputs:
+      schluessel:
+        description: Schluessel, der entfernt wird (muss in de.json und en.json stehen)
+        default: settings.legal.localOnlyNote
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  entfernen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Schluessel entfernen
+        env:
+          KEY: ${{ inputs.schluessel }}
+        run: node scripts/remove-i18n-key.mjs
+      - name: Ergebnis speichern
+        env:
+          KEY: ${{ inputs.schluessel }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/i18n/locales
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen"
+            exit 0
+          fi
+          git commit -m "Schluessel entfernt: $KEY"
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push; then
+              echo "Erfolgreich hochgeladen"
+              exit 0
+            fi
+            echo "Versuch $i fehlgeschlagen, neuer Versuch"
+            sleep 5
+          done
+          echo "Hochladen fehlgeschlagen"
+          exit 1
