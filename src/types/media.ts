@@ -5,7 +5,8 @@ export type RepeatMode = 'off' | 'all' | 'one';
 export type LibraryFilterKind = 'all' | 'audio' | 'video' | 'favorites' | 'playlists';
 export type MediaFilterKind = LibraryFilterKind;
 
-export type LibraryViewMode = 'list' | 'grid';
+/** list = Liste, tiles = Kacheln (2 Spalten), grid = Raster (3 Spalten, nur Cover und Titel) */
+export type LibraryViewMode = 'list' | 'tiles' | 'grid';
 
 export type AudioTrackMode = 'keep' | 'mute' | 'replace';
 
