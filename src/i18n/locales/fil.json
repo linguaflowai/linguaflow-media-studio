@@ -52,7 +52,8 @@
       "editTags": "I-edit ang Tags at Cover",
       "openInEditor": "Buksan sa Editor",
       "toggleFavorite": "I-toggle ang paborito",
-      "removeFromLibrary": "Alisin sa library"
+      "removeFromLibrary": "Alisin sa library",
+      "removeFromPlaylist": "Alisin sa playlist"
     },
     "playlists": {
       "title": "Mga Playlist",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Pangalan ng playlist",
       "empty": "Walang mga playlist",
       "itemsCount_one": "{{count}} track",
-      "itemsCount_other": "{{count}} na track"
+      "itemsCount_other": "{{count}} na track",
+      "selectHint": "Pumili ng playlist o gumawa ng bago.",
+      "emptyPlaylist": "Walang laman ang playlist na ito. Magdagdag ng mga track gamit ang menu ng track."
     },
     "importSuccess_one": "Naidagdag ang {{count}} file sa library.",
     "importSuccess_other": "Naidagdag ang {{count}} na file sa library.",

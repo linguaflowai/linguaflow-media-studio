@@ -52,7 +52,8 @@
       "editTags": "Tags और कवर संपादित करें",
       "openInEditor": "एडिटर में खोलें",
       "toggleFavorite": "पसंदीदा में जोड़ें/हटाएं",
-      "removeFromLibrary": "लाइब्रेरी से हटाएं"
+      "removeFromLibrary": "लाइब्रेरी से हटाएं",
+      "removeFromPlaylist": "प्लेलिस्ट से हटाएं"
     },
     "playlists": {
       "title": "प्लेलिस्ट",
@@ -60,7 +61,9 @@
       "namePlaceholder": "प्लेलिस्ट का नाम",
       "empty": "कोई प्लेलिस्ट उपलब्ध नहीं है",
       "itemsCount_one": "{{count}} ट्रैक",
-      "itemsCount_other": "{{count}} ट्रैक"
+      "itemsCount_other": "{{count}} ट्रैक",
+      "selectHint": "कोई प्लेलिस्ट चुनें या नई बनाएं।",
+      "emptyPlaylist": "यह प्लेलिस्ट खाली है। किसी ट्रैक के मेनू के ज़रिए ट्रैक जोड़ें।"
     },
     "importSuccess_one": "{{count}} फ़ाइल लाइब्रेरी में जोड़ी गई।",
     "importSuccess_other": "{{count}} फ़ाइलें लाइब्रेरी में जोड़ी गईं।",

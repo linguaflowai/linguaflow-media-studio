@@ -52,7 +52,8 @@
       "editTags": "Tags & Cover-ஐத் திருத்து",
       "openInEditor": "எடிட்டரில் திற",
       "toggleFavorite": "பிடித்தவைக்கு மாற்று",
-      "removeFromLibrary": "நூலகத்திலிருந்து நீக்கு"
+      "removeFromLibrary": "நூலகத்திலிருந்து நீக்கு",
+      "removeFromPlaylist": "பிளேலிஸ்ட்டிலிருந்து நீக்கு"
     },
     "playlists": {
       "title": "பிளேலிஸ்ட்கள்",
@@ -60,7 +61,9 @@
       "namePlaceholder": "பிளேலிஸ்ட் பெயர்",
       "empty": "பிளேலிஸ்ட்கள் எதுவும் இல்லை",
       "itemsCount_one": "{{count}} பாடல்",
-      "itemsCount_other": "{{count}} பாடல்கள்"
+      "itemsCount_other": "{{count}} பாடல்கள்",
+      "selectHint": "ஒரு பிளேலிஸ்ட்டைத் தேர்ந்தெடுக்கவும் அல்லது புதிய ஒன்றை உருவாக்கவும்.",
+      "emptyPlaylist": "இந்த பிளேலிஸ்ட் காலியாக உள்ளது. பாடலின் மெனுவைப் பயன்படுத்தி பாடல்களைச் சேர்க்கவும்."
     },
     "importSuccess_one": "{{count}} கோப்பு நூலகத்தில் சேர்க்கப்பட்டது.",
     "importSuccess_other": "{{count}} கோப்புகள் நூலகத்தில் சேர்க்கப்பட்டன.",

@@ -52,7 +52,8 @@
       "editTags": "Tags & కవర్ సవరించండి",
       "openInEditor": "ఎడిటర్‌లో తెరవండి",
       "toggleFavorite": "ఇష్టమైన వాటికి జోడించు/తొలగించు",
-      "removeFromLibrary": "లైబ్రరీ నుండి తొలగించు"
+      "removeFromLibrary": "లైబ్రరీ నుండి తొలగించు",
+      "removeFromPlaylist": "ప్లేజాబితా నుండి తొలగించు"
     },
     "playlists": {
       "title": "ప్లేజాబితాలు",
@@ -60,7 +61,9 @@
       "namePlaceholder": "ప్లేజాబితా పేరు",
       "empty": "ప్లేజాబితాలు ఏవీ లేవు",
       "itemsCount_one": "{{count}} అంశం",
-      "itemsCount_other": "{{count}} అంశాలు"
+      "itemsCount_other": "{{count}} అంశాలు",
+      "selectHint": "ఒక ప్లేజాబితాను ఎంచుకోండి లేదా కొత్తదాన్ని సృష్టించండి.",
+      "emptyPlaylist": "ఈ ప్లేజాబితా ఖాళీగా ఉంది. పాట మెను ద్వారా పాటలను జోడించండి."
     },
     "importSuccess_one": "{{count}} ఫైల్ లైబ్రరీకి జోడించబడింది.",
     "importSuccess_other": "{{count}} ఫైళ్లు లైబ్రరీకి జోడించబడ్డాయి.",

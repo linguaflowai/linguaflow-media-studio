@@ -52,7 +52,8 @@
       "editTags": "Rediģēt Tags & vāciņu",
       "openInEditor": "Atvērt redaktorā",
       "toggleFavorite": "Pievienot/noņemt no izlases",
-      "removeFromLibrary": "Noņemt no bibliotēkas"
+      "removeFromLibrary": "Noņemt no bibliotēkas",
+      "removeFromPlaylist": "Noņemt no atskaņošanas saraksta"
     },
     "playlists": {
       "title": "Atskaņošanas saraksti",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Saraksta nosaukums",
       "empty": "Nav izveidotu sarakstu",
       "itemsCount_one": "{{count}} ieraksts",
-      "itemsCount_other": "{{count}} ieraksti"
+      "itemsCount_other": "{{count}} ieraksti",
+      "selectHint": "Izvēlieties atskaņošanas sarakstu vai izveidojiet jaunu.",
+      "emptyPlaylist": "Šis atskaņošanas saraksts ir tukšs. Pievienojiet ierakstus, izmantojot ieraksta izvēlni."
     },
     "importSuccess_one": "{{count}} fails pievienots bibliotēkai.",
     "importSuccess_other": "{{count}} faili pievienoti bibliotēkai.",

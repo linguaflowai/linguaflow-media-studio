@@ -52,7 +52,8 @@
       "editTags": "Edit Tag & Sampul",
       "openInEditor": "Buka di Editor",
       "toggleFavorite": "Ubah status favorit",
-      "removeFromLibrary": "Hapus dari pustaka"
+      "removeFromLibrary": "Hapus dari pustaka",
+      "removeFromPlaylist": "Hapus dari playlist"
     },
     "playlists": {
       "title": "Daftar Putar",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Nama daftar putar",
       "empty": "Tidak ada daftar putar",
       "itemsCount_one": "{{count}} item",
-      "itemsCount_other": "{{count}} item"
+      "itemsCount_other": "{{count}} item",
+      "selectHint": "Pilih playlist atau buat yang baru.",
+      "emptyPlaylist": "Playlist ini kosong. Tambahkan trek melalui menu trek."
     },
     "importSuccess_one": "{{count}} file ditambahkan ke pustaka.",
     "importSuccess_other": "{{count}} file ditambahkan ke pustaka.",

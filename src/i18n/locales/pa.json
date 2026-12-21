@@ -52,7 +52,8 @@
       "editTags": "Tags ਅਤੇ ਕਵਰ ਸੋਧੋ",
       "openInEditor": "ਐਡੀਟਰ ਵਿੱਚ ਖੋਲ੍ਹੋ",
       "toggleFavorite": "ਮਨਪਸੰਦ ਵਿੱਚ ਬਦਲੋ",
-      "removeFromLibrary": "ਲਾਇਬ੍ਰੇਰੀ ਤੋਂ ਹਟਾਓ"
+      "removeFromLibrary": "ਲਾਇਬ੍ਰੇਰੀ ਤੋਂ ਹਟਾਓ",
+      "removeFromPlaylist": "ਪਲੇਲਿਸਟ ਵਿੱਚੋਂ ਹਟਾਓ"
     },
     "playlists": {
       "title": "ਪਲੇਲਿਸਟਾਂ",
@@ -60,7 +61,9 @@
       "namePlaceholder": "ਪਲੇਲਿਸਟ ਦਾ ਨਾਮ",
       "empty": "ਕੋਈ ਪਲੇਲਿਸਟ ਨਹੀਂ ਹੈ",
       "itemsCount_one": "{{count}} ਟ੍ਰੈਕ",
-      "itemsCount_other": "{{count}} ਟ੍ਰੈਕ"
+      "itemsCount_other": "{{count}} ਟ੍ਰੈਕ",
+      "selectHint": "ਇੱਕ ਪਲੇਲਿਸਟ ਚੁਣੋ ਜਾਂ ਨਵੀਂ ਬਣਾਓ।",
+      "emptyPlaylist": "ਇਹ ਪਲੇਲਿਸਟ ਖਾਲੀ ਹੈ। ਕਿਸੇ ਟਰੈਕ ਦੇ ਮੀਨੂ ਰਾਹੀਂ ਟਰੈਕ ਸ਼ਾਮਲ ਕਰੋ।"
     },
     "importSuccess_one": "{{count}} ਫਾਈਲ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੀ ਗਈ।",
     "importSuccess_other": "{{count}} ਫਾਈਲਾਂ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੀਆਂ ਗਈਆਂ।",

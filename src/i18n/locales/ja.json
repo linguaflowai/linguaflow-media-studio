@@ -52,7 +52,8 @@
       "editTags": "Tags & Coverを編集",
       "openInEditor": "エディターで開く",
       "toggleFavorite": "お気に入り登録/解除",
-      "removeFromLibrary": "ライブラリから削除"
+      "removeFromLibrary": "ライブラリから削除",
+      "removeFromPlaylist": "プレイリストから削除"
     },
     "playlists": {
       "title": "プレイリスト",
@@ -60,7 +61,9 @@
       "namePlaceholder": "プレイリスト名",
       "empty": "プレイリストはありません",
       "itemsCount_one": "{{count}} 曲",
-      "itemsCount_other": "{{count}} 曲"
+      "itemsCount_other": "{{count}} 曲",
+      "selectHint": "プレイリストを選択するか、新しく作成してください。",
+      "emptyPlaylist": "このプレイリストは空です。各曲のメニューから追加してください。"
     },
     "importSuccess_one": "{{count}} 件のファイルをライブラリに追加しました。",
     "importSuccess_other": "{{count}} 件のファイルをライブラリに追加しました。",

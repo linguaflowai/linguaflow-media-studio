@@ -52,7 +52,8 @@
       "editTags": "កែសម្រួល Tags និងរូបក្រប",
       "openInEditor": "បើកក្នុងកម្មវិធីកែសម្រួល",
       "toggleFavorite": "ប្តូរចំណូលចិត្ត",
-      "removeFromLibrary": "លុបចេញពីបណ្ណាល័យ"
+      "removeFromLibrary": "លុបចេញពីបណ្ណាល័យ",
+      "removeFromPlaylist": "ដកចេញពីបញ្ជីចាក់"
     },
     "playlists": {
       "title": "បញ្ជីចាក់",
@@ -60,7 +61,9 @@
       "namePlaceholder": "ឈ្មោះបញ្ជីចាក់",
       "empty": "គ្មានបញ្ជីចាក់ទេ",
       "itemsCount_one": "{{count}} បទ",
-      "itemsCount_other": "{{count}} បទ"
+      "itemsCount_other": "{{count}} បទ",
+      "selectHint": "ជ្រើសរើសបញ្ជីចាក់ ឬបង្កើតថ្មីមួយ។",
+      "emptyPlaylist": "បញ្ជីចាក់នេះទទេ។ សូមបន្ថែមបទចម្រៀងតាមរយៈម៉ឺនុយរបស់បទចម្រៀង។"
     },
     "importSuccess_one": "បានបន្ថែម {{count}} ឯកសារទៅក្នុងបណ្ណាល័យ។",
     "importSuccess_other": "បានបន្ថែម {{count}} ឯកសារទៅក្នុងបណ្ណាល័យ។",

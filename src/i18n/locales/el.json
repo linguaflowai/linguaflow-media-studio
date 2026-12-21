@@ -52,7 +52,8 @@
       "editTags": "Επεξεργασία Tags & εξωφύλλου",
       "openInEditor": "Άνοιγμα στον Editor",
       "toggleFavorite": "Προσθήκη/Αφαίρεση από τα αγαπημένα",
-      "removeFromLibrary": "Αφαίρεση από τη βιβλιοθήκη"
+      "removeFromLibrary": "Αφαίρεση από τη βιβλιοθήκη",
+      "removeFromPlaylist": "Αφαίρεση από τη λίστα αναπαραγωγής"
     },
     "playlists": {
       "title": "Λίστες αναπαραγωγής",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Όνομα λίστας αναπαραγωγής",
       "empty": "Δεν υπάρχουν λίστες αναπαραγωγής",
       "itemsCount_one": "{{count}} κομμάτι",
-      "itemsCount_other": "{{count}} κομμάτια"
+      "itemsCount_other": "{{count}} κομμάτια",
+      "selectHint": "Επιλέξτε μια λίστα αναπαραγωγής ή δημιουργήστε μια νέα.",
+      "emptyPlaylist": "Αυτή η λίστα αναπαραγωγής είναι κενή. Προσθέστε κομμάτια μέσω του μενού ενός κομματιού."
     },
     "importSuccess_one": "Προστέθηκε {{count}} αρχείο στη βιβλιοθήκη.",
     "importSuccess_other": "Προστέθηκαν {{count}} αρχεία στη βιβλιοθήκη.",

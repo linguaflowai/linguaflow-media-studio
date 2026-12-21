@@ -52,7 +52,8 @@
       "editTags": "Tags & Cover ပြင်ဆင်ရန်",
       "openInEditor": "Editor တွင်ဖွင့်ရန်",
       "toggleFavorite": "အနှစ်သက်ဆုံးအဖြစ် သတ်မှတ်ရန်",
-      "removeFromLibrary": "စာကြည့်တိုက်မှ ဖယ်ရှားရန်"
+      "removeFromLibrary": "စာကြည့်တိုက်မှ ဖယ်ရှားရန်",
+      "removeFromPlaylist": "ဖွင့်စာရင်းမှ ဖယ်ရှားမည်"
     },
     "playlists": {
       "title": "Playlists များ",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Playlist အမည်",
       "empty": "Playlist များ မရှိသေးပါ",
       "itemsCount_one": "{{count}} ပုဒ်",
-      "itemsCount_other": "{{count}} ပုဒ်"
+      "itemsCount_other": "{{count}} ပုဒ်",
+      "selectHint": "ဖွင့်စာရင်းတစ်ခုကို ရွေးပါ သို့မဟုတ် အသစ်တစ်ခု ဖန်တီးပါ။",
+      "emptyPlaylist": "ဤဖွင့်စာရင်းသည် ဗလာဖြစ်နေသည်။ သီချင်းတစ်ပုဒ်၏ မီနူးမှတစ်ဆင့် သီချင်းများကို ထည့်ပါ။"
     },
     "importSuccess_one": "ဖိုင် {{count}} ခုကို စာကြည့်တိုက်သို့ ထည့်သွင်းပြီးပါပြီ။",
     "importSuccess_other": "ဖိုင် {{count}} ခုကို စာကြည့်တိုက်သို့ ထည့်သွင်းပြီးပါပြီ။",

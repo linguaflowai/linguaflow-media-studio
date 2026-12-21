@@ -52,7 +52,8 @@
       "editTags": "Tags va muqovani tahrirlash",
       "openInEditor": "Muharrirda ochish",
       "toggleFavorite": "Sevimlilarga qo'shish/olib tashlash",
-      "removeFromLibrary": "Mediatekadan o'chirish"
+      "removeFromLibrary": "Mediatekadan o'chirish",
+      "removeFromPlaylist": "Pleylistdan o‘chirish"
     },
     "playlists": {
       "title": "Pley-listlar",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Pley-list nomi",
       "empty": "Pley-listlar mavjud emas",
       "itemsCount_one": "{{count}} ta trek",
-      "itemsCount_other": "{{count}} ta trek"
+      "itemsCount_other": "{{count}} ta trek",
+      "selectHint": "Pleylistni tanlang yoki yangisini yarating.",
+      "emptyPlaylist": "Bu pleylist bo‘sh. Trek menyusi orqali treklarni qo‘shing."
     },
     "importSuccess_one": "{{count}} ta fayl mediatekaga qo'shildi.",
     "importSuccess_other": "{{count}} ta fayl mediatekaga qo'shildi.",

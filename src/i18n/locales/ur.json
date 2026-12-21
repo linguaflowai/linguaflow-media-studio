@@ -52,7 +52,8 @@
       "editTags": "Tags اور کور میں ترمیم کریں",
       "openInEditor": "ایڈیٹر میں کھولیں",
       "toggleFavorite": "پسندیدہ شامل/ختم کریں",
-      "removeFromLibrary": "لائبریری سے ہٹائیں"
+      "removeFromLibrary": "لائبریری سے ہٹائیں",
+      "removeFromPlaylist": "پلے لسٹ سے ہٹائیں"
     },
     "playlists": {
       "title": "پلے لسٹس",
@@ -60,7 +61,9 @@
       "namePlaceholder": "پلے لسٹ کا نام",
       "empty": "کوئی پلے لسٹ موجود نہیں",
       "itemsCount_one": "{{count}} ٹریک",
-      "itemsCount_other": "{{count}} ٹریکس"
+      "itemsCount_other": "{{count}} ٹریکس",
+      "selectHint": "کوئی پلے لسٹ منتخب کریں یا نئی بنائیں۔",
+      "emptyPlaylist": "یہ پلے لسٹ خالی ہے۔ کسی ٹریک کے مینو کے ذریعے اس میں ٹریک شامل کریں۔"
     },
     "importSuccess_one": "{{count}} فائل لائبریری میں شامل کر دی گئی ہے۔",
     "importSuccess_other": "{{count}} فائلیں لائبریری میں شامل کر دی گئی ہیں۔",

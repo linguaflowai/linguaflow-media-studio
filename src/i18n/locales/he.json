@@ -52,7 +52,8 @@
       "editTags": "עריכת Tags ועטיפה",
       "openInEditor": "פתיחה בעורך",
       "toggleFavorite": "הוספה/הסרה מהמועדפים",
-      "removeFromLibrary": "הסרה מהספרייה"
+      "removeFromLibrary": "הסרה מהספרייה",
+      "removeFromPlaylist": "הסר מהפלייליסט"
     },
     "playlists": {
       "title": "פלייליסטים",
@@ -60,7 +61,9 @@
       "namePlaceholder": "שם הפלייליסט",
       "empty": "אין פלייליסטים",
       "itemsCount_one": "{{count}} רצועה",
-      "itemsCount_other": "{{count}} רצועות"
+      "itemsCount_other": "{{count}} רצועות",
+      "selectHint": "בחר פלייליסט או צור אחד חדש.",
+      "emptyPlaylist": "פלייליסט זה ריק. הוסף רצועות דרך התפריט של הרצועה."
     },
     "importSuccess_one": "{{count}} קובץ נוסף לספרייה.",
     "importSuccess_other": "{{count}} קבצים נוספו לספרייה.",

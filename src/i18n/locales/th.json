@@ -52,7 +52,8 @@
       "editTags": "แก้ไข Tags และปก",
       "openInEditor": "เปิดในโปรแกรมแก้ไข",
       "toggleFavorite": "สลับสถานะรายการโปรด",
-      "removeFromLibrary": "ลบออกจากคลังสื่อ"
+      "removeFromLibrary": "ลบออกจากคลังสื่อ",
+      "removeFromPlaylist": "นำออกจากเพลย์ลิสต์"
     },
     "playlists": {
       "title": "เพลย์ลิสต์",
@@ -60,7 +61,9 @@
       "namePlaceholder": "ชื่อเพลย์ลิสต์",
       "empty": "ไม่มีเพลย์ลิสต์",
       "itemsCount_one": "{{count}} รายการ",
-      "itemsCount_other": "{{count}} รายการ"
+      "itemsCount_other": "{{count}} รายการ",
+      "selectHint": "เลือกเพลย์ลิสต์หรือสร้างเพลย์ลิสต์ใหม่",
+      "emptyPlaylist": "เพลย์ลิสต์นี้ว่างเปล่า คุณสามารถเพิ่มเพลงได้จากเมนูของแต่ละเพลง"
     },
     "importSuccess_one": "เพิ่มไฟล์ {{count}} รายการลงในคลังสื่อแล้ว",
     "importSuccess_other": "เพิ่มไฟล์ {{count}} รายการลงในคลังสื่อแล้ว",

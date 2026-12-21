@@ -52,7 +52,8 @@
       "editTags": "Redakto Tags & Cover",
       "openInEditor": "Hap në Editor",
       "toggleFavorite": "Shto/hiq nga të preferuarat",
-      "removeFromLibrary": "Hiq nga biblioteka"
+      "removeFromLibrary": "Hiq nga biblioteka",
+      "removeFromPlaylist": "Hiq nga lista e luajtjes"
     },
     "playlists": {
       "title": "Listat e luajtjes",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Emri i listës së luajtjes",
       "empty": "Nuk ka lista luajtjeje",
       "itemsCount_one": "{{count}} titull",
-      "itemsCount_other": "{{count}} tituj"
+      "itemsCount_other": "{{count}} tituj",
+      "selectHint": "Zgjidh një listë luajtjeje ose krijo një të re.",
+      "emptyPlaylist": "Kjo listë luajtjeje është bosh. Shto tituj përmes menusë së një titulli."
     },
     "importSuccess_one": "{{count}} skedar u shtua në bibliotekë.",
     "importSuccess_other": "{{count}} skedarë u shtuan në bibliotekë.",

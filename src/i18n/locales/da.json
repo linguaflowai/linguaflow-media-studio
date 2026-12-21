@@ -52,7 +52,8 @@
       "editTags": "Rediger Tags & Cover",
       "openInEditor": "Åbn i editor",
       "toggleFavorite": "Tilføj/fjern favorit",
-      "removeFromLibrary": "Fjern fra mediebibliotek"
+      "removeFromLibrary": "Fjern fra mediebibliotek",
+      "removeFromPlaylist": "Fjern fra afspilningsliste"
     },
     "playlists": {
       "title": "Playlister",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Navn på playliste",
       "empty": "Ingen playlister",
       "itemsCount_one": "{{count}} titel",
-      "itemsCount_other": "{{count}} titler"
+      "itemsCount_other": "{{count}} titler",
+      "selectHint": "Vælg en afspilningsliste eller opret en ny.",
+      "emptyPlaylist": "Denne afspilningsliste er tom. Tilføj numre via menuen på et nummer."
     },
     "importSuccess_one": "{{count}} fil tilføjet til mediebiblioteket.",
     "importSuccess_other": "{{count}} filer tilføjet til mediebiblioteket.",

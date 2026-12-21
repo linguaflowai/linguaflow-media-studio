@@ -52,7 +52,8 @@
       "editTags": "Tags & cover bewerken",
       "openInEditor": "Openen in editor",
       "toggleFavorite": "Favoriet in-/uitschakelen",
-      "removeFromLibrary": "Uit bibliotheek verwijderen"
+      "removeFromLibrary": "Uit bibliotheek verwijderen",
+      "removeFromPlaylist": "Uit afspeellijst verwijderen"
     },
     "playlists": {
       "title": "Afspeellijsten",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Naam van afspeellijst",
       "empty": "Geen afspeellijsten aanwezig",
       "itemsCount_one": "{{count}} nummer",
-      "itemsCount_other": "{{count}} nummers"
+      "itemsCount_other": "{{count}} nummers",
+      "selectHint": "Kies een afspeellijst of maak een nieuwe aan.",
+      "emptyPlaylist": "Deze afspeellijst is leeg. Voeg nummers toe via het menu van een nummer."
     },
     "importSuccess_one": "{{count}} bestand toegevoegd aan de bibliotheek.",
     "importSuccess_other": "{{count}} bestanden toegevoegd aan de bibliotheek.",

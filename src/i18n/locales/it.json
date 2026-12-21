@@ -52,7 +52,8 @@
       "editTags": "Modifica Tags e copertina",
       "openInEditor": "Apri nell'editor",
       "toggleFavorite": "Aggiungi/Rimuovi dai preferiti",
-      "removeFromLibrary": "Rimuovi dalla libreria"
+      "removeFromLibrary": "Rimuovi dalla libreria",
+      "removeFromPlaylist": "Rimuovi dalla playlist"
     },
     "playlists": {
       "title": "Playlist",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Nome della playlist",
       "empty": "Nessuna playlist presente",
       "itemsCount_one": "{{count}} brano",
-      "itemsCount_other": "{{count}} brani"
+      "itemsCount_other": "{{count}} brani",
+      "selectHint": "Seleziona una playlist o creane una nuova.",
+      "emptyPlaylist": "Questa playlist è vuota. Aggiungi brani tramite il menu di un brano."
     },
     "importSuccess_one": "{{count}} file aggiunto alla libreria.",
     "importSuccess_other": "{{count}} file aggiunti alla libreria.",

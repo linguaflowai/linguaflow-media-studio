@@ -52,7 +52,8 @@
       "editTags": "Hariri Tags na jalada",
       "openInEditor": "Fungua kwenye kihariri",
       "toggleFavorite": "Badili hali ya kipendwa",
-      "removeFromLibrary": "Ondoa kwenye maktaba"
+      "removeFromLibrary": "Ondoa kwenye maktaba",
+      "removeFromPlaylist": "Ondoa kwenye orodha ya nyimbo"
     },
     "playlists": {
       "title": "Orodha za kucheza",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Jina la orodha ya kucheza",
       "empty": "Hakuna orodha za kucheza",
       "itemsCount_one": "{{count}} wimbo",
-      "itemsCount_other": "{{count}} nyimbo"
+      "itemsCount_other": "{{count}} nyimbo",
+      "selectHint": "Chagua orodha ya nyimbo au unda mpya.",
+      "emptyPlaylist": "Orodha hii ya nyimbo haina kitu. Ongeza nyimbo kupitia menyu ya wimbo."
     },
     "importSuccess_one": "Faili {{count}} imeongezwa kwenye maktaba.",
     "importSuccess_other": "Faili {{count}} zimeongezwa kwenye maktaba.",

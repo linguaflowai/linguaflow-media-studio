@@ -52,7 +52,8 @@
       "editTags": "Uredi tagove i omot",
       "openInEditor": "Otvori u uređivaču",
       "toggleFavorite": "Dodaj/ukloni iz omiljenih",
-      "removeFromLibrary": "Ukloni iz biblioteke"
+      "removeFromLibrary": "Ukloni iz biblioteke",
+      "removeFromPlaylist": "Ukloni iz liste za reprodukciju"
     },
     "playlists": {
       "title": "Liste pjesama",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Naziv liste pjesama",
       "empty": "Nema dostupnih lista pjesama",
       "itemsCount_one": "{{count}} pjesma",
-      "itemsCount_other": "{{count}} pjesama"
+      "itemsCount_other": "{{count}} pjesama",
+      "selectHint": "Odaberite listu za reprodukciju ili kreirajte novu.",
+      "emptyPlaylist": "Ova lista za reprodukciju je prazna. Dodajte pjesme putem menija pjesme."
     },
     "importSuccess_one": "{{count}} datoteka dodana u biblioteku.",
     "importSuccess_other": "{{count}} datoteka dodano u biblioteku.",

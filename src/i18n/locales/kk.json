@@ -52,7 +52,8 @@
       "editTags": "Tags & Cover өңдеу",
       "openInEditor": "Редакторда ашу",
       "toggleFavorite": "Таңдаулыларға қосу/алып тастау",
-      "removeFromLibrary": "Медиатекадан жою"
+      "removeFromLibrary": "Медиатекадан жою",
+      "removeFromPlaylist": "Ойнату тізімінен жою"
     },
     "playlists": {
       "title": "Плейлистер",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Плейлист атауы",
       "empty": "Плейлистер жоқ",
       "itemsCount_one": "{{count}} трек",
-      "itemsCount_other": "{{count}} трек"
+      "itemsCount_other": "{{count}} трек",
+      "selectHint": "Ойнату тізімін таңдаңыз немесе жаңасын жасаңыз.",
+      "emptyPlaylist": "Бұл ойнату тізімі бос. Трек мәзірі арқылы тректерді қосыңыз."
     },
     "importSuccess_one": "Медиатекаға {{count}} файл қосылды.",
     "importSuccess_other": "Медиатекаға {{count}} файл қосылды.",

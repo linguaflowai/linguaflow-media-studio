@@ -52,7 +52,8 @@
       "editTags": "Редактиране на Tags и корица",
       "openInEditor": "Отваряне в редактора",
       "toggleFavorite": "Добавяне/премахване от любими",
-      "removeFromLibrary": "Премахване от библиотеката"
+      "removeFromLibrary": "Премахване от библиотеката",
+      "removeFromPlaylist": "Премахване от плейлиста"
     },
     "playlists": {
       "title": "Плейлисти",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Име на плейлистата",
       "empty": "Няма налични плейлисти",
       "itemsCount_one": "{{count}} запис",
-      "itemsCount_other": "{{count}} записа"
+      "itemsCount_other": "{{count}} записа",
+      "selectHint": "Изберете плейлиста или създайте нова.",
+      "emptyPlaylist": "Тази плейлиста е празна. Добавете песни чрез менюто на даден запис."
     },
     "importSuccess_one": "{{count}} файл е добавен в библиотеката.",
     "importSuccess_other": "{{count}} файла са добавени в библиотеката.",

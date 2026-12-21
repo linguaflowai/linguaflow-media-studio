@@ -52,7 +52,8 @@
       "editTags": "ಟ್ಯಾಗ್‌ಗಳು ಮತ್ತು ಕವರ್ ಸಂಪಾದಿಸಿ",
       "openInEditor": "ಎಡಿಟರ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ",
       "toggleFavorite": "ಮೆಚ್ಚಿನವುಗಳಿಗೆ ಸೇರಿಸಿ/ತೆಗೆಯಿರಿ",
-      "removeFromLibrary": "ಲೈಬ್ರರಿಯಿಂದ ತೆಗೆದುಹಾಕಿ"
+      "removeFromLibrary": "ಲೈಬ್ರರಿಯಿಂದ ತೆಗೆದುಹಾಕಿ",
+      "removeFromPlaylist": "ಪ್ಲೇಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಿ"
     },
     "playlists": {
       "title": "ಪ್ಲೇಪಟ್ಟಿಗಳು",
@@ -60,7 +61,9 @@
       "namePlaceholder": "ಪ್ಲೇಪಟ್ಟಿಯ ಹೆಸರು",
       "empty": "ಯಾವುದೇ ಪ್ಲೇಪಟ್ಟಿಗಳಿಲ್ಲ",
       "itemsCount_one": "{{count}} ಹಾಡು",
-      "itemsCount_other": "{{count}} ಹಾಡುಗಳು"
+      "itemsCount_other": "{{count}} ಹಾಡುಗಳು",
+      "selectHint": "ಪ್ಲೇಪಟ್ಟಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ ಹೊಸದನ್ನು ರಚಿಸಿ.",
+      "emptyPlaylist": "ಈ ಪ್ಲೇಪಟ್ಟಿ ಖಾಲಿಯಾಗಿದೆ. ಹಾಡಿನ ಮೆನು ಬಳಸಿ ಹಾಡುಗಳನ್ನು ಸೇರಿಸಿ."
     },
     "importSuccess_one": "{{count}} ಫೈಲ್ ಅನ್ನು ಲೈಬ್ರರಿಗೆ ಸೇರಿಸಲಾಗಿದೆ.",
     "importSuccess_other": "{{count}} ಫೈಲ್‌ಗಳನ್ನು ಲೈಬ್ರರಿಗೆ ಸೇರಿಸಲಾಗಿದೆ.",

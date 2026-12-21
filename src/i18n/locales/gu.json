@@ -52,7 +52,8 @@
       "editTags": "ટેગ્સ અને કવર એડિટ કરો",
       "openInEditor": "એડિટરમાં ખોલો",
       "toggleFavorite": "મનપસંદમાં ઉમેરો/દૂર કરો",
-      "removeFromLibrary": "લાઇબ્રેરીમાંથી દૂર કરો"
+      "removeFromLibrary": "લાઇબ્રેરીમાંથી દૂર કરો",
+      "removeFromPlaylist": "પ્લેલિસ્ટમાંથી દૂર કરો"
     },
     "playlists": {
       "title": "પ્લેલિસ્ટ્સ",
@@ -60,7 +61,9 @@
       "namePlaceholder": "પ્લેલિસ્ટનું નામ",
       "empty": "કોઈ પ્લેલિસ્ટ ઉપલબ્ધ નથી",
       "itemsCount_one": "{{count}} ટ્રેક",
-      "itemsCount_other": "{{count}} ટ્રેક"
+      "itemsCount_other": "{{count}} ટ્રેક",
+      "selectHint": "પ્લેલિસ્ટ પસંદ કરો અથવા નવું બનાવો.",
+      "emptyPlaylist": "આ પ્લેલિસ્ટ ખાલી છે. ટ્રેકના મેનૂ દ્વારા તેમાં ટ્રેક ઉમેરો."
     },
     "importSuccess_one": "{{count}} ફાઇલ લાઇબ્રેરીમાં ઉમેરવામાં આવી.",
     "importSuccess_other": "{{count}} ફાઇલો લાઇબ્રેરીમાં ઉમેરવામાં આવી.",

@@ -52,7 +52,8 @@
       "editTags": "Tags-ისა და ქავერის რედაქტირება",
       "openInEditor": "რედაქტორში გახსნა",
       "toggleFavorite": "რჩეულებში დამატება/ამოშლა",
-      "removeFromLibrary": "მედიათეკიდან წაშლა"
+      "removeFromLibrary": "მედიათეკიდან წაშლა",
+      "removeFromPlaylist": "პლეილისტიდან წაშლა"
     },
     "playlists": {
       "title": "პლეილისტები",
@@ -60,7 +61,9 @@
       "namePlaceholder": "პლეილისტის სახელი",
       "empty": "პლეილისტები არ არის",
       "itemsCount_one": "{{count}} ტრეკი",
-      "itemsCount_other": "{{count}} ტრეკი"
+      "itemsCount_other": "{{count}} ტრეკი",
+      "selectHint": "აირჩიეთ პლეილისტი ან შექმენით ახალი.",
+      "emptyPlaylist": "ეს პლეილისტი ცარიელია. დაამატეთ ტრეკები ტრეკის მენიუს გამოყენებით."
     },
     "importSuccess_one": "{{count}} ფაილი დაემატა მედიათეკას.",
     "importSuccess_other": "{{count}} ფაილი დაემატა მედიათეკას.",

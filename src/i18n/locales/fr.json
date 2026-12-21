@@ -52,7 +52,8 @@
       "editTags": "Modifier Tags & pochette",
       "openInEditor": "Ouvrir dans l'éditeur",
       "toggleFavorite": "Ajouter/retirer des favoris",
-      "removeFromLibrary": "Retirer de la médiathèque"
+      "removeFromLibrary": "Retirer de la médiathèque",
+      "removeFromPlaylist": "Retirer de la playlist"
     },
     "playlists": {
       "title": "Listes de lecture",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Nom de la liste de lecture",
       "empty": "Aucune liste de lecture",
       "itemsCount_one": "{{count}} titre",
-      "itemsCount_other": "{{count}} titres"
+      "itemsCount_other": "{{count}} titres",
+      "selectHint": "Sélectionnez une playlist ou créez-en une nouvelle.",
+      "emptyPlaylist": "Cette playlist est vide. Ajoutez des titres via le menu d'un titre."
     },
     "importSuccess_one": "{{count}} fichier ajouté à la médiathèque.",
     "importSuccess_other": "{{count}} fichiers ajoutés à la médiathèque.",

@@ -52,7 +52,8 @@
       "editTags": "Tags आणि कव्हर संपादित करा",
       "openInEditor": "एडिटरमध्ये उघडा",
       "toggleFavorite": "आवडते म्हणून चिन्हांकित करा",
-      "removeFromLibrary": "लायब्ररीतून काढून टाका"
+      "removeFromLibrary": "लायब्ररीतून काढून टाका",
+      "removeFromPlaylist": "प्लेलिस्टमधून काढून टाका"
     },
     "playlists": {
       "title": "प्लेलिस्ट",
@@ -60,7 +61,9 @@
       "namePlaceholder": "प्लेलिस्टचे नाव",
       "empty": "कोणतीही प्लेलिस्ट उपलब्ध नाही",
       "itemsCount_one": "{{count}} गाणे",
-      "itemsCount_other": "{{count}} गाणी"
+      "itemsCount_other": "{{count}} गाणी",
+      "selectHint": "एक प्लेलिस्ट निवडा किंवा नवीन तयार करा.",
+      "emptyPlaylist": "ही प्लेलिस्ट रिकामी आहे. गाण्याच्या मेनूद्वारे गाणी जोडा."
     },
     "importSuccess_one": "{{count}} फाइल लायब्ररीमध्ये जोडली.",
     "importSuccess_other": "{{count}} फाइल्स लायब्ररीमध्ये जोडल्या.",

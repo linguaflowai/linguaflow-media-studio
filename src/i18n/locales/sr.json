@@ -52,7 +52,8 @@
       "editTags": "Уреди Tags & Cover",
       "openInEditor": "Отвори у уређивачу",
       "toggleFavorite": "Означи као омиљено",
-      "removeFromLibrary": "Уклони из библиотеке"
+      "removeFromLibrary": "Уклони из библиотеке",
+      "removeFromPlaylist": "Уклони из плејлисте"
     },
     "playlists": {
       "title": "Плејлисте",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Назив плејлисте",
       "empty": "Нема сачуваних плејлиста",
       "itemsCount_one": "{{count}} нумера",
-      "itemsCount_other": "{{count}} нумере"
+      "itemsCount_other": "{{count}} нумере",
+      "selectHint": "Изаберите плејлисту или направите нову.",
+      "emptyPlaylist": "Ова плејлиста је празна. Додајте нумере преко менија нумере."
     },
     "importSuccess_one": "{{count}} датотека је додата у библиотеку.",
     "importSuccess_other": "{{count}} датотека је додато у библиотеку.",

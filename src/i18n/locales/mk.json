@@ -52,7 +52,8 @@
       "editTags": "Уреди Tags и корица",
       "openInEditor": "Отвори во уредувачот",
       "toggleFavorite": "Додај/отстрани од омилени",
-      "removeFromLibrary": "Отстрани од медијатеката"
+      "removeFromLibrary": "Отстрани од медијатеката",
+      "removeFromPlaylist": "Отстрани од плејлистата"
     },
     "playlists": {
       "title": "Плејлисти",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Име на плејлистата",
       "empty": "Нема плејлисти",
       "itemsCount_one": "{{count}} нумера",
-      "itemsCount_other": "{{count}} нумери"
+      "itemsCount_other": "{{count}} нумери",
+      "selectHint": "Избери плејлиста или креирај нова.",
+      "emptyPlaylist": "Оваа плејлиста е празна. Додај песни преку менито на песната."
     },
     "importSuccess_one": "{{count}} датотека е додадена во медијатеката.",
     "importSuccess_other": "{{count}} датотеки се додадени во медијатеката.",

@@ -52,7 +52,8 @@
       "editTags": "ویرایش تگ‌ها و کاور",
       "openInEditor": "باز کردن در ویرایشگر",
       "toggleFavorite": "افزودن/حذف از علاقه‌مندی‌ها",
-      "removeFromLibrary": "حذف از کتابخانه"
+      "removeFromLibrary": "حذف از کتابخانه",
+      "removeFromPlaylist": "حذف از فهرست پخش"
     },
     "playlists": {
       "title": "فهرست‌های پخش",
@@ -60,7 +61,9 @@
       "namePlaceholder": "نام فهرست پخش",
       "empty": "هیچ فهرست پخشی موجود نیست",
       "itemsCount_one": "{{count}} مورد",
-      "itemsCount_other": "{{count}} مورد"
+      "itemsCount_other": "{{count}} مورد",
+      "selectHint": "یک فهرست پخش انتخاب کنید یا یک فهرست جدید بسازید.",
+      "emptyPlaylist": "این فهرست پخش خالی است. برای افزودن آهنگ، از منوی هر آهنگ استفاده کنید."
     },
     "importSuccess_one": "{{count}} فایل به کتابخانه اضافه شد.",
     "importSuccess_other": "{{count}} فایل به کتابخانه اضافه شد.",

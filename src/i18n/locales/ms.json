@@ -52,7 +52,8 @@
       "editTags": "Sunting Tags & Cover",
       "openInEditor": "Buka dalam editor",
       "toggleFavorite": "Tukar kegemaran",
-      "removeFromLibrary": "Alih keluar daripada pustaka"
+      "removeFromLibrary": "Alih keluar daripada pustaka",
+      "removeFromPlaylist": "Alih keluar daripada senarai main"
     },
     "playlists": {
       "title": "Senarai main",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Nama senarai main",
       "empty": "Tiada senarai main",
       "itemsCount_one": "{{count}} trek",
-      "itemsCount_other": "{{count}} trek"
+      "itemsCount_other": "{{count}} trek",
+      "selectHint": "Pilih senarai main atau buat yang baharu.",
+      "emptyPlaylist": "Senarai main ini kosong. Tambah trek melalui menu trek."
     },
     "importSuccess_one": "{{count}} fail ditambah ke pustaka.",
     "importSuccess_other": "{{count}} fail ditambah ke pustaka.",

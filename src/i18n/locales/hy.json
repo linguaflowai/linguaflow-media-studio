@@ -52,7 +52,8 @@
       "editTags": "Խմբագրել Tags և շապիկը",
       "openInEditor": "Բացել խմբագրիչում",
       "toggleFavorite": "Ավելացնել/հեռացնել ընտրյալներից",
-      "removeFromLibrary": "Հեռացնել մեդիադարանից"
+      "removeFromLibrary": "Հեռացնել մեդիադարանից",
+      "removeFromPlaylist": "Հեռացնել երգացանկից"
     },
     "playlists": {
       "title": "Նվագացանկեր",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Նվագացանկի անունը",
       "empty": "Նվագացանկեր չկան",
       "itemsCount_one": "{{count}} երգ",
-      "itemsCount_other": "{{count}} երգ"
+      "itemsCount_other": "{{count}} երգ",
+      "selectHint": "Ընտրեք երգացանկ կամ ստեղծեք նորը։",
+      "emptyPlaylist": "Այս երգացանկը դատարկ է։ Ավելացրեք ստեղծագործություններ երգի ընտրացանկի միջոցով։"
     },
     "importSuccess_one": "{{count}} ֆայլ ավելացվեց մեդիադարանին։",
     "importSuccess_other": "{{count}} ֆայլ ավելացվեց մեդիադարանին։",

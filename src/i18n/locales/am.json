@@ -52,7 +52,8 @@
       "editTags": "Tags እና ሽፋን አርትዕ",
       "openInEditor": "በአርታኢ ውስጥ ክፈት",
       "toggleFavorite": "ተወዳጅነትን ቀያይር",
-      "removeFromLibrary": "ከቤተ-መጽሐፍት አስወግድ"
+      "removeFromLibrary": "ከቤተ-መጽሐፍት አስወግድ",
+      "removeFromPlaylist": "ከአጫዋች ዝርዝር አስወግድ"
     },
     "playlists": {
       "title": "የማጫወቻ ዝርዝሮች",
@@ -60,7 +61,9 @@
       "namePlaceholder": "የማጫወቻ ዝርዝር ስም",
       "empty": "ምንም የማጫወቻ ዝርዝሮች የሉም",
       "itemsCount_one": "{{count}} ርዕስ",
-      "itemsCount_other": "{{count}} ርዕሶች"
+      "itemsCount_other": "{{count}} ርዕሶች",
+      "selectHint": "አጫዋች ዝርዝር ይምረጡ ወይም አዲስ ይፍጠሩ።",
+      "emptyPlaylist": "ይህ አጫዋች ዝርዝር ባዶ ነው። በትራክ ምናሌው በኩል ሙዚቃዎችን ያክሉ።"
     },
     "importSuccess_one": "{{count}} ፋይል ወደ ቤተ-መጽሐፍት ታክሏል።",
     "importSuccess_other": "{{count}} ፋይሎች ወደ ቤተ-መጽሐፍት ታክለዋል።",

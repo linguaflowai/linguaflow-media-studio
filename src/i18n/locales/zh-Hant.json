@@ -52,7 +52,8 @@
       "editTags": "編輯 Tags 與封面",
       "openInEditor": "在編輯器中開啟",
       "toggleFavorite": "切換喜愛",
-      "removeFromLibrary": "從媒體庫移除"
+      "removeFromLibrary": "從媒體庫移除",
+      "removeFromPlaylist": "從播放清單中移除"
     },
     "playlists": {
       "title": "播放清單",
@@ -60,7 +61,9 @@
       "namePlaceholder": "播放清單名稱",
       "empty": "沒有播放清單",
       "itemsCount_one": "{{count}} 首曲目",
-      "itemsCount_other": "{{count}} 首曲目"
+      "itemsCount_other": "{{count}} 首曲目",
+      "selectHint": "選擇播放清單或建立新清單。",
+      "emptyPlaylist": "此播放清單為空。請透過曲目選單新增曲目。"
     },
     "importSuccess_one": "已將 {{count}} 個檔案新增至媒體庫。",
     "importSuccess_other": "已將 {{count}} 個檔案新增至媒體庫。",

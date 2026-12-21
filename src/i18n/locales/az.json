@@ -52,7 +52,8 @@
       "editTags": "Tags və üzlükləri redaktə et",
       "openInEditor": "Redaktorda aç",
       "toggleFavorite": "Seçilmişlərə əlavə et/sil",
-      "removeFromLibrary": "Media kitabxanasından sil"
+      "removeFromLibrary": "Media kitabxanasından sil",
+      "removeFromPlaylist": "Pleylistdən sil"
     },
     "playlists": {
       "title": "Pleylistlər",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Pleylist adı",
       "empty": "Heç bir pleylist yoxdur",
       "itemsCount_one": "{{count}} trek",
-      "itemsCount_other": "{{count}} trek"
+      "itemsCount_other": "{{count}} trek",
+      "selectHint": "Pleylist seçin və ya yenisini yaradın.",
+      "emptyPlaylist": "Bu pleylist boşdur. Trekin menyusundan istifadə edərək trek əlavə edin."
     },
     "importSuccess_one": "{{count}} fayl media kitabxanasına əlavə edildi.",
     "importSuccess_other": "{{count}} fayl media kitabxanasına əlavə edildi.",

@@ -52,7 +52,8 @@
       "editTags": "Muokkaa tageja ja kansikuvaa",
       "openInEditor": "Avaa editorissa",
       "toggleFavorite": "Lisää/poista suosikeista",
-      "removeFromLibrary": "Poista kirjastosta"
+      "removeFromLibrary": "Poista kirjastosta",
+      "removeFromPlaylist": "Poista soittolistalta"
     },
     "playlists": {
       "title": "Soittolistat",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Soittolistan nimi",
       "empty": "Ei soittolistoja",
       "itemsCount_one": "{{count}} kappale",
-      "itemsCount_other": "{{count}} kappaletta"
+      "itemsCount_other": "{{count}} kappaletta",
+      "selectHint": "Valitse soittolista tai luo uusi.",
+      "emptyPlaylist": "Tämä soittolista on tyhjä. Lisää kappaleita kappaleen valikon kautta."
     },
     "importSuccess_one": "{{count}} tiedosto lisätty kirjastoon.",
     "importSuccess_other": "{{count}} tiedostoa lisätty kirjastoon.",

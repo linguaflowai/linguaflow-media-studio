@@ -52,7 +52,8 @@
       "editTags": "Редагувати теги та обкладинку",
       "openInEditor": "Відкрити в редакторі",
       "toggleFavorite": "Додати/видалити з обраного",
-      "removeFromLibrary": "Видалити з медіатеки"
+      "removeFromLibrary": "Видалити з медіатеки",
+      "removeFromPlaylist": "Видалити з плейлиста"
     },
     "playlists": {
       "title": "Плейлисти",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Назва плейлиста",
       "empty": "Немає плейлистів",
       "itemsCount_one": "{{count}} трек",
-      "itemsCount_other": "{{count}} треків"
+      "itemsCount_other": "{{count}} треків",
+      "selectHint": "Виберіть плейлист або створіть новий.",
+      "emptyPlaylist": "Цей плейлист порожній. Додайте треки через меню треку."
     },
     "importSuccess_one": "{{count}} файл додано до медіатеки.",
     "importSuccess_other": "{{count}} файлів додано до медіатеки.",

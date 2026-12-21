@@ -52,7 +52,8 @@
       "editTags": "ट्याग र कभर सम्पादन गर्नुहोस्",
       "openInEditor": "सम्पादकमा खोल्नुहोस्",
       "toggleFavorite": "मनपर्नेमा थप्नुहोस्/हटाउनुहोस्",
-      "removeFromLibrary": "लाइब्रेरीबाट हटाउनुहोस्"
+      "removeFromLibrary": "लाइब्रेरीबाट हटाउनुहोस्",
+      "removeFromPlaylist": "प्लेलिस्टबाट हटाउनुहोस्"
     },
     "playlists": {
       "title": "प्लेलिस्टहरू",
@@ -60,7 +61,9 @@
       "namePlaceholder": "प्लेलिस्टको नाम",
       "empty": "कुनै प्लेलिस्ट छैन",
       "itemsCount_one": "{{count}} ट्र्याक",
-      "itemsCount_other": "{{count}} ट्र्याकहरू"
+      "itemsCount_other": "{{count}} ट्र्याकहरू",
+      "selectHint": "एउटा प्लेलिस्ट छान्नुहोस् वा नयाँ सिर्जना गर्नुहोस्।",
+      "emptyPlaylist": "यो प्लेलिस्ट खाली छ। ट्र्याकको मेनुबाट गीतहरू थप्नुहोस्।"
     },
     "importSuccess_one": "{{count}} फाइल लाइब्रेरीमा थपियो।",
     "importSuccess_other": "{{count}} फाइलहरू लाइब्रेरीमा थपिए।",

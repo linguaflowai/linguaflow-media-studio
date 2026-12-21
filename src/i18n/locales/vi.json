@@ -52,7 +52,8 @@
       "editTags": "Chỉnh sửa Tags & ảnh bìa",
       "openInEditor": "Mở trong trình chỉnh sửa",
       "toggleFavorite": "Thêm/Xóa yêu thích",
-      "removeFromLibrary": "Xóa khỏi thư viện"
+      "removeFromLibrary": "Xóa khỏi thư viện",
+      "removeFromPlaylist": "Xóa khỏi danh sách phát"
     },
     "playlists": {
       "title": "Danh sách phát",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Tên danh sách phát",
       "empty": "Không có danh sách phát nào",
       "itemsCount_one": "{{count}} bài",
-      "itemsCount_other": "{{count}} bài"
+      "itemsCount_other": "{{count}} bài",
+      "selectHint": "Chọn một danh sách phát hoặc tạo danh sách mới.",
+      "emptyPlaylist": "Danh sách phát này đang trống. Hãy thêm bài hát thông qua menu của bài hát."
     },
     "importSuccess_one": "Đã thêm {{count}} tệp vào thư viện.",
     "importSuccess_other": "Đã thêm {{count}} tệp vào thư viện.",

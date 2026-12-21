@@ -52,7 +52,8 @@
       "editTags": "Upraviť tagy a obal",
       "openInEditor": "Otvoriť v editore",
       "toggleFavorite": "Prepnúť obľúbené",
-      "removeFromLibrary": "Odstrániť z knižnice"
+      "removeFromLibrary": "Odstrániť z knižnice",
+      "removeFromPlaylist": "Odstrániť zo zoznamu skladieb"
     },
     "playlists": {
       "title": "Zoznamy skladieb",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Názov zoznamu",
       "empty": "Žiadne zoznamy skladieb",
       "itemsCount_one": "{{count}} skladba",
-      "itemsCount_other": "{{count}} skladieb"
+      "itemsCount_other": "{{count}} skladieb",
+      "selectHint": "Vyberte zoznam skladieb alebo vytvorte nový.",
+      "emptyPlaylist": "Tento zoznam skladieb je prázdny. Pridajte skladby cez ponuku skladby."
     },
     "importSuccess_one": "{{count}} súbor pridaný do knižnice.",
     "importSuccess_other": "{{count}} súborov pridaných do knižnice.",

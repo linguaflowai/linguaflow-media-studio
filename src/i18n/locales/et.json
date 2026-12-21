@@ -52,7 +52,8 @@
       "editTags": "Muuda silte ja kaant",
       "openInEditor": "Ava redaktoris",
       "toggleFavorite": "Lisa/eemalda lemmikutest",
-      "removeFromLibrary": "Eemalda meediateegist"
+      "removeFromLibrary": "Eemalda meediateegist",
+      "removeFromPlaylist": "Eemalda esitusloendist"
     },
     "playlists": {
       "title": "Esitusloendid",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Esitusloendi nimi",
       "empty": "Esitusloendeid pole",
       "itemsCount_one": "{{count}} lugu",
-      "itemsCount_other": "{{count}} lugu"
+      "itemsCount_other": "{{count}} lugu",
+      "selectHint": "Vali esitusloend või loo uus.",
+      "emptyPlaylist": "See esitusloend on tühi. Lisa lugusid loo menüü kaudu."
     },
     "importSuccess_one": "{{count}} fail lisatud meediateeki.",
     "importSuccess_other": "{{count}} faili lisatud meediateeki.",

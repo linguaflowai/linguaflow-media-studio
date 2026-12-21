@@ -52,7 +52,8 @@
       "editTags": "Editatu Tags & Cover",
       "openInEditor": "Ireki editorean",
       "toggleFavorite": "Gehitu/kendu gogokoetatik",
-      "removeFromLibrary": "Kendu liburutegitik"
+      "removeFromLibrary": "Kendu liburutegitik",
+      "removeFromPlaylist": "Kendu erreprodukzio-zerrendatik"
     },
     "playlists": {
       "title": "Erreprodukzio-zerrendak",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Erreprodukzio-zerrendaren izena",
       "empty": "Ez dago erreprodukzio-zerrendarik",
       "itemsCount_one": "{{count}} pista",
-      "itemsCount_other": "{{count}} pista"
+      "itemsCount_other": "{{count}} pista",
+      "selectHint": "Hautatu erreprodukzio-zerrenda bat edo sortu berri bat.",
+      "emptyPlaylist": "Erreprodukzio-zerrenda hau hutsik dago. Gehitu abestiak abesti baten menuaren bidez."
     },
     "importSuccess_one": "Fitxategi {{count}} gehitu da liburutegira.",
     "importSuccess_other": "{{count}} fitxategi gehitu dira liburutegira.",

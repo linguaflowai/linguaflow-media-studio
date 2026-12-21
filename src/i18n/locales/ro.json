@@ -52,7 +52,8 @@
       "editTags": "Editează Tags și copertă",
       "openInEditor": "Deschide în editor",
       "toggleFavorite": "Adaugă/elimină de la favorite",
-      "removeFromLibrary": "Elimină din bibliotecă"
+      "removeFromLibrary": "Elimină din bibliotecă",
+      "removeFromPlaylist": "Elimină din playlist"
     },
     "playlists": {
       "title": "Liste de redare",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Nume listă de redare",
       "empty": "Nicio listă de redare",
       "itemsCount_one": "{{count}} piesă",
-      "itemsCount_other": "{{count}} piese"
+      "itemsCount_other": "{{count}} piese",
+      "selectHint": "Selectează un playlist sau creează unul nou.",
+      "emptyPlaylist": "Acest playlist este gol. Adaugă piese folosind meniul unei piese."
     },
     "importSuccess_one": "{{count}} fișier adăugat în bibliotecă.",
     "importSuccess_other": "{{count}} fișiere adăugate în bibliotecă.",

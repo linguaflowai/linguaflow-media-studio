@@ -52,7 +52,8 @@
       "editTags": "Redigera Tags & omslag",
       "openInEditor": "Öppna i editor",
       "toggleFavorite": "Växla favorit",
-      "removeFromLibrary": "Ta bort från biblioteket"
+      "removeFromLibrary": "Ta bort från biblioteket",
+      "removeFromPlaylist": "Ta bort från spellista"
     },
     "playlists": {
       "title": "Spellistor",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Spellistans namn",
       "empty": "Inga spellistor tillgängliga",
       "itemsCount_one": "{{count}} spår",
-      "itemsCount_other": "{{count}} spår"
+      "itemsCount_other": "{{count}} spår",
+      "selectHint": "Välj en spellista eller skapa en ny.",
+      "emptyPlaylist": "Den här spellistan är tom. Lägg till spår via menyn för ett spår."
     },
     "importSuccess_one": "{{count}} fil har lagts till i biblioteket.",
     "importSuccess_other": "{{count}} filer har lagts till i biblioteket.",

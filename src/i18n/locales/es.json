@@ -52,7 +52,8 @@
       "editTags": "Editar Tags y carátula",
       "openInEditor": "Abrir en el editor",
       "toggleFavorite": "Alternar favorito",
-      "removeFromLibrary": "Eliminar de la biblioteca"
+      "removeFromLibrary": "Eliminar de la biblioteca",
+      "removeFromPlaylist": "Eliminar de la lista de reproducción"
     },
     "playlists": {
       "title": "Listas de reproducción",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Nombre de la lista de reproducción",
       "empty": "No hay listas de reproducción",
       "itemsCount_one": "{{count}} pista",
-      "itemsCount_other": "{{count}} pistas"
+      "itemsCount_other": "{{count}} pistas",
+      "selectHint": "Selecciona una lista de reproducción o crea una nueva.",
+      "emptyPlaylist": "Esta lista de reproducción está vacía. Añade pistas desde el menú de una pista."
     },
     "importSuccess_one": "{{count}} archivo añadido a la biblioteca.",
     "importSuccess_other": "{{count}} archivos añadidos a la biblioteca.",

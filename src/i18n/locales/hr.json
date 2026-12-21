@@ -52,7 +52,8 @@
       "editTags": "Uredi Tags & Cover",
       "openInEditor": "Otvori u uređivaču",
       "toggleFavorite": "Dodaj/ukloni iz favorita",
-      "removeFromLibrary": "Ukloni iz medijateke"
+      "removeFromLibrary": "Ukloni iz medijateke",
+      "removeFromPlaylist": "Ukloni iz popisa za reprodukciju"
     },
     "playlists": {
       "title": "Liste za reprodukciju",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Naziv liste za reprodukciju",
       "empty": "Nema listi za reprodukciju",
       "itemsCount_one": "{{count}} zapis",
-      "itemsCount_other": "{{count}} zapisa"
+      "itemsCount_other": "{{count}} zapisa",
+      "selectHint": "Odaberite popis za reprodukciju ili stvorite novi.",
+      "emptyPlaylist": "Ovaj je popis za reprodukciju prazan. Dodajte zapise putem izbornika zapisa."
     },
     "importSuccess_one": "{{count}} datoteka dodana u medijateku.",
     "importSuccess_other": "{{count}} datoteka dodano u medijateku.",

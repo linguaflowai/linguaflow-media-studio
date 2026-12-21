@@ -52,7 +52,8 @@
       "editTags": "Redaguoti Tags ir viršelį",
       "openInEditor": "Atidaryti redaktoriuje",
       "toggleFavorite": "Pridėti prie mėgstamiausių",
-      "removeFromLibrary": "Pašalinti iš mediatekos"
+      "removeFromLibrary": "Pašalinti iš mediatekos",
+      "removeFromPlaylist": "Pašalinti iš grojaraščio"
     },
     "playlists": {
       "title": "Grojaraščiai",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Grojaraščio pavadinimas",
       "empty": "Grojaraščių nėra",
       "itemsCount_one": "{{count}} kūrinys",
-      "itemsCount_other": "{{count}} kūriniai"
+      "itemsCount_other": "{{count}} kūriniai",
+      "selectHint": "Pasirinkite grojaraštį arba sukurkite naują.",
+      "emptyPlaylist": "Šis grojaraštis tuščias. Pridėkite kūrinių naudodami kūrinio meniu."
     },
     "importSuccess_one": "{{count}} failas pridėtas į mediateką.",
     "importSuccess_other": "{{count}} failai pridėti į mediateką.",

@@ -52,7 +52,8 @@
       "editTags": "Tags & കവർ എഡിറ്റ് ചെയ്യുക",
       "openInEditor": "എഡിറ്ററിൽ തുറക്കുക",
       "toggleFavorite": "പ്രിയപ്പെട്ടവയിലേക്ക് മാറ്റുക",
-      "removeFromLibrary": "ലൈബ്രറിയിൽ നിന്ന് നീക്കം ചെയ്യുക"
+      "removeFromLibrary": "ലൈബ്രറിയിൽ നിന്ന് നീക്കം ചെയ്യുക",
+      "removeFromPlaylist": "പ്ലേലിസ്റ്റിൽ നിന്ന് നീക്കം ചെയ്യുക"
     },
     "playlists": {
       "title": "പ്ലേലിസ്റ്റുകൾ",
@@ -60,7 +61,9 @@
       "namePlaceholder": "പ്ലേലിസ്റ്റ് പേര്",
       "empty": "പ്ലേലിസ്റ്റുകൾ ഒന്നുമില്ല",
       "itemsCount_one": "{{count}} ട്രാക്ക്",
-      "itemsCount_other": "{{count}} ട്രാക്കുകൾ"
+      "itemsCount_other": "{{count}} ട്രാക്കുകൾ",
+      "selectHint": "ഒരു പ്ലേലിസ്റ്റ് തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ പുതിയൊരെണ്ണം സൃഷ്ടിക്കുക.",
+      "emptyPlaylist": "ഈ പ്ലേലിസ്റ്റ് കാലിയാണ്. ട്രാക്ക് മെനു വഴി ഗാനങ്ങൾ ചേർക്കുക."
     },
     "importSuccess_one": "{{count}} ഫയൽ ലൈബ്രറിയിലേക്ക് ചേർത്തു.",
     "importSuccess_other": "{{count}} ഫയലുകൾ ലൈബ്രറിയിലേക്ക് ചേർത്തു.",

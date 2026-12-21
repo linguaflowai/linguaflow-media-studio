@@ -52,7 +52,8 @@
       "editTags": "Tags ও কভার সম্পাদনা করুন",
       "openInEditor": "এডিটরে খুলুন",
       "toggleFavorite": "ফেভারিট টগল করুন",
-      "removeFromLibrary": "লাইব্রেরি থেকে সরান"
+      "removeFromLibrary": "লাইব্রেরি থেকে সরান",
+      "removeFromPlaylist": "প্লেলিস্ট থেকে সরান"
     },
     "playlists": {
       "title": "প্লেলিস্ট",
@@ -60,7 +61,9 @@
       "namePlaceholder": "প্লেলিস্টের নাম",
       "empty": "কোনো প্লেলিস্ট নেই",
       "itemsCount_one": "{{count}}টি ট্র্যাক",
-      "itemsCount_other": "{{count}}টি ট্র্যাক"
+      "itemsCount_other": "{{count}}টি ট্র্যাক",
+      "selectHint": "একটি প্লেলিস্ট নির্বাচন করুন অথবা নতুন তৈরি করুন।",
+      "emptyPlaylist": "এই প্লেলিস্টটি খালি। কোনো ট্র্যাকের মেনু থেকে ট্র্যাক যোগ করুন।"
     },
     "importSuccess_one": "{{count}}টি ফাইল লাইব্রেরিতে যোগ করা হয়েছে।",
     "importSuccess_other": "{{count}}টি ফাইল লাইব্রেরিতে যোগ করা হয়েছে।",

@@ -52,7 +52,8 @@
       "editTags": "Tags සහ කවරය සංස්කරණය කරන්න",
       "openInEditor": "සංස්කාරකයේ විවෘත කරන්න",
       "toggleFavorite": "ප්‍රියතම ලෙස සලකුණු කරන්න",
-      "removeFromLibrary": "පුස්තකාලයෙන් ඉවත් කරන්න"
+      "removeFromLibrary": "පුස්තකාලයෙන් ඉවත් කරන්න",
+      "removeFromPlaylist": "ධාවන ලැයිස්තුවෙන් ඉවත් කරන්න"
     },
     "playlists": {
       "title": "ධාවන ලැයිස්තු",
@@ -60,7 +61,9 @@
       "namePlaceholder": "ධාවන ලැයිස්තුවේ නම",
       "empty": "ධාවන ලැයිස්තු නොමැත",
       "itemsCount_one": "අයිතම {{count}}යි",
-      "itemsCount_other": "අයිතම {{count}}යි"
+      "itemsCount_other": "අයිතම {{count}}යි",
+      "selectHint": "ධාවන ලැයිස්තුවක් තෝරන්න හෝ අලුතින් සාදන්න.",
+      "emptyPlaylist": "මෙම ධාවන ලැයිස්තුව හිස්ය. ගීතයක මෙනුව හරහා ගීත එක් කරන්න."
     },
     "importSuccess_one": "ගොනුව {{count}}ක් පුස්තකාලයට එක් කරන ලදී.",
     "importSuccess_other": "ගොනු {{count}}ක් පුස්තකාලයට එක් කරන ලදී.",

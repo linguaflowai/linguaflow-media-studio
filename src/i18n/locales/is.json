@@ -52,7 +52,8 @@
       "editTags": "Breyta Tags & Cover",
       "openInEditor": "Opna í ritli",
       "toggleFavorite": "Breyta eftirlæti",
-      "removeFromLibrary": "Fjarlægja úr safni"
+      "removeFromLibrary": "Fjarlægja úr safni",
+      "removeFromPlaylist": "Fjarlægja af spilunarlista"
     },
     "playlists": {
       "title": "Spilunarlistar",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Heiti spilunarlista",
       "empty": "Engir spilunarlistar til staðar",
       "itemsCount_one": "{{count}} lag",
-      "itemsCount_other": "{{count}} lög"
+      "itemsCount_other": "{{count}} lög",
+      "selectHint": "Veldu spilunarlista eða búðu til nýjan.",
+      "emptyPlaylist": "Þessi spilunarlisti er tómur. Bættu lögum við í gegnum valmynd lagsins."
     },
     "importSuccess_one": "{{count}} skrá bætt við safnið.",
     "importSuccess_other": "{{count}} skrár bætt við safnið.",

@@ -52,7 +52,8 @@
       "editTags": "Tags & borító szerkesztése",
       "openInEditor": "Megnyitás a szerkesztőben",
       "toggleFavorite": "Kedvenc hozzáadása/eltávolítása",
-      "removeFromLibrary": "Eltávolítás a médiatárból"
+      "removeFromLibrary": "Eltávolítás a médiatárból",
+      "removeFromPlaylist": "Eltávolítás a lejátszási listáról"
     },
     "playlists": {
       "title": "Lejátszási listák",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Lejátszási lista neve",
       "empty": "Nincsenek lejátszási listák",
       "itemsCount_one": "{{count}} elem",
-      "itemsCount_other": "{{count}} elem"
+      "itemsCount_other": "{{count}} elem",
+      "selectHint": "Válassz ki egy lejátszási listát, vagy hozz létre egy újat.",
+      "emptyPlaylist": "Ez a lejátszási lista üres. Adj hozzá elemeket egy fájl menüjéből."
     },
     "importSuccess_one": "{{count}} fájl hozzáadva a médiatárhoz.",
     "importSuccess_other": "{{count}} fájl hozzáadva a médiatárhoz.",

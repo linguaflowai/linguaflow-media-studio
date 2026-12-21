@@ -52,7 +52,8 @@
       "editTags": "Rediger Tags & Cover",
       "openInEditor": "Åpne i editor",
       "toggleFavorite": "Legg til/fjern favoritt",
-      "removeFromLibrary": "Fjern fra bibliotek"
+      "removeFromLibrary": "Fjern fra bibliotek",
+      "removeFromPlaylist": "Fjern fra spilleliste"
     },
     "playlists": {
       "title": "Spillelister",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Navn på spilleliste",
       "empty": "Ingen spillelister",
       "itemsCount_one": "{{count}} spor",
-      "itemsCount_other": "{{count}} spor"
+      "itemsCount_other": "{{count}} spor",
+      "selectHint": "Velg en spilleliste eller opprett en ny.",
+      "emptyPlaylist": "Denne spillelisten er tom. Legg til spor via menyen til et spor."
     },
     "importSuccess_one": "{{count}} fil lagt til i biblioteket.",
     "importSuccess_other": "{{count}} filer lagt til i biblioteket.",

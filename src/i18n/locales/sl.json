@@ -52,7 +52,8 @@
       "editTags": "Uredi Tags in ovitek",
       "openInEditor": "Odpri v urejevalniku",
       "toggleFavorite": "Dodaj/odstrani med priljubljene",
-      "removeFromLibrary": "Odstrani iz knjižnice"
+      "removeFromLibrary": "Odstrani iz knjižnice",
+      "removeFromPlaylist": "Odstrani iz seznama predvajanja"
     },
     "playlists": {
       "title": "Seznami predvajanja",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Ime seznama predvajanja",
       "empty": "Ni seznamov predvajanja",
       "itemsCount_one": "{{count}} skladba",
-      "itemsCount_other": "{{count}} skladb"
+      "itemsCount_other": "{{count}} skladb",
+      "selectHint": "Izberite seznam predvajanja ali ustvarite novega.",
+      "emptyPlaylist": "Ta seznam predvajanja je prazen. Skladbe dodajte prek menija posamezne skladbe."
     },
     "importSuccess_one": "V knjižnico je bila dodana {{count}} datoteka.",
     "importSuccess_other": "V knjižnico je bilo dodanih {{count}} datotek.",

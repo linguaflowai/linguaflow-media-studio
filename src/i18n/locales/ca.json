@@ -52,7 +52,8 @@
       "editTags": "Editar Tags i portada",
       "openInEditor": "Obrir a l'editor",
       "toggleFavorite": "Canvia l'estat de favorit",
-      "removeFromLibrary": "Elimina de la biblioteca"
+      "removeFromLibrary": "Elimina de la biblioteca",
+      "removeFromPlaylist": "Elimina de la llista de reproducció"
     },
     "playlists": {
       "title": "Llistes de reproducció",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Nom de la llista de reproducció",
       "empty": "No hi ha cap llista de reproducció",
       "itemsCount_one": "{{count}} pista",
-      "itemsCount_other": "{{count}} pistes"
+      "itemsCount_other": "{{count}} pistes",
+      "selectHint": "Selecciona una llista de reproducció o crea'n una de nova.",
+      "emptyPlaylist": "Aquesta llista de reproducció és buida. Afegeix-hi títols des del menú d'una pista."
     },
     "importSuccess_one": "S'ha afegit {{count}} fitxer a la biblioteca.",
     "importSuccess_other": "S'han afegit {{count}} fitxers a la biblioteca.",

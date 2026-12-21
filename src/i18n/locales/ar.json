@@ -52,7 +52,8 @@
       "editTags": "تعديل Tags والغلاف",
       "openInEditor": "فتح في المحرر",
       "toggleFavorite": "تبديل المفضلة",
-      "removeFromLibrary": "إزالة من المكتبة"
+      "removeFromLibrary": "إزالة من المكتبة",
+      "removeFromPlaylist": "إزالة من قائمة التشغيل"
     },
     "playlists": {
       "title": "قوائم التشغيل",
@@ -60,7 +61,9 @@
       "namePlaceholder": "اسم قائمة التشغيل",
       "empty": "لا توجد قوائم تشغيل",
       "itemsCount_one": "{{count}} مقطع",
-      "itemsCount_other": "{{count}} مقاطع"
+      "itemsCount_other": "{{count}} مقاطع",
+      "selectHint": "اختر قائمة تشغيل أو أنشئ واحدة جديدة.",
+      "emptyPlaylist": "قائمة التشغيل هذه فارغة. أضف مقاطع من خلال قائمة أي مقطع."
     },
     "importSuccess_one": "تمت إضافة {{count}} ملف إلى المكتبة.",
     "importSuccess_other": "تمت إضافة {{count}} ملفات إلى المكتبة.",

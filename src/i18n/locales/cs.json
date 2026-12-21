@@ -52,7 +52,8 @@
       "editTags": "Upravit Tags & Cover",
       "openInEditor": "Otevřít v editoru",
       "toggleFavorite": "Přepnout oblíbené",
-      "removeFromLibrary": "Odstranit z knihovny"
+      "removeFromLibrary": "Odstranit z knihovny",
+      "removeFromPlaylist": "Odebrat z playlistu"
     },
     "playlists": {
       "title": "Seznamy skladeb",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Název seznamu skladeb",
       "empty": "Žádné seznamy skladeb",
       "itemsCount_one": "{{count}} skladba",
-      "itemsCount_other": "{{count}} skladeb"
+      "itemsCount_other": "{{count}} skladeb",
+      "selectHint": "Vyberte playlist nebo vytvořte nový.",
+      "emptyPlaylist": "Tento playlist je prázdný. Přidejte skladby pomocí nabídky u jednotlivých skladeb."
     },
     "importSuccess_one": "Do knihovny byl přidán {{count}} soubor.",
     "importSuccess_other": "Do knihovny bylo přidáno {{count}} souborů.",

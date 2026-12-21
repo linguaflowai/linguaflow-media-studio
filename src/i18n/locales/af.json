@@ -52,7 +52,8 @@
       "editTags": "Wysig Tags & omslag",
       "openInEditor": "Maak oop in redigeerder",
       "toggleFavorite": "Wissel gunsteling",
-      "removeFromLibrary": "Verwyder uit mediabiblioteek"
+      "removeFromLibrary": "Verwyder uit mediabiblioteek",
+      "removeFromPlaylist": "Verwyder uit snitlys"
     },
     "playlists": {
       "title": "Snitlyste",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Snitlysnaam",
       "empty": "Geen snitlyste beskikbaar nie",
       "itemsCount_one": "{{count}} snit",
-      "itemsCount_other": "{{count}} snitte"
+      "itemsCount_other": "{{count}} snitte",
+      "selectHint": "Kies 'n snitlys of skep 'n nuwe een.",
+      "emptyPlaylist": "Hierdie snitlys is leeg. Voeg snitte by via die kieslys van 'n snit."
     },
     "importSuccess_one": "{{count}} lêer by mediabiblioteek gevoeg.",
     "importSuccess_other": "{{count}} lêers by mediabiblioteek gevoeg.",

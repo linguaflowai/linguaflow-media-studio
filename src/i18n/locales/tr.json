@@ -52,7 +52,8 @@
       "editTags": "Tags & Kapak resmini düzenle",
       "openInEditor": "Düzenleyicide aç",
       "toggleFavorite": "Favorilere ekle/çıkar",
-      "removeFromLibrary": "Kitaplıktan kaldır"
+      "removeFromLibrary": "Kitaplıktan kaldır",
+      "removeFromPlaylist": "Çalma listesinden kaldır"
     },
     "playlists": {
       "title": "Oynatma Listeleri",
@@ -60,7 +61,9 @@
       "namePlaceholder": "Oynatma listesi adı",
       "empty": "Henüz oynatma listesi yok",
       "itemsCount_one": "{{count}} parça",
-      "itemsCount_other": "{{count}} parça"
+      "itemsCount_other": "{{count}} parça",
+      "selectHint": "Bir çalma listesi seçin veya yeni bir tane oluşturun.",
+      "emptyPlaylist": "Bu çalma listesi boş. Bir parçanın menüsünü kullanarak parça ekleyin."
     },
     "importSuccess_one": "{{count}} dosya kitaplığa eklendi.",
     "importSuccess_other": "{{count}} dosya kitaplığa eklendi.",
