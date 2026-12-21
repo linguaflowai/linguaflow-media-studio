@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} lêer by mediabiblioteek gevoeg.",
     "importSuccess_other": "{{count}} lêers by mediabiblioteek gevoeg.",
-    "sharedReceived": "Gedeelde medialêer is geïmporteer."
+    "sharedReceived": "Gedeelde medialêer is geïmporteer.",
+    "audioGroups": {
+      "title": "Titel",
+      "artist": "Kunstenaar",
+      "album": "Album",
+      "genre": "Genre"
+    }
   },
   "player": {
     "nowPlaying": "Speel nou",

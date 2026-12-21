@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} ఫైల్ లైబ్రరీకి జోడించబడింది.",
     "importSuccess_other": "{{count}} ఫైళ్లు లైబ్రరీకి జోడించబడ్డాయి.",
-    "sharedReceived": "షేర్ చేసిన మీడియా ఫైల్ దిగుమతి చేయబడింది."
+    "sharedReceived": "షేర్ చేసిన మీడియా ఫైల్ దిగుమతి చేయబడింది.",
+    "audioGroups": {
+      "title": "శీర్షిక",
+      "artist": "కళాకారుడు",
+      "album": "ఆల్బమ్",
+      "genre": "జానర్"
+    }
   },
   "player": {
     "nowPlaying": "ప్రస్తుతం ప్లే అవుతోంది",

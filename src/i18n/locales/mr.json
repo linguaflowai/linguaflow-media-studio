@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} फाइल लायब्ररीमध्ये जोडली.",
     "importSuccess_other": "{{count}} फाइल्स लायब्ररीमध्ये जोडल्या.",
-    "sharedReceived": "शेअर केलेली मीडिया फाइल इम्पोर्ट केली आहे."
+    "sharedReceived": "शेअर केलेली मीडिया फाइल इम्पोर्ट केली आहे.",
+    "audioGroups": {
+      "title": "शीर्षक",
+      "artist": "कलाकार",
+      "album": "आल्बम",
+      "genre": "शैली"
+    }
   },
   "player": {
     "nowPlaying": "सध्या सुरू आहे",

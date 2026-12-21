@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "已将 {{count}} 个文件添加到媒体库。",
     "importSuccess_other": "已将 {{count}} 个文件添加到媒体库。",
-    "sharedReceived": "已导入共享的媒体文件。"
+    "sharedReceived": "已导入共享的媒体文件。",
+    "audioGroups": {
+      "title": "标题",
+      "artist": "艺术家",
+      "album": "专辑",
+      "genre": "流派"
+    }
   },
   "player": {
     "nowPlaying": "正在播放",

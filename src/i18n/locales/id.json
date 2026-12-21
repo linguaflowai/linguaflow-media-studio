@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} file ditambahkan ke pustaka.",
     "importSuccess_other": "{{count}} file ditambahkan ke pustaka.",
-    "sharedReceived": "File media yang dibagikan telah diimpor."
+    "sharedReceived": "File media yang dibagikan telah diimpor.",
+    "audioGroups": {
+      "title": "Judul",
+      "artist": "Artis",
+      "album": "Album",
+      "genre": "Genre"
+    }
   },
   "player": {
     "nowPlaying": "Sedang Diputar",

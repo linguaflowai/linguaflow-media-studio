@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "เพิ่มไฟล์ {{count}} รายการลงในคลังสื่อแล้ว",
     "importSuccess_other": "เพิ่มไฟล์ {{count}} รายการลงในคลังสื่อแล้ว",
-    "sharedReceived": "นำเข้าสื่อที่แชร์เรียบร้อยแล้ว"
+    "sharedReceived": "นำเข้าสื่อที่แชร์เรียบร้อยแล้ว",
+    "audioGroups": {
+      "title": "ชื่อเพลง",
+      "artist": "ศิลปิน",
+      "album": "อัลบั้ม",
+      "genre": "แนวเพลง"
+    }
   },
   "player": {
     "nowPlaying": "กำลังเล่น",

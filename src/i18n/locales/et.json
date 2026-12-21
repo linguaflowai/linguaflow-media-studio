@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} fail lisatud meediateeki.",
     "importSuccess_other": "{{count}} faili lisatud meediateeki.",
-    "sharedReceived": "Jagatud meediafail imporditi."
+    "sharedReceived": "Jagatud meediafail imporditi.",
+    "audioGroups": {
+      "title": "Pealkiri",
+      "artist": "Esitaja",
+      "album": "Album",
+      "genre": "Žanr"
+    }
   },
   "player": {
     "nowPlaying": "Praegu esitatakse",

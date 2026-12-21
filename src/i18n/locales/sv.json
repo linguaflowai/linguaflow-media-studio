@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} fil har lagts till i biblioteket.",
     "importSuccess_other": "{{count}} filer har lagts till i biblioteket.",
-    "sharedReceived": "Delad mediafil har importerats."
+    "sharedReceived": "Delad mediafil har importerats.",
+    "audioGroups": {
+      "title": "Titel",
+      "artist": "Artist",
+      "album": "Album",
+      "genre": "Genre"
+    }
   },
   "player": {
     "nowPlaying": "Spelas nu",

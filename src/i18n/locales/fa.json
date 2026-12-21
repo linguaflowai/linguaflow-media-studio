@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} فایل به کتابخانه اضافه شد.",
     "importSuccess_other": "{{count}} فایل به کتابخانه اضافه شد.",
-    "sharedReceived": "فایل رسانه‌ای اشتراک‌گذاری‌شده وارد شد."
+    "sharedReceived": "فایل رسانه‌ای اشتراک‌گذاری‌شده وارد شد.",
+    "audioGroups": {
+      "title": "عنوان",
+      "artist": "هنرمند",
+      "album": "آلبوم",
+      "genre": "سبک"
+    }
   },
   "player": {
     "nowPlaying": "در حال پخش",

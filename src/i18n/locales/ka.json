@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} ფაილი დაემატა მედიათეკას.",
     "importSuccess_other": "{{count}} ფაილი დაემატა მედიათეკას.",
-    "sharedReceived": "გაზიარებული მედიაფაილი იმპორტირებულია."
+    "sharedReceived": "გაზიარებული მედიაფაილი იმპორტირებულია.",
+    "audioGroups": {
+      "title": "სათაური",
+      "artist": "შემსრულებელი",
+      "album": "ალბომი",
+      "genre": "ჟანრი"
+    }
   },
   "player": {
     "nowPlaying": "მიმდინარე დაკვრა",

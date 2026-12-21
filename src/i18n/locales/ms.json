@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} fail ditambah ke pustaka.",
     "importSuccess_other": "{{count}} fail ditambah ke pustaka.",
-    "sharedReceived": "Fail media yang dikongsi telah diimport."
+    "sharedReceived": "Fail media yang dikongsi telah diimport.",
+    "audioGroups": {
+      "title": "Tajuk",
+      "artist": "Artis",
+      "album": "Album",
+      "genre": "Genre"
+    }
   },
   "player": {
     "nowPlaying": "Sedang dimainkan",

@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "V knjižnico je bila dodana {{count}} datoteka.",
     "importSuccess_other": "V knjižnico je bilo dodanih {{count}} datotek.",
-    "sharedReceived": "Deljena medijska datoteka je bila uvožena."
+    "sharedReceived": "Deljena medijska datoteka je bila uvožena.",
+    "audioGroups": {
+      "title": "Naslov",
+      "artist": "Izvajalec",
+      "album": "Album",
+      "genre": "Zvrst"
+    }
   },
   "player": {
     "nowPlaying": "Trenutno se predvaja",

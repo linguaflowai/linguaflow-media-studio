@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "S'ha afegit {{count}} fitxer a la biblioteca.",
     "importSuccess_other": "S'han afegit {{count}} fitxers a la biblioteca.",
-    "sharedReceived": "S'ha importat el fitxer multimèdia compartit."
+    "sharedReceived": "S'ha importat el fitxer multimèdia compartit.",
+    "audioGroups": {
+      "title": "Títol",
+      "artist": "Artista",
+      "album": "Àlbum",
+      "genre": "Gènere"
+    }
   },
   "player": {
     "nowPlaying": "S'està reproduint",

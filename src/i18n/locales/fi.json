@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} tiedosto lisätty kirjastoon.",
     "importSuccess_other": "{{count}} tiedostoa lisätty kirjastoon.",
-    "sharedReceived": "Jaettu mediatiedosto tuotiin kirjastoon."
+    "sharedReceived": "Jaettu mediatiedosto tuotiin kirjastoon.",
+    "audioGroups": {
+      "title": "Kappale",
+      "artist": "Esittäjä",
+      "album": "Albumi",
+      "genre": "Genre"
+    }
   },
   "player": {
     "nowPlaying": "Nyt toistetaan",

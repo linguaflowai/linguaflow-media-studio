@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} dosya kitaplığa eklendi.",
     "importSuccess_other": "{{count}} dosya kitaplığa eklendi.",
-    "sharedReceived": "Paylaşılan medya dosyası içe aktarıldı."
+    "sharedReceived": "Paylaşılan medya dosyası içe aktarıldı.",
+    "audioGroups": {
+      "title": "Başlık",
+      "artist": "Sanatçı",
+      "album": "Albüm",
+      "genre": "Tür"
+    }
   },
   "player": {
     "nowPlaying": "Şu An Çalınan",

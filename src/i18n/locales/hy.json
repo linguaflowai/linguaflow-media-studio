@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} ֆայլ ավելացվեց մեդիադարանին։",
     "importSuccess_other": "{{count}} ֆայլ ավելացվեց մեդիադարանին։",
-    "sharedReceived": "Համօգտագործվող մեդիաֆայլը ներմուծվել է։"
+    "sharedReceived": "Համօգտագործվող մեդիաֆայլը ներմուծվել է։",
+    "audioGroups": {
+      "title": "Վերնագիր",
+      "artist": "Կատարող",
+      "album": "Ալբոմ",
+      "genre": "Ժանր"
+    }
   },
   "player": {
     "nowPlaying": "Նվագարկվում է",

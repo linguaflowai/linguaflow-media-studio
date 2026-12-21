@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} файл добавлен в медиатеку.",
     "importSuccess_other": "{{count}} файлов добавлено в медиатеку.",
-    "sharedReceived": "Полученный медиафайл импортирован."
+    "sharedReceived": "Полученный медиафайл импортирован.",
+    "audioGroups": {
+      "title": "Название",
+      "artist": "Исполнитель",
+      "album": "Альбом",
+      "genre": "Жанр"
+    }
   },
   "player": {
     "nowPlaying": "Сейчас играет",

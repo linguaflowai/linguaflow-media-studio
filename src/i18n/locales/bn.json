@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}}টি ফাইল লাইব্রেরিতে যোগ করা হয়েছে।",
     "importSuccess_other": "{{count}}টি ফাইল লাইব্রেরিতে যোগ করা হয়েছে।",
-    "sharedReceived": "শেয়ার করা মিডিয়া ফাইলটি ইম্পোর্ট করা হয়েছে।"
+    "sharedReceived": "শেয়ার করা মিডিয়া ফাইলটি ইম্পোর্ট করা হয়েছে।",
+    "audioGroups": {
+      "title": "শিরোনাম",
+      "artist": "শিল্পী",
+      "album": "অ্যালবাম",
+      "genre": "জনরা"
+    }
   },
   "player": {
     "nowPlaying": "এখন চলছে",

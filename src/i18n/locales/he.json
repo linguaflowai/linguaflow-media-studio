@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} קובץ נוסף לספרייה.",
     "importSuccess_other": "{{count}} קבצים נוספו לספרייה.",
-    "sharedReceived": "קובץ המדיה המשותף יובא בהצלחה."
+    "sharedReceived": "קובץ המדיה המשותף יובא בהצלחה.",
+    "audioGroups": {
+      "title": "כותרת",
+      "artist": "אמן",
+      "album": "אלבום",
+      "genre": "ז'אנר"
+    }
   },
   "player": {
     "nowPlaying": "מתנגן כעת",

@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} datoteka dodana u medijateku.",
     "importSuccess_other": "{{count}} datoteka dodano u medijateku.",
-    "sharedReceived": "Dijeljena medijska datoteka je uvezena."
+    "sharedReceived": "Dijeljena medijska datoteka je uvezena.",
+    "audioGroups": {
+      "title": "Naslov",
+      "artist": "Izvođač",
+      "album": "Album",
+      "genre": "Žanr"
+    }
   },
   "player": {
     "nowPlaying": "Trenutno se reproducira",

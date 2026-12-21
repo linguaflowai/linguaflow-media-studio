@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "Faili {{count}} imeongezwa kwenye maktaba.",
     "importSuccess_other": "Faili {{count}} zimeongezwa kwenye maktaba.",
-    "sharedReceived": "Faili ya midia iliyoshirikiwa imeingizwa."
+    "sharedReceived": "Faili ya midia iliyoshirikiwa imeingizwa.",
+    "audioGroups": {
+      "title": "Kichwa cha habari",
+      "artist": "Msanii",
+      "album": "Albamu",
+      "genre": "Aina"
+    }
   },
   "player": {
     "nowPlaying": "Inacheza sasa",

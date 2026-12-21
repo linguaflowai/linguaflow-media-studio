@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} 件のファイルをライブラリに追加しました。",
     "importSuccess_other": "{{count}} 件のファイルをライブラリに追加しました。",
-    "sharedReceived": "共有されたメディアファイルをインポートしました。"
+    "sharedReceived": "共有されたメディアファイルをインポートしました。",
+    "audioGroups": {
+      "title": "タイトル",
+      "artist": "アーティスト",
+      "album": "アルバム",
+      "genre": "ジャンル"
+    }
   },
   "player": {
     "nowPlaying": "再生中",

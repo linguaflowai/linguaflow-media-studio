@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} файл додано до медіатеки.",
     "importSuccess_other": "{{count}} файлів додано до медіатеки.",
-    "sharedReceived": "Спільний медіафайл імпортовано."
+    "sharedReceived": "Спільний медіафайл імпортовано.",
+    "audioGroups": {
+      "title": "Назва",
+      "artist": "Виконавець",
+      "album": "Альбом",
+      "genre": "Жанр"
+    }
   },
   "player": {
     "nowPlaying": "Зараз відтворюється",

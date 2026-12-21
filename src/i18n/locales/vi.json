@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "Đã thêm {{count}} tệp vào thư viện.",
     "importSuccess_other": "Đã thêm {{count}} tệp vào thư viện.",
-    "sharedReceived": "Đã nhập tệp phương tiện được chia sẻ."
+    "sharedReceived": "Đã nhập tệp phương tiện được chia sẻ.",
+    "audioGroups": {
+      "title": "Tiêu đề",
+      "artist": "Nghệ sĩ",
+      "album": "Album",
+      "genre": "Thể loại"
+    }
   },
   "player": {
     "nowPlaying": "Đang phát",

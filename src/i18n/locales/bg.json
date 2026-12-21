@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} файл е добавен в библиотеката.",
     "importSuccess_other": "{{count}} файла са добавени в библиотеката.",
-    "sharedReceived": "Споделеният медиен файл беше импортиран."
+    "sharedReceived": "Споделеният медиен файл беше импортиран.",
+    "audioGroups": {
+      "title": "Заглавие",
+      "artist": "Изпълнител",
+      "album": "Албум",
+      "genre": "Жанр"
+    }
   },
   "player": {
     "nowPlaying": "Сега се възпроизвежда",

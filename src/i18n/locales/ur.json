@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} فائل لائبریری میں شامل کر دی گئی ہے۔",
     "importSuccess_other": "{{count}} فائلیں لائبریری میں شامل کر دی گئی ہیں۔",
-    "sharedReceived": "شیئر کی گئی میڈیا فائل درآمد کر لی گئی ہے۔"
+    "sharedReceived": "شیئر کی گئی میڈیا فائل درآمد کر لی گئی ہے۔",
+    "audioGroups": {
+      "title": "عنوان",
+      "artist": "فنکار",
+      "album": "البم",
+      "genre": "صنف"
+    }
   },
   "player": {
     "nowPlaying": "ابھی چل رہا ہے",

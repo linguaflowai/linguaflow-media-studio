@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} file aggiunto alla libreria.",
     "importSuccess_other": "{{count}} file aggiunti alla libreria.",
-    "sharedReceived": "Il file multimediale condiviso è stato importato."
+    "sharedReceived": "Il file multimediale condiviso è stato importato.",
+    "audioGroups": {
+      "title": "Titolo",
+      "artist": "Artista",
+      "album": "Album",
+      "genre": "Genere"
+    }
   },
   "player": {
     "nowPlaying": "In riproduzione",

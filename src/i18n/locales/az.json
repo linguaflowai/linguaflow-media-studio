@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} fayl media kitabxanasına əlavə edildi.",
     "importSuccess_other": "{{count}} fayl media kitabxanasına əlavə edildi.",
-    "sharedReceived": "Paylaşılan media faylı idxal edildi."
+    "sharedReceived": "Paylaşılan media faylı idxal edildi.",
+    "audioGroups": {
+      "title": "Başlıq",
+      "artist": "İfaçı",
+      "album": "Albom",
+      "genre": "Janr"
+    }
   },
   "player": {
     "nowPlaying": "İndi oxunur",

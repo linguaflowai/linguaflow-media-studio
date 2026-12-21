@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} датотека је додата у библиотеку.",
     "importSuccess_other": "{{count}} датотека је додато у библиотеку.",
-    "sharedReceived": "Дељена медијска датотека је увезена."
+    "sharedReceived": "Дељена медијска датотека је увезена.",
+    "audioGroups": {
+      "title": "Наслов",
+      "artist": "Извођач",
+      "album": "Албум",
+      "genre": "Жанр"
+    }
   },
   "player": {
     "nowPlaying": "Тренутно се репродукује",

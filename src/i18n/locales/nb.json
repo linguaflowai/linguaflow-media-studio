@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} fil lagt til i biblioteket.",
     "importSuccess_other": "{{count}} filer lagt til i biblioteket.",
-    "sharedReceived": "Delt mediefil ble importert."
+    "sharedReceived": "Delt mediefil ble importert.",
+    "audioGroups": {
+      "title": "Tittel",
+      "artist": "Artist",
+      "album": "Album",
+      "genre": "Sjanger"
+    }
   },
   "player": {
     "nowPlaying": "Spilles nå",

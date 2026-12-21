@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} fil tilføjet til mediebiblioteket.",
     "importSuccess_other": "{{count}} filer tilføjet til mediebiblioteket.",
-    "sharedReceived": "Delt mediefil blev importeret."
+    "sharedReceived": "Delt mediefil blev importeret.",
+    "audioGroups": {
+      "title": "Titel",
+      "artist": "Kunstner",
+      "album": "Album",
+      "genre": "Genre"
+    }
   },
   "player": {
     "nowPlaying": "Afspiller nu",

@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} ਫਾਈਲ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੀ ਗਈ।",
     "importSuccess_other": "{{count}} ਫਾਈਲਾਂ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੀਆਂ ਗਈਆਂ।",
-    "sharedReceived": "ਸਾਂਝੀ ਕੀਤੀ ਮੀਡੀਆ ਫਾਈਲ ਇੰਪੋਰਟ ਕੀਤੀ ਗਈ।"
+    "sharedReceived": "ਸਾਂਝੀ ਕੀਤੀ ਮੀਡੀਆ ਫਾਈਲ ਇੰਪੋਰਟ ਕੀਤੀ ਗਈ।",
+    "audioGroups": {
+      "title": "ਸਿਰਲੇਖ",
+      "artist": "ਕਲਾਕਾਰ",
+      "album": "ਐਲਬਮ",
+      "genre": "ਸ਼ੈਲੀ"
+    }
   },
   "player": {
     "nowPlaying": "ਹੁਣ ਚੱਲ ਰਿਹਾ ਹੈ",

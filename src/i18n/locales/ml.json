@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} ഫയൽ ലൈബ്രറിയിലേക്ക് ചേർത്തു.",
     "importSuccess_other": "{{count}} ഫയലുകൾ ലൈബ്രറിയിലേക്ക് ചേർത്തു.",
-    "sharedReceived": "പങ്കിട്ട മീഡിയ ഫയൽ ഇറക്കുമതി ചെയ്തു."
+    "sharedReceived": "പങ്കിട്ട മീഡിയ ഫയൽ ഇറക്കുമതി ചെയ്തു.",
+    "audioGroups": {
+      "title": "ശീർഷകം",
+      "artist": "കലാകാരൻ",
+      "album": "ആൽബം",
+      "genre": "വിഭാഗം"
+    }
   },
   "player": {
     "nowPlaying": "ഇപ്പോൾ പ്ലേ ചെയ്യുന്നത്",

@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "파일 {{count}}개가 보관함에 추가되었습니다.",
     "importSuccess_other": "파일 {{count}}개가 보관함에 추가되었습니다.",
-    "sharedReceived": "공유된 미디어 파일이 가져와졌습니다."
+    "sharedReceived": "공유된 미디어 파일이 가져와졌습니다.",
+    "audioGroups": {
+      "title": "제목",
+      "artist": "아티스트",
+      "album": "앨범",
+      "genre": "장르"
+    }
   },
   "player": {
     "nowPlaying": "재생 중",

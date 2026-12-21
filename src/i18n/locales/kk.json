@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "Медиатекаға {{count}} файл қосылды.",
     "importSuccess_other": "Медиатекаға {{count}} файл қосылды.",
-    "sharedReceived": "Бөлісілген медиафайл импортталды."
+    "sharedReceived": "Бөлісілген медиафайл импортталды.",
+    "audioGroups": {
+      "title": "Атауы",
+      "artist": "Орындаушы",
+      "album": "Альбом",
+      "genre": "Жанр"
+    }
   },
   "player": {
     "nowPlaying": "Қазір ойнатылуда",

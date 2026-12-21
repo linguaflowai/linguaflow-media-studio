@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} ફાઇલ લાઇબ્રેરીમાં ઉમેરવામાં આવી.",
     "importSuccess_other": "{{count}} ફાઇલો લાઇબ્રેરીમાં ઉમેરવામાં આવી.",
-    "sharedReceived": "શેર કરેલી મીડિયા ફાઇલ આયાત કરવામાં આવી છે."
+    "sharedReceived": "શેર કરેલી મીડિયા ફાઇલ આયાત કરવામાં આવી છે.",
+    "audioGroups": {
+      "title": "શીર્ષક",
+      "artist": "કલાકાર",
+      "album": "આલ્બમ",
+      "genre": "શૈલી"
+    }
   },
   "player": {
     "nowPlaying": "હાલમાં વાગી રહ્યું છે",

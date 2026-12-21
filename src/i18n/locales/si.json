@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "ගොනුව {{count}}ක් පුස්තකාලයට එක් කරන ලදී.",
     "importSuccess_other": "ගොනු {{count}}ක් පුස්තකාලයට එක් කරන ලදී.",
-    "sharedReceived": "බෙදාගත් මාධ්‍ය ගොනුව ආනයනය කරන ලදී."
+    "sharedReceived": "බෙදාගත් මාධ්‍ය ගොනුව ආනයනය කරන ලදී.",
+    "audioGroups": {
+      "title": "මාතෘකාව",
+      "artist": "කලාකරු",
+      "album": "ඇල්බමය",
+      "genre": "ප්‍රභේදය"
+    }
   },
   "player": {
     "nowPlaying": "දැන් වාදනය වෙමින් පවතී",

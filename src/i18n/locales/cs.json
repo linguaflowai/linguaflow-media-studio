@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "Do knihovny byl přidán {{count}} soubor.",
     "importSuccess_other": "Do knihovny bylo přidáno {{count}} souborů.",
-    "sharedReceived": "Sdílený mediální soubor byl importován."
+    "sharedReceived": "Sdílený mediální soubor byl importován.",
+    "audioGroups": {
+      "title": "Název",
+      "artist": "Umělec",
+      "album": "Album",
+      "genre": "Žánr"
+    }
   },
   "player": {
     "nowPlaying": "Právě se přehrává",

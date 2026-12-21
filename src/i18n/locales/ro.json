@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} fișier adăugat în bibliotecă.",
     "importSuccess_other": "{{count}} fișiere adăugate în bibliotecă.",
-    "sharedReceived": "Fișierul media partajat a fost importat."
+    "sharedReceived": "Fișierul media partajat a fost importat.",
+    "audioGroups": {
+      "title": "Titlu",
+      "artist": "Artist",
+      "album": "Album",
+      "genre": "Gen"
+    }
   },
   "player": {
     "nowPlaying": "Se redă acum",

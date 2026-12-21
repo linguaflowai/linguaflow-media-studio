@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} failas pridėtas į mediateką.",
     "importSuccess_other": "{{count}} failai pridėti į mediateką.",
-    "sharedReceived": "Bendrinamas medijos failas importuotas."
+    "sharedReceived": "Bendrinamas medijos failas importuotas.",
+    "audioGroups": {
+      "title": "Pavadinimai",
+      "artist": "Atlikėjai",
+      "album": "Albumai",
+      "genre": "Žanrai"
+    }
   },
   "player": {
     "nowPlaying": "Dabar groja",

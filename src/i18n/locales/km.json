@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "បានបន្ថែម {{count}} ឯកសារទៅក្នុងបណ្ណាល័យ។",
     "importSuccess_other": "បានបន្ថែម {{count}} ឯកសារទៅក្នុងបណ្ណាល័យ។",
-    "sharedReceived": "ឯកសារមេឌៀដែលបានចែករំលែកត្រូវបាននាំចូល។"
+    "sharedReceived": "ឯកសារមេឌៀដែលបានចែករំលែកត្រូវបាននាំចូល។",
+    "audioGroups": {
+      "title": "ចំណងជើង",
+      "artist": "សិល្បករ",
+      "album": "អាល់ប៊ុម",
+      "genre": "ប្រភេទ"
+    }
   },
   "player": {
     "nowPlaying": "កំពុងចាក់",

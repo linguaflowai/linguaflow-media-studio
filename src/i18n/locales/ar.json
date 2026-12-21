@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "تمت إضافة {{count}} ملف إلى المكتبة.",
     "importSuccess_other": "تمت إضافة {{count}} ملفات إلى المكتبة.",
-    "sharedReceived": "تم استيراد ملف الوسائط المشترك."
+    "sharedReceived": "تم استيراد ملف الوسائط المشترك.",
+    "audioGroups": {
+      "title": "العنوان",
+      "artist": "الفنان",
+      "album": "الألبوم",
+      "genre": "النوع"
+    }
   },
   "player": {
     "nowPlaying": "قيد التشغيل الآن",

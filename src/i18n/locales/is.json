@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} skrá bætt við safnið.",
     "importSuccess_other": "{{count}} skrár bætt við safnið.",
-    "sharedReceived": "Deild miðlaskrá var flutt inn."
+    "sharedReceived": "Deild miðlaskrá var flutt inn.",
+    "audioGroups": {
+      "title": "Titill",
+      "artist": "Flytjandi",
+      "album": "Plata",
+      "genre": "Tegund"
+    }
   },
   "player": {
     "nowPlaying": "Spilar núna",

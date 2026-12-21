@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "Naidagdag ang {{count}} file sa library.",
     "importSuccess_other": "Naidagdag ang {{count}} na file sa library.",
-    "sharedReceived": "Na-import ang ibinahaging media file."
+    "sharedReceived": "Na-import ang ibinahaging media file.",
+    "audioGroups": {
+      "title": "Pamagat",
+      "artist": "Artista",
+      "album": "Album",
+      "genre": "Genre"
+    }
   },
   "player": {
     "nowPlaying": "Kasalukuyang pinatutugtog",

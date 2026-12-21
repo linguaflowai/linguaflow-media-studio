@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "Προστέθηκε {{count}} αρχείο στη βιβλιοθήκη.",
     "importSuccess_other": "Προστέθηκαν {{count}} αρχεία στη βιβλιοθήκη.",
-    "sharedReceived": "Το κοινόχρηστο αρχείο πολυμέσων εισήχθη."
+    "sharedReceived": "Το κοινόχρηστο αρχείο πολυμέσων εισήχθη.",
+    "audioGroups": {
+      "title": "Τίτλος",
+      "artist": "Καλλιτέχνης",
+      "album": "Άλμπουμ",
+      "genre": "Είδος"
+    }
   },
   "player": {
     "nowPlaying": "Τώρα αναπαράγεται",

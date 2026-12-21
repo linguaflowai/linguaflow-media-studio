@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "Fitxategi {{count}} gehitu da liburutegira.",
     "importSuccess_other": "{{count}} fitxategi gehitu dira liburutegira.",
-    "sharedReceived": "Partekatutako multimedia-fitxategia inportatu da."
+    "sharedReceived": "Partekatutako multimedia-fitxategia inportatu da.",
+    "audioGroups": {
+      "title": "Izenburua",
+      "artist": "Artista",
+      "album": "Albuma",
+      "genre": "Generoa"
+    }
   },
   "player": {
     "nowPlaying": "Orain erreproduzitzen",

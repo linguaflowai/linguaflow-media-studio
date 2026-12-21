@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} fájl hozzáadva a médiatárhoz.",
     "importSuccess_other": "{{count}} fájl hozzáadva a médiatárhoz.",
-    "sharedReceived": "A megosztott médiafájl importálva."
+    "sharedReceived": "A megosztott médiafájl importálva.",
+    "audioGroups": {
+      "title": "Cím",
+      "artist": "Előadó",
+      "album": "Album",
+      "genre": "Műfaj"
+    }
   },
   "player": {
     "nowPlaying": "Most játszott",

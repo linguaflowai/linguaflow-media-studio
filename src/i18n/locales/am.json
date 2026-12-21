@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} ፋይል ወደ ቤተ-መጽሐፍት ታክሏል።",
     "importSuccess_other": "{{count}} ፋይሎች ወደ ቤተ-መጽሐፍት ታክለዋል።",
-    "sharedReceived": "የተጋራ የሚዲያ ፋይል ገብቷል።"
+    "sharedReceived": "የተጋራ የሚዲያ ፋይል ገብቷል።",
+    "audioGroups": {
+      "title": "ርዕስ",
+      "artist": "አርቲስት",
+      "album": "አልበም",
+      "genre": "ዘውግ"
+    }
   },
   "player": {
     "nowPlaying": "አሁን በመጫወት ላይ",

@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} fails pievienots bibliotēkai.",
     "importSuccess_other": "{{count}} faili pievienoti bibliotēkai.",
-    "sharedReceived": "Kopīgotais multivides fails ir importēts."
+    "sharedReceived": "Kopīgotais multivides fails ir importēts.",
+    "audioGroups": {
+      "title": "Nosaukums",
+      "artist": "Izpildītājs",
+      "album": "Albums",
+      "genre": "Žanrs"
+    }
   },
   "player": {
     "nowPlaying": "Tagad atskaņo",

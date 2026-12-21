@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} skedar u shtua në bibliotekë.",
     "importSuccess_other": "{{count}} skedarë u shtuan në bibliotekë.",
-    "sharedReceived": "Skedari i ndarë u importua."
+    "sharedReceived": "Skedari i ndarë u importua.",
+    "audioGroups": {
+      "title": "Titulli",
+      "artist": "Artisti",
+      "album": "Albumi",
+      "genre": "Zhanri"
+    }
   },
   "player": {
     "nowPlaying": "Duke luajtur tani",

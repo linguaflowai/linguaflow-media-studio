@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} súbor pridaný do knižnice.",
     "importSuccess_other": "{{count}} súborov pridaných do knižnice.",
-    "sharedReceived": "Zdieľaný mediálny súbor bol importovaný."
+    "sharedReceived": "Zdieľaný mediálny súbor bol importovaný.",
+    "audioGroups": {
+      "title": "Názov",
+      "artist": "Interpret",
+      "album": "Album",
+      "genre": "Žáner"
+    }
   },
   "player": {
     "nowPlaying": "Práve sa prehráva",

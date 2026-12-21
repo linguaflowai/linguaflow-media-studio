@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "已將 {{count}} 個檔案新增至媒體庫。",
     "importSuccess_other": "已將 {{count}} 個檔案新增至媒體庫。",
-    "sharedReceived": "已匯入共用的媒體檔案。"
+    "sharedReceived": "已匯入共用的媒體檔案。",
+    "audioGroups": {
+      "title": "標題",
+      "artist": "演出者",
+      "album": "專輯",
+      "genre": "類型"
+    }
   },
   "player": {
     "nowPlaying": "現正播放",

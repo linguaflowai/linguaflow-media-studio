@@ -67,7 +67,13 @@
     },
     "importSuccess_one": "{{count}} ta fayl mediatekaga qo'shildi.",
     "importSuccess_other": "{{count}} ta fayl mediatekaga qo'shildi.",
-    "sharedReceived": "Ulashilgan mediafayl import qilindi."
+    "sharedReceived": "Ulashilgan mediafayl import qilindi.",
+    "audioGroups": {
+      "title": "Sarlavha",
+      "artist": "Ijrochi",
+      "album": "Albom",
+      "genre": "Janr"
+    }
   },
   "player": {
     "nowPlaying": "Hozir ijro etilmoqda",
