@@ -1,0 +1,56 @@
+name: Upload-Schluessel erzeugen
+
+# Einmaliger Helfer: erzeugt den Upload-Schluessel fuer Google Play und legt ihn
+# AES-256-verschluesselt (7z) als Download ab. Nur manueller Start.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  erzeugen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Schluessel erzeugen und verschluesseln
+        env:
+          EXPORT_PASSWORD: ${{ secrets.KEYSTORE_EXPORT_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ "${#EXPORT_PASSWORD}" -lt 20 ]; then
+            echo "::error::Das Secret KEYSTORE_EXPORT_PASSWORD fehlt oder hat weniger als 20 Zeichen."
+            exit 1
+          fi
+          command -v 7z >/dev/null || { sudo apt-get update && sudo apt-get install -y p7zip-full; }
+
+          export STORE_PASSWORD="$(openssl rand -hex 24)"
+          echo "::add-mask::$STORE_PASSWORD"
+
+          WORK="$RUNNER_TEMP/key"
+          mkdir -p "$WORK/inhalt" out
+          keytool -genkeypair -keystore "$WORK/inhalt/upload.p12" -storetype PKCS12 \
+            -alias upload -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass:env STORE_PASSWORD -keypass:env STORE_PASSWORD \
+            -dname "CN=Media Studio Upload"
+
+          base64 -w 0 "$WORK/inhalt/upload.p12" > "$WORK/inhalt/ANDROID_KEYSTORE_BASE64.txt"
+          printf '%s' "$STORE_PASSWORD" > "$WORK/inhalt/ANDROID_KEYSTORE_PASSWORD.txt"
+          printf '%s' "$STORE_PASSWORD" > "$WORK/inhalt/ANDROID_KEY_PASSWORD.txt"
+          printf '%s' "upload" > "$WORK/inhalt/ANDROID_KEY_ALIAS.txt"
+
+          (cd "$WORK/inhalt" && 7z a -t7z -mhe=on -p"$EXPORT_PASSWORD" "$GITHUB_WORKSPACE/out/upload-schluessel.7z" . >/dev/null)
+          rm -rf "$WORK"
+
+      - name: Verschluesselte Datei hochladen
+        uses: actions/upload-artifact@v4
+        with:
+          name: upload-schluessel-verschluesselt
+          path: out/upload-schluessel.7z
+          if-no-files-found: error
+          retention-days: 1
