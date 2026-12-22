@@ -30,7 +30,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   },
   android: {
     package: 'com.linguaflow.mediastudio',
-    versionCode: 1,
+    versionCode: Number(process.env.LF_VERSION_CODE) || 1,
     adaptiveIcon: {
       foregroundImage: './assets/adaptive-foreground.png',
       backgroundColor: '#0B0F17',
@@ -107,6 +107,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       },
     ],
     './plugins/withMediaSuiteAndroid',
+    './plugins/withReleaseSigning',
   ],
   extra: {
     playStoreProductId: 'linguaflow_media_studio_pro',
