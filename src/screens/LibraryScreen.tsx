@@ -445,7 +445,12 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
             <View
               style={[
                 styles.rasterTile,
-                { borderRadius: coverRadius, backgroundColor: theme.colors.surfaceElevated },
+                {
+                  borderRadius: coverRadius,
+                  borderWidth: 1,
+                  borderColor: theme.colors.border,
+                  backgroundColor: theme.colors.surfaceElevated,
+                },
               ]}
             >
               {group.coverUri ? (
@@ -579,7 +584,12 @@ export const LibraryScreen: React.FC<LibraryScreenProps> = ({
             onLongPress={() => setActionItem(item)}
             style={[
               styles.rasterTile,
-              { borderRadius: coverRadius, backgroundColor: theme.colors.surfaceElevated },
+              {
+                  borderRadius: coverRadius,
+                  borderWidth: 1,
+                  borderColor: theme.colors.border,
+                  backgroundColor: theme.colors.surfaceElevated,
+                },
             ]}
           >
             {item.coverUri ? (
