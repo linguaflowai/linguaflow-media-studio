@@ -5,13 +5,37 @@ on:
 
 jobs:
   build-android:
-    name: Verify & Build Release APK
+    name: Verify & Build signed Release AAB and APK
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 60
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
+
+      - name: Prepare release keystore
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          missing=0
+          for name in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
+            if [ -z "${!name}" ]; then
+              echo "::error::Das Secret $name fehlt oder ist leer."
+              missing=1
+            fi
+          done
+          if [ "$missing" -ne 0 ]; then
+            exit 1
+          fi
+          echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.keystore"
+          echo "LF_KEYSTORE_PATH=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+          echo "LF_KEYSTORE_PASSWORD=$ANDROID_KEYSTORE_PASSWORD" >> "$GITHUB_ENV"
+          echo "LF_KEY_ALIAS=$ANDROID_KEY_ALIAS" >> "$GITHUB_ENV"
+          echo "LF_KEY_PASSWORD=$ANDROID_KEY_PASSWORD" >> "$GITHUB_ENV"
+          echo "LF_VERSION_CODE=${{ github.run_number }}" >> "$GITHUB_ENV"
 
       - name: Setup Node.js 22
         uses: actions/setup-node@v6
@@ -42,6 +66,13 @@ jobs:
       - name: Generate native Android project via Expo Prebuild
         run: npx expo prebuild --platform android --clean
 
+      - name: Verify release signing is configured
+        run: |
+          if ! grep -q "signingConfig signingConfigs.release" android/app/build.gradle; then
+            echo "::error::Release-Signierung wurde nicht in android/app/build.gradle eingetragen."
+            exit 1
+          fi
+
       - name: Grant execute permission for gradlew
         run: chmod +x android/gradlew
 
@@ -55,11 +86,29 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-gradle-
 
-      - name: Build Android Release APK
+      - name: Build signed Release AAB and APK
         working-directory: android
-        run: ./gradlew assembleRelease --no-daemon --stacktrace
+        run: ./gradlew bundleRelease assembleRelease --no-daemon --stacktrace
 
-      - name: Upload Release APK artifact
+      - name: Verify signing certificate
+        run: |
+          AAB=$(ls android/app/build/outputs/bundle/release/*.aab | head -n 1)
+          echo "Zertifikat des AAB ($AAB):"
+          keytool -printcert -jarfile "$AAB" | tee "$RUNNER_TEMP/aab-cert.txt"
+          if grep -qi "Android Debug" "$RUNNER_TEMP/aab-cert.txt"; then
+            echo "::error::Das AAB ist mit dem Debug-Schlüssel signiert."
+            exit 1
+          fi
+
+      - name: Upload signed AAB artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: LinguaFlow-Media-Studio-release-aab
+          path: android/app/build/outputs/bundle/release/*.aab
+          if-no-files-found: error
+          retention-days: 3
+
+      - name: Upload signed APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: LinguaFlow-Media-Studio-release-apk
