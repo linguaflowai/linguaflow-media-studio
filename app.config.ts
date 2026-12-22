@@ -78,6 +78,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     'expo-sqlite',
     'expo-localization',
     'expo-document-picker',
+    'expo-iap',
     ['expo-audio', { microphonePermission: false }],
     [
       'expo-video',
