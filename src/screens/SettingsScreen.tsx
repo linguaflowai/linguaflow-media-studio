@@ -113,6 +113,9 @@ export const SettingsScreen: React.FC = () => {
       case 'productUnavailable':
         Alert.alert(t('common.error'), t('settings.pro.productUnavailable'));
         break;
+      case 'pending':
+        Alert.alert(t('settings.pro.pendingTitle'), t('settings.pro.pendingText'));
+        break;
       default:
         // Technische Rohmeldung nur ins Log, dem Nutzer eine verständliche zeigen.
         if (purchaseEvent.message) {
@@ -136,6 +139,8 @@ export const SettingsScreen: React.FC = () => {
     }
     if (res.restored) {
       Alert.alert(t('common.success'), t('settings.pro.unlockedTitle'));
+    } else if (res.pending) {
+      Alert.alert(t('settings.pro.pendingTitle'), t('settings.pro.pendingText'));
     } else {
       Alert.alert(
         t('settings.pro.restoreNoneTitle'),
