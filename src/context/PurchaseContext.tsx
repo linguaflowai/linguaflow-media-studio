@@ -37,6 +37,7 @@ export type PurchaseEventType =
   | 'success'
   | 'cancelled'
   | 'productUnavailable'
+  | 'pending'
   | 'error';
 
 export interface PurchaseEvent {
@@ -56,6 +57,11 @@ function isCancelError(err: unknown): boolean {
   return code.includes('cancel') || message.includes('cancel');
 }
 
+/** Nur ein abgeschlossener Kauf der Vollversion zählt (kein "pending" oder "unknown"). */
+function isCompletedPro(purchase: Purchase): boolean {
+  return purchase.productId === DEFAULT_PRODUCT_ID && purchase.purchaseState === 'purchased';
+}
+
 interface PurchaseContextValue {
   status: TrialAndPurchaseStatus;
   purchaseEvent: PurchaseEvent | null;
@@ -66,7 +72,12 @@ interface PurchaseContextValue {
   refreshStatus: () => Promise<void>;
   consumeActionQuota: (kind: 'edit' | 'export') => Promise<boolean>;
   purchasePro: () => Promise<{ ok: boolean; error?: string }>;
-  restorePurchases: () => Promise<{ ok: boolean; restored: boolean; error?: string }>;
+  restorePurchases: () => Promise<{
+    ok: boolean;
+    restored: boolean;
+    pending?: boolean;
+    error?: string;
+  }>;
   toggleDeveloperBypass: () => Promise<boolean>;
 }
 
@@ -136,14 +147,70 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
     }
 
     let active = true;
-    let updateSub: { remove: () => void } | null = null;
-    let errorSub: { remove: () => void } | null = null;
+
+    // Schaltet nur frei, nie ab. Ausstehende (pending) Käufe zählen nicht.
+    const grantPro = async (purchase: Purchase) => {
+      try {
+        await finishTransaction({ purchase, isConsumable: false });
+      } catch {
+        // Bereits bestätigt; sonst wird es beim nächsten Start erneut versucht
+      }
+      const next = await markProUnlockedInKeystore();
+      if (active) {
+        setStatus(next);
+      }
+    };
+
+    // Die Listener stehen vor initConnection, damit kein Kauf-Ereignis verloren geht.
+    const updateSub = purchaseUpdatedListener(async (purchase: Purchase) => {
+      if (purchase.productId !== DEFAULT_PRODUCT_ID) return;
+
+      if (isCompletedPro(purchase)) {
+        await grantPro(purchase);
+        if (active) {
+          setIsBusy(false);
+          emitPurchaseEvent('success');
+        }
+      } else if (active) {
+        setIsBusy(false);
+        if (purchase.purchaseState === 'pending') {
+          emitPurchaseEvent('pending');
+        }
+      }
+    });
+
+    const errorSub = purchaseErrorListener((error) => {
+      if (active) {
+        setIsBusy(false);
+        if (isCancelError(error)) {
+          emitPurchaseEvent('cancelled');
+        } else {
+          emitPurchaseEvent('error', error instanceof Error ? error.message : undefined);
+        }
+      }
+    });
 
     const setupIap = async () => {
       try {
         await initConnection();
-        if (!active) return;
+      } catch {
+        // Offline oder Play-Dienste nicht verfügbar
+        return;
+      }
+      if (!active) return;
 
+      // Abgleich beim Start: vorhandenen Kauf freischalten
+      try {
+        const purchases = await getAvailablePurchases();
+        const owned = purchases.find(isCompletedPro);
+        if (owned) {
+          await grantPro(owned);
+        }
+      } catch {
+        // Der gespeicherte Stand bleibt unverändert
+      }
+
+      try {
         const items = await fetchProducts({
           skus: [DEFAULT_PRODUCT_ID],
           type: 'in-app',
@@ -152,38 +219,8 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
         if (active && firstItem && firstItem.type === 'in-app') {
           setProduct(firstItem);
         }
-
-        updateSub = purchaseUpdatedListener(async (purchase: Purchase) => {
-          if (purchase.productId === DEFAULT_PRODUCT_ID) {
-            try {
-              await finishTransaction({ purchase, isConsumable: false });
-            } catch {
-              // Ignore already-acknowledged transaction
-            }
-            const next = await markProUnlockedInKeystore();
-            if (active) {
-              setStatus(next);
-              setIsBusy(false);
-              emitPurchaseEvent('success');
-            }
-          }
-        });
-
-        errorSub = purchaseErrorListener((error) => {
-          if (active) {
-            setIsBusy(false);
-            if (isCancelError(error)) {
-              emitPurchaseEvent('cancelled');
-            } else {
-              emitPurchaseEvent(
-                'error',
-                error instanceof Error ? error.message : undefined
-              );
-            }
-          }
-        });
       } catch {
-        // Offline or Play Services unavailable
+        // purchasePro versucht es später erneut
       }
     };
 
@@ -191,8 +228,8 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
 
     return () => {
       active = false;
-      updateSub?.remove();
-      errorSub?.remove();
+      updateSub.remove();
+      errorSub.remove();
       endConnection().catch(() => {});
     };
   }, [emitPurchaseEvent]);
@@ -264,6 +301,7 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
   const restorePurchases = useCallback(async (): Promise<{
     ok: boolean;
     restored: boolean;
+    pending?: boolean;
     error?: string;
   }> => {
     if (Platform.OS !== 'android') {
@@ -272,15 +310,23 @@ export const PurchaseProvider: React.FC<{ children: React.ReactNode }> = ({
     setIsBusy(true);
     try {
       const purchases = await getAvailablePurchases();
-      const hasPro = purchases.some((p) => p.productId === DEFAULT_PRODUCT_ID);
-      if (hasPro) {
+      const owned = purchases.find(isCompletedPro);
+      if (owned) {
+        try {
+          await finishTransaction({ purchase: owned, isConsumable: false });
+        } catch {
+          // Bereits bestätigt
+        }
         const next = await markProUnlockedInKeystore();
         setStatus(next);
         setIsBusy(false);
         return { ok: true, restored: true };
       }
       setIsBusy(false);
-      return { ok: true, restored: false };
+      const pending = purchases.some(
+        (p) => p.productId === DEFAULT_PRODUCT_ID && p.purchaseState === 'pending'
+      );
+      return { ok: true, restored: false, pending };
     } catch (err) {
       setIsBusy(false);
       const message =
