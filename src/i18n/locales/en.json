@@ -264,7 +264,9 @@
       "purchaseSuccess": "Thank you! The full version has been unlocked.",
       "purchaseCancelled": "The purchase was cancelled.",
       "productUnavailable": "The product could not be loaded. Please check your internet connection and try again later.",
-      "purchaseFailed": "The purchase could not be completed."
+      "purchaseFailed": "The purchase could not be completed.",
+      "pendingTitle": "Purchase pending",
+      "pendingText": "The payment is not complete yet. The full version will be unlocked once Google Play confirms the payment."
     },
     "ai": {
       "keyLabel": "Gemini API key",

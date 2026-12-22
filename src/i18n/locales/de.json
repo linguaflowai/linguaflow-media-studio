@@ -264,7 +264,9 @@
       "purchaseSuccess": "Vielen Dank! Die Vollversion wurde freigeschaltet.",
       "purchaseCancelled": "Der Kauf wurde abgebrochen.",
       "productUnavailable": "Das Produkt konnte nicht geladen werden. Bitte Internetverbindung prüfen und später erneut versuchen.",
-      "purchaseFailed": "Der Kauf konnte nicht abgeschlossen werden."
+      "purchaseFailed": "Der Kauf konnte nicht abgeschlossen werden.",
+      "pendingTitle": "Kauf ausstehend",
+      "pendingText": "Die Zahlung ist noch nicht abgeschlossen. Die Vollversion wird freigeschaltet, sobald Google Play die Zahlung bestätigt."
     },
     "ai": {
       "keyLabel": "Gemini-API-Schlüssel",
