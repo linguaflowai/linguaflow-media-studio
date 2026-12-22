@@ -264,7 +264,9 @@
       "purchaseSuccess": "非常感謝！完整版已解鎖。",
       "purchaseCancelled": "購買已取消。",
       "productUnavailable": "無法載入商品。請檢查網路連線後再試一次。",
-      "purchaseFailed": "無法完成購買。"
+      "purchaseFailed": "無法完成購買。",
+      "pendingTitle": "等待付款中",
+      "pendingText": "付款尚未完成。一旦 Google Play 確認付款，完整版功能將會解鎖。"
     },
     "ai": {
       "keyLabel": "Gemini API 金鑰",

@@ -264,7 +264,9 @@
       "purchaseSuccess": "Köszönjük! A teljes verzió aktiválva lett.",
       "purchaseCancelled": "A vásárlás megszakítva.",
       "productUnavailable": "A termék nem tölthető be. Kérjük, ellenőrizze az internetkapcsolatát, és próbálja meg később újra.",
-      "purchaseFailed": "A vásárlást nem sikerült végrehajtani."
+      "purchaseFailed": "A vásárlást nem sikerült végrehajtani.",
+      "pendingTitle": "Függőben lévő vásárlás",
+      "pendingText": "A fizetés még nem zárult le. A teljes verzió feloldásra kerül, amint a Google Play megerősíti a tranzakciót."
     },
     "ai": {
       "keyLabel": "Gemini API-kulcs",

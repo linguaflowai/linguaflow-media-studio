@@ -264,7 +264,9 @@
       "purchaseSuccess": "Faleminderit! Versioni i plotë u zhbllokua.",
       "purchaseCancelled": "Blerja u anulua.",
       "productUnavailable": "Produkti nuk mund të ngarkohej. Ju lutemi kontrolloni lidhjen e internetit dhe provoni përsëri më vonë.",
-      "purchaseFailed": "Blerja nuk mund të përfundohej."
+      "purchaseFailed": "Blerja nuk mund të përfundohej.",
+      "pendingTitle": "Blerja në pritje",
+      "pendingText": "Pagesa nuk ka përfunduar ende. Versioni i plotë do të zhbllokohet sapo Google Play të konfirmojë pagesën."
     },
     "ai": {
       "keyLabel": "Çelësi API i Gemini",

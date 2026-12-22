@@ -264,7 +264,9 @@
       "purchaseSuccess": "Grazie! La versione completa è stata sbloccata.",
       "purchaseCancelled": "L'acquisto è stato annullato.",
       "productUnavailable": "Impossibile caricare il prodotto. Controlla la connessione a Internet e riprova più tardi.",
-      "purchaseFailed": "Impossibile completare l'acquisto."
+      "purchaseFailed": "Impossibile completare l'acquisto.",
+      "pendingTitle": "Pagamento in sospeso",
+      "pendingText": "Il pagamento non è ancora stato completato. La versione completa verrà sbloccata non appena Google Play confermerà il pagamento."
     },
     "ai": {
       "keyLabel": "Chiave API Gemini",

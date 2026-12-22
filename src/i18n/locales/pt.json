@@ -264,7 +264,9 @@
       "purchaseSuccess": "Muito obrigado! A versão completa foi desbloqueada.",
       "purchaseCancelled": "A compra foi cancelada.",
       "productUnavailable": "Não foi possível carregar o produto. Verifique a sua ligação à internet e tente novamente mais tarde.",
-      "purchaseFailed": "Não foi possível concluir a compra."
+      "purchaseFailed": "Não foi possível concluir a compra.",
+      "pendingTitle": "Pagamento pendente",
+      "pendingText": "O pagamento ainda não foi concluído. A versão completa será desbloqueada assim que o Google Play confirmar o pagamento."
     },
     "ai": {
       "keyLabel": "Chave da API Gemini",

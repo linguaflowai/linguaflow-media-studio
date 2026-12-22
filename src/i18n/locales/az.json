@@ -264,7 +264,9 @@
       "purchaseSuccess": "Təşəkkür edirik! Tam versiya aktivləşdirildi.",
       "purchaseCancelled": "Alış ləğv edildi.",
       "productUnavailable": "Məhsulu yükləmək mümkün olmadı. Zəhmət olmasa internet bağlantınızı yoxlayın və bir az sonra yenidən cəhd edin.",
-      "purchaseFailed": "Alışı tamamlamaq mümkün olmadı."
+      "purchaseFailed": "Alışı tamamlamaq mümkün olmadı.",
+      "pendingTitle": "Ödəniş gözlənilir",
+      "pendingText": "Ödəniş hələ tamamlanmayıb. Google Play ödənişi təsdiq etdikdən sonra tam versiya aktivləşdiriləcək."
     },
     "ai": {
       "keyLabel": "Gemini API açarı",

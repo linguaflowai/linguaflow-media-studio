@@ -264,7 +264,9 @@
       "purchaseSuccess": "Moltes gràcies! S'ha desbloquejat la versió completa.",
       "purchaseCancelled": "S'ha cancel·lat la compra.",
       "productUnavailable": "No s'ha pogut carregar el producte. Comproveu la connexió a Internet i torneu-ho a provar més tard.",
-      "purchaseFailed": "No s'ha pogut completar la compra."
+      "purchaseFailed": "No s'ha pogut completar la compra.",
+      "pendingTitle": "Compra pendent",
+      "pendingText": "El pagament encara no s'ha completat. La versió completa es desbloquejarà tan bon punt Google Play confirmi el pagament."
     },
     "ai": {
       "keyLabel": "Clau d'API de Gemini",

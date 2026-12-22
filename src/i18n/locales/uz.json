@@ -264,7 +264,9 @@
       "purchaseSuccess": "Rahmat! To'liq versiya faollashtirildi.",
       "purchaseCancelled": "Xarid bekor qilindi.",
       "productUnavailable": "Mahsulotni yuklab bo'lmadi. Iltimos, internet aloqasini tekshiring va keyinroq qayta urinib ko'ring.",
-      "purchaseFailed": "Xaridni yakunlab bo'lmadi."
+      "purchaseFailed": "Xaridni yakunlab bo'lmadi.",
+      "pendingTitle": "Toʻlov kutilmoqda",
+      "pendingText": "Toʻlov hali yakunlanmadi. Google Play toʻlovni tasdiqlashi bilan toʻliq versiya ochiladi."
     },
     "ai": {
       "keyLabel": "Gemini API kaliti",

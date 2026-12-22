@@ -264,7 +264,9 @@
       "purchaseSuccess": "Cảm ơn bạn! Phiên bản đầy đủ đã được mở khóa.",
       "purchaseCancelled": "Giao dịch đã bị hủy.",
       "productUnavailable": "Không thể tải sản phẩm. Vui lòng kiểm tra kết nối internet và thử lại sau.",
-      "purchaseFailed": "Không thể hoàn tất giao dịch."
+      "purchaseFailed": "Không thể hoàn tất giao dịch.",
+      "pendingTitle": "Đang chờ thanh toán",
+      "pendingText": "Thanh toán chưa hoàn tất. Phiên bản đầy đủ sẽ được mở khóa ngay khi Google Play xác nhận thanh toán."
     },
     "ai": {
       "keyLabel": "Khóa API Gemini",

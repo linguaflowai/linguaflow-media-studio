@@ -264,7 +264,9 @@
       "purchaseSuccess": "Maraming salamat! Na-unlock na ang buong bersyon.",
       "purchaseCancelled": "Kinansela ang pagbili.",
       "productUnavailable": "Hindi ma-load ang produkto. Pakisuri ang iyong koneksyon sa internet at subukan muli mamaya.",
-      "purchaseFailed": "Hindi natapos ang pagbili."
+      "purchaseFailed": "Hindi natapos ang pagbili.",
+      "pendingTitle": "Nakabinbing Pagbili",
+      "pendingText": "Hindi pa tapos ang pagbabayad. Io-unlock ang buong bersyon kapag nakumpirma na ng Google Play ang pagbabayad."
     },
     "ai": {
       "keyLabel": "Gemini API Key",

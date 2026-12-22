@@ -264,7 +264,9 @@
       "purchaseSuccess": "Asante sana! Toleo kamili limefunguliwa.",
       "purchaseCancelled": "Ununuzi umeghairiwa.",
       "productUnavailable": "Bidhaa haikuweza kupakiwa. Tafadhali angalia muunganisho wako wa intaneti na ujaribu tena baadaye.",
-      "purchaseFailed": "Ununuzi haukuweza kukamilishwa."
+      "purchaseFailed": "Ununuzi haukuweza kukamilishwa.",
+      "pendingTitle": "Malipo yanasubiri",
+      "pendingText": "Malipo bado hayajakamilika. Toleo kamili litafunguliwa mara tu Google Play itakapothibitisha malipo."
     },
     "ai": {
       "keyLabel": "Ufunguo wa API ya Gemini",

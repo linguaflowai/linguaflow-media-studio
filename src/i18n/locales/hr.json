@@ -264,7 +264,9 @@
       "purchaseSuccess": "Hvala! Puna verzija je otključana.",
       "purchaseCancelled": "Kupnja je otkazana.",
       "productUnavailable": "Proizvod nije moguće učitati. Provjerite internetsku vezu i pokušajte ponovno kasnije.",
-      "purchaseFailed": "Kupnja nije uspjela."
+      "purchaseFailed": "Kupnja nije uspjela.",
+      "pendingTitle": "Kupnja na čekanju",
+      "pendingText": "Plaćanje još nije dovršeno. Puna verzija bit će otključana čim Google Play potvrdi uplatu."
     },
     "ai": {
       "keyLabel": "Gemini API ključ",

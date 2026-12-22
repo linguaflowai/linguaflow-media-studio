@@ -264,7 +264,9 @@
       "purchaseSuccess": "Tack! Pro-versionen har låsts upp.",
       "purchaseCancelled": "Köpet avbröts.",
       "productUnavailable": "Produkten kunde inte läsas in. Kontrollera din internetanslutning och försök igen senare.",
-      "purchaseFailed": "Köpet kunde inte slutföras."
+      "purchaseFailed": "Köpet kunde inte slutföras.",
+      "pendingTitle": "Köpet väntar",
+      "pendingText": "Betalningen är ännu inte slutförd. Fullversionen låses upp så snart Google Play har bekräftat betalningen."
     },
     "ai": {
       "keyLabel": "Gemini API-nyckel",

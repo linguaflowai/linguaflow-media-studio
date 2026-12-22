@@ -264,7 +264,9 @@
       "purchaseSuccess": "Vă mulțumim! Versiunea completă a fost deblocată.",
       "purchaseCancelled": "Achiziția a fost anulată.",
       "productUnavailable": "Produsul nu a putut fi încărcat. Vă rugăm să verificați conexiunea la internet și să încercați din nou mai târziu.",
-      "purchaseFailed": "Achiziția nu a putut fi finalizată."
+      "purchaseFailed": "Achiziția nu a putut fi finalizată.",
+      "pendingTitle": "Plată în așteptare",
+      "pendingText": "Plata nu a fost încă finalizată. Versiunea completă va fi activată imediat ce Google Play confirmă plata."
     },
     "ai": {
       "keyLabel": "Cheie API Gemini",

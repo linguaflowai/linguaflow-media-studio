@@ -264,7 +264,9 @@
       "purchaseSuccess": "Dziękujemy! Wersja pełna została odblokowana.",
       "purchaseCancelled": "Zakup został anulowany.",
       "productUnavailable": "Nie udało się załadować produktu. Sprawdź połączenie z internetem i spróbuj ponownie później.",
-      "purchaseFailed": "Nie udało się ukończyć zakupu."
+      "purchaseFailed": "Nie udało się ukończyć zakupu.",
+      "pendingTitle": "Oczekiwanie na płatność",
+      "pendingText": "Płatność nie została jeszcze sfinalizowana. Pełna wersja zostanie odblokowana, gdy Google Play potwierdzi transakcję."
     },
     "ai": {
       "keyLabel": "Klucz API Gemini",

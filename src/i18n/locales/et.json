@@ -264,7 +264,9 @@
       "purchaseSuccess": "Suur tänu! Täisversioon on nüüd aktiveeritud.",
       "purchaseCancelled": "Ost tühistati.",
       "productUnavailable": "Toodet ei õnnestunud laadida. Palun kontrollige internetiühendust ja proovige hiljem uuesti.",
-      "purchaseFailed": "Ostu sooritamine ebaõnnestus."
+      "purchaseFailed": "Ostu sooritamine ebaõnnestus.",
+      "pendingTitle": "Ost on ootel",
+      "pendingText": "Makse pole veel lõpule viidud. Täisversioon avatakse kohe, kui Google Play on makse kinnitanud."
     },
     "ai": {
       "keyLabel": "Gemini API-võti",

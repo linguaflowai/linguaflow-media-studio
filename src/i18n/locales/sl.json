@@ -264,7 +264,9 @@
       "purchaseSuccess": "Hvala! Polna različica je bila odklenjena.",
       "purchaseCancelled": "Nakup je bil preklican.",
       "productUnavailable": "Izdelka ni bilo mogoče naložiti. Preverite internetno povezavo in poskusite znova pozneje.",
-      "purchaseFailed": "Nakupa ni bilo mogoče dokončati."
+      "purchaseFailed": "Nakupa ni bilo mogoče dokončati.",
+      "pendingTitle": "Nakup je v obdelavi",
+      "pendingText": "Plačilo še ni zaključeno. Polna različica bo odklenjena takoj, ko Google Play potrdi plačilo."
     },
     "ai": {
       "keyLabel": "API-ključ Gemini",

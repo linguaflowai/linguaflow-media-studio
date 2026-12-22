@@ -264,7 +264,9 @@
       "purchaseSuccess": "תודה רבה! הגרסה המלאה הופעלה.",
       "purchaseCancelled": "הרכישה בוטלה.",
       "productUnavailable": "לא ניתן לטעון את המוצר. אנא בדקו את חיבור האינטרנט ונסו שוב מאוחר יותר.",
-      "purchaseFailed": "לא ניתן היה להשלים את הרכישה."
+      "purchaseFailed": "לא ניתן היה להשלים את הרכישה.",
+      "pendingTitle": "התשלום בהמתנה",
+      "pendingText": "התשלום טרם הושלם. הגרסה המלאה תופעל ברגע ש-Google Play יאשר את התשלום."
     },
     "ai": {
       "keyLabel": "מפתח API של Gemini",

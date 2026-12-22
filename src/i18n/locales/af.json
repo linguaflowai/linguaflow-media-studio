@@ -264,7 +264,9 @@
       "purchaseSuccess": "Baie dankie! Die volledige weergawe is ontsluit.",
       "purchaseCancelled": "Die aankoop is gekanselleer.",
       "productUnavailable": "Die produk kon nie gelaai word nie. Gaan asseblief jou internetverbinding na en probeer later weer.",
-      "purchaseFailed": "Die aankoop kon nie voltooi word nie."
+      "purchaseFailed": "Die aankoop kon nie voltooi word nie.",
+      "pendingTitle": "Aankoop hangende",
+      "pendingText": "Die betaling is nog nie voltooi nie. Die volledige weergawe sal ontsluit word sodra Google Play die betaling bevestig."
     },
     "ai": {
       "keyLabel": "Gemini API-sleutel",

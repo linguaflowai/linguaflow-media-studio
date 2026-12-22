@@ -264,7 +264,9 @@
       "purchaseSuccess": "Tusen takk! Fullversjonen er nå aktivert.",
       "purchaseCancelled": "Kjøpet ble avbrutt.",
       "productUnavailable": "Kunne ikke laste inn produktet. Vennligst sjekk internettforbindelsen og prøv igjen senere.",
-      "purchaseFailed": "Kjøpet kunne ikke fullføres."
+      "purchaseFailed": "Kjøpet kunne ikke fullføres.",
+      "pendingTitle": "Kjøp under behandling",
+      "pendingText": "Betalingen er ikke fullført ennå. Fullversjonen låses opp så snart Google Play har bekreftet betalingen."
     },
     "ai": {
       "keyLabel": "Gemini-API-nøkkel",

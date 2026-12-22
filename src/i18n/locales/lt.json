@@ -264,7 +264,9 @@
       "purchaseSuccess": "Dėkojame! Pilna versija sėkmingai atrakinta.",
       "purchaseCancelled": "Pirkimas atšauktas.",
       "productUnavailable": "Nepavyko įkelti produkto. Patikrinkite interneto ryšį ir bandykite vėliau.",
-      "purchaseFailed": "Nepavyko užbaigti pirkimo."
+      "purchaseFailed": "Nepavyko užbaigti pirkimo.",
+      "pendingTitle": "Mokėjimas apdorojamas",
+      "pendingText": "Mokėjimas dar nebaigtas. Pilna versija bus aktyvuota, kai „Google Play“ patvirtins mokėjimą."
     },
     "ai": {
       "keyLabel": "Gemini API raktas",

@@ -264,7 +264,9 @@
       "purchaseSuccess": "Mange tak! Den fulde version er blevet aktiveret.",
       "purchaseCancelled": "Købet blev annulleret.",
       "productUnavailable": "Produktet kunne ikke indlæses. Tjek venligst din internetforbindelse, og prøv igen senere.",
-      "purchaseFailed": "Købet kunne ikke gennemføres."
+      "purchaseFailed": "Købet kunne ikke gennemføres.",
+      "pendingTitle": "Betaling afventer",
+      "pendingText": "Betalingen er endnu ikke gennemført. Den fulde version låses op, så snart Google Play bekræfter betalingen."
     },
     "ai": {
       "keyLabel": "Gemini-API-nøgle",

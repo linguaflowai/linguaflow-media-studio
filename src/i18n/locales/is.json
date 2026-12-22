@@ -264,7 +264,9 @@
       "purchaseSuccess": "Kærar þakkir! Fulla útgáfan hefur verið virkjuð.",
       "purchaseCancelled": "Hætt var við kaupin.",
       "productUnavailable": "Ekki tókst að hlaða inn vörunni. Vinsamlegast athugaðu nettenginguna og reyndu aftur síðar.",
-      "purchaseFailed": "Ekki tókst að ganga frá kaupunum."
+      "purchaseFailed": "Ekki tókst að ganga frá kaupunum.",
+      "pendingTitle": "Kaup í bið",
+      "pendingText": "Greiðslan hefur ekki verið afgreidd. Full útgáfa verður virkjuð um leið og Google Play staðfestir greiðsluna."
     },
     "ai": {
       "keyLabel": "Gemini API-lykill",

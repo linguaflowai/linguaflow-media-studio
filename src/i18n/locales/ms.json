@@ -264,7 +264,9 @@
       "purchaseSuccess": "Terima kasih! Versi penuh telah dibuka kunci.",
       "purchaseCancelled": "Pembelian telah dibatalkan.",
       "productUnavailable": "Produk tidak dapat dimuatkan. Sila semak sambungan internet anda dan cuba lagi nanti.",
-      "purchaseFailed": "Pembelian tidak dapat diselesaikan."
+      "purchaseFailed": "Pembelian tidak dapat diselesaikan.",
+      "pendingTitle": "Pembelian belum selesai",
+      "pendingText": "Pembayaran masih belum selesai. Versi penuh akan diaktifkan sebaik sahaja Google Play mengesahkan pembayaran tersebut."
     },
     "ai": {
       "keyLabel": "Kunci API Gemini",

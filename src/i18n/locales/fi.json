@@ -264,7 +264,9 @@
       "purchaseSuccess": "Kiitos! Täysversio on nyt käytössäsi.",
       "purchaseCancelled": "Osto peruutettiin.",
       "productUnavailable": "Tuotetta ei voitu ladata. Tarkista internetyhteytesi ja yritä myöhemmin uudelleen.",
-      "purchaseFailed": "Ostoa ei voitu suorittaa loppuun."
+      "purchaseFailed": "Ostoa ei voitu suorittaa loppuun.",
+      "pendingTitle": "Ostos odottaa vahvistusta",
+      "pendingText": "Maksua ei ole vielä suoritettu. Täysversio avautuu heti, kun Google Play vahvistaa maksun."
     },
     "ai": {
       "keyLabel": "Gemini-API-avain",

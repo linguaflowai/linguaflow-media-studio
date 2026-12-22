@@ -264,7 +264,9 @@
       "purchaseSuccess": "Ďakujeme! Plná verzia bola odomknutá.",
       "purchaseCancelled": "Nákup bol zrušený.",
       "productUnavailable": "Produkt sa nepodarilo načítať. Skontrolujte internetové pripojenie a skúste to znova neskôr.",
-      "purchaseFailed": "Nákup sa nepodarilo dokončiť."
+      "purchaseFailed": "Nákup sa nepodarilo dokončiť.",
+      "pendingTitle": "Čakajúca platba",
+      "pendingText": "Platba ešte nebola dokončená. Plná verzia sa odomkne hneď, ako Google Play potvrdí platbu."
     },
     "ai": {
       "keyLabel": "API kľúč Gemini",

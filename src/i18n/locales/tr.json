@@ -264,7 +264,9 @@
       "purchaseSuccess": "Teşekkür ederiz! Tam sürümün kilidi açıldı.",
       "purchaseCancelled": "Satın alma işlemi iptal edildi.",
       "productUnavailable": "Ürün yüklenemedi. Lütfen internet bağlantınızı kontrol edin ve daha sonra tekrar deneyin.",
-      "purchaseFailed": "Satın alma işlemi tamamlanamadı."
+      "purchaseFailed": "Satın alma işlemi tamamlanamadı.",
+      "pendingTitle": "Ödeme bekleniyor",
+      "pendingText": "Ödeme henüz tamamlanmadı. Google Play ödemeyi onayladığında tam sürüm etkinleştirilecektir."
     },
     "ai": {
       "keyLabel": "Gemini API Anahtarı",

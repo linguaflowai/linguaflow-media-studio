@@ -264,7 +264,9 @@
       "purchaseSuccess": "Mila esker! Bertsio osoa desblokeatu da.",
       "purchaseCancelled": "Erosketa bertan behera utzi da.",
       "productUnavailable": "Ezin izan da produktua kargatu. Mesedez, egiaztatu interneteko konexioa eta saiatu berriro geroago.",
-      "purchaseFailed": "Ezin izan da erosketa burutu."
+      "purchaseFailed": "Ezin izan da erosketa burutu.",
+      "pendingTitle": "Erosketa zain",
+      "pendingText": "Ordainketa oraindik ez da amaitu. Bertsio osoa Google Play-k ordainketa berresten duenean desblokeatuko da."
     },
     "ai": {
       "keyLabel": "Gemini API gakoa",

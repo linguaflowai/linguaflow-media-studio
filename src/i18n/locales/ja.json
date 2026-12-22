@@ -264,7 +264,9 @@
       "purchaseSuccess": "ご購入ありがとうございます！フルバージョンが有効になりました。",
       "purchaseCancelled": "購入がキャンセルされました。",
       "productUnavailable": "商品を読み込めませんでした。インターネット接続を確認し、後ほどもう一度お試しください。",
-      "purchaseFailed": "購入を完了できませんでした。"
+      "purchaseFailed": "購入を完了できませんでした。",
+      "pendingTitle": "購入処理中",
+      "pendingText": "支払いがまだ完了していません。Google Playでの支払いが確認され次第、フルバージョンが有効になります。"
     },
     "ai": {
       "keyLabel": "Gemini APIキー",

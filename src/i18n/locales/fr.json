@@ -264,7 +264,9 @@
       "purchaseSuccess": "Merci ! La version complète a été activée.",
       "purchaseCancelled": "L'achat a été annulé.",
       "productUnavailable": "Impossible de charger le produit. Veuillez vérifier votre connexion Internet et réessayer plus tard.",
-      "purchaseFailed": "L'achat n'a pas pu être finalisé."
+      "purchaseFailed": "L'achat n'a pas pu être finalisé.",
+      "pendingTitle": "Achat en attente",
+      "pendingText": "Le paiement n'est pas encore finalisé. La version complète sera débloquée dès que Google Play aura confirmé le paiement."
     },
     "ai": {
       "keyLabel": "Clé API Gemini",
