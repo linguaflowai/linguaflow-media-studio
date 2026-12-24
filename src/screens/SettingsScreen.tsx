@@ -22,18 +22,11 @@ import { GENERATED_LICENSES } from '@/constants/licensesData';
 import { usePurchase } from '@/context/PurchaseContext';
 import { useTheme } from '@/context/ThemeContext';
 import { getLanguageMeta, SUPPORTED_LANGUAGES } from '@/i18n/languages';
-
-function readLangPrimaryLabel(lang: unknown): string {
-  if (!lang || typeof lang !== 'object') return '';
-  const rec = lang as Record<string, unknown>;
-  return String(rec.nativeLabel ?? rec.nativeName ?? rec.label ?? rec.code ?? '');
-}
-
-function readLangSecondaryLabel(lang: unknown): string {
-  if (!lang || typeof lang !== 'object') return '';
-  const rec = lang as Record<string, unknown>;
-  return String(rec.englishLabel ?? rec.englishName ?? rec.name ?? '');
-}
+import { getLanguageFlag } from '@/i18n/flags';
+import {
+  loadSavedLanguagePreference,
+  setLanguagePreference,
+} from '@/i18n';
 
 // Rückfall, falls die Adressen nicht aus app.config.ts kommen.
 const LEGAL_BASE = 'https://linguaflowai.github.io/linguaflow-recht/Media-Studio/';
@@ -80,19 +73,32 @@ export const SettingsScreen: React.FC = () => {
 
   const currentLangMeta = getLanguageMeta(i18n.language);
 
+  // Gespeicherte Wahl: 'system' oder ein Sprachcode
+  const [langPref, setLangPref] = useState<string>('system');
+
+  useEffect(() => {
+    loadSavedLanguagePreference()
+      .then(setLangPref)
+      .catch(() => {});
+  }, []);
+
   const filteredLanguages = useMemo(() => {
     const q = langSearch.trim().toLowerCase();
     if (!q) return SUPPORTED_LANGUAGES;
     return SUPPORTED_LANGUAGES.filter((lang) => {
-      const primary = readLangPrimaryLabel(lang).toLowerCase();
-      const secondary = readLangSecondaryLabel(lang).toLowerCase();
-      const code = lang.code.toLowerCase();
-      return primary.includes(q) || secondary.includes(q) || code.includes(q);
+      return (
+        lang.native.toLowerCase().includes(q) ||
+        lang.name.toLowerCase().includes(q) ||
+        lang.code.toLowerCase().includes(q)
+      );
     });
   }, [langSearch]);
 
-  const handleSelectLanguage = async (code: string) => {
-    await i18n.changeLanguage(code);
+  const handleSelectLanguage = async (
+    pref: Parameters<typeof setLanguagePreference>[0]
+  ) => {
+    setLangPref(pref);
+    await setLanguagePreference(pref);
     setLangModalVisible(false);
   };
 
@@ -427,7 +433,7 @@ export const SettingsScreen: React.FC = () => {
                 }}
               >
                 {currentLangMeta
-                  ? `${readLangPrimaryLabel(currentLangMeta)} (${readLangSecondaryLabel(currentLangMeta)})`
+                  ? `${getLanguageFlag(currentLangMeta.code)}  ${currentLangMeta.native}`
                   : i18n.language}
               </Text>
               <Text
@@ -654,11 +660,61 @@ export const SettingsScreen: React.FC = () => {
               data={filteredLanguages}
               keyExtractor={(item) => item.code}
               contentContainerStyle={{ paddingHorizontal: 14, paddingBottom: 24 }}
+              extraData={langPref}
+              ListHeaderComponent={
+                langSearch.trim() ? null : (
+                  <TouchableOpacity
+                    onPress={() => handleSelectLanguage('system')}
+                    style={[
+                      styles.langRow,
+                      {
+                        backgroundColor:
+                          langPref === 'system'
+                            ? theme.colors.surfaceElevated
+                            : theme.colors.surface,
+                        borderColor:
+                          langPref === 'system'
+                            ? theme.colors.primary
+                            : theme.colors.border,
+                        borderRadius: Math.max(8, theme.borderRadius - 2),
+                      },
+                    ]}
+                  >
+                    <Ionicons
+                      name="phone-portrait-outline"
+                      size={20}
+                      color={theme.colors.text}
+                      style={{ marginRight: 12 }}
+                    />
+                    <Text
+                      style={{
+                        flex: 1,
+                        color: theme.colors.text,
+                        fontSize: scaledFont(15),
+                        fontWeight: '700',
+                      }}
+                    >
+                      {t('settings.language.system')}
+                    </Text>
+                    {langPref === 'system' && (
+                      <Ionicons
+                        name="checkmark-circle"
+                        size={20}
+                        color={theme.colors.primary}
+                      />
+                    )}
+                  </TouchableOpacity>
+                )
+              }
               renderItem={({ item }) => {
-                const selected = i18n.language === item.code;
+                const selected = langPref === item.code;
                 return (
                   <TouchableOpacity
-                    onPress={() => handleSelectLanguage(item.code)}
+                    onPress={() =>
+                      handleSelectLanguage(
+                        item.code as Parameters<typeof setLanguagePreference>[0]
+                      )
+                    }
                     style={[
                       styles.langRow,
                       {
@@ -672,25 +728,21 @@ export const SettingsScreen: React.FC = () => {
                       },
                     ]}
                   >
-                    <View style={{ flex: 1 }}>
-                      <Text
-                        style={{
-                          color: theme.colors.text,
-                          fontSize: scaledFont(14),
-                          fontWeight: '700',
-                        }}
-                      >
-                        {readLangPrimaryLabel(item)}
-                      </Text>
-                      <Text
-                        style={{
-                          color: theme.colors.textMuted,
-                          fontSize: scaledFont(12),
-                        }}
-                      >
-                        {readLangSecondaryLabel(item)} ({item.code})
-                      </Text>
-                    </View>
+                    <Text
+                      style={{ fontSize: scaledFont(20), marginRight: 12 }}
+                    >
+                      {getLanguageFlag(item.code)}
+                    </Text>
+                    <Text
+                      style={{
+                        flex: 1,
+                        color: theme.colors.text,
+                        fontSize: scaledFont(15),
+                        fontWeight: '700',
+                      }}
+                    >
+                      {item.native}
+                    </Text>
                     {selected && (
                       <Ionicons
                         name="checkmark-circle"
