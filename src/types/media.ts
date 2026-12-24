@@ -159,6 +159,7 @@ export interface TrialAndPurchaseStatus {
   isTrialExpired: boolean;
   isProUnlocked: boolean;
   devBypassActive: boolean;
+  devUnlockAllowed?: boolean;
   isDebugBuild?: boolean;
   hasFullAccess?: boolean;
   keystoreAnchored?: boolean;
