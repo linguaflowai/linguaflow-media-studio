@@ -166,6 +166,8 @@ export const SettingsScreen: React.FC = () => {
   // 7x Tippen auf die Überschrift schaltet den Entwickler-Modus um.
   // Der Zähler wird zurückgesetzt, wenn ca. 2 Sekunden lang nicht getippt wird.
   const handleTitleTap = useCallback(async () => {
+    if (!status.devUnlockAllowed) return;
+
     if (devTapTimerRef.current) {
       clearTimeout(devTapTimerRef.current);
       devTapTimerRef.current = null;
@@ -188,7 +190,7 @@ export const SettingsScreen: React.FC = () => {
       devTapCountRef.current = 0;
       devTapTimerRef.current = null;
     }, 2000);
-  }, [t, toggleDeveloperBypass]);
+  }, [t, toggleDeveloperBypass, status.devUnlockAllowed]);
 
   const openExternalUrl = async (url: string) => {
     try {
