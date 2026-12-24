@@ -21,6 +21,12 @@ android {
     targetSdk 36
     versionCode 1
     versionName "1.0.0"
+    // Nur der Test-APK-Bau setzt LF_DEV_UNLOCK=true. Ohne Angabe: aus.
+    buildConfigField "boolean", "LF_DEV_UNLOCK", (System.getenv("LF_DEV_UNLOCK") == "true").toString()
+  }
+
+  buildFeatures {
+    buildConfig true
   }
 
   compileOptions {
