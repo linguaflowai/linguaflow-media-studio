@@ -86,9 +86,25 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-gradle-
 
-      - name: Build signed Release AAB and APK
+      - name: Build signed Release AAB (Play Store)
         working-directory: android
-        run: ./gradlew bundleRelease assembleRelease --no-daemon --stacktrace
+        env:
+          LF_DEV_UNLOCK: 'false'
+        run: ./gradlew bundleRelease --no-daemon --stacktrace
+
+      - name: Verify AAB build flags
+        run: |
+          FILE=$(find . -path '*release*' -path '*expo/modules/nativemediaengine/BuildConfig.java' | head -n 1)
+          if [ -z "$FILE" ] || ! grep -q "LF_DEV_UNLOCK = false" "$FILE"; then
+            echo "::error::Das AAB wurde nicht mit den Store-Einstellungen gebaut."
+            exit 1
+          fi
+
+      - name: Build signed Release APK (Test)
+        working-directory: android
+        env:
+          LF_DEV_UNLOCK: 'true'
+        run: ./gradlew assembleRelease --no-daemon --stacktrace
 
       - name: Verify signing certificate
         run: |
@@ -111,7 +127,7 @@ jobs:
       - name: Upload signed APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: LinguaFlow-Media-Studio-release-apk
+          name: LinguaFlow-Media-Studio-test-apk
           path: android/app/build/outputs/apk/release/*.apk
           if-no-files-found: error
-          retention-days: 3
+          retention-days: 1
