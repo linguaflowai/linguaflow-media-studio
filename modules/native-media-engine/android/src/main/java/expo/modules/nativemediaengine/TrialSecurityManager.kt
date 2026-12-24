@@ -220,11 +220,8 @@ class TrialSecurityManager(private val context: Context) {
   fun getStatusMap(): Map<String, Any?> {
     val (vault, anchored) = readVault()
     val isDebug = isDebugSignedBuild()
-    val devBypass = if (prefs.contains(KEY_DEV_BYPASS)) {
+    val devBypass = BuildConfig.LF_DEV_UNLOCK &&
       prefs.getBoolean(KEY_DEV_BYPASS, isDebug)
-    } else {
-      isDebug
-    }
     val isPro = prefs.getBoolean(KEY_PRO_UNLOCKED, false)
 
     val expiresAt = vault.startedAtWallMs + TRIAL_DURATION_MS
@@ -243,6 +240,7 @@ class TrialSecurityManager(private val context: Context) {
       "isProUnlocked" to isPro,
       "isDebugBuild" to isDebug,
       "devBypassActive" to devBypass,
+      "devUnlockAllowed" to BuildConfig.LF_DEV_UNLOCK,
       "trialStartedAtMs" to vault.startedAtWallMs,
       "trialExpiresAtMs" to expiresAt,
       "daysRemaining" to daysRemaining,
